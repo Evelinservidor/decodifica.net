@@ -6,6 +6,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 
 **Regla de oro: mejor una búsqueda pequeña que podemos ganar que una enorme que no.**
 
+> **Encargo de Jordi para el lunes 30-11-2026 (solo ese día):** el artículo nuevo de la semana es la guía «Gemini en
+> Android Auto», fuera de los grupos, como prueba de 1 pieza (sí de Jordi, 28-11-2026). Todo en
+> `docs/encargo-semanal-2026-11-30.md`. La mejora de la semana sigue en su grupo. Al acabar, borra este aviso.
+
 ## Por qué este plan
 - Google enseña poco la web (28 días hasta el 15-10-2026: 1.619 apariciones y 19 clics) y casi todo viene de tres
   páginas: Claude Skills, la portada y el generador de prompts.
