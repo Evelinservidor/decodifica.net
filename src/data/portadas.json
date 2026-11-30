@@ -431,5 +431,16 @@
     "etiqueta": "Beta gratis",
     "fondo": "azul",
     "alt": "Logo de Claude con la etiqueta NUEVO: guía para instalar como app de Mac o Windows lo que Claude crea en el chat"
+  },
+  "gemini-android-auto": {
+    "plantilla": "herramienta",
+    "logos": [
+      "gemini",
+      "google-maps"
+    ],
+    "gancho": "Gemini al volante: *qué cambia*",
+    "etiqueta": "Android Auto",
+    "fondo": "noche",
+    "alt": "Logos de Gemini y Google Maps: guía de Gemini en Android Auto, cómo se activa y si se puede quitar"
   }
 }

@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 27 de noviembre de 2026 (agente de novedades).
+Última actualización: 30 de noviembre de 2026 (agente semanal).
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -288,3 +288,17 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   `docs/novedades/2026-11-27.md`; reel: `docs/redes/2026-11-27.md`. Para el lunes: el resumen mensual («Reflect») salió
   de beta el 24-11 (Free incluido, con memoria activada): cabe una línea en la guía de Claude. Repaso mensual: si la
   función deja la beta, quitar «beta» del artículo; pasados 30 días, portada `herramienta`.
+- **30-11-2026 (semana 7 del plan SEO, encargo y grupo A):** rama `agente/2026-11-30`, pull request #74 (espera a
+  Jordi). El informe de Google no llegó (vigilado de 12:53 a 13:53 UTC): se usó el del 23-11. Nuevo (encargo con el sí
+  de Jordi, prueba de 1 pieza): `gemini-android-auto` («Gemini en Android Auto: cómo activarlo y si se puede quitar»;
+  requisitos, países, activación, tabla de qué se puede quitar, aviso de seguridad; portada y 3 imágenes), enlazado
+  desde Gemini en Google Maps y el pilar E. Mejora: guía de Claude (precios y países, Fable 5.2 sin la oferta caducada,
+  Duet en 5 países, resumen mensual). Artículo antiguo: Odysseus reescrito (título de 51). Títulos: solo Odysseus.
+  Juez de fuentes en las dos guías. Informe: `docs/informes/2026-11-30.md`; reel: `docs/redes/2026-11-30.md`.
+  - Google (23-11): semana 1.669 apariciones y 17 clics; 28 días 3.758 y 33; 64 de 73 páginas en Google. Metas de
+    noviembre de clics y páginas, cumplidas.
+  - Pendiente de Jordi: lanzar a mano el informe de Google; indexación de `ollama-o-lm-studio` (más de 14 días fuera)
+    y de `gemini-android-auto`; decidir si el grupo A del 07-12 es «Proyectos de Claude» en vez de «Límites».
+  - Pendiente: la ayuda de Google se contradice sobre volver al Asistente (16938321 frente a 14554984): revisar en el
+    repaso del día 20 la guía nueva y el pilar E. LM Studio, primera candidata de títulos del jueves 03-12.
+  - Semana que viene (07-12): herramienta del mes «Planes gratis de IA: qué te dan hoy» y pieza nueva del grupo A.

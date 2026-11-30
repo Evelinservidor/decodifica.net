@@ -6,10 +6,6 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 
 **Regla de oro: mejor una búsqueda pequeña que podemos ganar que una enorme que no.**
 
-> **Encargo de Jordi para el lunes 30-11-2026 (solo ese día):** el artículo nuevo de la semana es la guía «Gemini en
-> Android Auto», fuera de los grupos, como prueba de 1 pieza (sí de Jordi, 28-11-2026). Todo en
-> `docs/encargo-semanal-2026-11-30.md`. La mejora de la semana sigue en su grupo. Al acabar, borra este aviso.
-
 ## Por qué este plan
 - Google enseña poco la web (28 días hasta el 15-10-2026: 1.619 apariciones y 19 clics) y casi todo viene de tres
   páginas: Claude Skills, la portada y el generador de prompts.
@@ -39,6 +35,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 ## Grupo A · Claude en español (para quien no programa) — CRECER
 - **Pilar:** `/blog/claude-ia-que-es-gratis/`, que se convertirá en «Claude en español: guía completa (gratis, planes y
   cómo usarlo)». Su dirección no cambia.
+  Revisado el 30-11-2026 (mejora de la semana): precios, países, Fable 5.2 sin la oferta caducada, Duet en 5 países,
+  resumen mensual.
 - **Apoyos que ya hay:** ✔ `/blog/claude-skills-1000-gratis/` (la página más fuerte de la web; su dirección no se toca;
   revisada el 02-11-2026) · ✔ `/blog/claude-emails-sonar-humanos/` (revisado el 19-10-2026 y el 16-11-2026: conector de Gmail) ·
   ✔ `/blog/alternativas-fable-5/` (revisado el 16-11-2026) · ✔ `/herramientas/chatgpt-vs-claude/` ·
@@ -51,7 +49,9 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [x] ✔ (16-11-2026) Claude Code sin saber programar → `/blog/claude-code-sin-saber-programar/` («Claude Code sin saber
     programar: primeros pasos»; app de escritorio sin terminal, plan, primer proyecto, modos de permiso, Cowork y la
     terminal). Mejora de la semana: emails con Claude (conector de Gmail, tú/usted/vos, preguntas frecuentes).
-  - [ ] Límites del plan gratis de Claude y cómo aprovecharlos
+  - [ ] Límites del plan gratis de Claude y cómo aprovecharlos. Nota (30-11-2026): el pilar ya tiene un apartado con
+    esto y la herramienta del mes de diciembre («Planes gratis de IA») lo cubrirá en parte; antes de escribirlo, mirar si
+    aporta algo más que esos dos (si no, pasar a «Proyectos de Claude»).
   - [ ] Proyectos de Claude: qué son y para qué sirven
   - [ ] Claude vs Gemini: cuál elegir según para qué
   - [ ] Conectores de Claude explicados sin jerga
@@ -71,7 +71,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - **Apoyos que ya hay:** ✔ `/blog/ollama-que-es-como-usar/` (revisada el 23-11-2026: lfm3-audio, preguntas frecuentes) · ✔ `/blog/lm-studio-que-es-como-usar/` (revisada el 09-11-2026) ·
   ✔ `/blog/ollama-o-lm-studio/` (09-11-2026) ·
   ✔ `/blog/2026-07-25-ia-local-oculta-datos/` · ✔ `/blog/2026-08-01-qwen3-asr-transcribe-espanol/` (reescrito el 23-11-2026) ·
-  ✔ `/blog/odysseus-pewdiepie-ia-gratis/` · ✔ `/blog/2026-07-17-hermes-agent-chino/` (revisado el 26-10-2026)
+  ✔ `/blog/odysseus-pewdiepie-ia-gratis/` (reescrito el 30-11-2026) · ✔ `/blog/2026-07-17-hermes-agent-chino/` (revisado el 26-10-2026)
 - **Cola:**
   - [x] ✔ (26-10-2026) Pilar: «IA local en español» → `/blog/ia-local-sin-internet/` (la ficha `/herramientas/anythingllm/` se puso al día el mismo día: título, datos y preguntas)
   - [x] ✔ (09-11-2026) Ollama o LM Studio: cuál elegir → `/blog/ollama-o-lm-studio/` («Ollama o LM Studio: cuál es mejor
@@ -145,6 +145,16 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Apoyo (solo si la prueba sale bien): Meta AI en WhatsApp: qué se puede quitar, ocultar o borrar (círculo, chats,
     grupos, WhatsApp Business)
   - [ ] Apoyo (ídem): Google sin IA: buscar sin resúmenes ni modo IA en el móvil y en el ordenador
+
+## Prueba de 1 pieza · Gemini en Android Auto (30-11-2026)
+- Encargo del 🌐 especialista con el sí de Jordi (28-11-2026), `docs/encargo-semanal-2026-11-30.md`.
+- [x] ✔ (30-11-2026) `/blog/gemini-android-auto/` («Gemini en Android Auto: cómo activarlo y si se puede quitar»;
+  requisitos, países con las listas oficiales de Android Auto y de la app Gemini, cómo se activa, tabla de qué se puede
+  quitar, Google integrado, aviso de seguridad de Google). Enlazada desde Gemini en Google Maps y desde el pilar E.
+- Cómo se decide (lo mide el especialista): a las 4 semanas de entrar en Google, ≥ 100 apariciones en 28 días → grupo
+  «IA al volante»; < 30 → se queda como está.
+- Ojo: la ayuda de Google se contradice sobre volver al Asistente (16938321 dice que ya no se puede; 14554984 aún da los
+  pasos). Revisarlo en el repaso del día 20, también en el pilar E.
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
