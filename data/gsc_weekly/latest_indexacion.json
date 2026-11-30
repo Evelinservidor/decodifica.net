@@ -5,8 +5,8 @@
   "sitemaps_en_search_console": [
     {
       "path": "https://decodifica.net/sitemap-index.xml",
-      "lastSubmitted": "2026-11-30T14:39:59.196Z",
-      "lastDownloaded": "2026-11-30T14:40:02.236Z",
+      "lastSubmitted": "2026-11-30T15:07:48.700Z",
+      "lastDownloaded": "2026-11-30T15:07:49.191Z",
       "isPending": false,
       "errors": "0",
       "warnings": "0",
@@ -49,7 +49,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-26T19:05:58Z",
+      "lastCrawlTime": "2026-11-30T15:12:50Z",
       "googleCanonical": "https://decodifica.net/blog/",
       "userCanonical": "https://decodifica.net/blog/"
     },
@@ -511,7 +511,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-11T15:22:11Z",
+      "lastCrawlTime": "2026-11-30T14:35:19Z",
       "googleCanonical": "https://decodifica.net/herramientas/anythingllm/",
       "userCanonical": "https://decodifica.net/herramientas/anythingllm/"
     },
@@ -665,7 +665,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-07T10:43:40Z",
+      "lastCrawlTime": "2026-11-30T13:20:18Z",
       "googleCanonical": "https://decodifica.net/herramientas/granola/",
       "userCanonical": "https://decodifica.net/herramientas/granola/"
     },
