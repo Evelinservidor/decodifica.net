@@ -1,15 +1,16 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
-import ReviewMethodology from '../../components/ReviewMethodology.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
 
-const title = "Odysseus de PewDiePie: qué es y cómo instalarlo con seguridad";
-const description = "Qué es el workspace de IA autoalojado Odysseus, cómo se instala hoy y qué revisar antes de usar modelos locales o APIs.";
+const title = "Odysseus de PewDiePie: qué es y cómo se instala hoy";
+const description = "Odysseus, el espacio de trabajo de IA autoalojado que presentó PewDiePie: qué hace, si es gratis, cómo instalarlo con Docker o en Windows y qué revisar antes.";
 const pubDate = "2026-06-15";
-const modifiedDate = pubDate;
-const tags = ["Odysseus", "IA autoalojada", "modelos locales", "agentes de IA"];
-const readingTime = "8 min";
+const modifiedDate = "2026-11-30";
+const tags = ["Odysseus", "Odysseus PewDiePie", "IA autoalojada", "modelos locales", "agentes de IA"];
+const readingTime = "7 min";
 const tema = "local";
 const pillar = "apps-web";
 const pillarLabel = "Pilar 1: Apps web";
@@ -26,37 +27,28 @@ const pillarLabel = "Pilar 1: Apps web";
   keywords={tags}
   citations={[
     "https://github.com/odysseus-dev/odysseus",
-    "https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md",
-    "https://github.com/odysseus-dev/odysseus/blob/dev/LICENSE",
+    "https://github.com/odysseus-dev/odysseus/blob/main/website/setup.md",
+    "https://github.com/odysseus-dev/odysseus/blob/main/LICENSE",
+    "https://github.com/odysseus-dev/odysseus/blob/main/.env.example",
     "https://www.youtube.com/watch?v=rAzT5lcezPs",
-    "https://www.reddit.com/r/pewdiepie/comments/1tu0nni/odysseus_megathread_information_and_conversation/",
   ]}
 >
   <Articulo slug="odysseus-pewdiepie-ia-gratis">
 
+    <p><strong>En resumen:</strong> Odysseus no es un modelo de IA, sino un programa gratuito y de código abierto (licencia AGPL-3.0) que instalas en tu ordenador o servidor y que reúne chat con agentes, investigación, documentos, correo, notas, tareas y calendario. Usa los modelos que tú le conectes: locales (con Ollama o llama.cpp) o de pago por API. La guía oficial recomienda instalarlo con Docker; en Windows hay un lanzador de un solo comando que pide Python 3.11 o posterior (repositorio consultado el 30 de noviembre de 2026).</p>
 
-    <ReviewMethodology reviewed="29 de julio de 2026" task="contrastar arquitectura, instalación y límites con la documentación oficial" />
+    <p>Forma parte de nuestra <a href="/blog/ia-local-sin-internet/">guía de IA local en español</a>, que explica qué programa elegir según tu ordenador. Odysseus es la opción más completa y también la que más mantenimiento pide.</p>
 
-    <section class="respuesta-rapida" aria-label="Respuesta rápida">
-      <p class="respuesta-rapida-titulo">Respuesta rápida · En resumen</p>
-      <ul>
-        <li><strong>Odysseus no es un modelo de IA:</strong> es un espacio de trabajo autoalojado que reúne chat, agentes, investigación, documentos, correo, notas y flujos con modelos.</li>
-        <li>Puede conectarse a modelos locales o a proveedores por API. Que una tarea sea privada depende de qué motor uses y de cómo configures red, credenciales y extensiones.</li>
-        <li>El código actual usa licencia <strong>AGPL-3.0-or-later</strong>. La documentación recomienda Docker; también ofrece rutas nativas para Windows, Linux y macOS.</li>
-        <li>La aplicación es la capa de trabajo. Ejecutar un modelo local es la parte pesada y sus requisitos dependen del modelo, la cuantización, el runtime y tu hardware.</li>
-        <li>La decisión útil no es «Odysseus o ChatGPT» en abstracto: es si necesitas un entorno autoalojado integrado y aceptas mantenerlo.</li>
-      </ul>
-    </section>
-
-    <p>Esta guía forma parte de nuestra <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">guía de IA local en español</a>: qué programa elegir, qué ordenador hace falta y qué se puede hacer sin internet.</p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es Odysseus realmente</h2>
-    <p>
-      El repositorio oficial lo define como un espacio de trabajo de IA autoalojado. Incluye chat y agentes, investigación en varias etapas, comparación de modelos, documentos, correo, notas, tareas, calendario y un catálogo para conectar o servir modelos. Esto lo coloca en una categoría distinta a un modelo concreto: Odysseus organiza el trabajo y se conecta al motor que elijas.
-    </p>
-    <p>
-      Puede usar modelos locales, servidores remotos o APIs comerciales. Esa flexibilidad es su principal ventaja y también su límite: instalar la interfaz no garantiza que todo funcione sin internet, sin coste o sin enviar datos a terceros. Cada proveedor y cada modelo tienen su propia licencia, precio y política.
-    </p>
+    <h2>Qué es Odysseus</h2>
+    <p>El repositorio oficial lo define como «un espacio de trabajo de IA autoalojado para chat, agentes, investigación, documentos, correo, notas, calendario y flujos con modelos locales». Lo que trae, según su README:</p>
+    <ul>
+      <li><strong>Chat y agentes</strong> con modelos locales o por API, herramientas, MCP, archivos, terminal, Skills y memoria.</li>
+      <li><strong>Cookbook:</strong> recomienda modelos según tu hardware, los descarga y los sirve.</li>
+      <li><strong>Investigación a fondo</strong> en varios pasos, leyendo fuentes y redactando un informe.</li>
+      <li><strong>Compare:</strong> compara modelos a ciegas, lado a lado.</li>
+      <li><strong>Documentos, correo</strong> (IMAP/SMTP, con resúmenes y borradores de respuesta), <strong>notas, tareas y calendario</strong> (con sincronización CalDAV).</li>
+    </ul>
+    <p>PewDiePie lo presentó en su canal el 31 de mayo de 2026; el código y la documentación están en GitHub. Que una tarea se quede en tu ordenador depende del modelo que conectes: si usas una API externa, la petición sale de tu equipo aunque Odysseus esté instalado en casa.</p>
 
     <FiguraArticulo
       src="/img/blog/odysseus-pewdiepie-ia-gratis/repositorio-github-odysseus.webp"
@@ -65,9 +57,6 @@ const pillarLabel = "Pilar 1: Apps web";
       height={791}
       caption="Repositorio oficial de Odysseus en GitHub (captura de octubre de 2026)."
     />
-    <p>
-      PewDiePie presentó el proyecto en su canal y ayudó a darle visibilidad. No usamos cifras históricas de estrellas, comentarios o crecimiento porque no existe una fuente primaria persistente que permita reconstruirlas con precisión.
-    </p>
 
     <div class="mb-12 overflow-hidden rounded-2xl border border-dark-600">
       <div class="aspect-video w-full">
@@ -82,70 +71,44 @@ const pillarLabel = "Pilar 1: Apps web";
         ></iframe>
       </div>
     </div>
-    <p class="text-sm text-dark-300">
-      Este vídeo documenta el lanzamiento del 31 de mayo de 2026. Entonces no existían los lanzadores nativos para Windows y macOS que sí aparecen en la documentación actual; para instalarlo hoy, manda la guía oficial enlazada más abajo.
-    </p>
+    <p class="text-sm text-dark-300">El vídeo de presentación es del 31 de mayo de 2026: los pasos de instalación han cambiado desde entonces. Para instalarlo, manda la guía oficial.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Antes de instalar: qué problema quieres resolver</h2>
-    <p>
-      Odysseus tiene sentido si quieres reunir varias tareas de IA en un entorno que controlas: conversar con distintos modelos, comparar respuestas, trabajar con documentos, conectar correo o calendario y mantener flujos propios. No es la opción más corta si solo quieres abrir un chat y escribir una pregunta.
-    </p>
-    <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Entorno integrado</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Odysseus</h3>
-        <p class="mt-2 text-sm text-dark-200">Para combinar modelos, agentes, documentos y servicios en un espacio autoalojado.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Motor y API local</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Ollama</h3>
-        <p class="mt-2 text-sm text-dark-200">Para servir modelos y conectarlos a otras aplicaciones; Odysseus puede usar ese endpoint.</p>
-      </div>
-    </div>
-    <p>
-      Son capas que pueden complementarse. En Windows, por ejemplo, la propia guía de Odysseus recomienda Ollama como la ruta más sencilla para servir un modelo local y después conectarlo desde Ajustes.
-    </p>
+    <h2>¿Es gratis?</h2>
+    <p>El programa, sí: el código se publica con licencia <strong>GNU AGPL versión 3</strong>, que permite usarlo y modificarlo sin pagar. Lo que puede costar dinero es lo que le conectas: una API de pago cobra por uso, cada modelo tiene su propia licencia y un modelo local gasta tu ordenador (memoria, disco y electricidad).</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo se instala hoy</h2>
-    <p>
-      La ruta recomendada por el proyecto es Docker. No es un instalador de tres minutos ni un único <code>curl</code>: hay que clonar el repositorio, preparar la configuración y construir el conjunto de servicios.
-    </p>
+    <h2>Cómo se instala con Docker</h2>
+    <p>Es la vía recomendada por la guía oficial. Necesitas Docker y Git instalados:</p>
     <pre class="overflow-x-auto rounded-lg bg-dark-900 p-4 text-sm text-dark-100"><code>git clone --branch main https://github.com/odysseus-dev/odysseus.git
 cd odysseus
 cp .env.example .env
 docker compose up -d --build</code></pre>
-    <p>
-      Cuando los contenedores están sanos, la interfaz se abre en <code>http://localhost:7000</code>. El primer arranque crea una cuenta de administración y muestra una contraseña temporal en los logs. La configuración base escucha en la máquina local; no cambies el bind a toda la red sin autenticación y una red de confianza.
-    </p>
-    <p>
-      En Windows existe un lanzador nativo. Requiere Python 3.11 o superior y, para todas las funciones del catálogo y la herramienta de shell, Git para Windows:
-    </p>
+    <ol>
+      <li>Clona la rama <code>main</code>: la guía avisa de que <code>dev</code>, la que se descarga si no indicas rama, recibe antes los cambios y puede ser inestable.</li>
+      <li>Cuando los contenedores estén en marcha, abre <code>http://localhost:7000</code>. Ojo: el inicio rápido del README dice <code>7011</code> y la guía de instalación, <code>7000</code>; si una no abre, prueba la otra. El puerto se cambia con <code>APP_PORT</code> en el archivo <code>.env</code>.</li>
+      <li>La primera contraseña de administración sale en los registros: <code>docker compose logs odysseus</code>.</li>
+      <li>Configura el resto (modelos, correo, búsqueda) en <strong>Settings</strong>.</li>
+    </ol>
+    <p>Docker deja la web solo accesible desde tu propio ordenador (<code>127.0.0.1</code>). En un Mac con chip Apple, Docker no puede usar la tarjeta gráfica (Metal) y los modelos locales irían solo con el procesador: la guía recomienda instalarlo sin Docker.</p>
+
+    <h2>Cómo se instala en Windows y en Mac</h2>
+    <p><strong>Windows:</strong> con Python 3.11 o posterior instalado, el lanzador oficial crea el entorno, instala lo necesario y arranca el servidor (se puede volver a ejecutar sin problema):</p>
     <pre class="overflow-x-auto rounded-lg bg-dark-900 p-4 text-sm text-dark-100"><code>git clone --branch main https://github.com/odysseus-dev/odysseus.git
 cd odysseus
 powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
-    <p>
-      En macOS con Apple Silicon, la documentación aconseja la ruta nativa si quieres aprovechar Metal, porque Docker no expone esa GPU al contenedor. En Linux y macOS también existe instalación manual con un entorno de Python. Las instrucciones cambian; conviene seguir siempre la guía oficial y no copiar comandos de artículos antiguos.
-    </p>
+    <p>Para las descargas de modelos del Cookbook y la herramienta de terminal del agente hace falta también Git para Windows. Para usar un modelo local en Windows, la guía señala <a href="/blog/ollama-que-es-como-usar/">Ollama</a> como el camino más fácil: lo instalas aparte y en Settings de Odysseus pones la dirección <code>http://localhost:11434/v1</code>. vLLM y SGLang necesitan Linux o WSL2.</p>
+    <p><strong>Mac:</strong> la instalación nativa también pide Python 3.11 o posterior. Como el Receptor AirPlay de macOS suele ocupar el puerto 7000, el script de Mac abre Odysseus en <code>http://localhost:7860</code>.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Hardware: la pregunta es qué modelo vas a ejecutar</h2>
-    <p>
-      La aplicación puede funcionar en un equipo modesto y conectarse a una API o a un servidor remoto. El consumo importante aparece cuando ejecutas el modelo en tu propia máquina. No existe una cifra universal de RAM, VRAM o velocidad: cambia con el modelo, la cuantización y el motor.
-    </p>
-    <p>
-      La guía oficial propone empezar con modelos GGUF/Q4 en equipos con GPU de portátil de 8 GB antes de probar formatos y servidores más exigentes. Eso es una recomendación de primera prueba, no una garantía de calidad ni de tokens por segundo. En Windows, vLLM y SGLang requieren Linux o WSL2; para una primera conexión local, el proyecto señala Ollama como la opción más sencilla.
-    </p>
-    <p>
-      Antes de descargar nada, define una tarea concreta y un umbral: calidad mínima, tiempo de respuesta aceptable y cuánto mantenimiento estás dispuesto a asumir. Un modelo que «cabe» en memoria puede seguir sin resolver bien tu trabajo.
-    </p>
+    <h2>Qué ordenador necesitas</h2>
+    <p>Para abrir Odysseus y conectarlo a una API, casi cualquiera. La exigencia llega si el modelo corre en tu máquina, y depende del modelo, de cómo esté comprimido y del programa que lo sirve: no hay una cifra única. La guía oficial da una pista para empezar: con una tarjeta gráfica de portátil de <strong>8 GB</strong>, prueba primero modelos GGUF/Q4 con llama.cpp antes de pasar a formatos más exigentes en vLLM o SGLang. Para saber qué modelos caben en tu equipo, usa nuestra <a href="/herramientas/ia-local-mi-ordenador/">calculadora de IA local</a>.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Privacidad y seguridad: local no significa aislado</h2>
+    <h2>Seguridad: lo que pide la guía</h2>
+    <p>Odysseus tiene herramientas potentes (terminal, correo, archivos), así que un descuido en la configuración se nota. Lo que recomienda el proyecto:</p>
     <ul>
-      <li><strong>Comprueba el motor:</strong> una API externa procesa la petición fuera de tu equipo aunque la interfaz sea autoalojada.</li>
-      <li><strong>Mantén la autenticación:</strong> el proyecto la activa por defecto y desaconseja exponer el servicio directamente a internet.</li>
-      <li><strong>Conserva el bind local:</strong> Docker publica los servicios en <code>127.0.0.1</code> por defecto. Abrirlos a la LAN es una decisión explícita.</li>
-      <li><strong>No montes el socket de Docker sin necesidad:</strong> la documentación lo considera acceso de alta confianza porque puede dar control amplio sobre el host.</li>
-      <li><strong>Separa secretos y datos:</strong> no subas credenciales al repositorio y revisa extensiones, conectores, logs y retención antes de usar documentos sensibles.</li>
-      <li><strong>Actualiza con criterio:</strong> la rama <code>dev</code> recibe cambios primero; la propia documentación presenta <code>main</code> como la rama más curada.</li>
+      <li>Deja la <strong>autenticación activada</strong> (<code>AUTH_ENABLED=true</code>) si se puede entrar desde la red, y <code>LOCALHOST_BYPASS=false</code> fuera de pruebas.</li>
+      <li>Abre Odysseus a tu red local o a una VPN como Tailscale solo si lo necesitas, y nunca expongas el puerto directamente a internet.</li>
+      <li>Mantén internos los servicios que lleva dentro (ChromaDB, SearXNG, Ollama, llama.cpp, bases de datos): solo la entrada con contraseña de Odysseus debería verse desde fuera.</li>
+      <li>El acceso al socket de Docker es de «alta confianza» porque puede dar mucho control sobre el equipo: no lo montes si no te hace falta.</li>
+      <li>No subas datos privados ni contraseñas a Git.</li>
     </ul>
 
     <FiguraArticulo
@@ -155,135 +118,48 @@ powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
       height={679}
     />
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué está verificado y qué no</h2>
-    <p>
-      Esta revisión contrasta la arquitectura, las rutas de instalación, la licencia y las advertencias de seguridad con el repositorio oficial. Decodifica no ha realizado para esta actualización un benchmark independiente de velocidad, calidad o consumo, por lo que no atribuimos porcentajes de tareas resueltas, cifras de rendimiento ni una lista universal de «mejores modelos».
-    </p>
-    <p>
-      Tampoco afirmamos que Odysseus sea más fácil que otras herramientas locales para todo el mundo. Su valor diferencial documentado es integrar muchas superficies de trabajo; esa amplitud implica más componentes, permisos y mantenimiento que un chat o un runtime aislado.
-    </p>
+    <Caja tipo="consejo">Para una primera prueba, usa datos que no te importe enseñar, una sola tarea (por ejemplo, comparar dos modelos con Compare) y un modelo pequeño. Si te convence, conecta después el correo o tus documentos.</Caja>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>
-      Probaría Odysseus si necesitas un espacio autoalojado que coordine varios modelos y herramientas, y si aceptas revisar Docker o Python, autenticación, red y actualizaciones. Empezaría con datos no sensibles, una sola tarea y un límite de tiempo.
-    </p>
-    <p>
-      Si solo quieres conversar con un modelo local, empezaría por una herramienta más pequeña. Si quieres la máxima calidad con cero mantenimiento, usaría un servicio alojado. Odysseus compensa cuando su integración te ahorra más pasos de los que añade.
-    </p>
+    <h2>Odysseus, Ollama o LM Studio</h2>
+    <p>No compiten del todo: Ollama y LM Studio sirven el modelo; Odysseus es el espacio de trabajo que lo usa. Si solo quieres chatear con una IA en tu ordenador, empieza por uno de los dos primeros (en <a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio</a> te ayudamos a elegir). Odysseus compensa cuando quieres reunir en un solo sitio, y en tu equipo, el correo, los documentos, la investigación y varios modelos, y aceptas mantener Docker o Python, la contraseña y las actualizaciones.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Odysseus es gratis?",
+          a: "Sí, el programa se publica con licencia GNU AGPL v3. Pueden costar dinero los modelos que le conectes por API, y un modelo local gasta memoria, disco y electricidad de tu ordenador.",
+        },
+        {
+          q: "¿Necesito tarjeta gráfica?",
+          a: "No para abrirlo y conectarlo a una API. Para usar modelos locales depende del modelo; la guía oficial propone empezar con modelos GGUF/Q4 en llama.cpp si tienes una tarjeta de portátil de 8 GB. En un Mac con chip Apple, instálalo sin Docker para que use la gráfica.",
+        },
+        {
+          q: "¿En qué dirección se abre?",
+          a: "La guía de instalación dice http://localhost:7000 (el inicio rápido del README dice 7011, y se cambia con APP_PORT). En Mac, el script nativo usa http://localhost:7860 porque AirPlay suele ocupar el 7000.",
+        },
+        {
+          q: "¿Mis datos salen de mi ordenador?",
+          a: "Solo si conectas servicios externos: una API de modelos, un correo en la nube o la búsqueda web. Con un modelo local y Odysseus solo en 127.0.0.1, el trabajo se queda en tu equipo.",
+        },
+      ]}
+    />
 
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Odysseus es gratis?</h3>
-    <p>
-      El código del proyecto se publica con licencia AGPL-3.0-or-later. Eso no convierte en gratuitos todos los modelos o proveedores: una API puede cobrar por uso, las licencias de los modelos varían y ejecutar modelos locales consume hardware, disco y electricidad.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Necesito una GPU?</h3>
-    <p>
-      No para abrir la aplicación o conectarla a una API o servidor remoto. Para servir un modelo local con una experiencia útil, el requisito depende del modelo y del runtime. La documentación recomienda empezar pequeño y verificar primero que el passthrough y el motor usan realmente la GPU.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Qué modelo debo usar?</h3>
-    <p>
-      No hay uno universal. Elige según tu tarea, memoria disponible, idioma, licencia y runtime. Empieza con un modelo pequeño, conserva el mismo conjunto de pruebas y aumenta tamaño solo si mejora un resultado que puedas medir.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Mis datos salen del PC?</h3>
-    <p>
-      Pueden quedarse en local si el modelo, la búsqueda, los conectores y el almacenamiento también son locales. Si eliges una API, correo externo, búsqueda web u otro servicio, parte del flujo sale de tu equipo. Revisa cada integración por separado.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Es mejor que ChatGPT o Claude?</h3>
-    <p>
-      No es una comparación directa. Odysseus es un entorno de trabajo que puede conectarse a distintos modelos; ChatGPT y Claude son servicios y familias de modelos gestionados. La decisión depende de integración, privacidad, calidad, coste y mantenimiento.
-    </p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes y referencias</h2>
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 30 de noviembre de 2026 (rama <code>main</code> del repositorio).</p>
     <ul>
-      <li><strong>Repositorio y README oficiales:</strong> arquitectura, funciones, licencia y arranque recomendado. <a href="https://github.com/odysseus-dev/odysseus" class="text-brand-400 hover:text-brand-300">github.com/odysseus-dev/odysseus</a>.</li>
-      <li><strong>Guía oficial de instalación:</strong> Docker, Windows, macOS, GPU, Ollama y seguridad de red. <a href="https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md" class="text-brand-400 hover:text-brand-300">website/setup.md</a>.</li>
-      <li><strong>Licencia oficial:</strong> AGPL-3.0-or-later. <a href="https://github.com/odysseus-dev/odysseus/blob/dev/LICENSE" class="text-brand-400 hover:text-brand-300">LICENSE</a>.</li>
-      <li><strong>Vídeo de presentación de PewDiePie:</strong> contexto del lanzamiento, no validación técnica independiente. <a href="https://www.youtube.com/watch?v=rAzT5lcezPs" class="text-brand-400 hover:text-brand-300">youtube.com/watch?v=rAzT5lcezPs</a>.</li>
-      <li><strong>Hilo comunitario:</strong> dudas y experiencias de usuarios, no especificaciones oficiales. <a href="https://www.reddit.com/r/pewdiepie/comments/1tu0nni/odysseus_megathread_information_and_conversation/" class="text-brand-400 hover:text-brand-300">reddit.com/r/pewdiepie</a>.</li>
+      <li><a href="https://github.com/odysseus-dev/odysseus" target="_blank" rel="noopener">Repositorio y README de Odysseus</a>: funciones, inicio rápido y seguridad.</li>
+      <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/website/setup.md" target="_blank" rel="noopener">Guía oficial de instalación</a>: Docker, Linux, Mac, Windows, GPU, Ollama y seguridad.</li>
+      <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/LICENSE" target="_blank" rel="noopener">Licencia GNU AGPL v3</a>.</li>
+      <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/.env.example" target="_blank" rel="noopener">Archivo de configuración de ejemplo</a>: puerto y opciones.</li>
+      <li><a href="https://www.youtube.com/watch?v=rAzT5lcezPs" target="_blank" rel="noopener">Vídeo de presentación de PewDiePie</a> (31-05-2026), como contexto del lanzamiento.</li>
     </ul>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Conclusión</h2>
-    <p>
-      Odysseus es una propuesta ambiciosa para reunir trabajo con IA bajo control propio. No elimina la necesidad de elegir modelo, configurar el entorno ni mantenerlo. Si esas responsabilidades encajan con tu objetivo, merece una prueba acotada; si no, una herramienta más pequeña o un servicio gestionado será una decisión mejor.
-    </p>
-    <p>
-      Si te interesa profundizar en el ecosistema de IAs gratuitas, tienes un PDF con 50 prompts prácticos para productividad, escritura, código y aprendizaje en <a href="/recursos/" class="text-brand-400 hover:text-brand-300">/recursos</a>.
-    </p>
-    <p>
-      Y si todavía no has salido de ChatGPT y quieres comparar opciones online (sin instalar nada), échale un vistazo al <a href="/blog/alternativas-gratis-chatgpt-2026/" class="text-brand-400 hover:text-brand-300">análisis de las 5 mejores alternativas gratuitas a ChatGPT en 2026</a> que publicamos hace dos semanas.
-    </p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué leer después</h2>
-    <p>
-      Si te interesa la IA gratis y local, seguiría por estas piezas:
-    </p>
+    <h2>Sigue leyendo</h2>
     <ul>
-      <li><a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">IA local en español: cómo usar IA en tu PC sin internet</a>, la guía principal de este tema.</li>
-      <li><a href="/blog/alternativas-gratis-chatgpt-2026/" class="text-brand-400 hover:text-brand-300">Alternativas gratis a ChatGPT</a>, para una comparación más general.</li>
-      <li><a href="/blog/qwen-code-agent-terminal/" class="text-brand-400 hover:text-brand-300">Qwen Code como agente de terminal</a>, si quieres llevar modelos abiertos a trabajo técnico.</li>
-      <li><a href="/recursos/" class="text-brand-400 hover:text-brand-300">Recursos gratuitos de Decodifica</a>, para prompts y workflows copiables.</li>
-      <li><a href="/blog/ollama-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">Ollama</a> y <a href="/blog/lm-studio-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">LM Studio</a>, las dos formas más sencillas de usar IA local.</li>
+      <li><a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>, la guía principal de este tema.</li>
+      <li><a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio: cuál es mejor según tu ordenador</a></li>
+      <li><a href="/blog/ollama-que-es-como-usar/">Ollama: qué es y cómo usar modelos de IA en local</a></li>
     </ul>
-    <p>
-      ¿Lo has probado? ¿Qué modelo te ha funcionado mejor con tu hardware? Déjamelo en comentarios, en <a href="/contacto/" class="text-brand-400 hover:text-brand-300">contacto</a> o apúntate a la newsletter de los sábados.
-    </p>
-    <p>
-      — Jordi
-    </p>
-
 
   </Articulo>
-
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "¿Odysseus es gratis?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "El código del proyecto se publica con licencia AGPL-3.0-or-later. Eso no convierte en gratuitos todos los modelos o proveedores: una API puede cobrar por uso, las licencias de los modelos varían y ejecutar modelos locales consume hardware, disco y electricidad."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Necesito una GPU?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No para abrir la aplicación o conectarla a una API o servidor remoto. Para servir un modelo local con una experiencia útil, el requisito depende del modelo y del runtime. La documentación recomienda empezar pequeño y verificar primero que el passthrough y el motor usan realmente la GPU."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Qué modelo debo usar?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No hay uno universal. Elige según tu tarea, memoria disponible, idioma, licencia y runtime. Empieza con un modelo pequeño, conserva el mismo conjunto de pruebas y aumenta tamaño solo si mejora un resultado que puedas medir."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Mis datos salen del PC?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Pueden quedarse en local si el modelo, la búsqueda, los conectores y el almacenamiento también son locales. Si eliges una API, correo externo, búsqueda web u otro servicio, parte del flujo sale de tu equipo. Revisa cada integración por separado."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Es mejor que ChatGPT o Claude?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No es una comparación directa. Odysseus es un entorno de trabajo que puede conectarse a distintos modelos; ChatGPT y Claude son servicios y familias de modelos gestionados. La decisión depende de integración, privacidad, calidad, coste y mantenimiento."
-        }
-      }
-    ]
-  })} />
-
 </BaseLayout>
