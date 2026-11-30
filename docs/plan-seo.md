@@ -157,6 +157,11 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - Ojo: la ayuda de Google se contradice sobre volver al Asistente (16938321 dice que ya no se puede; 14554984 aún da los
   pasos). Revisarlo en el repaso del día 20, también en el pilar E.
 
+## Agente de los miércoles (desde el 02-12-2026; Jordi, 30-11)
+- Alterna A (calculadora «¿Qué IA puede mover tu ordenador?») y B (guía de destino del corto dc que más se dispare).
+- **La calculadora YA EXISTE** (`/herramientas/ia-local-mi-ordenador/`, 02-11-2026): A es mejorarla, nunca crear otra.
+- 02-12-2026: toca A. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-02.md`.
+
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
 - IA china, «IA gratis», crear apps, novedades sueltas: caducan en semanas. Se cuida lo que ya tiene apariciones.
