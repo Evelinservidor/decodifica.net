@@ -1,8 +1,8 @@
-# GSC Summary (90 days) — 2026-11-23
+# GSC Summary (90 days) — 2026-11-30
 
-_Current: 2026-08-23 → 2026-11-20  |  Previous: 2026-05-25 → 2026-08-22_
+_Current: 2026-08-30 → 2026-11-27  |  Previous: 2026-06-01 → 2026-08-29_
 Sites: 1 requested, 1 fetched OK
 
 | Site | Clicks | Clicks Δ | Impressions | Impr Δ | CTR | Avg Pos |
 |---|---|---|---|---|---|---|
-| sc-domain:decodifica.net | 63 | +60 | 6776 | +5932 | 0.9% | 9.4 |
+| sc-domain:decodifica.net | 87 | +84 | 10586 | +9595 | 0.8% | 9.3 |

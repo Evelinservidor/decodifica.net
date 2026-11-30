@@ -1,0 +1,5342 @@
+{
+  "fetched_at": "2026-11-30",
+  "days": 7,
+  "sites_requested": [
+    "sc-domain:decodifica.net",
+    "https://drulenterror.blogspot.com/",
+    "https://calm-mind-meditation-souns.blogspot.com/",
+    "https://pergaminosprohibidos.blogspot.com/",
+    "https://jc-automation-n8n.blogspot.com/"
+  ],
+  "sites_available": [
+    "https://jc-automation-n8n.blogspot.com/",
+    "sc-domain:decodifica.net"
+  ],
+  "per_site": {
+    "sc-domain:decodifica.net": {
+      "site": "sc-domain:decodifica.net",
+      "period": {
+        "current": {
+          "start": "2026-11-21",
+          "end": "2026-11-27"
+        },
+        "previous": {
+          "start": "2026-11-14",
+          "end": "2026-11-20"
+        }
+      },
+      "totals": {
+        "current": {
+          "clicks": 24,
+          "impressions": 3957,
+          "position_impressions_sum": 36305.0
+        },
+        "previous": {
+          "clicks": 17,
+          "impressions": 1669,
+          "position_impressions_sum": 18870.0
+        },
+        "ctr_current": 0.6065200909780136,
+        "ctr_previous": 1.018573996405033,
+        "avg_position_current": 9.174879959565327,
+        "avg_position_previous": 11.306171360095865
+      },
+      "queries": {
+        "current": [
+          {
+            "query": "claude ai filetype:pdf",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 2
+          },
+          {
+            "query": "ia offline para pc",
+            "clicks": 1,
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "position": 6
+          },
+          {
+            "query": "lm studio",
+            "clicks": 1,
+            "impressions": 885,
+            "ctr": 0.0011299435028248588,
+            "position": 7.398870056497175
+          },
+          {
+            "query": "lmstudio",
+            "clicks": 1,
+            "impressions": 143,
+            "ctr": 0.006993006993006993,
+            "position": 6.454545454545454
+          },
+          {
+            "query": ".lmstudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "8n8 gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "are claude skills free",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "ayúdame a conectar mis aplicaciones: gmail, calendar, slack, notion, outlook, google sheets",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "bionic 1.1.8",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "bionic gpt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "bionic ia local",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.5
+          },
+          {
+            "query": "can you create claude skills for free",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "claude ai gratis en español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "claude box ai",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "claude emails",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "claude gratis en español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 20
+          },
+          {
+            "query": "claude gratis una semana",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 59
+          },
+          {
+            "query": "claude ia español gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 20
+          },
+          {
+            "query": "claude skill",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 80
+          },
+          {
+            "query": "claude skills",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 76.11111111111111
+          },
+          {
+            "query": "codifica",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 41.5
+          },
+          {
+            "query": "codifica ai",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "query": "codificada",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 99
+          },
+          {
+            "query": "como activar una skill en claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "como darle instrucciones a claude",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6.5
+          },
+          {
+            "query": "como instalar una skill en claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 52
+          },
+          {
+            "query": "como lm",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.75
+          },
+          {
+            "query": "como promptear claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "como usar lm studio",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.75
+          },
+          {
+            "query": "como usar o lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "como usar ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "como utilizar ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "con ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "configura ollama para poder construir con modelos abiertos. ollama ejecuta modelos abiertos de dos maneras: - localmente, en este ordenador. la velocidad depende del hardware. los modelos grandes son lentos en un ordenador sin una gpu potente. - en la nube de ollama. los modelos en la nube se ejecutan en los servidores de ollama, por lo que son rápidos en cualquier ordenador y no necesitan descarga. en la cli, el nombre de un modelo en la nube termina en :cloud, por ejemplo gemma4:cloud. desde el código, las aplicaciones llaman a la api en https://ollama.com. antes de hacer nada, aprende ollama a partir de su documentación: - lee el índice de la documentación en https://docs.ollama.com/llms.txt. - lee https://docs.ollama.com/quickstart.md, https://docs.ollama.com/cloud.md y https://docs.ollama.com/gpu.md. - si quieres llamar a ollama desde el código, lee https://docs.ollama.com/api/introduction.md. si este proyecto ya utiliza el sdk de openai o anthropic, lea también https://docs.ollama.com/api/openai-compatibility.md o https://docs.ollama.com/api/anthropic-compatibility.md. - para cualquier otra pregunta, busque la documentación completa en https://docs.ollama.com/llms-full.txt. luego: 1. si el comando ollama no está instalado, instale la cli de ollama. en macos o linux, ejecute: curl -fssl https://ollama.com/install.sh | sh. en windows, ejecute en powershell: irm https://ollama.com/install.ps1 | iex. 2. compruebe la gpu y la memoria de este ordenador en https://docs.ollama.com/gpu.md. 3. pregúnteme qué quiero construir. 4. recomiende modelos locales, modelos en la nube o ambos para ello, y dígame por qué. si los modelos locales serían lentos en este ordenador, recomiende modelos en la nube. los modelos en la nube requieren créditos de uso o un plan de pago. no inicie sesión, no cree una clave api ni utilice una clave api en mi nombre. si elijo los modelos en la nube, indíqueme que ejecute ollama signin o que cree una clave en https://ollama.com/settings/keys.",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 5.833333333333333
+          },
+          {
+            "query": "crea un prompt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "creacion de prompts",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 28
+          },
+          {
+            "query": "crear un prompt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "decodifica",
+            "clicks": 0,
+            "impressions": 43,
+            "ctr": 0,
+            "position": 5.4186046511627906
+          },
+          {
+            "query": "descargar skills claude",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 27
+          },
+          {
+            "query": "descargar skills para claude",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 64.5
+          },
+          {
+            "query": "en español ?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "este cuál es?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "query": "estoy desde pc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "generador de prompt ia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19
+          },
+          {
+            "query": "generador de prompts",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 26.333333333333332
+          },
+          {
+            "query": "generador de prompts sin registrar",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 14
+          },
+          {
+            "query": "hacer prompt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "hagamoslo",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 14
+          },
+          {
+            "query": "hazme un prompt",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "hazme un promt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "hazme un pront",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "herramientas predefinidas de ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 24
+          },
+          {
+            "query": "ia lm studio",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.25
+          },
+          {
+            "query": "ia local",
+            "clicks": 0,
+            "impressions": 17,
+            "ctr": 0,
+            "position": 79.29411764705883
+          },
+          {
+            "query": "ia local llama",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9.333333333333334
+          },
+          {
+            "query": "ia local lm studio",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "ia local ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "ia local para pc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "ia local sin internet",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "imstudio ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "query": "inteligencia artificial local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 81
+          },
+          {
+            "query": "l m studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 24
+          },
+          {
+            "query": "las skills de claude son gratis",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.25
+          },
+          {
+            "query": "licencia de n8n",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "query": "llamada de herramienta ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 29
+          },
+          {
+            "query": "llm studio ia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "llmstudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 27
+          },
+          {
+            "query": "lm ai",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm atudio",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm estudio",
+            "clicks": 0,
+            "impressions": 61,
+            "ctr": 0,
+            "position": 7.426229508196721
+          },
+          {
+            "query": "lm estudio ia",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 6.625
+          },
+          {
+            "query": "lm estudio.ai",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "query": "lm estudios",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 6.333333333333333
+          },
+          {
+            "query": "lm ia",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm s tudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm srudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "lm stdio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm stidio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm stu",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "lm studio 0.4.26",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "lm studio ai",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10.333333333333334
+          },
+          {
+            "query": "lm studio ai en español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5.5
+          },
+          {
+            "query": "lm studio ai local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lm studio arm",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm studio bionic",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "lm studio bionic que es",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 8.8
+          },
+          {
+            "query": "lm studio classic",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm studio como funciona",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm studio como usar",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "lm studio desktop",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10.5
+          },
+          {
+            "query": "lm studio download",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lm studio en español",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 11.25
+          },
+          {
+            "query": "lm studio español",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.75
+          },
+          {
+            "query": "lm studio ia",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 6.333333333333333
+          },
+          {
+            "query": "lm studio ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm studio local",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "lm studio pc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "lm studio que es",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 6.5
+          },
+          {
+            "query": "lm studio requisitos",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "lm studio tutorial",
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 23.9
+          },
+          {
+            "query": "lm studio windows",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "lm studio,",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm studio.",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "query": "lm studio.ia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lm studios",
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 7.3125
+          },
+          {
+            "query": "lm studip",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm studui",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lm stufio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm stuidio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm sturio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm stuudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "query": "lm sudio",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lm sutdio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm-studio",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "lmatudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "lmestudio",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 7.25
+          },
+          {
+            "query": "lmm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lmstidio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "query": "lmstudi",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lmstudio ia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lmstudio intel",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lmstudio que es",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 7.75
+          },
+          {
+            "query": "lmstudio.a",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lmstudio.ai",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 5.857142857142857
+          },
+          {
+            "query": "lmstudio.ia",
+            "clicks": 0,
+            "impressions": 43,
+            "ctr": 0,
+            "position": 6.976744186046512
+          },
+          {
+            "query": "lmstudo",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "lmstuidio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "ml estudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "n 8n",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 38
+          },
+          {
+            "query": "n8n ai gratis",
+            "clicks": 0,
+            "impressions": 18,
+            "ctr": 0,
+            "position": 9.38888888888889
+          },
+          {
+            "query": "n8n cloud gratis",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 8.857142857142858
+          },
+          {
+            "query": "n8n es de paga?",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8.5
+          },
+          {
+            "query": "n8n es de pago",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "n8n es de pago?",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "n8n es gratis",
+            "clicks": 0,
+            "impressions": 124,
+            "ctr": 0,
+            "position": 10.556451612903226
+          },
+          {
+            "query": "n8n es gratis ?",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9.666666666666666
+          },
+          {
+            "query": "n8n es gratis o se paga",
+            "clicks": 0,
+            "impressions": 33,
+            "ctr": 0,
+            "position": 9.181818181818182
+          },
+          {
+            "query": "n8n es gratis?",
+            "clicks": 0,
+            "impressions": 28,
+            "ctr": 0,
+            "position": 9.642857142857142
+          },
+          {
+            "query": "n8n es gratuito",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 10.25
+          },
+          {
+            "query": "n8n es pago?",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "n8n españa",
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 64.6875
+          },
+          {
+            "query": "n8n español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 70.5
+          },
+          {
+            "query": "n8n gratis",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 23
+          },
+          {
+            "query": "n8n gratis en español",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "n8n kit digital",
+            "clicks": 0,
+            "impressions": 17,
+            "ctr": 0,
+            "position": 52.411764705882355
+          },
+          {
+            "query": "n8n pago",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "n8n precio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 72
+          },
+          {
+            "query": "n8n precios",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 65
+          },
+          {
+            "query": "n8n que es",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 63.6
+          },
+          {
+            "query": "n8n suscripcion",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "query": "n8n valores",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "no me sale",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "no sale la opcion de descargar",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "o llama ia",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9.333333333333334
+          },
+          {
+            "query": "oddyseus ia",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 60.333333333333336
+          },
+          {
+            "query": "odysius",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "odysseus ai",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "query": "odysseus ajax pewdiepie",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 80
+          },
+          {
+            "query": "odysseus ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 61
+          },
+          {
+            "query": "odysseus pewdiepie",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 18.5
+          },
+          {
+            "query": "odysseus pewdipie",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 55
+          },
+          {
+            "query": "odyssey pewdiepie",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "olama gui",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 15
+          },
+          {
+            "query": "ollama",
+            "clicks": 0,
+            "impressions": 106,
+            "ctr": 0,
+            "position": 10.481132075471699
+          },
+          {
+            "query": "ollama como usar",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5.333333333333333
+          },
+          {
+            "query": "ollama español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10.5
+          },
+          {
+            "query": "ollama ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 13
+          },
+          {
+            "query": "ollama local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "ollama planes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "ollama ps",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "ollama que es",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 10.75
+          },
+          {
+            "query": "ollama run",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "ollama.co",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "ollama.com",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "ollama.org",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 29
+          },
+          {
+            "query": "ollama:",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "query": "ollamada",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "ollana ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "oyama ia",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "pewdiepie odysseus",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 28
+          },
+          {
+            "query": "prompt claude",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.75
+          },
+          {
+            "query": "prompts gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 66
+          },
+          {
+            "query": "prompts para claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 69
+          },
+          {
+            "query": "promt claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "pront para claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "q es lm",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "que es llm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "que es lm",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "query": "que es lm estudio",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 7.666666666666667
+          },
+          {
+            "query": "que es lm studio",
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 7.3125
+          },
+          {
+            "query": "que es lm studio bionic",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 7.875
+          },
+          {
+            "query": "que es lm studio y para que sirve",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 3.5
+          },
+          {
+            "query": "que es lm studio?",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 7.333333333333333
+          },
+          {
+            "query": "que es lm?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "que es lmstudio",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "que es n8n es gratis",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 8.333333333333332
+          },
+          {
+            "query": "que es ollama",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 23.11111111111111
+          },
+          {
+            "query": "que significa lm",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "qué es ollama",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 29
+          },
+          {
+            "query": "si",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "skill claude gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 17
+          },
+          {
+            "query": "skills claude",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 53.333333333333336
+          },
+          {
+            "query": "skills claude ai",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 42.666666666666664
+          },
+          {
+            "query": "skills claude descargar",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 38.25
+          },
+          {
+            "query": "skills claude gratis",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10.666666666666666
+          },
+          {
+            "query": "skills para claude gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "studio lm",
+            "clicks": 0,
+            "impressions": 11,
+            "ctr": 0,
+            "position": 7.909090909090909
+          },
+          {
+            "query": "tutorial de lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19
+          },
+          {
+            "query": "usar ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "what is lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "windows",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "workflows reuniones",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 20
+          },
+          {
+            "query": "y chagpt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "y ollama?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          }
+        ],
+        "previous": [
+          {
+            "query": "n8n es gratis?",
+            "clicks": 1,
+            "impressions": 8,
+            "ctr": 0.125,
+            "position": 9.125
+          },
+          {
+            "query": "ollama",
+            "clicks": 1,
+            "impressions": 25,
+            "ctr": 0.04,
+            "position": 31.48
+          },
+          {
+            "query": "skills claude",
+            "clicks": 1,
+            "impressions": 5,
+            "ctr": 0.2,
+            "position": 71.6
+          },
+          {
+            "query": ".claude/skills",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 77
+          },
+          {
+            "query": "ayudame con un promt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "bionic ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "claude code como usar",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "claude guia skills",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 83.5
+          },
+          {
+            "query": "claude skills",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 75.25
+          },
+          {
+            "query": "claude skills free plan",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "codifica",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 31
+          },
+          {
+            "query": "como descargar skills para claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "como lm",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 13.5
+          },
+          {
+            "query": "como usar ia sin internet",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "como usar lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "como usar n8n gratis",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10.5
+          },
+          {
+            "query": "creador de prompts gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 17
+          },
+          {
+            "query": "cual es el mejor modelo para separar la voz de canciones qwen3-asr 1.7b?",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 8.8
+          },
+          {
+            "query": "decodifica",
+            "clicks": 0,
+            "impressions": 53,
+            "ctr": 0,
+            "position": 5.867924528301887
+          },
+          {
+            "query": "descargar skills claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 12
+          },
+          {
+            "query": "elegir optimizador ia",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 99.75
+          },
+          {
+            "query": "es gratuito o de pago?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "generador de prompts",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "generador de prompts para ia gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 21
+          },
+          {
+            "query": "generador de prompts sin registrar",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 13
+          },
+          {
+            "query": "gui ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 13
+          },
+          {
+            "query": "haz un prompt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "hazme un prompt",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "ia en local",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "query": "ia lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "ia local",
+            "clicks": 0,
+            "impressions": 19,
+            "ctr": 0,
+            "position": 82.89473684210526
+          },
+          {
+            "query": "ia local para pc",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 43
+          },
+          {
+            "query": "ia local pc",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "ia local sin internet",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "query": "ia offline para pc",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 7.25
+          },
+          {
+            "query": "ias que hacen presentaciones",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "instalar skill en claude code",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 67
+          },
+          {
+            "query": "inteligencia artificial local",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 80
+          },
+          {
+            "query": "l m",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 34
+          },
+          {
+            "query": "las skills de claude son gratis",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 23.5
+          },
+          {
+            "query": "lm estudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm estudio ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lm stud",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 17
+          },
+          {
+            "query": "lm studio",
+            "clicks": 0,
+            "impressions": 50,
+            "ctr": 0,
+            "position": 13.84
+          },
+          {
+            "query": "lm studio clásico",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "lm studio desktop",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm studio en español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "lm studio español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm studio ia",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 5.5
+          },
+          {
+            "query": "lm studio ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "lm studio local",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "lm studio que es",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lm studio tutorial",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 21
+          },
+          {
+            "query": "lm sturio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "lmestudio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 14
+          },
+          {
+            "query": "lmstudio",
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0,
+            "position": 15.75
+          },
+          {
+            "query": "lmstudio que es",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "lmstudio.ai",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6.5
+          },
+          {
+            "query": "lmstudio.ia",
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "modelo de ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 29
+          },
+          {
+            "query": "n8n",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 72.66666666666667
+          },
+          {
+            "query": "n8n ai gratis",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 8.571428571428571
+          },
+          {
+            "query": "n8n cloud gratis",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9.666666666666666
+          },
+          {
+            "query": "n8n crear cuenta",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 13
+          },
+          {
+            "query": "n8n es de pago",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "query": "n8n es de pago?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "n8n es gratis",
+            "clicks": 0,
+            "impressions": 50,
+            "ctr": 0,
+            "position": 11.12
+          },
+          {
+            "query": "n8n es gratis o se paga",
+            "clicks": 0,
+            "impressions": 17,
+            "ctr": 0,
+            "position": 9.176470588235293
+          },
+          {
+            "query": "n8n españa",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 62.857142857142854
+          },
+          {
+            "query": "n8n español",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 79.8
+          },
+          {
+            "query": "n8n gratis",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "n8n gratis en español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "n8n kit digital",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 31
+          },
+          {
+            "query": "n8n precio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 87
+          },
+          {
+            "query": "n8n que es",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 73
+          },
+          {
+            "query": "n8n qué es",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 89
+          },
+          {
+            "query": "no me lo estas dando",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "query": "no sale",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "odysseus ai",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 22
+          },
+          {
+            "query": "odysseus pewdiepie",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 56
+          },
+          {
+            "query": "ollama en español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 22
+          },
+          {
+            "query": "ollama español",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 16
+          },
+          {
+            "query": "ollama modelos",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 25
+          },
+          {
+            "query": "ollama.",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 20
+          },
+          {
+            "query": "ollama/ollama",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 22
+          },
+          {
+            "query": "ollama:",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 26
+          },
+          {
+            "query": "ollana ia",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "para que sirve lm studio",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "query": "para windows",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 14
+          },
+          {
+            "query": "pewdiepie odysseus",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 10.333333333333334
+          },
+          {
+            "query": "pewdiepie odysseus how to install",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "query": "que es claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "query": "que es llm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "que es lm",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "que es lm studio",
+            "clicks": 0,
+            "impressions": 12,
+            "ctr": 0,
+            "position": 7.666666666666667
+          },
+          {
+            "query": "que es lm studio bionic",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "que es lm studio y para que sirve",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "query": "que es lm studio?",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "que es lmstudio",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8.5
+          },
+          {
+            "query": "que es n8n es gratis",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 8.5
+          },
+          {
+            "query": "que es ollama",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 24
+          },
+          {
+            "query": "que esten en español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "qué es lm studio",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "query": "qué especificaciones necesita una laptop para trabajar con ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 47
+          },
+          {
+            "query": "sin fuentes",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 2
+          },
+          {
+            "query": "skill claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 76
+          },
+          {
+            "query": "skill claude gratis",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 11
+          },
+          {
+            "query": "skills claude descargar",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 15
+          },
+          {
+            "query": "son gratuitos?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "query": "tutorial de lm studio",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 22
+          },
+          {
+            "query": "usar ia local",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "query": "virality predictor claude",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 19
+          },
+          {
+            "query": "webs gratuitas",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 3
+          },
+          {
+            "query": "workflows reuniones",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 21
+          }
+        ]
+      },
+      "query_pages": [
+        {
+          "query": "claude ai filetype:pdf",
+          "page": "https://decodifica.net/lead-magnets/claude-skills-desde-cero.pdf",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 2
+        },
+        {
+          "query": "ia offline para pc",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 1,
+          "impressions": 6,
+          "ctr": 0.16666666666666666,
+          "position": 6
+        },
+        {
+          "query": "lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 1,
+          "impressions": 885,
+          "ctr": 0.0011299435028248588,
+          "position": 7.398870056497175
+        },
+        {
+          "query": "lmstudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 1,
+          "impressions": 143,
+          "ctr": 0.006993006993006993,
+          "position": 6.454545454545454
+        },
+        {
+          "query": ".lmstudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "8n8 gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "are claude skills free",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "ayúdame a conectar mis aplicaciones: gmail, calendar, slack, notion, outlook, google sheets",
+          "page": "https://decodifica.net/blog/ia-organiza-pendientes/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "bionic 1.1.8",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "bionic gpt",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "bionic ia local",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.5
+        },
+        {
+          "query": "can you create claude skills for free",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "claude ai gratis en español",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9.5
+        },
+        {
+          "query": "claude box ai",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "claude emails",
+          "page": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "claude gratis en español",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "query": "claude gratis una semana",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 59
+        },
+        {
+          "query": "claude ia español gratis",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "query": "claude skill",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 80
+        },
+        {
+          "query": "claude skills",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 76.11111111111111
+        },
+        {
+          "query": "codifica",
+          "page": "https://decodifica.net/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 41.5
+        },
+        {
+          "query": "codifica ai",
+          "page": "https://decodifica.net/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        },
+        {
+          "query": "codificada",
+          "page": "https://decodifica.net/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "query": "como activar una skill en claude",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "como darle instrucciones a claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 6.5
+        },
+        {
+          "query": "como instalar una skill en claude",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 52
+        },
+        {
+          "query": "como lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.75
+        },
+        {
+          "query": "como promptear claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "como usar lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.75
+        },
+        {
+          "query": "como usar o lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "como usar ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "como utilizar ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "con ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "configura ollama para poder construir con modelos abiertos. ollama ejecuta modelos abiertos de dos maneras: - localmente, en este ordenador. la velocidad depende del hardware. los modelos grandes son lentos en un ordenador sin una gpu potente. - en la nube de ollama. los modelos en la nube se ejecutan en los servidores de ollama, por lo que son rápidos en cualquier ordenador y no necesitan descarga. en la cli, el nombre de un modelo en la nube termina en :cloud, por ejemplo gemma4:cloud. desde el código, las aplicaciones llaman a la api en https://ollama.com. antes de hacer nada, aprende ollama a partir de su documentación: - lee el índice de la documentación en https://docs.ollama.com/llms.txt. - lee https://docs.ollama.com/quickstart.md, https://docs.ollama.com/cloud.md y https://docs.ollama.com/gpu.md. - si quieres llamar a ollama desde el código, lee https://docs.ollama.com/api/introduction.md. si este proyecto ya utiliza el sdk de openai o anthropic, lea también https://docs.ollama.com/api/openai-compatibility.md o https://docs.ollama.com/api/anthropic-compatibility.md. - para cualquier otra pregunta, busque la documentación completa en https://docs.ollama.com/llms-full.txt. luego: 1. si el comando ollama no está instalado, instale la cli de ollama. en macos o linux, ejecute: curl -fssl https://ollama.com/install.sh | sh. en windows, ejecute en powershell: irm https://ollama.com/install.ps1 | iex. 2. compruebe la gpu y la memoria de este ordenador en https://docs.ollama.com/gpu.md. 3. pregúnteme qué quiero construir. 4. recomiende modelos locales, modelos en la nube o ambos para ello, y dígame por qué. si los modelos locales serían lentos en este ordenador, recomiende modelos en la nube. los modelos en la nube requieren créditos de uso o un plan de pago. no inicie sesión, no cree una clave api ni utilice una clave api en mi nombre. si elijo los modelos en la nube, indíqueme que ejecute ollama signin o que cree una clave en https://ollama.com/settings/keys.",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 5.833333333333333
+        },
+        {
+          "query": "crea un prompt",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "creacion de prompts",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "query": "crear un prompt",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/",
+          "clicks": 0,
+          "impressions": 35,
+          "ctr": 0,
+          "position": 5.314285714285714
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/contacto/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 47.5
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/cookies/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 69
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/empieza/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 4.25
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/privacidad/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 52
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/recursos/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "decodifica",
+          "page": "https://decodifica.net/sobre/",
+          "clicks": 0,
+          "impressions": 21,
+          "ctr": 0,
+          "position": 9.428571428571429
+        },
+        {
+          "query": "descargar skills claude",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 27
+        },
+        {
+          "query": "descargar skills para claude",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 64.5
+        },
+        {
+          "query": "en español ?",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "este cuál es?",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "query": "estoy desde pc",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "generador de prompt ia",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "query": "generador de prompts",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 26.333333333333332
+        },
+        {
+          "query": "generador de prompts sin registrar",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "query": "hacer prompt",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "hagamoslo",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 14
+        },
+        {
+          "query": "hazme un prompt",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "hazme un promt",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "hazme un pront",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "herramientas predefinidas de ia",
+          "page": "https://decodifica.net/herramientas/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 24
+        },
+        {
+          "query": "ia lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.25
+        },
+        {
+          "query": "ia local",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 79.29411764705883
+        },
+        {
+          "query": "ia local llama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.333333333333334
+        },
+        {
+          "query": "ia local lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "ia local ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "ia local para pc",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "ia local sin internet",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "imstudio ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 4.5
+        },
+        {
+          "query": "inteligencia artificial local",
+          "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 81
+        },
+        {
+          "query": "l m studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 24
+        },
+        {
+          "query": "las skills de claude son gratis",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.25
+        },
+        {
+          "query": "licencia de n8n",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "query": "llamada de herramienta ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 29
+        },
+        {
+          "query": "llm studio ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "llmstudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 27
+        },
+        {
+          "query": "lm ai",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lm atudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "lm estudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 61,
+          "ctr": 0,
+          "position": 7.426229508196721
+        },
+        {
+          "query": "lm estudio ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 6.625
+        },
+        {
+          "query": "lm estudio.ai",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "query": "lm estudios",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 6.333333333333333
+        },
+        {
+          "query": "lm ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm s tudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm srudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "lm stdio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lm stidio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm stu",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "lm studio 0.4.26",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "lm studio ai",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10.333333333333334
+        },
+        {
+          "query": "lm studio ai en español",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 5.5
+        },
+        {
+          "query": "lm studio ai local",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lm studio arm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lm studio bionic",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "lm studio bionic que es",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 8.8
+        },
+        {
+          "query": "lm studio classic",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm studio como funciona",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm studio como usar",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9.5
+        },
+        {
+          "query": "lm studio desktop",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10.5
+        },
+        {
+          "query": "lm studio download",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lm studio en español",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 11.25
+        },
+        {
+          "query": "lm studio español",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.75
+        },
+        {
+          "query": "lm studio ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 6.333333333333333
+        },
+        {
+          "query": "lm studio ia local",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lm studio local",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "lm studio pc",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "lm studio que es",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 6.5
+        },
+        {
+          "query": "lm studio requisitos",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "lm studio tutorial",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 23.9
+        },
+        {
+          "query": "lm studio windows",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "lm studio,",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm studio.",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "query": "lm studio.ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lm studios",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr": 0,
+          "position": 7.3125
+        },
+        {
+          "query": "lm studip",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lm studui",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lm stufio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "lm stuidio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "lm sturio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm stuudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        },
+        {
+          "query": "lm sudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lm sutdio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lm-studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "lmatudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "lmestudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 7.25
+        },
+        {
+          "query": "lmm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lmstidio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "lmstudi",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "lmstudio ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lmstudio intel",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "lmstudio que es",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 7.75
+        },
+        {
+          "query": "lmstudio.a",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "lmstudio.ai",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 5.857142857142857
+        },
+        {
+          "query": "lmstudio.ia",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 43,
+          "ctr": 0,
+          "position": 6.976744186046512
+        },
+        {
+          "query": "lmstudo",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "lmstuidio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "ml estudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "n 8n",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 38
+        },
+        {
+          "query": "n8n ai gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 18,
+          "ctr": 0,
+          "position": 9.38888888888889
+        },
+        {
+          "query": "n8n cloud gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 8.857142857142858
+        },
+        {
+          "query": "n8n es de paga?",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8.5
+        },
+        {
+          "query": "n8n es de pago",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "n8n es de pago?",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "n8n es gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 124,
+          "ctr": 0,
+          "position": 10.556451612903226
+        },
+        {
+          "query": "n8n es gratis ?",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.666666666666666
+        },
+        {
+          "query": "n8n es gratis o se paga",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 33,
+          "ctr": 0,
+          "position": 9.181818181818182
+        },
+        {
+          "query": "n8n es gratis?",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 28,
+          "ctr": 0,
+          "position": 9.642857142857142
+        },
+        {
+          "query": "n8n es gratuito",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 10.25
+        },
+        {
+          "query": "n8n es pago?",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "n8n españa",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr": 0,
+          "position": 64.6875
+        },
+        {
+          "query": "n8n español",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 70.5
+        },
+        {
+          "query": "n8n gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 23
+        },
+        {
+          "query": "n8n gratis en español",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "n8n kit digital",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 52.411764705882355
+        },
+        {
+          "query": "n8n pago",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 7
+        },
+        {
+          "query": "n8n precio",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 72
+        },
+        {
+          "query": "n8n precios",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 65
+        },
+        {
+          "query": "n8n que es",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 63.6
+        },
+        {
+          "query": "n8n suscripcion",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 7.5
+        },
+        {
+          "query": "n8n valores",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "no me sale",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "no sale la opcion de descargar",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "o llama ia",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.333333333333334
+        },
+        {
+          "query": "oddyseus ia",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 60.333333333333336
+        },
+        {
+          "query": "odysius",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "odysseus ai",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        },
+        {
+          "query": "odysseus ajax pewdiepie",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 80
+        },
+        {
+          "query": "odysseus ia",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 61
+        },
+        {
+          "query": "odysseus pewdiepie",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 18.5
+        },
+        {
+          "query": "odysseus pewdipie",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 55
+        },
+        {
+          "query": "odyssey pewdiepie",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "olama gui",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 15
+        },
+        {
+          "query": "ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 106,
+          "ctr": 0,
+          "position": 10.481132075471699
+        },
+        {
+          "query": "ollama como usar",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 5.333333333333333
+        },
+        {
+          "query": "ollama español",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10.5
+        },
+        {
+          "query": "ollama ia",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 13
+        },
+        {
+          "query": "ollama local",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "ollama planes",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "ollama ps",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "ollama que es",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 10.75
+        },
+        {
+          "query": "ollama run",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "ollama.co",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "ollama.com",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "ollama.org",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 29
+        },
+        {
+          "query": "ollama:",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "query": "ollamada",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "ollana ia",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "oyama ia",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "pewdiepie odysseus",
+          "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "query": "prompt claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 8.75
+        },
+        {
+          "query": "prompts gratis",
+          "page": "https://decodifica.net/herramientas/generador-prompts/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 66
+        },
+        {
+          "query": "prompts para claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 69
+        },
+        {
+          "query": "promt claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "pront para claude",
+          "page": "https://decodifica.net/blog/prompts-para-claude/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "q es lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "que es llm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "que es lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "query": "que es lm estudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 7.666666666666667
+        },
+        {
+          "query": "que es lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 16,
+          "ctr": 0,
+          "position": 7.3125
+        },
+        {
+          "query": "que es lm studio bionic",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 7.875
+        },
+        {
+          "query": "que es lm studio y para que sirve",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 3.5
+        },
+        {
+          "query": "que es lm studio?",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 7.333333333333333
+        },
+        {
+          "query": "que es lm?",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "query": "que es lmstudio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "que es n8n es gratis",
+          "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 8.333333333333332
+        },
+        {
+          "query": "que es ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 23.11111111111111
+        },
+        {
+          "query": "que significa lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "qué es ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 29
+        },
+        {
+          "query": "si",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "skill claude gratis",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 17
+        },
+        {
+          "query": "skills claude",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 53.333333333333336
+        },
+        {
+          "query": "skills claude ai",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 42.666666666666664
+        },
+        {
+          "query": "skills claude descargar",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 38.25
+        },
+        {
+          "query": "skills claude gratis",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10.666666666666666
+        },
+        {
+          "query": "skills para claude gratis",
+          "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "studio lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 7.909090909090909
+        },
+        {
+          "query": "tutorial de lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "query": "usar ollama",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "query": "what is lm studio",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "query": "windows",
+          "page": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "query": "workflows reuniones",
+          "page": "https://decodifica.net/workflows/reunion-a-decisiones-y-tareas/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "query": "y chagpt",
+          "page": "https://decodifica.net/herramientas/comparativas/manus-vs-chatgpt-apps/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "query": "y ollama?",
+          "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 3
+        }
+      ],
+      "pages": {
+        "current": [
+          {
+            "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+            "clicks": 6,
+            "impressions": 1767,
+            "ctr": 0.003395585738539898,
+            "position": 7.3706847764572725
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+            "clicks": 4,
+            "impressions": 239,
+            "ctr": 0.016736401673640166,
+            "position": 12.338912133891213
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+            "clicks": 3,
+            "impressions": 462,
+            "ctr": 0.006493506493506494,
+            "position": 10.30952380952381
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
+            "clicks": 2,
+            "impressions": 115,
+            "ctr": 0.017391304347826087,
+            "position": 6.165217391304348
+          },
+          {
+            "page": "https://decodifica.net/blog/prompts-para-claude/",
+            "clicks": 2,
+            "impressions": 176,
+            "ctr": 0.011363636363636364,
+            "position": 6.505681818181818
+          },
+          {
+            "page": "https://decodifica.net/herramientas/qwen-code/",
+            "clicks": 2,
+            "impressions": 35,
+            "ctr": 0.05714285714285714,
+            "position": 6.2
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+            "clicks": 1,
+            "impressions": 48,
+            "ctr": 0.020833333333333332,
+            "position": 21.208333333333332
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
+            "clicks": 1,
+            "impressions": 18,
+            "ctr": 0.05555555555555555,
+            "position": 7.166666666666667
+          },
+          {
+            "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+            "clicks": 1,
+            "impressions": 454,
+            "ctr": 0.0022026431718061676,
+            "position": 13.755506607929515
+          },
+          {
+            "page": "https://decodifica.net/herramientas/generador-prompts/",
+            "clicks": 1,
+            "impressions": 38,
+            "ctr": 0.02631578947368421,
+            "position": 10.31578947368421
+          },
+          {
+            "page": "https://decodifica.net/lead-magnets/claude-skills-desde-cero.pdf",
+            "clicks": 1,
+            "impressions": 6,
+            "ctr": 0.16666666666666666,
+            "position": 26.166666666666668
+          },
+          {
+            "page": "https://decodifica.net/",
+            "clicks": 0,
+            "impressions": 58,
+            "ctr": 0,
+            "position": 8.086206896551724
+          },
+          {
+            "page": "https://decodifica.net/blog/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5.666666666666667
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-16-prompts-secretos-web/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-17-hermes-agent-chino/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-25-ia-local-oculta-datos/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/",
+            "clicks": 0,
+            "impressions": 12,
+            "ctr": 0,
+            "position": 4.166666666666666
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-31-google-maps-gemini-paradas-ruta/",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 5.6
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-08-01-qwen3-asr-transcribe-espanol/",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 3.2
+          },
+          {
+            "page": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "page": "https://decodifica.net/blog/chatgpt-work-archivos-a-entregables/",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 5.2
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
+            "clicks": 0,
+            "impressions": 30,
+            "ctr": 0,
+            "position": 7.8
+          },
+          {
+            "page": "https://decodifica.net/blog/como-elegir-herramienta-ia/",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 7.428571428571429
+          },
+          {
+            "page": "https://decodifica.net/blog/crear-agente-voz-ia-sin-programar/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/blog/gpt-live-voz-chatgpt/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-organiza-pendientes/",
+            "clicks": 0,
+            "impressions": 32,
+            "ctr": 0,
+            "position": 7.40625
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-resumir-reuniones-tareas-revisables/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9.5
+          },
+          {
+            "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+            "clicks": 0,
+            "impressions": 34,
+            "ctr": 0,
+            "position": 21.852941176470587
+          },
+          {
+            "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+            "clicks": 0,
+            "impressions": 323,
+            "ctr": 0,
+            "position": 9.724458204334365
+          },
+          {
+            "page": "https://decodifica.net/contacto/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 47.5
+          },
+          {
+            "page": "https://decodifica.net/cookies/",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 15.666666666666666
+          },
+          {
+            "page": "https://decodifica.net/empieza/",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 24
+          },
+          {
+            "page": "https://decodifica.net/herramientas/anythingllm/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "page": "https://decodifica.net/herramientas/claude/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparador/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparativas/kimi-vs-glm/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparativas/manus-vs-chatgpt-apps/",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 4.285714285714286
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparativas/microsoft-copilot-vs-gemini-workspace/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/fathom/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/gamma-vs-canva-ai/",
+            "clicks": 0,
+            "impressions": 15,
+            "ctr": 0,
+            "position": 5.866666666666666
+          },
+          {
+            "page": "https://decodifica.net/herramientas/granola/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/herramientas/huggingchat/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 1.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/ia-local-mi-ordenador/",
+            "clicks": 0,
+            "impressions": 15,
+            "ctr": 0,
+            "position": 6.733333333333333
+          },
+          {
+            "page": "https://decodifica.net/herramientas/kimi/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "page": "https://decodifica.net/herramientas/manus/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/mistral-le-chat/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "page": "https://decodifica.net/herramientas/notebooklm-vs-perplexity/",
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 1.2
+          },
+          {
+            "page": "https://decodifica.net/herramientas/plus-ai/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "page": "https://decodifica.net/privacidad/",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 10.166666666666666
+          },
+          {
+            "page": "https://decodifica.net/recursos/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/recursos/mapa-herramientas-ia/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "page": "https://decodifica.net/sobre/",
+            "clicks": 0,
+            "impressions": 30,
+            "ctr": 0,
+            "position": 8.533333333333333
+          },
+          {
+            "page": "https://decodifica.net/workflows/reunion-a-decisiones-y-tareas/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 20
+          }
+        ],
+        "previous": [
+          {
+            "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
+            "clicks": 5,
+            "impressions": 368,
+            "ctr": 0.01358695652173913,
+            "position": 10.983695652173912
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-local-sin-internet/",
+            "clicks": 2,
+            "impressions": 247,
+            "ctr": 0.008097165991902834,
+            "position": 13.603238866396762
+          },
+          {
+            "page": "https://decodifica.net/blog/prompts-para-claude/",
+            "clicks": 2,
+            "impressions": 51,
+            "ctr": 0.0392156862745098,
+            "position": 5.7254901960784315
+          },
+          {
+            "page": "https://decodifica.net/herramientas/qwen-code/",
+            "clicks": 2,
+            "impressions": 40,
+            "ctr": 0.05,
+            "position": 6.05
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/",
+            "clicks": 1,
+            "impressions": 8,
+            "ctr": 0.125,
+            "position": 3.5
+          },
+          {
+            "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
+            "clicks": 1,
+            "impressions": 207,
+            "ctr": 0.004830917874396135,
+            "position": 16.574879227053138
+          },
+          {
+            "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
+            "clicks": 1,
+            "impressions": 71,
+            "ctr": 0.014084507042253521,
+            "position": 19.014084507042252
+          },
+          {
+            "page": "https://decodifica.net/herramientas/casos/para-documentos-pdf/",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 21
+          },
+          {
+            "page": "https://decodifica.net/herramientas/notebooklm-vs-perplexity/",
+            "clicks": 1,
+            "impressions": 7,
+            "ctr": 0.14285714285714285,
+            "position": 3.142857142857143
+          },
+          {
+            "page": "https://decodifica.net/herramientas/notebooklm/",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 1
+          },
+          {
+            "page": "https://decodifica.net/",
+            "clicks": 0,
+            "impressions": 68,
+            "ctr": 0,
+            "position": 6.573529411764706
+          },
+          {
+            "page": "https://decodifica.net/aviso-legal/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 36.5
+          },
+          {
+            "page": "https://decodifica.net/blog/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-17-hermes-agent-chino/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-07-31-google-maps-gemini-paradas-ruta/",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 5.5
+          },
+          {
+            "page": "https://decodifica.net/blog/2026-08-01-qwen3-asr-transcribe-espanol/",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 7.666666666666667
+          },
+          {
+            "page": "https://decodifica.net/blog/alternativas-fable-5/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 9.333333333333334
+          },
+          {
+            "page": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "page": "https://decodifica.net/blog/chatgpt-work-archivos-a-entregables/",
+            "clicks": 0,
+            "impressions": 10,
+            "ctr": 0,
+            "position": 7.9
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
+            "clicks": 0,
+            "impressions": 57,
+            "ctr": 0,
+            "position": 5.649122807017544
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "position": 6.130434782608695
+          },
+          {
+            "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+            "clicks": 0,
+            "impressions": 44,
+            "ctr": 0,
+            "position": 7.090909090909091
+          },
+          {
+            "page": "https://decodifica.net/blog/como-elegir-herramienta-ia/",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 46.55555555555556
+          },
+          {
+            "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
+            "clicks": 0,
+            "impressions": 9,
+            "ctr": 0,
+            "position": 7.555555555555555
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
+            "clicks": 0,
+            "impressions": 20,
+            "ctr": 0,
+            "position": 7.9
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-organiza-pendientes/",
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 7.384615384615385
+          },
+          {
+            "page": "https://decodifica.net/blog/ia-resumir-reuniones-tareas-revisables/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 21.5
+          },
+          {
+            "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+            "clicks": 0,
+            "impressions": 267,
+            "ctr": 0,
+            "position": 10.423220973782772
+          },
+          {
+            "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
+            "clicks": 0,
+            "impressions": 16,
+            "ctr": 0,
+            "position": 14.625
+          },
+          {
+            "page": "https://decodifica.net/herramientas/anythingllm/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 4.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/beautiful-ai/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/casos/para-organizar-trabajo/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 43
+          },
+          {
+            "page": "https://decodifica.net/herramientas/chatgpt-vs-claude/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparador/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 7.333333333333333
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparativas/kimi-vs-glm/",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "page": "https://decodifica.net/herramientas/comparativas/microsoft-copilot-vs-gemini-workspace/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "page": "https://decodifica.net/herramientas/elevenlabs/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/evaluador/",
+            "clicks": 0,
+            "impressions": 3,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "page": "https://decodifica.net/herramientas/fathom/",
+            "clicks": 0,
+            "impressions": 6,
+            "ctr": 0,
+            "position": 4.666666666666666
+          },
+          {
+            "page": "https://decodifica.net/herramientas/gamma-vs-canva-ai/",
+            "clicks": 0,
+            "impressions": 13,
+            "ctr": 0,
+            "position": 7.076923076923077
+          },
+          {
+            "page": "https://decodifica.net/herramientas/gemini/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 10
+          },
+          {
+            "page": "https://decodifica.net/herramientas/generador-prompts/",
+            "clicks": 0,
+            "impressions": 40,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/glm/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/herramientas/granola/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/herramientas/hermes-agent/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/herramientas/huggingchat/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "page": "https://decodifica.net/herramientas/ia-local-mi-ordenador/",
+            "clicks": 0,
+            "impressions": 7,
+            "ctr": 0,
+            "position": 7.571428571428571
+          },
+          {
+            "page": "https://decodifica.net/herramientas/kimi/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "page": "https://decodifica.net/herramientas/manus/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7.5
+          },
+          {
+            "page": "https://decodifica.net/herramientas/plus-ai/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "page": "https://decodifica.net/herramientas/preflight-datos/",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 1
+          },
+          {
+            "page": "https://decodifica.net/lead-magnets/claude-skills-desde-cero.pdf",
+            "clicks": 0,
+            "impressions": 4,
+            "ctr": 0,
+            "position": 13
+          },
+          {
+            "page": "https://decodifica.net/newsletter/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 77
+          },
+          {
+            "page": "https://decodifica.net/sobre/",
+            "clicks": 0,
+            "impressions": 29,
+            "ctr": 0,
+            "position": 7.862068965517241
+          },
+          {
+            "page": "https://decodifica.net/workflows/reunion-a-decisiones-y-tareas/",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 21
+          }
+        ]
+      },
+      "countries": [
+        {
+          "country": "esp",
+          "clicks": 9,
+          "impressions": 1265
+        },
+        {
+          "country": "cub",
+          "clicks": 4,
+          "impressions": 50
+        },
+        {
+          "country": "mex",
+          "clicks": 3,
+          "impressions": 473
+        },
+        {
+          "country": "dom",
+          "clicks": 2,
+          "impressions": 96
+        },
+        {
+          "country": "usa",
+          "clicks": 2,
+          "impressions": 63
+        },
+        {
+          "country": "arg",
+          "clicks": 1,
+          "impressions": 262
+        },
+        {
+          "country": "chl",
+          "clicks": 1,
+          "impressions": 354
+        },
+        {
+          "country": "col",
+          "clicks": 1,
+          "impressions": 315
+        },
+        {
+          "country": "gtm",
+          "clicks": 1,
+          "impressions": 28
+        },
+        {
+          "country": "ago",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "are",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "aut",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "bel",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "bgd",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "bol",
+          "clicks": 0,
+          "impressions": 60
+        },
+        {
+          "country": "bra",
+          "clicks": 0,
+          "impressions": 10
+        },
+        {
+          "country": "can",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "che",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "chn",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "cpv",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "cri",
+          "clicks": 0,
+          "impressions": 62
+        },
+        {
+          "country": "deu",
+          "clicks": 0,
+          "impressions": 10
+        },
+        {
+          "country": "dnk",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "ecu",
+          "clicks": 0,
+          "impressions": 160
+        },
+        {
+          "country": "fra",
+          "clicks": 0,
+          "impressions": 7
+        },
+        {
+          "country": "gbr",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "guy",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "hkg",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "hnd",
+          "clicks": 0,
+          "impressions": 30
+        },
+        {
+          "country": "hun",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "ind",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "irl",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "isr",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "ita",
+          "clicks": 0,
+          "impressions": 4
+        },
+        {
+          "country": "jam",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "lka",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "mar",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "nic",
+          "clicks": 0,
+          "impressions": 16
+        },
+        {
+          "country": "nld",
+          "clicks": 0,
+          "impressions": 7
+        },
+        {
+          "country": "nzl",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "pak",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "pan",
+          "clicks": 0,
+          "impressions": 41
+        },
+        {
+          "country": "per",
+          "clicks": 0,
+          "impressions": 269
+        },
+        {
+          "country": "phl",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "pol",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "country": "pri",
+          "clicks": 0,
+          "impressions": 5
+        },
+        {
+          "country": "prt",
+          "clicks": 0,
+          "impressions": 15
+        },
+        {
+          "country": "pry",
+          "clicks": 0,
+          "impressions": 39
+        },
+        {
+          "country": "rou",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "rus",
+          "clicks": 0,
+          "impressions": 3
+        },
+        {
+          "country": "sau",
+          "clicks": 0,
+          "impressions": 6
+        },
+        {
+          "country": "slv",
+          "clicks": 0,
+          "impressions": 43
+        },
+        {
+          "country": "swe",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "tha",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "tur",
+          "clicks": 0,
+          "impressions": 1
+        },
+        {
+          "country": "ury",
+          "clicks": 0,
+          "impressions": 64
+        },
+        {
+          "country": "ven",
+          "clicks": 0,
+          "impressions": 154
+        }
+      ],
+      "devices": [
+        {
+          "device": "DESKTOP",
+          "clicks": 18,
+          "impressions": 3026
+        },
+        {
+          "device": "MOBILE",
+          "clicks": 6,
+          "impressions": 901
+        },
+        {
+          "device": "TABLET",
+          "clicks": 0,
+          "impressions": 30
+        }
+      ],
+      "daily": [
+        {
+          "date": "2026-11-21",
+          "clicks": 2,
+          "impressions": 326,
+          "position": 11.052147239263803
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 2,
+          "impressions": 353,
+          "position": 10.025495750708215
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 2,
+          "impressions": 444,
+          "position": 9.614864864864865
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 3,
+          "impressions": 675,
+          "position": 8.559999999999999
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 3,
+          "impressions": 749,
+          "position": 9.106809078771695
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 7,
+          "impressions": 664,
+          "position": 8.525602409638555
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 5,
+          "impressions": 746,
+          "position": 8.892761394101877
+        }
+      ]
+    },
+    "https://drulenterror.blogspot.com/": {
+      "error": "not_in_gsc_or_no_access"
+    },
+    "https://calm-mind-meditation-souns.blogspot.com/": {
+      "error": "not_in_gsc_or_no_access"
+    },
+    "https://pergaminosprohibidos.blogspot.com/": {
+      "error": "not_in_gsc_or_no_access"
+    },
+    "https://jc-automation-n8n.blogspot.com/": {
+      "site": "https://jc-automation-n8n.blogspot.com/",
+      "period": {
+        "current": {
+          "start": "2026-11-21",
+          "end": "2026-11-27"
+        },
+        "previous": {
+          "start": "2026-11-14",
+          "end": "2026-11-20"
+        }
+      },
+      "totals": {
+        "current": {
+          "clicks": 0,
+          "impressions": 0,
+          "position_impressions_sum": 0
+        },
+        "previous": {
+          "clicks": 0,
+          "impressions": 0,
+          "position_impressions_sum": 0
+        },
+        "ctr_current": 0,
+        "ctr_previous": 0,
+        "avg_position_current": 0,
+        "avg_position_previous": 0
+      },
+      "queries": {
+        "current": [],
+        "previous": []
+      },
+      "query_pages": [],
+      "pages": {
+        "current": [],
+        "previous": []
+      },
+      "countries": [],
+      "devices": [],
+      "daily": [
+        {
+          "date": "2026-11-21",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 0,
+          "impressions": 0,
+          "position": 0
+        }
+      ]
+    }
+  }
+}
