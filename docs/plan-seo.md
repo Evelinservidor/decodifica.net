@@ -52,7 +52,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Límites del plan gratis de Claude y cómo aprovecharlos. Nota (30-11-2026): el pilar ya tiene un apartado con
     esto y la herramienta del mes de diciembre («Planes gratis de IA») lo cubrirá en parte; antes de escribirlo, mirar si
     aporta algo más que esos dos (si no, pasar a «Proyectos de Claude»).
-  - [ ] Proyectos de Claude: qué son y para qué sirven
+  - [ ] Proyectos de Claude: qué son y para qué sirven. **Toca el 07-12-2026** (Jordi, 30-11: «pon el que tú creas
+    mejor»; se adelanta a «Límites del plan gratis»).
   - [ ] Claude vs Gemini: cuál elegir según para qué
   - [ ] Conectores de Claude explicados sin jerga
   - [ ] Crear tu primera skill paso a paso (solo si no pisa a Claude Skills; si lo pisa, va como sección dentro)
