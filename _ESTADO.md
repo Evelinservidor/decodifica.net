@@ -304,3 +304,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - Pendiente: la ayuda de Google se contradice sobre volver al Asistente (16938321 frente a 14554984): revisar en el
     repaso del día 20 la guía nueva y el pilar E. LM Studio, primera candidata de títulos del jueves 03-12.
   - Semana que viene (07-12): herramienta del mes «Planes gratis de IA: qué te dan hoy» y pieza nueva del grupo A.
+- **01-12-2026 (agente de novedades):** rama `agente/novedad-2026-12-01`, solo la nota `docs/novedades/2026-12-01.md`
+  (sin artículo ni reel: nada oficial, para el público y dentro de los grupos del plan del 27-11 al 01-12). Para el
+  lunes 07-12 («Proyectos de Claude»): la versión nueva de los proyectos (30-11) está en beta solo en Team y Enterprise
+  y se activa sola en Team desde el 9-12; no mezclarla con los proyectos de los planes personales.
