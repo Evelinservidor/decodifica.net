@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-01",
+    "titulo": "¿Te piden el wifi? No dictes la contraseña: tu celular la comparte",
+    "serie": "corto",
+    "numero_serie": 9,
+    "resumen": "¿Te piden el wifi? No dictes la contraseña: tu celular la comparte",
+    "fuentes": [],
+    "guia": "/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/1886589699143363",
+      "instagram": "https://www.instagram.com/reel/DgZ-xs0CeCx/",
+      "tiktok": null,
+      "bluesky": "https://bsky.app/profile/jc-ia.bsky.social/post/3n3mav2qoho2a"
+    }
+  },
+  {
     "fecha": "2026-11-30",
     "titulo": "¿Quitar el círculo de Meta AI de WhatsApp? No se puede (pero sí apartarlo)",
     "serie": "corto",
