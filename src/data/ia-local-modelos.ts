@@ -22,7 +22,7 @@ export interface ModeloLocal {
   orden: string; // la orden de Ollama para descargarlo
   gb: [number, number]; // mínimo y máximo del rango de la biblioteca de Ollama
   /** Cuantización de la versión por defecto: la etiqueta con el mismo identificador en la biblioteca de Ollama. Vacía
-   * si la versión por defecto agrupa varias (las de Gemma 4 y Qwen 3.5 dan un rango) o la página no lo dice. */
+   * si ninguna etiqueta comparte su identificador (Gemma 4, gpt-oss y Qwen 3.5 salvo 122b). */
   cuant?: string;
   imagen: boolean; // «Text, Image input» en la biblioteca de Ollama: también lee imágenes
   /** Familias generales que la página propone para empezar (las mismas que recomienda la guía de IA local). */
@@ -38,7 +38,7 @@ const lista: ModeloLocal[] = [
   { familia: 'Qwen 3.5', autor: 'Alibaba', tamano: '9b', orden: 'ollama run qwen3.5:9b', gb: [6.6, 7.6], imagen: true, paraEmpezar: true },
   { familia: 'Qwen 3.5', autor: 'Alibaba', tamano: '27b', orden: 'ollama run qwen3.5:27b', gb: [17, 20], imagen: true, paraEmpezar: true },
   { familia: 'Qwen 3.5', autor: 'Alibaba', tamano: '35b', orden: 'ollama run qwen3.5:35b', gb: [22, 22], imagen: true, paraEmpezar: true },
-  { familia: 'Qwen 3.5', autor: 'Alibaba', tamano: '122b', orden: 'ollama run qwen3.5:122b', gb: [81, 81], imagen: true, paraEmpezar: true },
+  { familia: 'Qwen 3.5', autor: 'Alibaba', tamano: '122b', orden: 'ollama run qwen3.5:122b', gb: [81, 81], cuant: 'Q4_K_M', imagen: true, paraEmpezar: true },
   { familia: 'Gemma 4', autor: 'Google', tamano: 'e2b', orden: 'ollama run gemma4:e2b', gb: [4.6, 7.5], imagen: true, paraEmpezar: true },
   { familia: 'Gemma 4', autor: 'Google', tamano: 'e4b', orden: 'ollama run gemma4:e4b', gb: [6.6, 9.5], imagen: true, paraEmpezar: true },
   { familia: 'Gemma 4', autor: 'Google', tamano: '12b', orden: 'ollama run gemma4:12b', gb: [7.7, 8.0], imagen: true, paraEmpezar: true },
@@ -95,11 +95,11 @@ export const fuentes = [
   { nombre: 'Biblioteca de Ollama: phi4 (cifra y cuantización)', url: 'https://ollama.com/library/phi4/tags' },
   { nombre: 'LM Studio: System Requirements (memoria, procesador y gráfica recomendados)', url: 'https://lmstudio.ai/docs/app/system-requirements' },
   { nombre: 'LM Studio Docs: Download an LLM (qué significa la «Q» y qué versión elegir)', url: 'https://lmstudio.ai/docs/app/basics/download-model' },
-  { nombre: 'LM Studio Docs: lms load (reparto automático entre gráfica y memoria)', url: 'https://lmstudio.ai/docs/cli/load' },
+  { nombre: 'LM Studio Docs: lms load (calcular la memoria sin cargar el modelo; reparto entre gráfica y memoria)', url: 'https://lmstudio.ai/docs/cli/local-models/load' },
   { nombre: 'LM Studio Docs: Welcome (en los Mac con chip Apple también usa MLX)', url: 'https://lmstudio.ai/docs/app' },
   { nombre: 'Ollama Docs: FAQ (cómo saber si el modelo cabe en la gráfica o pasa al procesador)', url: 'https://docs.ollama.com/faq' },
   { nombre: 'Ollama: Download (los modelos grandes van lentos sin una gráfica potente)', url: 'https://ollama.com/download' },
   { nombre: 'Ollama Docs: Context length (contexto según la memoria de la gráfica)', url: 'https://docs.ollama.com/context-length' },
   { nombre: 'Ollama Docs: macOS (requisitos; chip Apple con procesador y gráfica; Mac con Intel, solo el procesador)', url: 'https://docs.ollama.com/macos' },
-  { nombre: 'Ollama Docs: Hardware support (gráficas NVIDIA y AMD compatibles)', url: 'https://docs.ollama.com/gpu' },
+  { nombre: 'Ollama Docs: Hardware support (gráficas NVIDIA y AMD compatibles; otras, con Vulkan)', url: 'https://docs.ollama.com/gpu' },
 ];
