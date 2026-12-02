@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 30 de noviembre de 2026 (agente semanal).
+Última actualización: 2 de diciembre de 2026 (agente de los miércoles).
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -308,3 +308,8 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   (sin artículo ni reel: nada oficial, para el público y dentro de los grupos del plan del 27-11 al 01-12). Para el
   lunes 07-12 («Proyectos de Claude»): la versión nueva de los proyectos (30-11) está en beta solo en Team y Enterprise
   y se activa sola en Team desde el 9-12; no mezclarla con los proyectos de los planes personales.
+- **02-12-2026 (agente de los miércoles, 1.er turno, tarea A):** rama `agente-miercoles/2026-12-02`. Calculadora
+  `/herramientas/ia-local-mi-ordenador/` mejorada (no se creó otra): de 12 a 30 tamaños y de 2 a 10 familias (gpt-oss,
+  Llama 3.2 y 3.1, DeepSeek-R1, Ministral 3, Mistral Small 3.2, Phi-4 y Phi-4 mini), versión por defecto (cuantización),
+  filtro por familia, apartados de cuantización y LM Studio, 4 preguntas frecuentes nuevas y descripción nueva (título
+  igual). Informe: `docs/informes/miercoles-2026-12-02.md`. **El miércoles 09-12 toca B.**
