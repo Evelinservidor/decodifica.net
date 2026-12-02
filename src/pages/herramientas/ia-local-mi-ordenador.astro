@@ -4,12 +4,13 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
 import NewsletterForm from '~/components/NewsletterForm.astro';
-import { modelos, fuentes, consultado, margenSistemaGb, margenGraficaGb } from '~/data/ia-local-modelos';
+import { modelos, familias, fuentes, consultado, margenSistemaGb, margenGraficaGb } from '~/data/ia-local-modelos';
 
 const title = '¿Qué IA local puede mover tu ordenador? Calculadora';
-const description = 'Dinos tu memoria RAM y tu tarjeta gráfica y te decimos qué tamaños de Gemma 4 y Qwen 3.5 caben, con las cifras oficiales de Ollama. Gratis y sin registro.';
+const description = 'Pon tu RAM y tu tarjeta gráfica y mira qué modelos caben: Gemma 4, Qwen 3.5, gpt-oss, Llama, DeepSeek-R1 y más, con cifras de Ollama. Gratis.';
 const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
+const cifra = (m: { gb: [number, number] }) => (m.gb[0] === m.gb[1] ? `${gb(m.gb[0])} GB` : `${gb(m.gb[0])}-${gb(m.gb[1])} GB`);
 ---
 
 <BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
@@ -17,7 +18,7 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
       <h1>¿Qué IA local puede mover tu ordenador?</h1>
-      <p class="entradilla">Elige cómo es tu equipo y te decimos qué tamaños de dos familias de modelos abiertos, Gemma 4 y Qwen 3.5, caben en tu memoria. Las cifras son las de la biblioteca oficial de Ollama, consultadas el {fecha}.</p>
+      <p class="entradilla">Elige cómo es tu equipo y te decimos qué tamaños de {familias.length} familias de modelos abiertos ({familias.join(', ')}) caben en tu memoria, y con qué versión. Las cifras son las de la biblioteca oficial de Ollama, consultadas el {fecha}; sirven también para LM Studio como orientación.</p>
     </header>
 
     <form id="calc" class="tarjeta" novalidate>
@@ -56,6 +57,14 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
           <option value="32">32 GB o más</option>
         </select>
       </label>
+
+      <label class="campo">
+        <span>Modelos que quieres ver</span>
+        <select id="familia">
+          <option value="todas" selected>Todas las familias</option>
+          {familias.map((f) => <option value={f}>{f}</option>)}
+        </select>
+      </label>
     </form>
 
     <section id="resultado" class="tarjeta" aria-live="polite">
@@ -66,7 +75,7 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
         <thead><tr><th>Modelo</th><th>Cifra de Ollama</th><th>¿Cabe?</th></tr></thead>
         <tbody id="res-tabla"></tbody>
       </table></div>
-      <p class="pequeno">Empieza por un tamaño pequeño de los que salen en verde y sube solo si las respuestas no te bastan: los grandes van más despacio y dejan menos memoria para el resto. Para descargarlo con Ollama, copia la orden de su fila; en LM Studio, búscalo por su nombre en la pestaña de descargas.</p>
+      <p class="pequeno">Empieza por un tamaño pequeño de los que salen en verde y sube solo si las respuestas no te bastan: los grandes van más despacio y dejan menos memoria para el resto. Para descargarlo con Ollama, copia la orden de su fila; en LM Studio, búscalo por su nombre en la pestaña «Discover» y elige una versión de 4 bits (Q4) o más, como explicamos abajo.</p>
     </section>
 
     <script type="application/json" id="datos-modelos" set:html={JSON.stringify({ modelos, margen: margenSistemaGb, margenGrafica: margenGraficaGb })}></script>
@@ -75,7 +84,7 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
       <h2>Cómo se calcula</h2>
       <p>Para la IA local, lo que más manda es la <strong>memoria</strong>: la RAM del ordenador y, si tienes tarjeta gráfica, la memoria de la gráfica. Cada modelo viene en varios tamaños (los «b» son miles de millones de parámetros) y la biblioteca de Ollama da para cada uno una cifra en GB. Ollama no aclara si es lo que ocupa o la memoria que usa, así que la tomamos como guía y usamos siempre la <strong>cifra más alta</strong>.</p>
       <ul>
-        <li><strong>Mac con chip Apple:</strong> la memoria es la misma para todo. Cabe si la cifra del modelo no pasa de tu memoria menos {margenSistemaGb} GB.</li>
+        <li><strong>Mac con chip Apple:</strong> la memoria es la misma para el procesador y la gráfica (por eso en estos Mac solo te preguntamos la memoria). Ollama usa los dos en los chips M, y LM Studio, además de su motor normal, puede usar MLX, el sistema de Apple para estos chips. Cabe si la cifra del modelo no pasa de tu memoria menos {margenSistemaGb} GB.</li>
         <li><strong>Con tarjeta gráfica:</strong> va rápido si el modelo cabe entero en la memoria de la gráfica, dejando {margenGraficaGb} GB libres. Si no cabe, Ollama reparte el trabajo entre la gráfica y el procesador (su documentación explica cómo verlo con <code>ollama ps</code>) y va más lento; lo marcamos en amarillo si cabe en la RAM.</li>
         <li><strong>Sin tarjeta gráfica, o con un Mac con Intel:</strong> todo lo hace el procesador. Funciona, pero Ollama avisa de que los modelos grandes van lentos sin una gráfica potente. En los Mac con Intel, Ollama funciona «solo con el procesador» (macOS 14 o posterior) y LM Studio no es compatible.</li>
       </ul>
@@ -91,12 +100,26 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
       </ul>
       <p>Ollama ajusta además el «contexto» (cuánto texto tiene en memoria a la vez) según la gráfica: con menos de 24 GB de memoria de gráfica, empieza con 4.000 tokens. Para tareas que necesitan mucho contexto, como buscar en internet, agentes o herramientas de programación, recomienda al menos 64.000, y más contexto pide más memoria. Por eso, si vas justo, elige un tamaño más pequeño del que te salga.</p>
 
+      <h2>Qué versión elegir: qué significa Q4_K_M</h2>
+      <p>Cada tamaño de un modelo se publica en varias versiones con nombres como <code>Q4_K_M</code>, <code>Q8_0</code> o <code>bf16</code>. La documentación de LM Studio lo explica así: son copias del mismo modelo con distinta fidelidad; la «Q» es la <strong>cuantización</strong>, una forma de comprimir el archivo a cambio de perder algo de calidad. Su consejo: elegir una versión de <strong>4 bits o más</strong> si tu equipo puede con ella.</p>
+      <p>Se nota mucho en la memoria. En la biblioteca de Ollama, Qwen 3.5 9b pesa 6,6 GB en <code>q4_K_M</code>, 10 GB en <code>q8_0</code> y 19 GB en <code>bf16</code>. Por eso la calculadora usa la versión que Ollama descarga por defecto: en casi todos los modelos nuevos de la tabla es <code>Q4_K_M</code> (en Llama 3.2 1b, <code>Q8_0</code>; lo dice la etiqueta con el mismo identificador). En Gemma 4, Qwen 3.5 y gpt-oss, Ollama da la cifra pero no la etiqueta equivalente, así que no la ponemos.</p>
+      <p>Si te sobra memoria, puedes bajar una versión con más bits (más calidad, más memoria). Si vas justo, mejor un tamaño más pequeño en Q4 que uno grande en menos de 4 bits.</p>
+
+      <h2>Con LM Studio: cómo saber si cabe</h2>
+      <p>LM Studio no publica una tabla de memoria por modelo: las cifras de esta calculadora son de Ollama y te sirven como orientación, no son de LM Studio. Lo que sí dice su documentación:</p>
+      <ul>
+        <li>Los modelos se buscan en la pestaña <strong>Discover</strong> (en Mac, <code>⌘ + 2</code>; en Windows y Linux, <code>Ctrl + 2</code>), y allí eliges la versión (la «Q» de arriba).</li>
+        <li>Si no le dices nada, LM Studio <strong>decide solo cuánto del modelo va a la tarjeta gráfica</strong>. Desde su programa de órdenes puedes forzarlo: <code>lms load &lt;modelo&gt; --gpu max</code> (todo a la gráfica), <code>--gpu 0.5</code> (la mitad) o <code>--gpu off</code> (nada).</li>
+        <li>En los Mac con chip Apple puede usar modelos en formato MLX (el sistema de Apple) además de los GGUF, el formato de los demás equipos. En el buscador los verás marcados con uno u otro nombre.</li>
+      </ul>
+
       <h2>Todos los tamaños, con su cifra</h2>
+      <p>Ordenados de menor a mayor. Los tamaños de 1.5b a 70b de DeepSeek-R1 no son el modelo original de 671b: según sus etiquetas en Ollama, son versiones «destiladas» sobre Qwen (1.5b, 7b, 14b y 32b), Qwen 3 (8b) y Llama (70b).</p>
       <div class="tabla"><table>
-        <thead><tr><th>Modelo</th><th>Cifra en la biblioteca de Ollama</th></tr></thead>
+        <thead><tr><th>Modelo</th><th>De</th><th>Cifra en la biblioteca de Ollama</th><th>Versión por defecto</th><th>Lee imágenes</th></tr></thead>
         <tbody>
           {modelos.map((m) => (
-            <tr><td>{m.familia} {m.tamano}</td><td>{m.gb[0] === m.gb[1] ? `${gb(m.gb[0])} GB` : `${gb(m.gb[0])}-${gb(m.gb[1])} GB`}</td></tr>
+            <tr><td>{m.familia} {m.tamano}</td><td>{m.autor}</td><td>{cifra(m)}</td><td>{m.cuant ?? 'no consta'}</td><td>{m.imagen ? 'Sí' : 'No'}</td></tr>
           ))}
         </tbody>
       </table></div>
@@ -107,7 +130,23 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
         items={[
           {
             q: '¿Cuánta RAM necesito para usar IA en mi ordenador?',
-            a: 'LM Studio recomienda 16 GB. En los Mac, su documentación dice que con 8 GB se puede, pero con modelos pequeños y poco contexto: según las cifras de la biblioteca de Ollama, Qwen 3.5 de 0.8b a 4b (de 1,2 a 4 GB). Los modelos de 26b o más piden 16 GB o más.',
+            a: 'LM Studio recomienda 16 GB. En los Mac, su documentación dice que con 8 GB se puede, pero con modelos pequeños y poco contexto: según las cifras de la biblioteca de Ollama, los de 4 GB o menos, como DeepSeek-R1 1.5b (1,1 GB), Llama 3.2 1b y 3b (1,3 y 2 GB), Phi-4 mini (2,5 GB), Ministral 3 3b (3 GB) o Qwen 3.5 de 0.8b a 4b. Los de 24b o más pasan de 14 GB.',
+          },
+          {
+            q: '¿Funciona sin tarjeta gráfica?',
+            a: 'Sí: Ollama hace todo el trabajo con el procesador y la memoria RAM (en <code>ollama ps</code> sale «100% CPU»). Funciona, pero Ollama avisa de que los modelos grandes van lentos sin una gráfica potente: empieza por los pequeños. En Windows con procesador x64, LM Studio pide que el procesador tenga instrucciones AVX2.',
+          },
+          {
+            q: '¿Cómo sé si el modelo va en la tarjeta gráfica o en el procesador?',
+            a: 'Con Ollama, escribe <code>ollama ps</code> con el modelo abierto. La columna «PROCESSOR» dice «100% GPU» si está entero en la gráfica, «100% CPU» si está en la memoria del sistema, o un reparto como «48%/52% CPU/GPU» si va entre las dos (más lento). En LM Studio, si no lo cambias, el programa decide solo el reparto.',
+          },
+          {
+            q: '¿Cuánta memoria necesita gpt-oss?',
+            a: 'Según la biblioteca de Ollama, gpt-oss 20b ocupa 14 GB y gpt-oss 120b, 65 GB. Con los márgenes de esta calculadora, el de 20b cabe entero en una gráfica de 16 GB, o en un Mac o un PC con 24 GB de memoria (en el PC sin gráfica, lento). El de 120b pide 96 GB o más.',
+          },
+          {
+            q: '¿Qué significa Q4_K_M y qué versión elijo?',
+            a: 'Es la cuantización: cuánto se ha comprimido el modelo. LM Studio explica que son copias del mismo modelo con distinta fidelidad y aconseja una de 4 bits o más si tu equipo puede. Casi todos los modelos nuevos de esta tabla se descargan en Ollama como <code>Q4_K_M</code> por defecto.',
           },
           {
             q: '¿Sirve un Mac con procesador Intel?',
@@ -138,16 +177,18 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
   </div>
 
   <script>
-    type Modelo = { familia: string; autor: string; tamano: string; orden: string; gb: [number, number] };
+    type Modelo = { familia: string; autor: string; tamano: string; orden: string; gb: [number, number]; cuant?: string; imagen: boolean; paraEmpezar?: boolean };
     const datos = JSON.parse(document.getElementById('datos-modelos')?.textContent || '{}') as { modelos: Modelo[]; margen: number; margenGrafica: number };
     const form = document.getElementById('calc') as HTMLFormElement | null;
     const campoVram = document.getElementById('campo-vram') as HTMLElement | null;
     const ram = document.getElementById('ram') as HTMLSelectElement | null;
     const vram = document.getElementById('vram') as HTMLSelectElement | null;
+    const familia = document.getElementById('familia') as HTMLSelectElement | null;
     const tabla = document.getElementById('res-tabla');
     const resumen = document.getElementById('res-resumen');
     const avisos = document.getElementById('res-avisos');
     const num = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
+    const nombre = (m: Modelo) => `${m.familia} ${m.tamano}`;
 
     function aviso(texto: string) {
       const li = document.createElement('li');
@@ -160,14 +201,16 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
       const equipo = (form.querySelector('input[name="equipo"]:checked') as HTMLInputElement | null)?.value || 'mac';
       const r = Number(ram.value);
       const v = Number(vram.value);
+      const f = familia?.value || 'todas';
       if (campoVram) campoVram.hidden = equipo !== 'pc-grafica';
       const util = Math.max(r - datos.margen, 0);
       tabla.innerHTML = '';
       avisos.innerHTML = '';
       let verdes = 0;
-      let inicio = '';
+      let inicio: Modelo | null = null;
+      const lista = datos.modelos.filter((m) => f === 'todas' || m.familia === f);
 
-      for (const m of datos.modelos) {
+      for (const m of lista) {
         const alto = m.gb[1];
         let estado = 'no';
         let texto = 'No cabe';
@@ -179,22 +222,29 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
         } else if (equipo === 'pc-sin' || equipo === 'mac-intel') {
           if (alto <= util) { estado = 'lento'; texto = 'Sí, pero lento'; }
         }
-        // Para empezar, uno pequeño que quepa (el primero de 3,5 GB o más; si no hay, el más pequeño), como dice el pilar.
-        if (estado === 'si') { verdes++; if (!inicio || (m.gb[1] >= 3.5 && datos.modelos.find((x) => `${x.familia} ${x.tamano}` === inicio)!.gb[1] < 3.5)) inicio = `${m.familia} ${m.tamano}`; }
+        // Para empezar, uno pequeño de las familias generales (Gemma 4 y Qwen 3.5, las de la guía de IA local) que quepa:
+        // el primero de 3,5 GB o más; si no hay, el más pequeño. Si el filtro deja otra familia, uno de esa familia.
+        if (estado === 'si') {
+          verdes++;
+          if ((m.paraEmpezar || f !== 'todas') && (!inicio || (alto >= 3.5 && inicio.gb[1] < 3.5))) inicio = m;
+        }
         const cifra = m.gb[0] === m.gb[1] ? `${num(m.gb[0])} GB` : `${num(m.gb[0])}-${num(m.gb[1])} GB`;
+        const detalles = [m.autor, m.cuant ? `versión ${m.cuant}` : '', m.imagen ? 'lee imágenes' : ''].filter(Boolean).join(' · ');
         const tr = document.createElement('tr');
         tr.className = `estado-${estado}`;
         const orden = estado === 'no' ? '' : `<br><code>${m.orden}</code>`;
-        tr.innerHTML = `<td><strong>${m.familia} ${m.tamano}</strong>${orden}</td><td>${cifra}</td><td>${texto}</td>`;
+        tr.innerHTML = `<td><strong>${nombre(m)}</strong> <small>${detalles}</small>${orden}</td><td>${cifra}</td><td>${texto}</td>`;
         tabla.appendChild(tr);
       }
 
+      const cuantos = f === 'todas' ? `${lista.length} tamaños` : `${lista.length} tamaños de ${f}`;
       if (equipo === 'mac-intel') {
         resumen.textContent = `En un Mac con Intel, Ollama funciona solo con el procesador (macOS 14 o posterior) y LM Studio no es compatible. Los modelos que caben en tu memoria (${r} GB menos ${datos.margen} de margen) funcionan, pero lentos. Empieza por los más pequeños.`;
       } else if (equipo === 'pc-sin') {
         resumen.textContent = `Sin tarjeta gráfica, todo lo hace el procesador: los modelos que caben en tu memoria (${r} GB menos ${datos.margen} de margen) funcionan, pero lentos. Empieza por los más pequeños.`;
       } else if (verdes > 0) {
-        resumen.textContent = `Con tu equipo caben ${verdes} de los ${datos.modelos.length} tamaños sin problema. Para empezar, uno pequeño: ${inicio}. Sube de tamaño solo si las respuestas no te bastan.`;
+        const empieza = inicio ? ` Para empezar, uno pequeño: ${nombre(inicio)}.` : '';
+        resumen.textContent = `Con tu equipo caben ${verdes} de los ${cuantos} sin problema.${empieza} Sube de tamaño solo si las respuestas no te bastan.`;
       } else {
         resumen.textContent = 'Ningún tamaño cabe con soltura. Mira los que salen en amarillo: funcionan, pero más lentos.';
       }
@@ -206,6 +256,7 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
       if (equipo === 'pc-grafica' || equipo === 'pc-sin') aviso('En Windows (x64), LM Studio pide un procesador con instrucciones AVX2.');
       const margenes = equipo === 'pc-grafica' ? `${datos.margen} GB de la RAM y ${datos.margenGrafica} GB de la gráfica` : `${datos.margen} GB`;
       aviso(`Dejamos libres ${margenes} para el sistema y el contexto. Es una regla prudente nuestra, no una cifra oficial.`);
+      aviso('Las cifras son de la versión que Ollama descarga por defecto. En LM Studio, una versión con más bits (Q8, por ejemplo) pide bastante más memoria.');
     }
 
     form?.addEventListener('change', calcular);
@@ -237,6 +288,7 @@ const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 }
   .herramienta :global(.estado-no) { opacity: .6; }
   .herramienta :global(.estado-no td:last-child) { color: var(--tinta-3); }
   .herramienta :global(#res-tabla code) { font-size: 13px; }
+  .herramienta :global(#res-tabla small) { color: var(--tinta-3); font-weight: 400; }
   .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
   .guia { margin-top: 36px; }
   .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
