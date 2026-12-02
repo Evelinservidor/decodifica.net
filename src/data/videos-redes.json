@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-02",
+    "titulo": "¿El grupo de la familia no para y vas manejando? Que te lo resuma",
+    "serie": "corto",
+    "numero_serie": 10,
+    "resumen": "¿El grupo de la familia no para y vas manejando? Que te lo resuma",
+    "fuentes": [],
+    "guia": "/blog/gemini-android-auto/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/1179104037843219",
+      "instagram": "https://www.instagram.com/reel/DgckRfJsHU7/",
+      "tiktok": null,
+      "bluesky": "https://bsky.app/profile/jc-ia.bsky.social/post/3n3orqgo4ik2q"
+    }
+  },
+  {
     "fecha": "2026-12-01",
     "titulo": "¿Te piden el wifi? No dictes la contraseña: tu celular la comparte",
     "serie": "corto",
