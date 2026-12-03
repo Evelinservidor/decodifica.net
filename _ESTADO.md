@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 2 de diciembre de 2026 (agente de los miércoles).
+Última actualización: 3 de diciembre de 2026 (agente de los jueves).
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -313,3 +313,13 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Llama 3.2 y 3.1, DeepSeek-R1, Ministral 3, Mistral Small 3.2, Phi-4 y Phi-4 mini), versión por defecto (cuantización),
   filtro por familia, apartados de cuantización y LM Studio, 4 preguntas frecuentes nuevas y descripción nueva (título
   igual). Informe: `docs/informes/miercoles-2026-12-02.md`. **El miércoles 09-12 toca B.**
+- **03-12-2026 (agente de los jueves):** rama `agente/jueves-2026-12-03`, pull request propio, fusionado por el agente si
+  pasa preflight y build (permiso de Jordi del 06-11-2026 para los jueves). Encargo del especialista: solo título y
+  descripción de la guía de LM Studio (2.108 apariciones, 6 clics, 0,3 %, posición 7,9 en 28 días). Título nuevo «LM
+  Studio en español: qué es, descarga gratis y cómo usarlo»; descripción que responde en la primera frase (gratis, Mac,
+  Windows y Linux, sin internet, descarga y español; comprobado hoy en lmstudio.ai). Cuerpo, preguntas, fecha y enlaces
+  sin tocar. Repaso: `docs/repaso-jueves/2026-12-03.md`.
+  - Medir el 14-12 y el 21-12 desde que Google la relea (meta: más del 1 % de clics con posición parecida). Jordi:
+    «Solicitar indexación» de `/blog/lm-studio-que-es-como-usar/` después de publicar.
+  - n8n (título del 19-11): 454 apariciones y 1 clic en la semana 21-27 nov; aún pronto, medir el 07-12 y el 14-12.
+  - Próxima revisión completa de la guía de LM Studio: la descarga ofrece ya la 0.4.29 (la guía cita la 0.4.28 del 09-11).
