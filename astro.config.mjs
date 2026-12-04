@@ -12,6 +12,8 @@ const sitemapExcludedPaths = new Set([
   '/recursos-ia',
   '/quienes-somos',
   '/decodifica',
+  // Página suelta de Reseña Lista (servicio aparte): noindex, sin enlaces desde la web.
+  '/resena-lista',
 ]);
 
 // Limpieza del plan SEO (docs/plan-seo.md): fuera del sitemap las páginas con noindex
