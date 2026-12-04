@@ -1,0 +1,715 @@
+---
+// Reseña Lista: página suelta para los dueños de alojamientos a quienes escribe Jordi por correo.
+// No forma parte de Decodifica: noindex, fuera del sitemap (astro.config.mjs), del RSS y del buscador,
+// y ninguna página de la web enlaza aquí. No usa BaseLayout (ni menú ni pie de Decodifica) ni datos
+// estructurados. Plausible cuenta las visitas igual que en el resto de la web (solo si la persona acepta)
+// y el botón de correo manda el evento «Resena Lista correo».
+import { env } from '~/lib/env';
+
+const plausibleDomain = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN;
+const plausibleScriptSrc = env.PUBLIC_PLAUSIBLE_SCRIPT_SRC;
+
+const correo = 'resenalista@gmail.com';
+const mailto = `mailto:${correo}?subject=${encodeURIComponent('Quiero probar Reseña Lista')}`;
+const casa = 'Cabañas El Ocotal (ejemplo)';
+
+const titulo = 'Reseña Lista · Respuestas a sus reseñas de Google';
+const descripcion =
+  'Contestamos las reseñas de Google de su cabaña, posada u hotel, con el tono de su casa. 2 semanas gratis, sin tarjeta y sin compromiso.';
+
+const ejemplos = [
+  {
+    tipo: 'Reseña de 5 estrellas, corta',
+    nota: 'La que casi nadie contesta.',
+    autor: 'Mariana G.',
+    estrellas: 5,
+    cuando: 'hace 3 días',
+    resena: 'Hermoso lugar, la chimenea y el bosque increíbles. Volveremos!!',
+    antes: 'Sin respuesta.',
+    respuesta: `¡Muchas gracias, Mariana! Qué gusto que hayan disfrutado la chimenea y las mañanas de bosque. Aquí los esperamos cuando quieran volver; en temporada de lluvias el bosque se pone todavía más verde. Un abrazo de toda la familia de ${casa}.`,
+    porque: 'Corta y personal: repite lo que a ella le gustó y deja una razón para volver.',
+  },
+  {
+    tipo: 'Reseña de 4 estrellas con un «pero»',
+    nota: 'La que más leen los indecisos.',
+    autor: 'Luis R.',
+    estrellas: 4,
+    cuando: 'hace 1 semana',
+    resena:
+      'Muy bonita la cabaña y muy limpia, la atención de Don Chuy de 10. Solo que el agua caliente se acaba rápido cuando nos bañamos varios, éramos 6. Por lo demás todo excelente.',
+    antes: 'Sin respuesta.',
+    respuesta: `Gracias, Luis, por quedarse con nosotros y por sus palabras para Don Chuy, se las pasamos tal cual. Tiene razón con lo del agua caliente: con 6 personas el boiler no da abasto si se bañan seguido. Ya lo estamos revisando, y mientras tanto avisamos a los grupos grandes para que dejen unos minutos entre baño y baño. Esperamos verlos pronto de nuevo. — ${casa}`,
+    porque:
+      'Reconoce el problema sin excusas y dice qué se hace. Si la casa no va a revisar el boiler, esa frase se quita: nunca prometemos lo que la casa no hace.',
+  },
+  {
+    tipo: 'Reseña de 2 estrellas, queja',
+    nota: 'La más delicada: esta se la enseñamos al dueño antes de publicarla.',
+    autor: 'Karla M.',
+    estrellas: 2,
+    cuando: 'hace 2 semanas',
+    resena:
+      'La cabaña bonita pero en la noche hizo muchísimo frío y la leña que nos dejaron estaba húmeda, no prendía. Además nos cobraron aparte otro bulto de leña. Para lo que cuesta esperaba más.',
+    antes: 'Sin respuesta (y es lo primero que ve quien ordena por «más recientes»).',
+    respuesta: `Karla, gracias por contarnos su experiencia, y sentimos mucho la noche de frío. Tiene toda la razón: la leña tiene que llegar seca y lista para prender, y ese fin de semana no fue así. Ya cambiamos la forma de guardarla para que no le vuelva a pasar a nadie. Sobre el cobro del bulto extra, nos gustaría revisarlo con usted con calma: si nos escribe por WhatsApp o al correo de reservaciones, lo vemos directamente. Ojalá nos dé otra oportunidad de recibirla como se merece. — ${casa}`,
+    porque:
+      'Tranquila, sin pelear. Reconoce lo que falló y lleva lo del dinero a un canal privado. El dueño decide si se devuelve el bulto: nosotros no prometemos dinero.',
+  },
+  {
+    tipo: 'Reseña de 1 estrella, enojada',
+    nota: 'La que más asusta.',
+    autor: 'Usuario de Google',
+    estrellas: 1,
+    cuando: 'hace 1 mes',
+    resena: 'Pésimo. Cancelamos con 4 días de anticipación y no nos regresaron el anticipo. No lo recomiendo.',
+    antes: 'Sin respuesta. Una estrella sola y sin contestar es lo que más pesa al comparar dos cabañas.',
+    respuesta: `Lamentamos mucho que su reservación terminara así. Nuestra política de cancelación se explica al reservar (el anticipo se devuelve si se cancela con 7 días o más), porque en fin de semana es muy difícil volver a ocupar la cabaña con menos tiempo. Aun así, entendemos su molestia y queremos ayudarle: escríbanos por WhatsApp con el nombre de la reservación y vemos si podemos pasar su anticipo a otra fecha. — ${casa}`,
+    porque:
+      'Explica la regla sin regañar y ofrece una salida. La política es del ejemplo: en un caso real se ponen los datos que nos confirma el dueño.',
+  },
+];
+
+const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#a94f2c" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Reseña Lista" />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:locale" content="es_MX" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a94f2c'/%3E%3Cpath d='M16 6l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L16 21l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8z' fill='%23f6e7c8'/%3E%3C/svg%3E"
+    />
+  </head>
+
+  <body>
+    <header class="cabecera">
+      <div class="envoltura cabecera-fila">
+        <span class="marca"><span class="marca-estrella" aria-hidden="true">★</span> Reseña Lista</span>
+        <a class="boton boton-chico" href={mailto} data-correo>Escríbanos</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="portada">
+        <div class="envoltura">
+          <p class="etiqueta">Para cabañas, posadas y hoteles pequeños</p>
+          <h1>Reseña Lista</h1>
+          <p class="entrada">
+            Contestamos las reseñas de Google de su cabaña, posada u hotel, con el tono de su casa. Así, quien está
+            comparando ve que hay alguien pendiente.
+          </p>
+          <div class="acciones">
+            <a class="boton" href={mailto} data-correo>Quiero las 2 semanas gratis</a>
+            <a class="enlace-suave" href="#ejemplo">Ver un ejemplo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloque">
+        <div class="envoltura estrecha">
+          <h2>Quién soy</h2>
+          <p>
+            Soy Jordi, desde España. Trabajo en línea con alojamientos pequeños de México.
+          </p>
+          <p>
+            Preparo las respuestas con ayuda de inteligencia artificial, y <strong>siempre las revisa una persona</strong>
+            antes de publicarlas. Las reseñas delicadas (quejas, temas de dinero) se las enseño a usted antes.
+          </p>
+        </div>
+      </section>
+
+      <section class="bloque bloque-claro">
+        <div class="envoltura estrecha">
+          <h2>Cómo funciona</h2>
+          <p class="destacado">2 semanas gratis. Sin tarjeta y sin compromiso.</p>
+          <ol class="pasos">
+            <li>
+              <strong>Nos añade como administradores de su ficha de Google.</strong> Nunca pedimos contraseñas, y nos
+              puede quitar cuando quiera.
+            </li>
+            <li><strong>Revisamos su ficha</strong> y le decimos qué conviene arreglar.</li>
+            <li><strong>Contestamos las reseñas pendientes</strong> y las nuevas que vayan llegando.</li>
+            <li><strong>Usted puede ver y corregir cada respuesta.</strong> La última palabra siempre es suya.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="bloque">
+        <div class="envoltura">
+          <h2 class="centrado">Precios</h2>
+          <div class="precios">
+            <div class="precio">
+              <p class="precio-nombre">Cabaña o posada pequeña</p>
+              <p class="precio-cifra">990 <span>pesos al mes</span></p>
+            </div>
+            <div class="precio">
+              <p class="precio-nombre">Hotel</p>
+              <p class="precio-cifra">1.990 <span>pesos al mes</span></p>
+            </div>
+          </div>
+          <p class="centrado nota-precio">Sin permanencia: lo deja cuando quiera. Antes, 2 semanas gratis.</p>
+        </div>
+      </section>
+
+      <section class="bloque bloque-claro" id="ejemplo">
+        <div class="envoltura">
+          <h2 class="centrado">Antes y después</h2>
+          <p class="aviso-ejemplo" role="note">
+            <strong>Ejemplo con reseñas inventadas</strong>, para que vea cómo trabajamos. Ni las personas ni la cabaña
+            son reales.
+          </p>
+
+          <div class="ejemplos">
+            {
+              ejemplos.map((e, i) => (
+                <article class="ejemplo">
+                  <p class="ejemplo-tipo">
+                    <span class="ejemplo-num">{i + 1}</span>
+                    {e.tipo}
+                  </p>
+                  <p class="ejemplo-nota">{e.nota}</p>
+
+                  <div class="resena">
+                    <p class="resena-cabeza">
+                      <span class="marca-inventada">Ejemplo inventado</span>
+                      <span class="resena-autor">{e.autor}</span>
+                      <span class="estrellas" role="img" aria-label={`${e.estrellas} de 5 estrellas`}>
+                        {estrellasTexto(e.estrellas)}
+                      </span>
+                      <span class="resena-cuando">{e.cuando}</span>
+                    </p>
+                    <p class="resena-texto">«{e.resena}»</p>
+                  </div>
+
+                  <p class="antes">
+                    <strong>Antes:</strong> {e.antes}
+                  </p>
+
+                  <div class="respuesta">
+                    <p class="respuesta-titulo">Después: nuestra respuesta</p>
+                    <p>{e.respuesta}</p>
+                  </div>
+
+                  <p class="porque">
+                    <strong>Por qué así:</strong> {e.porque}
+                  </p>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <section class="bloque">
+        <div class="envoltura estrecha">
+          <h2>Además de contestar</h2>
+          <p>Durante las 2 semanas gratis también miramos su ficha:</p>
+          <ul class="lista">
+            <li>Que el horario, el teléfono o WhatsApp y el enlace de reservaciones estén correctos.</li>
+            <li>Que las primeras fotos sean las mejores (chimenea, vista, recámaras), no la fachada a oscuras.</li>
+            <li>Que las preguntas de la ficha («¿aceptan mascotas?», «¿hay internet?») estén contestadas.</li>
+            <li>Cada mes, un resumen: cuántas reseñas llegaron, cuántas se contestaron y qué se repite, bueno y malo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="bloque contacto">
+        <div class="envoltura estrecha centrado">
+          <h2>¿Lo probamos con su casa?</h2>
+          <p>Escríbanos y le contestamos nosotros mismos, sin prisas ni presiones.</p>
+          <a class="boton boton-grande" href={mailto} data-correo>Escribir a {correo}</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="envoltura">
+        <p>Reseña Lista · NIF 20483942G · {correo} · Servicio en línea</p>
+        <p class="pie-discreto">Página alojada en decodifica.net</p>
+      </div>
+    </footer>
+
+    <div id="aviso-medicion" class="aviso-medicion" hidden role="dialog" aria-live="polite" aria-label="Medición de visitas">
+      <p>
+        Solo contamos visitas, sin publicidad ni perfiles, <b>si usted acepta</b>.{' '}
+        <a href="/cookies/">Más información</a>
+      </p>
+      <div class="aviso-botones">
+        <button type="button" id="medicion-no">Rechazar</button>
+        <button type="button" id="medicion-si" class="si">Aceptar</button>
+      </div>
+    </div>
+
+    <script is:inline define:vars={{ plausibleDomain, plausibleScriptSrc }}>
+      (() => {
+        // Mismo consentimiento y misma carga de Plausible que el resto de la web (CookieConsent.astro).
+        const STORAGE_KEY = 'decodifica_cookie_consent_v1';
+        const aviso = document.getElementById('aviso-medicion');
+
+        function leer() {
+          try {
+            const raw = window.localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : null;
+          } catch {
+            return null;
+          }
+        }
+
+        function guardar(analytics) {
+          const value = { necessary: true, analytics: Boolean(analytics), savedAt: new Date().toISOString() };
+          try {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(value));
+          } catch {}
+          return value;
+        }
+
+        function cargarPlausible() {
+          if (!plausibleDomain || !plausibleScriptSrc || document.querySelector('script[data-plausible-domain]')) return;
+          window.plausible = window.plausible || function () {
+            (window.plausible.q = window.plausible.q || []).push(arguments);
+          };
+          window.plausible.init = window.plausible.init || function (options) {
+            window.plausible.o = options || {};
+          };
+          window.plausible.init();
+          const script = document.createElement('script');
+          script.async = true;
+          script.dataset.plausibleDomain = plausibleDomain;
+          script.src = plausibleScriptSrc;
+          document.head.appendChild(script);
+        }
+
+        const actual = leer();
+        if (actual) {
+          if (actual.analytics) cargarPlausible();
+        } else if (aviso) {
+          aviso.hidden = false;
+        }
+
+        document.getElementById('medicion-si')?.addEventListener('click', () => {
+          guardar(true);
+          cargarPlausible();
+          if (aviso) aviso.hidden = true;
+        });
+        document.getElementById('medicion-no')?.addEventListener('click', () => {
+          guardar(false);
+          if (aviso) aviso.hidden = true;
+        });
+
+        // Evento de Plausible al pulsar un botón de correo (solo si se aceptó la medición).
+        document.querySelectorAll('[data-correo]').forEach((boton) => {
+          boton.addEventListener('click', () => {
+            if (typeof window.plausible === 'function') window.plausible('Resena Lista correo');
+          });
+        });
+      })();
+    </script>
+
+    <style is:global>
+      :root {
+        color-scheme: light;
+        --crema: #fbf5ea;
+        --crema-2: #f4e9d6;
+        --tinta: #3b2a1f;
+        --tinta-2: #6b5545;
+        --terracota: #a94f2c;
+        --terracota-oscuro: #8a3d20;
+        --dorado: #c79a3a;
+        --dorado-suave: #f6e7c8;
+        --blanco: #fffdf9;
+        --linea: #e6d6bd;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--crema);
+        color: var(--tinta);
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.6;
+      }
+      h1,
+      h2 {
+        font-family: Georgia, 'Times New Roman', serif;
+        line-height: 1.15;
+        color: var(--tinta);
+        margin: 0 0 0.75rem;
+      }
+      h2 {
+        font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      a {
+        color: var(--terracota-oscuro);
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid var(--dorado);
+        outline-offset: 3px;
+      }
+      .envoltura {
+        width: 100%;
+        max-width: 64rem;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+      .estrecha {
+        max-width: 44rem;
+      }
+      .centrado {
+        text-align: center;
+      }
+
+      .cabecera {
+        background: var(--blanco);
+        border-bottom: 1px solid var(--linea);
+      }
+      .cabecera-fila {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+      }
+      .marca {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        color: var(--terracota-oscuro);
+      }
+      .marca-estrella {
+        color: var(--dorado);
+      }
+
+      .boton {
+        display: inline-block;
+        background: var(--terracota);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        padding: 0.8rem 1.4rem;
+        border-radius: 999px;
+        transition: background 0.15s ease;
+      }
+      .boton:hover {
+        background: var(--terracota-oscuro);
+      }
+      .boton-chico {
+        padding: 0.5rem 1rem;
+        font-size: 0.95rem;
+      }
+      .boton-grande {
+        font-size: 1.05rem;
+        padding: 1rem 1.6rem;
+        overflow-wrap: anywhere;
+      }
+      .enlace-suave {
+        font-weight: 600;
+      }
+
+      .portada {
+        background: linear-gradient(180deg, var(--crema-2), var(--crema));
+        padding: 3.5rem 0 3rem;
+      }
+      .etiqueta {
+        display: inline-block;
+        background: var(--dorado-suave);
+        color: var(--terracota-oscuro);
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 0.3rem 0.8rem;
+        border-radius: 999px;
+      }
+      h1 {
+        font-size: clamp(2.6rem, 9vw, 4rem);
+        color: var(--terracota-oscuro);
+      }
+      .entrada {
+        font-size: clamp(1.15rem, 3.4vw, 1.35rem);
+        max-width: 40rem;
+        color: var(--tinta);
+      }
+      .acciones {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem 1.5rem;
+        margin-top: 1.5rem;
+      }
+
+      .bloque {
+        padding: 3rem 0;
+      }
+      .bloque-claro {
+        background: var(--blanco);
+        border-top: 1px solid var(--linea);
+        border-bottom: 1px solid var(--linea);
+      }
+      .destacado {
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: var(--terracota-oscuro);
+      }
+      .pasos {
+        padding-left: 1.4rem;
+        margin: 0;
+      }
+      .pasos li,
+      .lista li {
+        margin-bottom: 0.75rem;
+      }
+      .pasos li::marker {
+        color: var(--terracota);
+        font-weight: 700;
+      }
+      .lista {
+        padding-left: 1.2rem;
+      }
+      .lista li::marker {
+        color: var(--dorado);
+      }
+
+      .precios {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+        gap: 1rem;
+        max-width: 40rem;
+        margin: 1.5rem auto 1rem;
+      }
+      .precio {
+        background: var(--blanco);
+        border: 1px solid var(--linea);
+        border-top: 5px solid var(--dorado);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        text-align: center;
+      }
+      .precio-nombre {
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+      }
+      .precio-cifra {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--terracota-oscuro);
+        margin: 0;
+      }
+      .precio-cifra span {
+        display: block;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        color: var(--tinta-2);
+      }
+      .nota-precio {
+        color: var(--tinta-2);
+      }
+
+      .aviso-ejemplo {
+        max-width: 44rem;
+        margin: 0 auto 2rem;
+        background: var(--dorado-suave);
+        border: 2px dashed var(--dorado);
+        border-radius: 0.75rem;
+        padding: 0.9rem 1.1rem;
+        text-align: center;
+      }
+      .ejemplos {
+        display: grid;
+        gap: 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+      }
+      .ejemplo {
+        background: var(--crema);
+        border: 1px solid var(--linea);
+        border-radius: 1rem;
+        padding: 1.25rem;
+      }
+      .ejemplo-tipo {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-weight: 700;
+        font-size: 1.1rem;
+        margin-bottom: 0.25rem;
+      }
+      .ejemplo-num {
+        display: inline-grid;
+        place-items: center;
+        flex: none;
+        width: 1.9rem;
+        height: 1.9rem;
+        border-radius: 50%;
+        background: var(--terracota);
+        color: #fff;
+        font-size: 0.95rem;
+      }
+      .ejemplo-nota {
+        color: var(--tinta-2);
+        font-size: 0.95rem;
+      }
+      .resena {
+        background: var(--blanco);
+        border: 1px solid var(--linea);
+        border-radius: 0.75rem;
+        padding: 0.9rem 1rem;
+        margin-bottom: 0.9rem;
+      }
+      .resena-cabeza {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.25rem 0.6rem;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+      }
+      .marca-inventada {
+        background: var(--tinta);
+        color: var(--crema);
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 0.15rem 0.5rem;
+        border-radius: 0.35rem;
+      }
+      .resena-autor {
+        font-weight: 700;
+      }
+      .estrellas {
+        color: var(--dorado);
+        letter-spacing: 0.05em;
+      }
+      .resena-cuando {
+        color: var(--tinta-2);
+      }
+      .resena-texto {
+        margin: 0;
+        font-style: italic;
+      }
+      .antes {
+        color: var(--tinta-2);
+        font-size: 0.95rem;
+      }
+      .respuesta {
+        background: #fff;
+        border-left: 4px solid var(--terracota);
+        border-radius: 0 0.75rem 0.75rem 0;
+        padding: 0.9rem 1rem;
+        margin-bottom: 0.9rem;
+      }
+      .respuesta-titulo {
+        font-weight: 700;
+        color: var(--terracota-oscuro);
+        margin-bottom: 0.4rem;
+      }
+      .respuesta p:last-child,
+      .porque {
+        margin-bottom: 0;
+      }
+      .porque {
+        font-size: 0.95rem;
+      }
+
+      .contacto {
+        background: var(--terracota-oscuro);
+        color: var(--crema);
+      }
+      .contacto h2 {
+        color: #fff;
+      }
+      .contacto .boton {
+        background: var(--dorado-suave);
+        color: var(--terracota-oscuro);
+      }
+      .contacto .boton:hover {
+        background: #fff;
+      }
+
+      .pie {
+        padding: 1.75rem 0 6rem;
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--tinta-2);
+      }
+      .pie p {
+        margin-bottom: 0.35rem;
+      }
+      .pie-discreto {
+        font-size: 0.8rem;
+        opacity: 0.8;
+      }
+
+      .aviso-medicion {
+        position: fixed;
+        left: 1rem;
+        right: 1rem;
+        bottom: 1rem;
+        max-width: 36rem;
+        margin: 0 auto;
+        background: var(--blanco);
+        border: 1px solid var(--linea);
+        border-radius: 0.9rem;
+        box-shadow: 0 10px 30px rgb(59 42 31 / 0.18);
+        padding: 0.9rem 1rem;
+        font-size: 0.92rem;
+        z-index: 50;
+      }
+      .aviso-medicion[hidden] {
+        display: none;
+      }
+      .aviso-medicion p {
+        margin-bottom: 0.6rem;
+      }
+      .aviso-botones {
+        display: flex;
+        gap: 0.6rem;
+        justify-content: flex-end;
+      }
+      .aviso-botones button {
+        font: inherit;
+        font-weight: 700;
+        padding: 0.45rem 1rem;
+        border-radius: 999px;
+        border: 1px solid var(--linea);
+        background: var(--crema);
+        color: var(--tinta);
+        cursor: pointer;
+      }
+      .aviso-botones .si {
+        background: var(--terracota);
+        border-color: var(--terracota);
+        color: #fff;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </body>
+</html>
