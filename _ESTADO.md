@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 3 de diciembre de 2026 (agente de los jueves).
+Última actualización: 4 de diciembre de 2026 (agente de novedades).
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -323,3 +323,10 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     «Solicitar indexación» de `/blog/lm-studio-que-es-como-usar/` después de publicar.
   - n8n (título del 19-11): 454 apariciones y 1 clic en la semana 21-27 nov; aún pronto, medir el 07-12 y el 14-12.
   - Próxima revisión completa de la guía de LM Studio: la descarga ofrece ya la 0.4.29 (la guía cita la 0.4.28 del 09-11).
+- **04-12-2026 (agente de novedades):** rama `agente/novedad-2026-12-04`, pull request propio (espera a Jordi).
+  Novedad: Claude en Apple Watch (01-12-2026, todos los planes, también Free; watchOS 26 o posterior; voz en otros idiomas en
+  beta, sin nombrar el español), añadida como sección a la guía `claude-ia-que-es-gratis` (respuesta corta, captura de la ayuda en español, qué
+  hace, español, cómo probarlo, qué se guarda de la voz, pregunta frecuente; `modifiedDate` 04-12). De paso: Claude
+  Design pasa dentro de Claude y claude.ai/design cierra el 14-12-2026 (línea del plan Free). Nota:
+  `docs/novedades/2026-12-04.md`; reel: `docs/redes/2026-12-04.md`. Para la próxima revisión de la guía de LM Studio:
+  Bionic 1.2.4 (03-12) trae conectores de Gmail, Drive y Calendar.
