@@ -330,3 +330,11 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Design pasa dentro de Claude y claude.ai/design cierra el 14-12-2026 (línea del plan Free). Nota:
   `docs/novedades/2026-12-04.md`; reel: `docs/redes/2026-12-04.md`. Para la próxima revisión de la guía de LM Studio:
   Bionic 1.2.4 (03-12) trae conectores de Gmail, Drive y Calendar.
+- **05-12-2026 (repaso a fondo, encargo de Jordi):** rama `estudio/repaso-2026-12-05`, pull request propio (espera a
+  Jordi; no se fusiona solo). Informe: `docs/informes/REPASO-A-FONDO-2026-12-05.md` (tabla por artículo, grupos,
+  competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, bloque del
+  boletín sin «cada sábado», frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».
+  Ningún artículo tocado.
+  - Para Jordi: pedir indexación a mano de 7 páginas revisadas que Google no ha releído (lista en el informe); decidir
+    las fusiones (Qwen Code, NotebookLM, presentaciones, Kimi K3, alternativas gratis a ChatGPT), los noindex, la
+    plantilla en el móvil (la respuesta rápida queda tapada por el aviso de cookies) y la clave de Plausible.
