@@ -4,9 +4,9 @@
  */
 export const siteConfig = {
   name: 'Decodifica',
-  tagline: 'IA útil, probada y explicada en español.',
+  tagline: 'Guías de IA práctica en español',
   description:
-    'Cada semana filtramos herramientas, modelos y flujos de IA para que sepas qué merece la pena probar y cómo aplicarlo sin perder tiempo.',
+    'Guías de IA práctica en español: qué es cada herramienta, cuánto cuesta y cómo se usa. Con fuentes oficiales y sin relleno.',
   url: 'https://decodifica.net',
   ogImage: '/og-default.png',
   author: {
