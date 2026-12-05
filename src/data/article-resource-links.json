@@ -101,8 +101,7 @@
   ],
   "ia-crea-presentaciones-completas": [
     { "kind": "Herramienta", "label": "Ficha de Gamma", "description": "Revisa cuándo sirve para pasar de una idea a un primer deck.", "href": "/herramientas/gamma/" },
-    { "kind": "Comparativa", "label": "Gamma vs Canva AI", "description": "Elige entre generar estructura y producir piezas visuales de marca.", "href": "/herramientas/gamma-vs-canva-ai/" },
-    { "kind": "Caso de uso", "label": "IA para presentaciones", "description": "Compara más opciones y revisa reglas, riesgos y siguiente paso.", "href": "/herramientas/para-presentaciones/" }
+    { "kind": "Comparativa", "label": "Gamma vs Canva AI", "description": "Elige entre generar estructura y producir piezas visuales de marca.", "href": "/herramientas/gamma-vs-canva-ai/" }
   ],
   "ia-gratis-silicon-valley": [
     { "kind": "Mapa", "label": "Mapa de herramientas IA", "description": "Encuentra opciones por tarea sin convertir lo gratuito en el único criterio.", "href": "/recursos/mapa-herramientas-ia/" },

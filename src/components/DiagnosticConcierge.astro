@@ -44,8 +44,8 @@ const tasks = [
     test: 'Resume un documento de cinco a diez páginas y revisa cinco conclusiones contra el original.',
     criterion: 'Conserva el flujo si no pierdes cifras, condiciones ni excepciones relevantes y la revisión te ahorra tiempo.',
     notDelegate: 'Citas exactas, datos que deban ser precisos o la interpretación final de un documento.',
-    link: '/blog/notebooklm-guia-2026/',
-    linkLabel: 'Ver la guía de NotebookLM',
+    link: '/herramientas/notebooklm-vs-perplexity/',
+    linkLabel: 'Ver cómo usar NotebookLM',
   },
   {
     id: 'reuniones',
@@ -107,8 +107,8 @@ const tasks = [
     test: 'Genera cinco diapositivas con un briefing no confidencial y revisa la estructura antes del diseño final.',
     criterion: 'Conserva el flujo si llegas antes a una estructura coherente y no necesitas rehacer la historia al revisar.',
     notDelegate: 'La narrativa, la identidad de marca y cualquier dato que deba ser exacto.',
-    link: '/herramientas/para-presentaciones/',
-    linkLabel: 'Ver herramientas para presentaciones',
+    link: '/blog/ia-crea-presentaciones-completas/',
+    linkLabel: 'Ver la guía de IA para presentaciones',
   },
   {
     id: 'hojas',
@@ -369,18 +369,6 @@ const tasks = [
     Object.entries(metadata).forEach(([key, value]) => {
       const input = emailForm?.querySelector(`[name="metadata__${key}"]`);
       if (input instanceof HTMLInputElement) input.value = value;
-    });
-    if (emailForm) emailForm.dataset.trackTask = task.id;
-
-    const tracker = window.DecodificaTrack;
-    tracker?.emit?.('diagnostic_completed', {
-      task: task.id,
-      sensitivity,
-      budget,
-      current_tool: currentTool,
-      recommendation: task.recommendation,
-      version: diagnosticVersion,
-      component: 'diagnostic_concierge',
     });
 
     output.hidden = false;

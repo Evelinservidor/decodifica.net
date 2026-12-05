@@ -40,11 +40,15 @@
     "/blog/5-atajos-ia-gratis/",
     "/blog/2026-07-28-higgsfield-davinci-plugin-ia/",
     "/herramientas/emergent/",
-    "/blog/crear-app-web-ias-chinas-open-source/"
+    "/blog/crear-app-web-ias-chinas-open-source/",
+    "/blog/2026-07-27-tencent-hy3-modelo-abierto-agentes/",
+    "/blog/gpt-live-voz-chatgpt/",
+    "/blog/crear-agente-voz-ia-sin-programar/"
   ],
   "redirigir": {
     "/herramientas/claude/": "/blog/claude-ia-que-es-gratis/",
     "/herramientas/ollama/": "/blog/ollama-que-es-como-usar/",
-    "/workflows/reunion-a-decisiones-y-tareas/": "/blog/ia-resumir-reuniones-tareas-revisables/"
+    "/workflows/reunion-a-decisiones-y-tareas/": "/blog/ia-resumir-reuniones-tareas-revisables/",
+    "/herramientas/para-presentaciones/": "/blog/ia-crea-presentaciones-completas/"
   }
 }

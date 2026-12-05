@@ -226,6 +226,12 @@ se usan en la propia web, gratis, sin registro y sin IA por detrás, con datos o
 - [ ] Grupos A y C: «Planes gratis de IA: qué te dan hoy». Tabla viva de los planes gratis de ChatGPT, Claude, Gemini,
   Copilot, DeepSeek y Mistral, con límites, precio en euros y disponibilidad en cada país hispanohablante. La revisa el
   repaso del día 20.
+  **Al publicarla (aprobado por Jordi el 05-12-2026, mejora 3 del repaso a fondo):** juntar en ella
+  `/blog/alternativas-gratis-chatgpt-2026/` (9 apariciones en 28 días, «rastreada: sin indexar», datos del 06-10). Pasar
+  lo que siga siendo cierto, comprobado de nuevo con su fuente; redirigir con `"/blog/alternativas-gratis-chatgpt-2026/":
+  "/herramientas/<slug>/"` en `src/data/poda-seo.json` (y dejar el `.astro` como `return Astro.redirect(...)`, igual que
+  `qwen-code-agent-terminal`); cambiar también `ia-gratis-silicon-valley.astro`, que hoy redirige a ella, para que vaya
+  directo a la herramienta; y cambiar sus ~27 enlaces internos. No se hizo el 05-12 porque la herramienta aún no existía.
 - [ ] Grupo A: «¿Me compensa pagar?». Dices qué haces y cuánto, y te dice si basta el plan gratis o qué plan conviene,
   según los límites oficiales.
 - [ ] Grupo C: plantillas por tarea dentro del generador de prompts (correo, estudiar, Excel, viajes). Van dentro de la

@@ -26,7 +26,6 @@ const publicTools = tools.map(({ slug, name, useCase, price, privacy, difficulty
     const body = document.querySelector('#compare-body');
     const fields = [['Caso de uso','useCase'],['Precio','price'],['Privacidad','privacy'],['Dificultad','difficulty'],['Plataformas','platforms'],['Úsala cuando','bestFor'],['Evítala si','avoidIf'],['Última revisión','verifiedAt'],['Próxima revisión','nextReviewAt'],['Estado de revisión','reviewState']];
     const chosen = () => [...new Set(selects.map((select) => select.value).filter(Boolean))].map((slug) => toolMap.get(slug)).filter(Boolean);
-    const track = (event, props = {}) => window.DecodificaTrack?.emit?.(event, { component: 'tool_comparator', ...props });
     async function copyText(value) {
       try {
         if (!navigator.clipboard?.writeText) throw new Error('Clipboard API unavailable');
@@ -44,12 +43,11 @@ const publicTools = tools.map(({ slug, name, useCase, price, privacy, difficulty
       fields.forEach(([label,key]) => { const row=document.createElement('tr'); row.className='border-b border-dark-600 last:border-0'; row.innerHTML=`<th class="p-4 align-top text-dark-300">${label}</th>${items.map((item)=>`<td class="p-4 align-top leading-6 text-dark-200">${Array.isArray(item[key]) ? item[key].join(', ') : item[key]}</td>`).join('')}`; body.appendChild(row); });
       result?.classList.remove('hidden'); status.textContent = `${items.length} herramientas comparadas.`;
       if (updateUrl) history.replaceState({}, '', `${location.pathname}?tools=${items.map((item) => item.slug).join(',')}`);
-      track('comparison_created', { count: items.length, tools: items.map((item) => item.slug).join('|') });
     }
     const initial = new URLSearchParams(location.search).get('tools')?.split(',').filter((slug) => toolMap.has(slug)).slice(0,3) ?? [];
     initial.forEach((slug,index) => { if(selects[index]) selects[index].value=slug; }); if(initial.length >= 2) render(false);
     document.querySelector('#compare-run')?.addEventListener('click', () => render());
-    document.querySelector('#compare-copy')?.addEventListener('click', async () => { if(chosen().length < 2) return render(); const copied=await copyText(location.href); status.textContent=copied?'Enlace copiado.':'No se pudo copiar; selecciona la URL del navegador.'; if(copied) track('utility_share', { utility: 'comparator' }); });
-    document.querySelector('#compare-reset')?.addEventListener('click', () => { selects.forEach((select)=>select.value=''); history.replaceState({},'',location.pathname); result?.classList.add('hidden'); status.textContent='Selecciona al menos dos herramientas.'; track('utility_reset',{utility:'comparator'}); });
+    document.querySelector('#compare-copy')?.addEventListener('click', async () => { if(chosen().length < 2) return render(); const copied=await copyText(location.href); status.textContent=copied?'Enlace copiado.':'No se pudo copiar; selecciona la URL del navegador.'; });
+    document.querySelector('#compare-reset')?.addEventListener('click', () => { selects.forEach((select)=>select.value=''); history.replaceState({},'',location.pathname); result?.classList.add('hidden'); status.textContent='Selecciona al menos dos herramientas.'; });
   </script>
 </BaseLayout>

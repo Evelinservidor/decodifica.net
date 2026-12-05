@@ -22,7 +22,7 @@ const prices = [...new Set(tools.map((tool) => tool.price))].sort();
 const privacyLevels = ['Baja', 'Media', 'Alta'];
 const difficulties = ['Baja', 'Media', 'Alta'];
 const legacyUseCases = new Set(['para-estudiar', 'para-crear-contenido', 'para-programar', 'para-presentaciones']);
-const useCaseHref = (slug: string) => legacyUseCases.has(slug) ? `/herramientas/${slug}/` : `/herramientas/casos/${slug}/`;
+const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herramientas/${slug}/` : `/herramientas/casos/${slug}/`);
 ---
 
 <BaseLayout
@@ -291,15 +291,8 @@ const useCaseHref = (slug: string) => legacyUseCases.has(slug) ? `/herramientas/
     const cards = Array.from(document.querySelectorAll('.tool-card'));
     const count = document.querySelector('#tool-count');
     const empty = document.querySelector('#tool-empty');
-    let filterTimer;
 
     const normalize = (value) => (value || '').toString().trim().toLowerCase();
-    const track = (event, props = {}) => {
-      window.DecodificaTrack?.emit?.(event, {
-        component: 'tools_filters',
-        ...props,
-      });
-    };
 
     function applyFilters() {
       const query = normalize(search?.value);
@@ -327,18 +320,6 @@ const useCaseHref = (slug: string) => legacyUseCases.has(slug) ? `/herramientas/
 
       if (count) count.textContent = String(visible);
       empty?.classList.toggle('hidden', visible !== 0);
-
-      window.clearTimeout(filterTimer);
-      filterTimer = window.setTimeout(() => {
-        track('tools_filter_change', {
-          query,
-          useCase: selectedUseCase,
-          price: selectedPrice,
-          privacy: selectedPrivacy,
-          difficulty: selectedDifficulty,
-          visible,
-        });
-      }, 700);
     }
 
     [search, useCase, price, privacy, difficulty].forEach((control) => {
@@ -352,7 +333,6 @@ const useCaseHref = (slug: string) => legacyUseCases.has(slug) ? `/herramientas/
       if (price) price.value = '';
       if (privacy) privacy.value = '';
       if (difficulty) difficulty.value = '';
-      track('tools_filter_reset');
       applyFilters();
     });
   </script>

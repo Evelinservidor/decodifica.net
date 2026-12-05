@@ -107,6 +107,9 @@ const sources = [
   { label: 'Planes y límites de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16213268?hl=es' },
   { label: 'Límites de uso de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/17670842?hl=es' },
   { label: 'Idiomas de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16261963?hl=es' },
+  { label: 'Fuentes que admite Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16215270?hl=es' },
+  { label: 'Resúmenes de audio de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16212820?hl=es' },
+  { label: 'Qué es Gemini Notebook y qué formatos genera - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16164461?hl=es' },
   { label: 'Aplicación móvil de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/gemininotebook/answer/16296687?hl=es' },
   { label: 'Privacidad y términos de Gemini Notebook - Ayuda de Google', href: 'https://support.google.com/notebooklm/answer/17004255?hl=en' },
   { label: 'Qué plan de Perplexity elegir (plan gratis, Pro, Max) - Centro de ayuda', href: 'https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you' },
@@ -131,6 +134,10 @@ const faq = [
   {
     question: '¿NotebookLM funciona en español?',
     answer: 'Sí. Según la ayuda de Google, Gemini Notebook admite más de 80 idiomas y su aplicación móvil (Android 10 o posterior, iPhone y iPad) está en español de España, de Latinoamérica y de México. La aplicación se está lanzando poco a poco y todavía no hace todo lo que hace la web.',
+  },
+  {
+    question: '¿Qué archivos se pueden subir a NotebookLM?',
+    answer: 'PDF, Word, texto, Markdown, CSV, PowerPoint y ePub; también Documentos, Presentaciones y Hojas de Google Drive, webs (solo el texto), vídeos públicos de YouTube con subtítulos (solo la transcripción), audio, que se transcribe al importarlo, e imágenes. Cada fuente puede tener hasta 500.000 palabras o 200 MB. Según el centro de ayuda de Google, consultado en diciembre de 2026.',
   },
   {
     question: '¿Cuál conviene para estudiar?',
@@ -182,7 +189,7 @@ const faqLd = {
           Perplexity es mejor para descubrir fuentes. NotebookLM (que Google ha renombrado Gemini Notebook) es mejor para trabajar con fuentes que ya has elegido. Los dos tienen plan gratis. La decisión práctica es sencilla: primero encuentra buen material, luego conviértelo en conocimiento útil.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
-          <a href="/blog/notebooklm-guia-2026/" class="inline-flex rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">Guía de NotebookLM</a>
+          <a href="#como-usar-notebooklm" class="inline-flex rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">Cómo usar NotebookLM</a>
           <a href="/herramientas/perplexity/" class="inline-flex rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300 transition hover:bg-dark-800">Ver ficha Perplexity</a>
         </div>
       </div>
@@ -280,6 +287,26 @@ const faqLd = {
       </ol>
     </section>
 
+    <section id="como-usar-notebooklm" class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6">
+      <h2 class="font-display text-2xl font-bold text-white">Cómo usar NotebookLM (Gemini Notebook)</h2>
+      <p class="mt-4 text-sm leading-6 text-dark-200">
+        Se usa en el navegador, en <a href="https://notebook.google/" target="_blank" rel="noopener" class="text-brand-300 hover:text-brand-200">notebook.google</a>, con una cuenta de Google. Trabaja por cuadernos: crea uno por proyecto, añade solo las fuentes de ese proyecto y pregunta sobre ellas: responde a partir de lo que has subido. Con esas fuentes también genera guías de estudio, resúmenes, resúmenes de audio y mapas conceptuales, entre otros formatos. Datos del centro de ayuda de Google, consultado el 5 de diciembre de 2026.
+      </p>
+      <h3 class="mt-6 font-display text-lg font-bold text-white">Qué fuentes admite</h3>
+      <ul class="mt-3 space-y-2 text-sm leading-6 text-dark-200">
+        <li><strong>Archivos:</strong> PDF, Word (docx), texto (txt), Markdown (md), CSV, PowerPoint (pptx) y ePub.</li>
+        <li><strong>Google Drive:</strong> Documentos, Presentaciones (hasta 100 diapositivas) y Hojas de cálculo (hasta 100.000 tokens).</li>
+        <li><strong>Webs:</strong> solo el texto; no importa imágenes, vídeos insertados ni páginas enlazadas, y no funciona con webs de pago.</li>
+        <li><strong>YouTube:</strong> vídeos públicos con subtítulos; importa solo la transcripción, y los vídeos subidos en las últimas 72 horas pueden fallar.</li>
+        <li><strong>Audio e imágenes:</strong> el audio (mp3, wav, m4a y otros) se transcribe al importarlo; admite imágenes jpg, png, webp, heic y otras, aunque Google avisa de que algunos tipos pueden no funcionar bien.</li>
+        <li><strong>Tamaño:</strong> cada fuente, hasta 500.000 palabras o 200 MB si es un archivo subido.</li>
+      </ul>
+      <h3 class="mt-6 font-display text-lg font-bold text-white">Resúmenes de audio y español</h3>
+      <p class="mt-3 text-sm leading-6 text-dark-200">
+        El resumen de audio tiene cuatro formatos: <strong>Información detallada</strong> (el predeterminado, dos presentadores), <strong>Resumen</strong> (una voz, menos de dos minutos), <strong>Crítica</strong> (dos presentadores hacen una evaluación constructiva) y <strong>Debate</strong> (dos posturas). Elegir la duración y el modo interactivo, en el que preguntas en voz alta a los presentadores, solo funcionan en inglés. La herramienta está en más de 80 idiomas, con español de España, de Latinoamérica y de México; el idioma de las respuestas, guías y audios se cambia en Configuración → Idioma de salida, aunque tus fuentes estén en inglés.
+      </p>
+    </section>
+
     <section class="mt-10 grid gap-5 lg:grid-cols-2">
       <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
         <h2 class="font-display text-2xl font-bold text-white">Precio y límites</h2>
@@ -299,7 +326,6 @@ const faqLd = {
       <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
         <h2 class="font-display text-2xl font-bold text-white">Sigue leyendo</h2>
         <ul class="mt-4 space-y-3 text-sm leading-6">
-          <li><a href="/blog/notebooklm-guia-2026/" class="text-brand-300 hover:text-brand-200">NotebookLM (Gemini Notebook): qué es y cómo usarlo</a>, paso a paso y con sus límites.</li>
           <li><a href="/blog/alternativas-gratis-chatgpt-2026/" class="text-brand-300 hover:text-brand-200">Alternativas gratis a ChatGPT</a>, si buscas un asistente general sin pagar.</li>
           <li><a href="/herramientas/chatgpt-vs-claude/" class="text-brand-300 hover:text-brand-200">ChatGPT vs Claude: cuál elegir</a>, para redactar y razonar sobre lo que ya has investigado.</li>
           <li><a href="/blog/2026-07-26-arena-ai-modelos-gratis/" class="text-brand-300 hover:text-brand-200">Arena AI</a>, para comparar modelos a ciegas con tu propia tarea.</li>

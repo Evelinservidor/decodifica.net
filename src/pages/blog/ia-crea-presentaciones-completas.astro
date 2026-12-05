@@ -27,6 +27,8 @@ const pillarLabel = "Pilar 1: Apps web";
   keywords={tags}
   citations={[
     "https://gamma.app/pricing",
+    "https://support.microsoft.com/en-us/office/change-the-data-in-an-existing-chart-539c9840-7412-4da3-ab06-fcf318e996df",
+    "https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document",
     "https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma",
     "https://help.gamma.app/en/articles/7838093-how-do-i-create-a-new-presentation-document-or-webpage-in-gamma",
     "https://help.gamma.app/en/articles/15002203-how-do-i-create-with-agent-in-gamma",
@@ -265,6 +267,23 @@ const pillarLabel = "Pilar 1: Apps web";
       <li><strong>Las herramientas no se hablan entre sí.</strong> Si generas una presentación en Gamma, la quieres editar en PowerPoint y luego exportarla a PDF con marca de tu empresa, vas a perder cohesión visual en algún paso. Cada herramienta vive en su ecosistema.</li>
     </ul>
 
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo comprobar que el PowerPoint sigue siendo editable</h2>
+    <p>
+      Que el archivo termine en .pptx no garantiza que puedas corregirlo. Un .pptx guarda cada diapositiva como una parte con sus formas, tablas, gráficos y notas del orador (<a href="https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">estructura de un documento PresentationML</a>, Microsoft); si la herramienta exporta cada diapositiva como una imagen plana, todo eso se pierde. Abre el archivo exportado en PowerPoint y haz estas siete comprobaciones antes de darlo por bueno:
+    </p>
+    <ol>
+      <li>Cambia una palabra de un título sin tener que rehacer todo el bloque.</li>
+      <li>Corrige una sola celda de una tabla.</li>
+      <li>Cambia los valores de una serie de un gráfico con <strong>Editar datos</strong> (<a href="https://support.microsoft.com/en-us/office/change-the-data-in-an-existing-chart-539c9840-7412-4da3-ab06-fcf318e996df" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">cómo se hace, según Microsoft</a>). Si no aparece la opción, el gráfico es una imagen.</li>
+      <li>Cambia el color de relleno de una forma sin que cambie el resto.</li>
+      <li>Comprueba que las notas del orador siguen ahí.</li>
+      <li>Sustituye una imagen y confirma que el texto no forma parte de ella.</li>
+      <li>Guarda una copia, ciérrala y vuelve a abrirla para ver si se ha movido algo o han cambiado las fuentes.</li>
+    </ol>
+    <p>
+      Para practicar antes de usar tu propia presentación, puedes <a href="/downloads/presentacion-ia-editable-prueba-decodifica.pptx" class="text-brand-400 hover:text-brand-300" download>descargar un .pptx de prueba</a> hecho por Decodifica con contenido inventado: 8 diapositivas, 2 tablas, 1 gráfico, 1 imagen y notas del orador en todas. Sirve para ver cómo se comporta un archivo editable; no dice nada de cómo exporta cada herramienta.
+    </p>
+
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo vale la pena pagar</h2>
     <p>
       Las herramientas gratis dan para experimentar, pero si haces presentaciones de forma recurrente, estas reglas ayudan a decidir:
@@ -326,6 +345,7 @@ const pillarLabel = "Pilar 1: Apps web";
       <li><strong>SlidesAI.io</strong> — complemento para Google Slides y PowerPoint, planes, créditos y preguntas frecuentes (<a href="https://www.slidesai.io/pricing" class="text-brand-400 hover:text-brand-300">slidesai.io/pricing</a>) y compatibilidad: <a href="https://www.slidesai.io/" class="text-brand-400 hover:text-brand-300">slidesai.io</a> y <a href="https://workspace.google.com/marketplace/app/slidesaiio_create_slides_with_ai/904276957168" class="text-brand-400 hover:text-brand-300">workspace.google.com/marketplace</a></li>
       <li><strong>Plus AI pricing</strong> — prueba de 7 días, Basic a 10 dólares por usuario al mes, Pro, Team y Max, compatibilidad con PowerPoint y Google Slides: <a href="https://plusai.com/pricing" class="text-brand-400 hover:text-brand-300">plusai.com/pricing</a> y <a href="https://workspace.google.com/marketplace/app/plus_ai_for_google_slides_and_docs/214277172452" class="text-brand-400 hover:text-brand-300">workspace.google.com/marketplace</a></li>
       <li><strong>Canva Magic Design</strong> — funciones de IA en Canva, planes y límites de uso: <a href="https://www.canva.com/" class="text-brand-400 hover:text-brand-300">canva.com</a> y <a href="https://www.canva.com/pricing/" class="text-brand-400 hover:text-brand-300">canva.com/pricing</a>; fin del plan Equipos para altas nuevas: <a href="https://www.canva.com/newsroom/news/introducing-canva-business/" class="text-brand-400 hover:text-brand-300">canva.com/newsroom</a></li>
+      <li><strong>PowerPoint editable</strong> — partes de un .pptx (diapositivas, formas, tablas, gráficos y notas): <a href="https://learn.microsoft.com/en-us/office/open-xml/presentation/structure-of-a-presentationml-document" class="text-brand-400 hover:text-brand-300">learn.microsoft.com</a>; cambiar los datos de un gráfico existente: <a href="https://support.microsoft.com/en-us/office/change-the-data-in-an-existing-chart-539c9840-7412-4da3-ab06-fcf318e996df" class="text-brand-400 hover:text-brand-300">support.microsoft.com</a> (consultadas el 5 de diciembre de 2026)</li>
       <li><strong>Tome shutdown</strong> — cierre del producto de presentaciones en abril de 2025: <a href="https://deckary.com/blog/tome-review" class="text-brand-400 hover:text-brand-300">deckary.com</a> y <a href="https://www.linkedin.com/posts/harisodobasic_remember-tome-the-ai-powerpoint-killer-activity-7305575278972395520-htHi" class="text-brand-400 hover:text-brand-300">linkedin.com</a></li>
     </ul>
 
@@ -349,7 +369,7 @@ const pillarLabel = "Pilar 1: Apps web";
     </p>
     <ul>
       <li><a href="/blog/ia-mejora-excel/" class="text-brand-400 hover:text-brand-300">IAs para Excel</a>, si tus presentaciones nacen de datos y hojas de cálculo.</li>
-      <li><a href="/blog/notebooklm-guia-2026/" class="text-brand-400 hover:text-brand-300">NotebookLM</a>, si primero necesitas resumir documentos, PDFs o fuentes largas antes de convertirlas en diapositivas.</li>
+      <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-400 hover:text-brand-300">NotebookLM</a>, si primero necesitas resumir documentos, PDFs o fuentes largas antes de convertirlas en diapositivas.</li>
       <li><a href="/blog/ia-organiza-pendientes/" class="text-brand-400 hover:text-brand-300">IAs para organizar pendientes</a>, si el problema real no es crear el deck, sino ordenar el trabajo antes de llegar a él.</li>
       <li><a href="/herramientas/generador-prompts/" class="text-brand-400 hover:text-brand-300">Generador de prompts</a>, para escribir el encargo de la presentación (audiencia, tono, número de diapositivas) antes de pegarlo en Gamma o SlidesAI.</li>
       <li><a href="/herramientas/kimi/" class="text-brand-400 hover:text-brand-300">Kimi</a>, el asistente de Moonshot AI, que también tiene una función para crear presentaciones.</li>
@@ -367,7 +387,6 @@ const pillarLabel = "Pilar 1: Apps web";
       <ul class="mt-4 space-y-3 text-sm leading-6">
         <li><a href="/herramientas/gamma/" class="text-brand-400 hover:text-brand-300">Ficha práctica de Gamma</a>, si necesitas generar un primer deck desde una idea.</li>
         <li><a href="/herramientas/gamma-vs-canva-ai/" class="text-brand-400 hover:text-brand-300">Gamma vs Canva AI</a>, para decidir entre estructura y producción visual.</li>
-        <li><a href="/herramientas/para-presentaciones/" class="text-brand-400 hover:text-brand-300">Herramientas IA para presentaciones</a>, para ver el caso de uso completo.</li>
       </ul>
     </section>
 

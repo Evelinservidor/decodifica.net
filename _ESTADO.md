@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 4 de diciembre de 2026 (agente de novedades).
+Última actualización: 5 de diciembre de 2026 (juntar páginas que se pisan y noindex, mejoras 3 y 8 del repaso).
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -338,6 +338,28 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - Para Jordi: pedir indexación a mano de 7 páginas revisadas que Google no ha releído (lista en el informe); decidir
     las fusiones (Qwen Code, NotebookLM, presentaciones, Kimi K3, alternativas gratis a ChatGPT), los noindex, la
     plantilla en el móvil (la respuesta rápida queda tapada por el aviso de cookies) y la clave de Plausible.
+- **05-12-2026 (juntar páginas y noindex, mejoras 3 y 8 del repaso a fondo, aprobadas por Jordi):** rama
+  `juntar/2026-12-05`, pull request propio (espera a Jordi). Se queda en cada pareja la página con más apariciones en
+  Google (28 y 90 días, `data/gsc_weekly/`); la otra redirige (301 de Astro: meta refresh + canonical, como las de
+  octubre), sale del sitemap y de llms.txt, y sus enlaces internos apuntan ya a la que se queda (0 rotos, 0 hacia
+  redirecciones en la web construida). Datos pasados, comprobados el 05-12 en la fuente oficial:
+  - `/blog/qwen-code-agent-terminal/` (0 en 28 d) → `/herramientas/qwen-code/` (92, 4 clics): modos de permiso, Skills,
+    `/model` y Computer Use (activado por defecto desde la 0.17.0) en la ficha (`src/data/tools.ts`), con 4 fuentes nuevas.
+  - `/blog/notebooklm-guia-2026/` (sin indexar desde octubre) → `/herramientas/notebooklm-vs-perplexity/` (23): apartado
+    «Cómo usar NotebookLM» (fuentes admitidas, resúmenes de audio, idiomas) y una pregunta frecuente.
+    `notebooklm-google-openai` ahora va directo a la comparativa (sin cadena de redirecciones).
+  - `/herramientas/para-presentaciones/` (sin indexar desde julio) → `/blog/ia-crea-presentaciones-completas/` (69):
+    apartado «Cómo comprobar que el PowerPoint sigue siendo editable» (7 comprobaciones y el .pptx de prueba).
+  - `/blog/2026-08-05-kimi-k3-investigacion-visual/` (2) → `/blog/deepseek-app-oficial-espanol/` (57): licencia,
+    parámetros activos y motores de servidor de Kimi K3 (Hugging Face). El dato antiguo de «64 o más aceleradores» ya no
+    está en la ficha oficial y no se ha pasado.
+  - Noindex (`src/data/poda-seo.json`): `2026-07-27-tencent-hy3-modelo-abierto-agentes`, `gpt-live-voz-chatgpt` y
+    `crear-agente-voz-ia-sin-programar`. No se rehacen: están fuera de los grupos de `docs/plan-seo.md`.
+  - Las páginas que reciben contenido cambiaron en las últimas 3 semanas: solo se les ha añadido lo imprescindible y no se
+    ha cambiado su `modifiedDate` (no se ha vuelto a comprobar todo su texto).
+  - **No hecho:** `alternativas-gratis-chatgpt-2026` → «Planes gratis de IA», porque esa herramienta aún no existe (toca el
+    lunes 07-12). Instrucciones para ese agente en `docs/plan-seo.md` («Herramientas del mes»).
+  - Para Jordi: pedir indexación de las páginas que reciben contenido (lista en el pull request).
 - **05-12-2026 (analítica con Cloudflare, encargo de Jordi):** rama `analitica/cloudflare-2026-12-05`, pull request #85
   (espera a Jordi). Plausible quitado de toda la web (es de pago); las visitas se miden con **Cloudflare Web Analytics**,
   que Jordi activó en Cloudflare con instalación automática (sin cookies ni almacenamiento; comprobado que Cloudflare ya
@@ -349,8 +371,8 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   al día. **Reseña Lista:** los 3 botones llevan a `/resena-lista/escribir/` (noindex, fuera del sitemap), que abre el
   correo y enseña la dirección: en Cloudflare, las páginas vistas de esa ruta = gente que pulsó «escribir».
   - Ojo: Cloudflare Web Analytics no guarda las `utm` ni tiene eventos. Las visitas de cada red se ven por la web de
-    procedencia. Las llamadas `window.DecodificaTrack?.emit?.(…)` que quedan en herramientas no hacen nada (se pueden
-    borrar cuando se toquen esas páginas; algunas están en el pull request «juntar páginas»).
+    procedencia. También se han quitado las llamadas `window.DecodificaTrack` que quedaban (herramientas, comparador,
+    evaluador, generador de prompts, workflows y Diagnóstico): ya no hacían nada.
   - Jordi: borrar en GitHub el secreto `PUBLIC_PLAUSIBLE_DOMAIN` (ya no se usa) y, si quiere, dar de baja Plausible.
   - **Importante (comprobado el 05-12 en un navegador real):** Cloudflare sí inyecta su script en todas las páginas
     (token `6665845c…`), pero la cabecera `Content-Security-Policy`, que pone Cloudflare (no está en el repo), lo
