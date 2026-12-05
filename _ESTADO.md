@@ -338,7 +338,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - Para Jordi: pedir indexación a mano de 7 páginas revisadas que Google no ha releído (lista en el informe); decidir
     las fusiones (Qwen Code, NotebookLM, presentaciones, Kimi K3, alternativas gratis a ChatGPT), los noindex, la
     plantilla en el móvil (la respuesta rápida queda tapada por el aviso de cookies) y la clave de Plausible.
-- **05-12-2026 (analítica con Cloudflare, encargo de Jordi):** rama `analitica/cloudflare-2026-12-05`, pull request propio
+- **05-12-2026 (analítica con Cloudflare, encargo de Jordi):** rama `analitica/cloudflare-2026-12-05`, pull request #85
   (espera a Jordi). Plausible quitado de toda la web (es de pago); las visitas se miden con **Cloudflare Web Analytics**,
   que Jordi activó en Cloudflare con instalación automática (sin cookies ni almacenamiento; comprobado que Cloudflare ya
   inyecta su medición en la web). Fuera el aviso de cookies, su clave `decodifica_cookie_consent_v1`, el botón «Cambiar
