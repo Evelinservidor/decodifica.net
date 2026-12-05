@@ -479,7 +479,6 @@ const relatedBySlug: Record<string, Array<{ label: string; href: string }>> = {
   'beautiful-ai': [{ label: 'Gamma vs Beautiful.ai', href: '/herramientas/comparativas/gamma-vs-beautiful-ai/' }],
   ollama: [{ label: 'AnythingLLM para trabajar con modelos locales', href: '/herramientas/anythingllm/' }],
   kimi: [
-    { label: 'Kimi K3: investigación con resultados visuales', href: '/blog/2026-08-05-kimi-k3-investigacion-visual/' },
     { label: 'Kimi vs GLM', href: '/herramientas/comparativas/kimi-vs-glm/' },
     { label: 'DeepSeek en español: la app oficial', href: '/blog/deepseek-app-oficial-espanol/' },
   ],

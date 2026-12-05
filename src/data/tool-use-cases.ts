@@ -79,7 +79,7 @@ export const toolUseCases: ToolUseCase[] = [
     tools: ['qwen-code', 'chatgpt', 'claude', 'deepseek'],
     comparisons: [
       { label: 'ChatGPT vs Claude', href: '/herramientas/chatgpt-vs-claude/', description: 'Útil para decidir entre ayuda general, explicación y escritura de código.' },
-      { label: 'Qwen Code en terminal', href: '/blog/qwen-code-agent-terminal/', description: 'La guía para entender cuándo un agente de terminal tiene sentido.' },
+      { label: 'Ficha de Qwen Code', href: '/herramientas/qwen-code/', description: 'Qué es un agente de terminal, cómo se instala, sus modos de permiso y con qué modelos funciona.' },
     ],
     decisionRules: [
       'Usa Qwen Code si trabajas con repositorios, terminal y revisión de diff.',

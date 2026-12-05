@@ -190,7 +190,7 @@ const coreTools: Tool[] = [
       { label: 'NotebookLM vs Perplexity', href: '/herramientas/notebooklm-vs-perplexity/' },
       { label: 'Herramientas para investigar con fuentes', href: '/herramientas/casos/para-investigar/' },
       { label: 'Herramientas IA para estudiar', href: '/herramientas/para-estudiar/' },
-      { label: 'Guía NotebookLM', href: '/blog/notebooklm-guia-2026/' },
+      { label: 'NotebookLM: cómo usarlo y frente a Perplexity', href: '/herramientas/notebooklm-vs-perplexity/' },
       { label: 'Cómo elegir herramienta IA', href: '/blog/como-elegir-herramienta-ia/' },
     ],
     hasDetailPage: true,
@@ -249,7 +249,7 @@ const coreTools: Tool[] = [
       { label: 'Herramientas IA para estudiar', href: '/herramientas/para-estudiar/' },
       { label: 'Método de evaluación', href: '/blog/como-elegir-herramienta-ia/' },
       { label: 'Alternativas gratis a ChatGPT', href: '/blog/alternativas-gratis-chatgpt-2026/' },
-      { label: 'Guía NotebookLM', href: '/blog/notebooklm-guia-2026/' },
+      { label: 'NotebookLM: cómo usarlo y frente a Perplexity', href: '/herramientas/notebooklm-vs-perplexity/' },
     ],
     hasDetailPage: true,
     detail: {
@@ -303,7 +303,7 @@ const coreTools: Tool[] = [
     relatedLinks: [
       { label: 'Gamma vs Canva AI', href: '/herramientas/gamma-vs-canva-ai/' },
       { label: 'Gamma vs Beautiful.ai', href: '/herramientas/comparativas/gamma-vs-beautiful-ai/' },
-      { label: 'Herramientas IA para presentaciones', href: '/herramientas/para-presentaciones/' },
+      { label: 'IA para crear presentaciones', href: '/blog/ia-crea-presentaciones-completas/' },
       { label: 'IA para presentaciones', href: '/blog/ia-crea-presentaciones-completas/' },
       { label: 'Cómo elegir herramienta IA', href: '/blog/como-elegir-herramienta-ia/' },
       { label: 'Recursos IA', href: '/recursos/' },
@@ -357,7 +357,7 @@ const coreTools: Tool[] = [
     officialUrl: 'https://www.canva.com/en/pricing/',
     relatedLinks: [
       { label: 'Gamma vs Canva AI', href: '/herramientas/gamma-vs-canva-ai/' },
-      { label: 'Herramientas IA para presentaciones', href: '/herramientas/para-presentaciones/' },
+      { label: 'IA para crear presentaciones', href: '/blog/ia-crea-presentaciones-completas/' },
       { label: 'Herramientas IA para crear contenido', href: '/herramientas/para-crear-contenido/' },
       { label: 'Recursos IA', href: '/recursos/' },
       { label: 'IA para presentaciones', href: '/blog/ia-crea-presentaciones-completas/' },
@@ -468,7 +468,6 @@ const coreTools: Tool[] = [
     tags: ['código', 'terminal', 'agentes', 'open source'],
     officialUrl: 'https://qwen.ai/qwencode',
     relatedLinks: [
-      { label: 'Qwen Code en terminal', href: '/blog/qwen-code-agent-terminal/' },
       { label: 'Ollama: usar modelos de IA en tu ordenador', href: '/blog/ollama-que-es-como-usar/' },
       { label: 'Hermes Agent: otro agente de código abierto', href: '/blog/2026-07-17-hermes-agent-chino/' },
       { label: 'Alternativas Fable 5', href: '/blog/alternativas-fable-5/' },
@@ -488,6 +487,7 @@ const coreTools: Tool[] = [
         'Proyectos donde no puedes revisar lo que el agente modifica.',
       ],
       workflow: [
+        'Empieza en modo Plan (solo analiza y propone, no edita ni ejecuta) o en Ask Permissions (pide permiso para cada edición y cada orden). Cambias de modo con Shift+Tab (Tab en Windows) o con /approval-mode.',
         'Empieza en una rama limpia o con un diff controlado.',
         'Pide una tarea pequeña y verificable.',
         'Ejecuta tests o build antes de aceptar el resultado.',
@@ -496,6 +496,7 @@ const coreTools: Tool[] = [
       privacyNotes: [
         'La privacidad depende del modelo, proveedor y entorno donde lo ejecutes.',
         'No confundas open source con privado automáticamente: revisa configuración y llamadas externas.',
+        'Desde la versión 0.17.0 (junio de 2026) trae Computer Use, herramientas para manejar el escritorio, activado por defecto: pide permiso la primera vez y se desactiva con tools.computerUse.enabled: false en settings.json.',
       ],
       priceNotes: [
         'El programa es gratuito y de código abierto, pero necesita un modelo detrás: el coste real depende del proveedor o la API que conectes.',
@@ -508,6 +509,10 @@ const coreTools: Tool[] = [
         { label: 'Repositorio oficial Qwen Code', href: 'https://github.com/QwenLM/qwen-code' },
         { label: 'Documentación de Qwen Code', href: 'https://qwenlm.github.io/qwen-code-docs/en/users/overview/' },
         { label: 'Qwen Code: autenticación y proveedores', href: 'https://qwenlm.github.io/qwen-code-docs/en/users/configuration/auth/' },
+        { label: 'Qwen Code: modos de permiso (Approval Mode)', href: 'https://qwenlm.github.io/qwen-code-docs/en/users/features/approval-mode/' },
+        { label: 'Qwen Code: Skills', href: 'https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/' },
+        { label: 'Qwen Code: varios proveedores de modelos y /model', href: 'https://qwenlm.github.io/qwen-code-docs/en/users/configuration/model-providers/' },
+        { label: 'Qwen Code: novedades del 4 de junio de 2026 (Computer Use)', href: 'https://qwenlm.github.io/qwen-code-docs/en/blog/updates/weekly-update-2026-06-04/' },
       ],
     },
     faq: [
@@ -522,6 +527,18 @@ const coreTools: Tool[] = [
       {
         q: '¿Puedo usar Qwen Code con modelos locales?',
         a: 'Sí. Su documentación indica que admite modelos locales servidos con Ollama o vLLM, además de APIs compatibles con OpenAI, Anthropic y Gemini. Así no pagas por uso, pero la calidad y la velocidad dependen de tu ordenador. Si nunca has usado modelos locales, empieza por la <a href="/blog/ollama-que-es-como-usar/">guía de Ollama</a>.',
+      },
+      {
+        q: '¿Qué modos de permiso tiene Qwen Code?',
+        a: 'Cinco, según su documentación (consultada el 5 de diciembre de 2026): <strong>Plan</strong> solo analiza y no edita ni ejecuta nada; <strong>Ask Permissions</strong> pide tu aprobación para cada edición y cada orden; <strong>Auto-Edit</strong> edita archivos sin preguntar, pero pide permiso para las órdenes; <strong>Auto</strong> deja que un clasificador con IA decida qué aprobar; y <strong>YOLO</strong> lo aprueba todo. Se cambia con Shift+Tab (Tab en Windows), con <code>/approval-mode</code> o con <code>tools.approvalMode</code> en settings.json. Para empezar, usa Plan o Ask Permissions y revisa cada cambio.',
+      },
+      {
+        q: '¿Qué son las Skills de Qwen Code?',
+        a: 'Carpetas con instrucciones (y, si hace falta, scripts) que el agente usa cuando encajan con lo que pides. Cada una lleva un archivo <code>SKILL.md</code> con nombre y descripción. Las tuyas van en <code>~/.qwen/skills/</code> y las de un proyecto, en <code>.qwen/skills/</code>. El modelo decide cuándo usarlas a partir de la descripción, y también puedes llamarlas con <code>/nombre-de-la-skill</code>. Sirven para no repetir el mismo prompt cada semana. Es la misma idea que las <a href="/blog/claude-skills-1000-gratis/">Skills de Claude</a>.',
+      },
+      {
+        q: '¿Puedo cambiar de modelo dentro de Qwen Code?',
+        a: 'Sí. Puedes configurar varios proveedores en <code>modelProviders</code> de settings.json y pasar de uno a otro con <code>/model</code>. Sirve para usar un modelo barato o local en tareas sencillas y uno más capaz cuando lo necesites.',
       },
       {
         q: '¿Qwen Code o Claude Code?',
