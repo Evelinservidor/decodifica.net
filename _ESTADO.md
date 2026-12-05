@@ -352,3 +352,11 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     procedencia. Las llamadas `window.DecodificaTrack?.emit?.(…)` que quedan en herramientas no hacen nada (se pueden
     borrar cuando se toquen esas páginas; algunas están en el pull request «juntar páginas»).
   - Jordi: borrar en GitHub el secreto `PUBLIC_PLAUSIBLE_DOMAIN` (ya no se usa) y, si quiere, dar de baja Plausible.
+  - **Importante (comprobado el 05-12 en un navegador real):** Cloudflare sí inyecta su script en todas las páginas
+    (token `6665845c…`), pero la cabecera `Content-Security-Policy`, que pone Cloudflare (no está en el repo), lo
+    bloquea: no permite `static.cloudflareinsights.com`. Hasta que Jordi la cambie en Cloudflare, **no se cuenta nada**.
+    Cabecera nueva (sin plausible.io; con Cloudflare en `script-src` y `connect-src`):
+    `default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://esm.sh; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co https://esm.sh; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://buttondown.com https://*.buttondown.com; upgrade-insecure-requests`
+    No se ha añadido el script a mano con el token `a33a65e5…` que propuso Jarvis: la misma cabecera lo bloquearía y,
+    con la inyección automática activa, habría dos medidores con tokens distintos. Si Jordi prefiere el manual, hay que
+    desactivar antes la automática en Cloudflare.
