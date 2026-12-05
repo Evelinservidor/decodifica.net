@@ -94,17 +94,6 @@
     "fondo": "indigo",
     "alt": "Logo de Qwen, la familia de modelos de Alibaba a la que pertenece Qwen3-ASR"
   },
-  "2026-08-05-kimi-k3-investigacion-visual": {
-    "plantilla": "herramienta",
-    "captura": "kimi.webp",
-    "logos": [
-      "kimi"
-    ],
-    "gancho": "Miles de páginas, *un informe*",
-    "etiqueta": "Kimi K3",
-    "fondo": "noche",
-    "alt": "Captura de la web de Kimi, el asistente de Moonshot AI, con su logo"
-  },
   "5-atajos-ia-gratis": {
     "plantilla": "lista",
     "numero": "5",
@@ -324,17 +313,6 @@
     "fondo": "rosa",
     "alt": "Captura de la web oficial de n8n con su logo"
   },
-  "notebooklm-guia-2026": {
-    "plantilla": "herramienta",
-    "captura": "notebooklm.webp",
-    "logos": [
-      "notebooklm"
-    ],
-    "gancho": "Pregunta a *tus documentos*",
-    "etiqueta": "Gemini Notebook",
-    "fondo": "azul",
-    "alt": "Captura de la web de Gemini Notebook (antes NotebookLM) con su logo"
-  },
   "odysseus-pewdiepie-ia-gratis": {
     "plantilla": "herramienta",
     "captura": "odysseus.webp",
@@ -356,17 +334,6 @@
     "etiqueta": "Gratis",
     "fondo": "verde",
     "alt": "Captura de la web oficial de Ollama con su logo de la llama"
-  },
-  "qwen-code-agent-terminal": {
-    "plantilla": "herramienta",
-    "captura": "qwen-code.webp",
-    "logos": [
-      "qwen"
-    ],
-    "gancho": "Un agente *en tu terminal*",
-    "etiqueta": "Qwen Code",
-    "fondo": "indigo",
-    "alt": "Captura del repositorio oficial de Qwen Code en GitHub con el logo de Qwen"
   },
   "ia-local-sin-internet": {
     "plantilla": "herramienta",

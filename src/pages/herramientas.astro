@@ -22,7 +22,7 @@ const prices = [...new Set(tools.map((tool) => tool.price))].sort();
 const privacyLevels = ['Baja', 'Media', 'Alta'];
 const difficulties = ['Baja', 'Media', 'Alta'];
 const legacyUseCases = new Set(['para-estudiar', 'para-crear-contenido', 'para-programar', 'para-presentaciones']);
-const useCaseHref = (slug: string) => legacyUseCases.has(slug) ? `/herramientas/${slug}/` : `/herramientas/casos/${slug}/`;
+const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herramientas/${slug}/` : `/herramientas/casos/${slug}/`);
 ---
 
 <BaseLayout
