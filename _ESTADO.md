@@ -4,7 +4,7 @@
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
-- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, Plausible, newsletter en Buttondown).
+- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026), newsletter en Buttondown).
 - Estrategia y operaciones (privado, foto del 15-07-2026, solo como referencia de criterio): `Evelinservidor/decodifica-ops` (`_strategy/`, `_web/SEO-RULES.md`, `_web/scripts/seo_preflight.py`).
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
@@ -338,3 +338,17 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - Para Jordi: pedir indexación a mano de 7 páginas revisadas que Google no ha releído (lista en el informe); decidir
     las fusiones (Qwen Code, NotebookLM, presentaciones, Kimi K3, alternativas gratis a ChatGPT), los noindex, la
     plantilla en el móvil (la respuesta rápida queda tapada por el aviso de cookies) y la clave de Plausible.
+- **05-12-2026 (analítica con Cloudflare, encargo de Jordi):** rama `analitica/cloudflare-2026-12-05`, pull request propio
+  (espera a Jordi). Plausible quitado de toda la web (es de pago); las visitas se miden con **Cloudflare Web Analytics**,
+  que Jordi activó en Cloudflare con instalación automática (sin cookies ni almacenamiento; comprobado que Cloudflare ya
+  inyecta su medición en la web). Fuera el aviso de cookies, su clave `decodifica_cookie_consent_v1`, el botón «Cambiar
+  cookies» del pie y `ConversionTracker` (solo servía para mandar eventos a Plausible). Ya no tapa la «Respuesta rápida»
+  en el móvil. Lo único que queda en el navegador es el modo claro/oscuro que elige la persona (exento según la guía de
+  la AEPD). El vídeo de YouTube de `odysseus-pewdiepie-ia-gratis` se carga solo al pulsar «Ver el vídeo»; si se añaden
+  más vídeos, usar el mismo bloque (`data-video-youtube`, el script está en `BaseLayout`). `/cookies/` y `/privacidad/`
+  al día. **Reseña Lista:** los 3 botones llevan a `/resena-lista/escribir/` (noindex, fuera del sitemap), que abre el
+  correo y enseña la dirección: en Cloudflare, las páginas vistas de esa ruta = gente que pulsó «escribir».
+  - Ojo: Cloudflare Web Analytics no guarda las `utm` ni tiene eventos. Las visitas de cada red se ven por la web de
+    procedencia. Las llamadas `window.DecodificaTrack?.emit?.(…)` que quedan en herramientas no hacen nada (se pueden
+    borrar cuando se toquen esas páginas; algunas están en el pull request «juntar páginas»).
+  - Jordi: borrar en GitHub el secreto `PUBLIC_PLAUSIBLE_DOMAIN` (ya no se usa) y, si quiere, dar de baja Plausible.

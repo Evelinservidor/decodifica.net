@@ -63,16 +63,11 @@ reaccionan, Facebook empieza a enseñarla a más gente.
 4. Marca a quien le pueda interesar la IA o la tecnología (no hace falta invitar a todos) y toca **Enviar**.
 5. **Hazlo una sola vez.** Si invitas una y otra vez a la misma gente, Facebook puede tomarlo como spam.
 
-### Paso 4 · La clave de Plausible (5 minutos)
+### Paso 4 · ~~La clave de Plausible~~ Ya no hace falta
 
-**Por qué:** así sabremos cuánta gente llega a la web desde cada red. Hoy no lo sabemos.
-
-1. En el navegador, entra en **plausible.io** y pulsa **Login**.
-2. Arriba a la derecha, toca tu nombre o tu foto → **Settings** (Ajustes).
-3. Toca **API Keys** → **New API Key** (o «Create key»).
-4. Nombre: `Jarvis solo lectura`. Si te deja elegir el tipo, elige **Stats API**.
-5. **Copia la clave** (solo se ve una vez) y pégasela a Jarvis por vuestro canal privado. **No la pongas en
-   ningún sitio público.**
+Jordi decidió el 05-12-2026 dejar Plausible (es de pago). Las visitas de la web se miden ahora con **Cloudflare Web
+Analytics**, que Jordi activó en Cloudflare con instalación automática: Cloudflare añade su medición sola, sin cookies.
+Las cifras se ven en Cloudflare, en el apartado **Web Analytics** de la cuenta. No hay que crear ninguna clave.
 
 ### Paso 5 · Las descripciones de las redes (2 minutos)
 

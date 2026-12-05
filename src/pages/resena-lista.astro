@@ -2,15 +2,11 @@
 // Reseña Lista: página suelta para los dueños de alojamientos a quienes escribe Jordi por correo.
 // No forma parte de Decodifica: noindex, fuera del sitemap (astro.config.mjs), del RSS y del buscador,
 // y ninguna página de la web enlaza aquí. No usa BaseLayout (ni menú ni pie de Decodifica) ni datos
-// estructurados. Plausible cuenta las visitas igual que en el resto de la web (solo si la persona acepta)
-// y el botón de correo manda el evento «Resena Lista correo».
-import { env } from '~/lib/env';
-
-const plausibleDomain = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN;
-const plausibleScriptSrc = env.PUBLIC_PLAUSIBLE_SCRIPT_SRC;
-
+// estructurados. Las visitas las cuenta Cloudflare Web Analytics (sin cookies, sin aviso). Los botones de
+// escribir llevan a /resena-lista/escribir/, que abre el correo: así Cloudflare cuenta cuántos pulsan
+// (las visitas a esa página) sin eventos ni cookies.
 const correo = 'resenalista@gmail.com';
-const mailto = `mailto:${correo}?subject=${encodeURIComponent('Quiero probar Reseña Lista')}`;
+const escribir = '/resena-lista/escribir/';
 const casa = 'Cabañas El Ocotal (ejemplo)';
 
 const titulo = 'Reseña Lista · Respuestas a sus reseñas de Google';
@@ -96,7 +92,7 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
     <header class="cabecera">
       <div class="envoltura cabecera-fila">
         <span class="marca"><span class="marca-estrella" aria-hidden="true">★</span> Reseña Lista</span>
-        <a class="boton boton-chico" href={mailto} data-correo>Escríbanos</a>
+        <a class="boton boton-chico" href={escribir}>Escríbanos</a>
       </div>
     </header>
 
@@ -110,7 +106,7 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
             comparando ve que hay alguien pendiente.
           </p>
           <div class="acciones">
-            <a class="boton" href={mailto} data-correo>Quiero las 2 semanas gratis</a>
+            <a class="boton" href={escribir}>Quiero las 2 semanas gratis</a>
             <a class="enlace-suave" href="#ejemplo">Ver un ejemplo</a>
           </div>
         </div>
@@ -228,7 +224,7 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
         <div class="envoltura estrecha centrado">
           <h2>¿Lo probamos con su casa?</h2>
           <p>Escríbanos y le contestamos nosotros mismos, sin prisas ni presiones.</p>
-          <a class="boton boton-grande" href={mailto} data-correo>Escribir a {correo}</a>
+          <a class="boton boton-grande" href={escribir}>Escribir a {correo}</a>
         </div>
       </section>
     </main>
@@ -239,82 +235,6 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
         <p class="pie-discreto">Página alojada en decodifica.net</p>
       </div>
     </footer>
-
-    <div id="aviso-medicion" class="aviso-medicion" hidden role="dialog" aria-live="polite" aria-label="Medición de visitas">
-      <p>
-        Solo contamos visitas, sin publicidad ni perfiles, <b>si usted acepta</b>.{' '}
-        <a href="/cookies/">Más información</a>
-      </p>
-      <div class="aviso-botones">
-        <button type="button" id="medicion-no">Rechazar</button>
-        <button type="button" id="medicion-si" class="si">Aceptar</button>
-      </div>
-    </div>
-
-    <script is:inline define:vars={{ plausibleDomain, plausibleScriptSrc }}>
-      (() => {
-        // Mismo consentimiento y misma carga de Plausible que el resto de la web (CookieConsent.astro).
-        const STORAGE_KEY = 'decodifica_cookie_consent_v1';
-        const aviso = document.getElementById('aviso-medicion');
-
-        function leer() {
-          try {
-            const raw = window.localStorage.getItem(STORAGE_KEY);
-            return raw ? JSON.parse(raw) : null;
-          } catch {
-            return null;
-          }
-        }
-
-        function guardar(analytics) {
-          const value = { necessary: true, analytics: Boolean(analytics), savedAt: new Date().toISOString() };
-          try {
-            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(value));
-          } catch {}
-          return value;
-        }
-
-        function cargarPlausible() {
-          if (!plausibleDomain || !plausibleScriptSrc || document.querySelector('script[data-plausible-domain]')) return;
-          window.plausible = window.plausible || function () {
-            (window.plausible.q = window.plausible.q || []).push(arguments);
-          };
-          window.plausible.init = window.plausible.init || function (options) {
-            window.plausible.o = options || {};
-          };
-          window.plausible.init();
-          const script = document.createElement('script');
-          script.async = true;
-          script.dataset.plausibleDomain = plausibleDomain;
-          script.src = plausibleScriptSrc;
-          document.head.appendChild(script);
-        }
-
-        const actual = leer();
-        if (actual) {
-          if (actual.analytics) cargarPlausible();
-        } else if (aviso) {
-          aviso.hidden = false;
-        }
-
-        document.getElementById('medicion-si')?.addEventListener('click', () => {
-          guardar(true);
-          cargarPlausible();
-          if (aviso) aviso.hidden = true;
-        });
-        document.getElementById('medicion-no')?.addEventListener('click', () => {
-          guardar(false);
-          if (aviso) aviso.hidden = true;
-        });
-
-        // Evento de Plausible al pulsar un botón de correo (solo si se aceptó la medición).
-        document.querySelectorAll('[data-correo]').forEach((boton) => {
-          boton.addEventListener('click', () => {
-            if (typeof window.plausible === 'function') window.plausible('Resena Lista correo');
-          });
-        });
-      })();
-    </script>
 
     <style is:global>
       :root {
@@ -650,7 +570,7 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
       }
 
       .pie {
-        padding: 1.75rem 0 6rem;
+        padding: 1.75rem 0 2rem;
         text-align: center;
         font-size: 0.9rem;
         color: var(--tinta-2);
@@ -661,48 +581,6 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
       .pie-discreto {
         font-size: 0.8rem;
         opacity: 0.8;
-      }
-
-      .aviso-medicion {
-        position: fixed;
-        left: 1rem;
-        right: 1rem;
-        bottom: 1rem;
-        max-width: 36rem;
-        margin: 0 auto;
-        background: var(--blanco);
-        border: 1px solid var(--linea);
-        border-radius: 0.9rem;
-        box-shadow: 0 10px 30px rgb(59 42 31 / 0.18);
-        padding: 0.9rem 1rem;
-        font-size: 0.92rem;
-        z-index: 50;
-      }
-      .aviso-medicion[hidden] {
-        display: none;
-      }
-      .aviso-medicion p {
-        margin-bottom: 0.6rem;
-      }
-      .aviso-botones {
-        display: flex;
-        gap: 0.6rem;
-        justify-content: flex-end;
-      }
-      .aviso-botones button {
-        font: inherit;
-        font-weight: 700;
-        padding: 0.45rem 1rem;
-        border-radius: 999px;
-        border: 1px solid var(--linea);
-        background: var(--crema);
-        color: var(--tinta);
-        cursor: pointer;
-      }
-      .aviso-botones .si {
-        background: var(--terracota);
-        border-color: var(--terracota);
-        color: #fff;
       }
 
       @media (prefers-reduced-motion: reduce) {

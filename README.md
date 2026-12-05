@@ -10,7 +10,7 @@ Sitio web oficial del proyecto Decodifica. Construido con [Astro](https://astro.
 - **Styling**: [Tailwind CSS 3](https://tailwindcss.com)
 - **Backend**: [Supabase](https://supabase.com) (Auth, DB, Storage, Realtime)
 - **Newsletter**: [Buttondown](https://buttondown.com)
-- **Analytics**: [Plausible](https://plausible.io)
+- **Analytics**: [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) (instalación automática desde Cloudflare, sin cookies)
 - **Hosting**: [GitHub Pages](https://pages.github.com)
 - **CI/CD**: GitHub Actions
 

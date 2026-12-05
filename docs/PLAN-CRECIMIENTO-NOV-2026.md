@@ -516,8 +516,8 @@ que decidir.
    4. Dile a Jarvis que está hecho: el sistema pide el permiso de publicar en Instagram con el mismo token de la página.
 3. **Invitar a tus amigos a la página** (10 min): en Facebook, entra en la página Decodifica → botón «…» → **Invitar a
    amigos** → elige a quienes les pueda interesar (no hace falta a todos). Una sola vez.
-4. **Plausible** (5 min): plausible.io → Settings → **API Keys** → New key (solo lectura) → pásasela a Jarvis. Sirve para
-   saber cuánta gente llega a la web desde cada red.
+4. ~~**Plausible**~~ Ya no hace falta (05-12-2026): Jordi dejó Plausible, que es de pago. Las visitas se miden con
+   Cloudflare Web Analytics, activado por Jordi en Cloudflare, sin claves ni código.
 5. **TikTok para la API** (10 min, en diciembre): Jarvis prepara el registro de la app en developers.tiktok.com; tú
    entras con tu cuenta y pulsas «Autorizar». Después, cada vídeo te llega como borrador: lo abres y pulsas Publicar.
 6. **Las bios** (2 min): di «sí» a los textos nuevos (sin el YouTube viejo ni «Probamos») y Jarvis los cambia.
@@ -627,7 +627,7 @@ que siempre.
      ganados (Insights; el permiso ya está).
    - Instagram: alcance, reproducciones y guardados (Graph API).
    - TikTok: vistas, por la API o a mano hasta tenerla.
-   - Web: visitas con `utm` de cada red (Plausible).
+   - Web: visitas desde cada red con Cloudflare Web Analytics (desde el 05-12-2026; Plausible se dejó por ser de pago). No guarda las `utm` (no registra los parámetros de la URL): las visitas de cada red se ven por la web de procedencia (facebook.com, bsky.app, instagram.com…).
    - Todo por serie y por red, en `estado.json`, para el marcador (7.1).
 2. **`marcador` (nuevo, lunes):** suma, compara con la semana anterior y con la meta del mes y manda a Jarvis las 5 líneas
    del 7.1.
@@ -830,6 +830,6 @@ que siempre.
 - el RPM real de AdSense por país hispanohablante;
 - las condiciones de afiliados de Napkin;
 - las cifras de TikTok de @decodificalaia;
-- las visitas de Plausible;
+- las visitas de la web (Cloudflare Web Analytics desde el 05-12-2026; antes, Plausible, sin datos);
 - los suscriptores de la newsletter;
 - las condiciones del patrocinio de CurXor (no constan en el repositorio).

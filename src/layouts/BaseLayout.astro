@@ -2,9 +2,6 @@
 import Header from '~/components/Header.astro';
 import Footer from '~/components/Footer.astro';
 import SEO from '~/components/SEO.astro';
-import CookieConsent from '~/components/CookieConsent.astro';
-import ConversionTracker from '~/components/ConversionTracker.astro';
-import { env } from '~/lib/env';
 import { esNoindex } from '~/lib/poda-seo';
 import '~/styles/global.css';
 
@@ -100,16 +97,26 @@ const sinIndexar = noindex || esNoindex(Astro.url.pathname);
     </main>
 
     <Footer />
-    <ConversionTracker />
     <script is:inline>
       // Tablas y bloques que se deslizan de lado: también con el teclado.
       document.querySelectorAll('.overflow-x-auto, pre').forEach((el) => {
         if (el.scrollWidth > el.clientWidth && !el.hasAttribute('tabindex')) el.tabIndex = 0;
       });
+      // Vídeos de YouTube: el reproductor solo se carga si la persona pulsa «Ver el vídeo».
+      // Hasta entonces la página no se conecta con YouTube (así no hace falta aviso de cookies).
+      document.querySelectorAll('[data-video-youtube]').forEach((caja) => {
+        caja.querySelector('[data-video-cargar]')?.addEventListener('click', () => {
+          const iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(caja.dataset.videoYoutube || '') + '?autoplay=1';
+          iframe.title = caja.dataset.videoTitulo || 'Vídeo de YouTube';
+          iframe.className = 'h-full w-full';
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true;
+          iframe.setAttribute('frameborder', '0');
+          caja.replaceChildren(iframe);
+          iframe.focus();
+        });
+      });
     </script>
-    <CookieConsent
-      plausibleDomain={import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN}
-      plausibleScriptSrc={env.PUBLIC_PLAUSIBLE_SCRIPT_SRC}
-    />
   </body>
 </html>
