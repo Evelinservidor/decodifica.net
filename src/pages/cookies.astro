@@ -5,40 +5,69 @@ import { siteConfig } from '~/lib/site-config';
 
 <BaseLayout
   title="Política de cookies de Decodifica.net"
-  description="Cómo utiliza Decodifica cookies, almacenamiento local, analítica y contenidos de terceros, y qué opciones tienes para gestionar tus preferencias."
+  description="Decodifica no usa cookies de analítica ni de publicidad: mide las visitas con Cloudflare Web Analytics, sin cookies. Qué se guarda en tu navegador y por qué."
 >
   <article class="prose prose-invert mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
     <h1>Política de cookies</h1>
-    <p><em>Última actualización: 6 de octubre de 2026</em></p>
+    <p><em>Última actualización: 5 de diciembre de 2026</em></p>
 
-    <h2>1. Que son las cookies y tecnologías similares</h2>
+    <h2>1. Qué son las cookies y tecnologías similares</h2>
     <p>
-      Las cookies y tecnologías similares permiten guardar o leer información en tu navegador. En Decodifica usamos el mínimo necesario para que la web funcione y, solo si lo aceptas, para medir el uso de forma agregada.
+      Las cookies y tecnologías parecidas (como el almacenamiento local del navegador) guardan o leen información en tu
+      ordenador o tu móvil. Las que no son imprescindibles para darte lo que pides necesitan tu consentimiento. Por eso
+      Decodifica no las usa y no te muestra un aviso para aceptarlas.
     </p>
 
-    <h2>2. Cookies o almacenamiento necesario</h2>
+    <h2>2. Qué guarda Decodifica en tu navegador</h2>
+    <ul>
+      <li>
+        <strong>Tu elección de modo claro u oscuro</strong> (<code>decodifica-theme</code>, en el almacenamiento local).
+        Solo se guarda si pulsas el botón de cambiar el modo, y solo sirve para recordarlo en tu próxima visita. Es una
+        preferencia que eliges tú, así que no necesita consentimiento. Para borrarla, elimina los datos de este sitio en
+        tu navegador.
+      </li>
+    </ul>
+    <p>Decodifica no usa cookies propias de analítica, de publicidad ni de redes sociales.</p>
+
+    <h2>3. Cómo medimos las visitas</h2>
     <p>
-      Guardamos tu preferencia de privacidad en el navegador para no preguntarte en cada visita.
+      Contamos las visitas con <strong>Cloudflare Web Analytics</strong>, el servicio de estadísticas de Cloudflare, la
+      empresa que sirve esta web. Según Cloudflare, no usa cookies ni almacenamiento local y no identifica a cada persona
+      por su dirección IP ni por su navegador («huella digital»). Solo vemos cifras agregadas: páginas vistas, de qué
+      web llegan las visitas, país y tipo de dispositivo. No podemos saber quién eres ni seguirte de una visita a otra.
+    </p>
+    <p>
+      Más información en la
+      <a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener">página de Cloudflare Web Analytics</a>
+      y en su <a href="https://developers.cloudflare.com/web-analytics/faq/" target="_blank" rel="noopener">documentación</a>.
     </p>
 
-    <h2>3. Analítica</h2>
+    <h2>4. Cookies de seguridad de Cloudflare</h2>
     <p>
-      Podemos usar Plausible Analytics para medir visitas, páginas vistas y rendimiento general del contenido. Plausible esta orientado a analítica sin cookies y sin perfiles publicitarios. En Decodifica lo cargamos solo si aceptas la analítica en el banner de privacidad.
+      Cloudflare protege la web contra robots y ataques. Para ello puede poner cookies propias de seguridad (por ejemplo,
+      cuando el navegador tiene que pasar una comprobación). Sirven solo para eso, así que no necesitan consentimiento.
+      Lo explica Cloudflare en su
+      <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" target="_blank" rel="noopener">lista de cookies</a>.
     </p>
 
-    <h2>4. Contenido de terceros</h2>
+    <h2>5. Contenido de terceros</h2>
     <p>
-      Algunos artículos incluyen vídeos de YouTube. Usamos el dominio de privacidad mejorada de YouTube cuando es posible, pero al reproducir un vídeo Google puede recibir información técnica de tu visita.
+      Si un artículo incluye un vídeo de YouTube, el reproductor no se carga hasta que pulsas «Ver el vídeo». Hasta ese
+      momento, la página no se conecta con YouTube. Al pulsarlo, YouTube (Google) recibe datos técnicos de tu visita y
+      puede guardar información en tu navegador, según su propia
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad</a>.
     </p>
 
-    <h2>5. Newsletter y formularios</h2>
+    <h2>6. Newsletter y formularios</h2>
     <p>
-      Si te suscribes a la newsletter, el formulario envia tu email a Buttondown para gestionar el alta, baja y envío de correos. Esta acción ocurre cuando envias el formulario.
+      Si te suscribes a la newsletter, el formulario envía tu email a Buttondown para gestionar el alta, la baja y los
+      envíos. Esto solo pasa cuando envías el formulario.
     </p>
 
-    <h2>6. Cambiar o retirar el consentimiento</h2>
+    <h2>7. Dudas</h2>
     <p>
-      Puedes borrar la preferencia guardada eliminando los datos del sitio en tu navegador. También puedes escribirnos a <a href={`mailto:${siteConfig.author.email}`}>{siteConfig.author.email}</a> si tienes dudas.
+      Si tienes cualquier duda, escríbenos a <a href={`mailto:${siteConfig.author.email}`}>{siteConfig.author.publicEmailLabel}</a>.
+      Si en el futuro usáramos algo que necesite tu consentimiento, te lo pediríamos antes de usarlo y lo explicaríamos aquí.
     </p>
   </article>
 </BaseLayout>

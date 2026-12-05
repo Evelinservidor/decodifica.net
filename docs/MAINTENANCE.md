@@ -40,7 +40,7 @@ Activar desde Codex Automations: weekly-decodifica-web-check
   - Verificar que los links siguen vivos
 - [ ] Validar `public/sitemap-index.xml` contra rutas reales
 - [ ] Verificar que schema y meta tags siguen correctos
-- [ ] Revisar **backlinks nuevos** (Plausible referrals + GSC)
+- [ ] Revisar **backlinks nuevos** (webs de procedencia en Cloudflare Web Analytics + GSC)
 - [ ] Reportar al root con: posts refrescados + métricas del mes
 
 **Criterios para elegir posts a refrescar:**
@@ -129,7 +129,7 @@ Consultar la automatizacion por nombre desde Codex Automations o dashboard local
 ## Reglas duras de mantenimiento
 
 1. **NO borrar páginas sin OK explícito de Jordi**
-2. **NO tocar `.env.local`** (claves Supabase, Buttondown, Plausible)
+2. **NO tocar `.env.local`** (claves Supabase, Buttondown)
 3. **NUNCA aceptar admin tokens** (service_role, restricted, AWS secret)
 4. **SIEMPRE ortografía PASS** antes de commit (pass manual del archivo entero)
 5. **NO deploys a producción sin OK** de Jordi (el CI/CD se activa con push, pero el contenido lo aprueba Jordi)

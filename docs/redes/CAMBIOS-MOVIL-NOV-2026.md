@@ -218,7 +218,7 @@ publicación y por semana, todo lo de esta tabla.
 | Instagram, reel | Vistas, alcance, guardados y segundos vistos de media | `GET /{ig-media-id}/insights?metric=views,reach,saved,ig_reels_avg_watch_time` (el tiempo puede venir en milisegundos: compruébalo con una respuesta real) |
 | TikTok | Seguidores y vistas | F1: a mano (Jordi manda una captura de su perfil el domingo, solo si quiere); F2: Display API con los permisos `user.info.stats` (`follower_count`) y `video.list` (`view_count`), pedidos en la misma app (comprobar los nombres al registrarla) |
 | Bluesky | Seguidores, me gusta y respuestas | `public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=jc-ia.bsky.social` → `followersCount` (y lo de hoy) |
-| Web | Visitas desde cada red | Plausible Stats API v2: `POST https://plausible.io/api/v2/query` con `{"site_id":"decodifica.net","metrics":["visitors"],"date_range":"7d","dimensions":["visit:utm_source"]}` (clave del paso 4 de Jordi) |
+| Web | Visitas desde cada red | **Cambiado el 05-12-2026:** Plausible se deja (es de pago). La web se mide con Cloudflare Web Analytics, que no guarda las `utm`: las visitas de cada red se ven por la web de procedencia en el panel de Cloudflare. Leerlo desde el móvil necesitaría una clave de la API de Cloudflare; hasta que Jordi lo decida, a mano o sin este dato |
 | Newsletter | Suscriptores | Buttondown: `GET https://api.buttondown.com/v1/subscribers?type=regular` → `count` (la clave de Buttondown es la que ya usan los scripts de `scripts/`; si Jarvis no la tiene, pedírsela a Jordi) |
 
 - **Si una métrica de Meta da «invalid metric»:** Meta cambia los nombres a menudo. No se para el parte: se apunta la

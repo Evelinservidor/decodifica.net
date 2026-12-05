@@ -291,15 +291,8 @@ const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herram
     const cards = Array.from(document.querySelectorAll('.tool-card'));
     const count = document.querySelector('#tool-count');
     const empty = document.querySelector('#tool-empty');
-    let filterTimer;
 
     const normalize = (value) => (value || '').toString().trim().toLowerCase();
-    const track = (event, props = {}) => {
-      window.DecodificaTrack?.emit?.(event, {
-        component: 'tools_filters',
-        ...props,
-      });
-    };
 
     function applyFilters() {
       const query = normalize(search?.value);
@@ -327,18 +320,6 @@ const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herram
 
       if (count) count.textContent = String(visible);
       empty?.classList.toggle('hidden', visible !== 0);
-
-      window.clearTimeout(filterTimer);
-      filterTimer = window.setTimeout(() => {
-        track('tools_filter_change', {
-          query,
-          useCase: selectedUseCase,
-          price: selectedPrice,
-          privacy: selectedPrivacy,
-          difficulty: selectedDifficulty,
-          visible,
-        });
-      }, 700);
     }
 
     [search, useCase, price, privacy, difficulty].forEach((control) => {
@@ -352,7 +333,6 @@ const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herram
       if (price) price.value = '';
       if (privacy) privacy.value = '';
       if (difficulty) difficulty.value = '';
-      track('tools_filter_reset');
       applyFilters();
     });
   </script>

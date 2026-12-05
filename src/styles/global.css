@@ -288,10 +288,6 @@ button.bg-brand-500:hover {
   transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
 }
 
-.cookie-consent {
-  box-shadow: 0 -18px 60px rgb(0 0 0 / 26%);
-}
-
 .site-main a[class~='border'][class~='bg-dark-800'],
 .site-main a[class~='border'][class~='bg-dark-900'] {
   transition:
@@ -591,18 +587,6 @@ sin ventanas */
 .autor-caja b { color: var(--tinta); }
 .autor-caja a { color: var(--marca); text-decoration: underline; }
 
-/* Aviso de cookies: pequeño,
-abajo,
-Rechazar y Aceptar iguales */
-.aviso-cookies { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 80; max-width: 760px; margin: 0 auto; padding: 12px 14px; border-radius: 14px;
-  background: var(--superficie); color: var(--tinta); border: 1px solid var(--linea); box-shadow: 0 10px 30px rgb(0 0 0 / 18%); }
-.aviso-cookies-fila { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.aviso-cookies p { margin: 0; font-size: 14px; line-height: 1.4; flex: 1 1 260px; }
-.aviso-cookies a,
-.aviso-cookies .enlace { color: var(--marca); text-decoration: underline; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
-.aviso-cookies-botones { display: flex; gap: 8px; flex: 1 1 200px; }
-.aviso-cookies-botones button { flex: 1; min-height: 44px; border-radius: 10px; font-weight: 700; font-size: 15px; background: var(--tinta); color: var(--fondo); }
-.aviso-cookies-botones button:hover { opacity: .9; }
 .respuesta-rapida ul { margin: 0; padding-left: 1.2em; list-style: disc; font-size: 16px; line-height: 1.55; }
 .respuesta-rapida li { margin: .4em 0; }
 /* Bloques tipo terminal de los artículos antiguos: siempre oscuros */

@@ -4,7 +4,7 @@
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
-- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, Plausible, newsletter en Buttondown).
+- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026), newsletter en Buttondown).
 - Estrategia y operaciones (privado, foto del 15-07-2026, solo como referencia de criterio): `Evelinservidor/decodifica-ops` (`_strategy/`, `_web/SEO-RULES.md`, `_web/scripts/seo_preflight.py`).
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
@@ -360,3 +360,25 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - **No hecho:** `alternativas-gratis-chatgpt-2026` → «Planes gratis de IA», porque esa herramienta aún no existe (toca el
     lunes 07-12). Instrucciones para ese agente en `docs/plan-seo.md` («Herramientas del mes»).
   - Para Jordi: pedir indexación de las páginas que reciben contenido (lista en el pull request).
+- **05-12-2026 (analítica con Cloudflare, encargo de Jordi):** rama `analitica/cloudflare-2026-12-05`, pull request #85
+  (espera a Jordi). Plausible quitado de toda la web (es de pago); las visitas se miden con **Cloudflare Web Analytics**,
+  que Jordi activó en Cloudflare con instalación automática (sin cookies ni almacenamiento; comprobado que Cloudflare ya
+  inyecta su medición en la web). Fuera el aviso de cookies, su clave `decodifica_cookie_consent_v1`, el botón «Cambiar
+  cookies» del pie y `ConversionTracker` (solo servía para mandar eventos a Plausible). Ya no tapa la «Respuesta rápida»
+  en el móvil. Lo único que queda en el navegador es el modo claro/oscuro que elige la persona (exento según la guía de
+  la AEPD). El vídeo de YouTube de `odysseus-pewdiepie-ia-gratis` se carga solo al pulsar «Ver el vídeo»; si se añaden
+  más vídeos, usar el mismo bloque (`data-video-youtube`, el script está en `BaseLayout`). `/cookies/` y `/privacidad/`
+  al día. **Reseña Lista:** los 3 botones llevan a `/resena-lista/escribir/` (noindex, fuera del sitemap), que abre el
+  correo y enseña la dirección: en Cloudflare, las páginas vistas de esa ruta = gente que pulsó «escribir».
+  - Ojo: Cloudflare Web Analytics no guarda las `utm` ni tiene eventos. Las visitas de cada red se ven por la web de
+    procedencia. También se han quitado las llamadas `window.DecodificaTrack` que quedaban (herramientas, comparador,
+    evaluador, generador de prompts, workflows y Diagnóstico): ya no hacían nada.
+  - Jordi: borrar en GitHub el secreto `PUBLIC_PLAUSIBLE_DOMAIN` (ya no se usa) y, si quiere, dar de baja Plausible.
+  - **Importante (comprobado el 05-12 en un navegador real):** Cloudflare sí inyecta su script en todas las páginas
+    (token `6665845c…`), pero la cabecera `Content-Security-Policy`, que pone Cloudflare (no está en el repo), lo
+    bloquea: no permite `static.cloudflareinsights.com`. Hasta que Jordi la cambie en Cloudflare, **no se cuenta nada**.
+    Cabecera nueva (sin plausible.io; con Cloudflare en `script-src` y `connect-src`):
+    `default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://esm.sh; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co https://esm.sh; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://buttondown.com https://*.buttondown.com; upgrade-insecure-requests`
+    No se ha añadido el script a mano con el token `a33a65e5…` que propuso Jarvis: la misma cabecera lo bloquearía y,
+    con la inyección automática activa, habría dos medidores con tokens distintos. Si Jordi prefiere el manual, hay que
+    desactivar antes la automática en Cloudflare.
