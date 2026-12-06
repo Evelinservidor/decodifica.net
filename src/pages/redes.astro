@@ -5,7 +5,6 @@
 // en src/data/videos-redes.json. Va en noindex (src/data/poda-seo.json): es la página de la bio, no una página para
 // Google, y así tampoco sale en el sitemap.
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import { siteConfig } from '~/lib/site-config';
 import videos from '~/data/videos-redes.json';
 
@@ -71,7 +70,6 @@ const nombreRed: Record<string, string> = { facebook: 'Facebook', instagram: 'In
       </ol>
     )}
 
-    <div class="boletin"><NewsletterForm title="Los mejores trucos de la semana, por correo" /></div>
   </div>
 </BaseLayout>
 

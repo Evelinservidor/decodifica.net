@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import { tools } from '~/data/tools';
 import { siteConfig } from '~/lib/site-config';
 
@@ -89,11 +88,6 @@ const gpt56Prices = [
           <a href="#mapa" class="inline-flex rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300 transition hover:bg-dark-800">Ver mapa</a>
         </div>
       </div>
-      <NewsletterForm
-        title="Recibe el mapa y nuevas decisiones"
-        description="Te enviamos el filtro cuando haya algo que merezca la pena: que herramienta mirar, para que sirve y que comprobar antes de pagar o subir datos."
-        buttonLabel="Recibir el filtro"
-      />
     </header>
 
     <section class="mt-12 grid gap-5 rounded-lg border border-dark-600 bg-dark-800 p-6 lg:grid-cols-[.75fr_1.25fr] lg:p-8">
@@ -257,13 +251,6 @@ const gpt56Prices = [
       </div>
     </section>
 
-    <div id="newsletter" class="mt-12">
-      <NewsletterForm
-        title="Guarda el mapa y recibe la siguiente actualización"
-        description="Cuando anadamos nuevas fichas, comparativas o recursos, te enviaremos el filtro Decodifica para no probar herramientas al azar."
-        buttonLabel="Recibir actualizaciones"
-      />
-    </div>
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify({

@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 
 const pdfUrl = '/lead-magnets/50-prompts-ia.pdf';
 
@@ -80,16 +79,6 @@ const recursos = [
     version: '2.0',
     updated: '06/10/2026',
   },
-  {
-    title: 'Mini curso: usar IA con más contexto',
-    description: 'Cinco lecciones breves para pasar de prompts sueltos a un sistema de trabajo más estable.',
-    type: 'Curso',
-    pages: 5,
-    href: '/newsletter/',
-    status: 'Próximo envío',
-    version: null,
-    updated: null,
-  },
 ];
 
 const categorias = [
@@ -125,11 +114,6 @@ const categorias = [
           ))}
         </div>
       </div>
-      <NewsletterForm
-        title="Recibe nuevos recursos"
-        description="Te enviamos los recursos nuevos y el filtro de herramientas IA que merece la pena probar."
-        buttonLabel="Recibir recursos"
-      />
     </header>
 
     <section class="mt-12 grid gap-6 lg:grid-cols-3">
@@ -164,16 +148,9 @@ const categorias = [
       <ol class="grid gap-4 sm:grid-cols-3">
         <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">1. Guarda un prompt.</strong> Empieza por una tarea concreta, no por una herramienta de moda.</li>
         <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">2. Pruébalo en tu contexto.</strong> Cambia datos, restricciones y formato de salida.</li>
-        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">3. Trae la duda.</strong> Responde a la newsletter o escríbenos cuando algo no encaje.</li>
+        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">3. Trae la duda.</strong> Escríbenos cuando algo no encaje.</li>
       </ol>
     </section>
 
-    <div id="newsletter" class="mt-14">
-      <NewsletterForm
-        title="Qué recurso te enviamos primero"
-        description="Apúntate y usa esta biblioteca como punto de entrada a guías, prompts y flujos de Decodifica."
-        buttonLabel="Apuntarme gratis"
-      />
-    </div>
   </div>
 </BaseLayout>

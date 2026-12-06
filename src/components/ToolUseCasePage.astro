@@ -1,7 +1,6 @@
 ---
 import { enlace } from '~/lib/poda-seo';
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import type { ToolUseCase } from '~/data/tool-use-cases';
 import { getToolBySlug } from '~/data/tools';
 import { siteConfig } from '~/lib/site-config';
@@ -62,11 +61,6 @@ const breadcrumbLd = {
         <h1 class="text-balance font-display text-4xl font-bold leading-tight sm:text-5xl">{useCase.h1}</h1>
         <p class="mt-5 max-w-2xl text-lg leading-8 text-dark-200">{useCase.intro}</p>
       </div>
-      <NewsletterForm
-        title="Recibe el filtro por casos de uso"
-        description="Solo cuando haya algo que merezca la pena: qué herramienta mirar, qué riesgo revisar y qué recurso guardar para probarla mejor."
-        buttonLabel="Recibir el filtro"
-      />
     </header>
 
     <section class="mt-12 grid gap-5 lg:grid-cols-2">
@@ -159,13 +153,6 @@ const breadcrumbLd = {
       </div>
     </section>
 
-    <div id="newsletter" class="mt-12">
-      <NewsletterForm
-        title={`Recibe decisiones sobre ${useCase.title.toLowerCase()}`}
-        description="Te avisamos cuando publiquemos nuevas fichas, comparativas o recursos que encajen con este caso de uso."
-        buttonLabel="Seguir este tema"
-      />
-    </div>
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify(itemListLd)} />

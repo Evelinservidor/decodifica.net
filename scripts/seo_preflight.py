@@ -117,8 +117,8 @@ def audit(path: Path) -> tuple[list[str], list[str]]:
         errors.append(f'sin la plantilla común: envuelve el texto en <Articulo slug="{path.stem}"> (docs/AGENTE-SEMANAL.md)')
     if not re.search(r'^const\s+tema\s*=\s*["\'](chatbots|local|automatizar|oficina|crear)["\']', text, flags=re.M):
         errors.append('falta const tema = "…" (chatbots, local, automatizar, oficina o crear: src/lib/temas.ts)')
-    if not usa_articulo and "ConversionBand" not in text and "embed-subscribe" not in text:
-        warnings.append("sin llamada a la newsletter")
+    if "embed-subscribe" in text or "NewsletterForm" in text:
+        errors.append("formulario de boletín: el boletín está cerrado desde el 07-12-2026 (Jordi)")
 
     lower = re.sub(r"<[^>]+>", " ", body).lower()
     for phrase in BANNED:

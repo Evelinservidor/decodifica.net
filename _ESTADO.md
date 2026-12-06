@@ -4,11 +4,21 @@
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
-- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026), newsletter en Buttondown).
+- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026), sin boletín: cerrado el 07-12-2026).
 - Estrategia y operaciones (privado, foto del 15-07-2026, solo como referencia de criterio): `Evelinservidor/decodifica-ops` (`_strategy/`, `_web/SEO-RULES.md`, `_web/scripts/seo_preflight.py`).
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
+
+## Boletín cerrado (07-12-2026, decisión de Jordi)
+
+- Fuera el formulario de Buttondown de todas las páginas (artículos, portada, guías, herramientas, recursos, /redes/), del
+  menú y del pie; borrado `src/components/NewsletterForm.astro`; /empieza/ ya no promete «el plan completo por email».
+- `/newsletter/` se queda como aviso «el boletín está cerrado» (noindex, fuera del sitemap, sin enlaces); `/comunidad/`,
+  `/comunidad/hilo/` y `/login/` redirigen ahora a `/blog/`.
+- /sobre/ y la caja del autor: Jordi aprueba cada artículo nuevo; las correcciones pequeñas salen tras las revisiones automáticas.
+- Privacidad y cookies al día. Los scripts `scripts/buttondown_*.py` y los documentos viejos del boletín se dejan (no los
+  ejecuta nada). Cerrar la cuenta o borrar la lista de Buttondown lo hace Jordi.
 ## Plan aprobado por Jordi
 
 1. **Fase 1 · Dejar la web impecable** — **publicada el 06-10-2026** (pull request #6 fusionado; comprobado en línea).

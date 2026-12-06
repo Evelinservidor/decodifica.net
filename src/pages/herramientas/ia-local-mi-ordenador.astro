@@ -3,7 +3,6 @@
 // Datos y fuentes en src/data/ia-local-modelos.ts. Todo se calcula en el navegador: no se envía nada.
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import { modelos, familias, fuentes, consultado, margenSistemaGb, margenGraficaGb } from '~/data/ia-local-modelos';
 
 const title = '¿Qué IA local puede mover tu ordenador? Calculadora';
@@ -174,7 +173,6 @@ const cifra = (m: { gb: [number, number] }) => (m.gb[0] === m.gb[1] ? `${gb(m.gb
       </ul>
     </article>
 
-    <div class="boletin"><NewsletterForm /></div>
   </div>
 
   <script>
