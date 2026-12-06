@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import { siteConfig } from '~/lib/site-config';
 
 const pageUrl = `${siteConfig.url}/herramientas/gamma-vs-canva-ai/`;
@@ -198,9 +197,6 @@ const faqLd = {
             <dd class="mt-1 text-dark-200">Gamma para estructurar, Canva para pulir y distribuir.</dd>
           </div>
         </dl>
-        <a href="#newsletter" class="mt-5 inline-flex w-full items-center justify-center rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">
-          Recibir el filtro
-        </a>
       </aside>
     </header>
 
@@ -334,13 +330,6 @@ const faqLd = {
       </a>
     </section>
 
-    <div id="newsletter" class="mt-12">
-      <NewsletterForm
-        title="Recibe comparativas sin ruido"
-        description="Solo cuando haya algo que merezca la pena: qué herramienta merece probar, cuál evitar y qué revisar antes de pagar o subir datos."
-        buttonLabel="Recibir el filtro"
-      />
-    </div>
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />

@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import FaqSection from '~/components/FaqSection.astro';
 ---
 
@@ -87,7 +86,6 @@ import FaqSection from '~/components/FaqSection.astro';
     </article>
 
     <section class="mt-12"><h2 class="font-display text-2xl font-bold">Guías de este tema</h2><ul class="mt-4 space-y-2"><li><a href="/blog/2026-07-16-prompts-secretos-web/" class="text-brand-400 hover:text-brand-300">5 prompts para crear tu web con IA</a>, listos para copiar.</li><li><a href="/blog/2026-07-22-nano-banana-1000-prompts/" class="text-brand-400 hover:text-brand-300">Prompts para Nano Banana</a>: cómo usar una biblioteca gratuita de prompts de imagen.</li><li><a href="/herramientas/evaluador/" class="text-brand-400 hover:text-brand-300">Evaluador de resultados de IA</a>, para comprobar si la respuesta te sirvió de verdad.</li></ul></section>
-    <div class="mt-12"><NewsletterForm title="Recibe prompts que nacen de una tarea real" description="Plantillas, workflows y pruebas para pasar de prompt suelto a proceso revisable." buttonLabel="Recibir el filtro" /></div>
   </div>
   <script>
     const form=document.querySelector('#prompt-form'); const output=document.querySelector('#prompt-result'); const text=document.querySelector('#prompt-text'); const error=document.querySelector('#prompt-error');

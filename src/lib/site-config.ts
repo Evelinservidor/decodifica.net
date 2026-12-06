@@ -25,10 +25,6 @@ export const siteConfig = {
     // 14-10-2026 (Jordi): sin Reddit en el pie: el enlace llevaba a la cuenta de otro proyecto (Pergaminos Prohibidos).
     reddit: '',
   },
-  newsletter: {
-    url: 'https://buttondown.email/decodifica',
-    username: 'decodifica',
-  },
   pillars: [
     {
       id: 'apps-web',

@@ -24,7 +24,6 @@ const year = new Date().getFullYear();
           <li><a href="/herramientas/" class="pie-enlace">Herramientas IA</a></li>
           <li><a href="/recursos/" class="pie-enlace">Recursos IA</a></li>
           <li><a href="/empieza/" class="pie-enlace">Empieza por tu tarea</a></li>
-          <li><a href="/newsletter/" class="pie-enlace">Boletín</a></li>
           <li><a href="/sobre/" class="pie-enlace">Quiénes somos</a></li>
           <li><a href="/contacto/" class="pie-enlace">Contacto</a></li>
         </ul>
@@ -48,7 +47,6 @@ const year = new Date().getFullYear();
           {siteConfig.social.reddit && (
             <li><a href={siteConfig.social.reddit} class="pie-enlace" target="_blank" rel="noopener">Reddit</a></li>
           )}
-          <li><a href={siteConfig.newsletter.url} class="pie-enlace" target="_blank" rel="noopener">Archivo Buttondown</a></li>
           <li><a href="/rss.xml" class="pie-enlace">RSS</a></li>
           <li><a href={`mailto:${siteConfig.author.email}`} class="pie-enlace">{siteConfig.author.publicEmailLabel}</a></li>
         </ul>

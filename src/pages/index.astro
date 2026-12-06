@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import TarjetaArticulo from '~/components/TarjetaArticulo.astro';
 import EmpiezaAqui from '~/components/EmpiezaAqui.astro';
 import { blogPostIndex } from '~/lib/blog-post-index';
@@ -87,13 +86,6 @@ const cuenta = (clave: string) => blogPostIndex.filter((post) => post.tema === c
       </div>
     </section>
 
-    <section class="py-6">
-      <NewsletterForm
-        title="Recibe las guías nuevas"
-        description="Solo cuando haya algo útil: qué herramienta mirar, cómo usarla y qué límites tiene. En español."
-        buttonLabel="Apuntarme gratis"
-      />
-    </section>
 
     <section class="py-6" aria-labelledby="utilidades">
       <div class="seccion-cabecera">

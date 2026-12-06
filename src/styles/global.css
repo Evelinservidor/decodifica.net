@@ -572,16 +572,6 @@ ojo y nota */
 .caja-nota { background: var(--nota-suave); border-left: 4px solid var(--nota); }
 .caja-nota .caja-titulo { color: var(--nota); }
 
-/* Boletín dentro del texto: una línea,
-sin ventanas */
-.boletin-en-texto { border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding: 16px 0; margin: 1.8em 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; font-size: 16px; line-height: 1.5; }
-.boletin-en-texto b { font-size: 17px; }
-.boletin-en-texto span { color: var(--tinta-2); font-size: 15px; }
-.boletin-en-texto form { display: flex; gap: 8px; }
-.boletin-en-texto input[type='email'] { flex: 1; min-width: 0; min-height: 46px; border: 1px solid rgb(var(--theme-500)); border-radius: 10px; padding: 0 12px; font-size: 16px; background: var(--superficie); color: var(--tinta); }
-.boletin-en-texto button { min-height: 46px; padding: 0 18px; border-radius: 10px; font-weight: 700; background: #4f46e5; color: #fff; }
-.boletin-en-texto button:hover { background: #4338ca; }
-
 .autor-caja { display: flex; gap: 14px; border: 1px solid var(--linea); border-radius: 14px; padding: 16px; margin: 28px 0; background: var(--superficie); font-size: 15px; line-height: 1.5; color: var(--tinta-2); }
 .autor-caja .inicial { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--marca-suave); color: var(--marca); font-weight: 800; font-size: 20px; }
 .autor-caja b { color: var(--tinta); }

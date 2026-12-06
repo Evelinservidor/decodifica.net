@@ -1,5 +1,4 @@
 ---
-import { env } from '~/lib/env';
 
 const diagnosticVersion = 'concierge-v0.1';
 const reviewedAt = '11 de julio de 2026';
@@ -139,7 +138,7 @@ const tasks = [
     <div class="max-w-3xl">
       <p class="text-sm font-semibold text-brand-300">Diagnóstico Decodifica · {diagnosticVersion}</p>
       <h2 class="mt-2 font-display text-3xl font-bold">Empieza por la tarea, no por la herramienta.</h2>
-      <p class="mt-3 text-dark-200">Responde seis preguntas sin adjuntar documentos ni datos privados. Verás una ruta inicial antes de decidir si quieres recibir una versión completa por email.</p>
+      <p class="mt-3 text-dark-200">Responde seis preguntas sin adjuntar documentos ni datos privados. Verás al momento una ruta para probar, con su prompt y una prueba de veinte minutos.</p>
     </div>
 
     <form id="diagnostic-form" class="mt-8 space-y-8" novalidate>
@@ -203,7 +202,7 @@ const tasks = [
       </div>
 
       <div class="rounded-xl border border-dark-600 bg-dark-800/70 p-4 text-sm leading-6 text-dark-200">
-        <strong class="text-white">Privacidad:</strong> no pegues material sensible. La ruta inicial se calcula en tu navegador. Si aceptas la analítica, medimos solo opciones agregadas; si después dejas tu email, Buttondown guardará las respuestas de este formulario para poder enviarte el plan completo. <a href="/privacidad/" class="font-semibold text-brand-300 hover:text-brand-200">Ver política de privacidad</a>.
+        <strong class="text-white">Privacidad:</strong> no pegues material sensible. La ruta inicial se calcula en tu navegador. No se guarda ni se envía nada de lo que escribes. <a href="/privacidad/" class="font-semibold text-brand-300 hover:text-brand-200">Ver política de privacidad</a>.
       </div>
 
       <button type="submit" class="inline-flex items-center justify-center rounded-lg bg-brand-500 px-6 py-3 font-semibold text-white transition-colors hover:bg-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 focus:ring-offset-dark-900">Ver mi ruta inicial <span class="ml-2" aria-hidden="true">→</span></button>
@@ -243,25 +242,6 @@ const tasks = [
 
       <a id="result-link" class="mt-8 inline-flex font-semibold text-brand-300 hover:text-brand-200" href="#">Ver recurso relacionado <span class="ml-2" aria-hidden="true">→</span></a>
 
-      <section class="mt-10 rounded-xl border border-dark-600 bg-dark-800 p-5 sm:p-6">
-        <p class="text-sm font-semibold text-brand-300">Siguiente paso opcional</p>
-        <h3 class="mt-2 font-display text-2xl font-bold text-white">Recibe el plan completo por email</h3>
-        <p class="mt-2 max-w-2xl text-sm leading-6 text-dark-200">Te enviaremos una segunda variante, la versión editable del prompt y el siguiente paso. Durante esta fase respondemos manualmente las primeras solicitudes; no adjuntes documentos ni datos sensibles.</p>
-        <form id="diagnostic-email-form" action={`https://buttondown.com/api/emails/embed-subscribe/${env.PUBLIC_BUTTONDOWN_USERNAME || 'decodifica'}`} method="post" data-track="diagnostic_email_requested" data-track-component="diagnostic_email_form" data-track-label="Recibir plan completo" class="mt-5 flex flex-col gap-3 sm:flex-row">
-          <input type="hidden" name="embed" value="1" />
-          <input type="hidden" name="metadata__diagnostic_version" value={diagnosticVersion} />
-          <input type="hidden" name="metadata__task_category" />
-          <input type="hidden" name="metadata__task_summary" />
-          <input type="hidden" name="metadata__desired_result" />
-          <input type="hidden" name="metadata__sensitivity" />
-          <input type="hidden" name="metadata__budget" />
-          <input type="hidden" name="metadata__current_tool" />
-          <input type="hidden" name="metadata__recommendation" />
-          <label for="diagnostic-email" class="sr-only">Email</label>
-          <input id="diagnostic-email" type="email" name="email" required autocomplete="email" placeholder="tu@email.com" class="min-w-0 flex-1 rounded-lg border border-dark-500 bg-dark-900 px-4 py-3 text-white placeholder-dark-300 focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-400/20" />
-          <button type="submit" class="inline-flex items-center justify-center rounded-lg bg-brand-500 px-5 py-3 font-semibold text-white transition-colors hover:bg-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 focus:ring-offset-dark-800">Enviar mi diagnóstico</button>
-        </form>
-      </section>
     </article>
   </div>
 </section>
@@ -272,7 +252,6 @@ const tasks = [
   const taskInput = document.querySelector('#diagnostic-task');
   const taskError = document.querySelector('#diagnostic-task-error');
   const taskButtons = document.querySelectorAll('.diagnostic-task');
-  const emailForm = document.querySelector('#diagnostic-email-form');
 
   const fields = {
     taskSummary: document.querySelector('#diagnostic-task-summary'),
@@ -357,19 +336,6 @@ const tasks = [
       link.firstChild.textContent = task.linkLabel;
     }
 
-    const metadata = {
-      task_category: task.id,
-      task_summary: taskSummary,
-      desired_result: desiredResult,
-      sensitivity,
-      budget,
-      current_tool: currentTool,
-      recommendation: task.recommendation,
-    };
-    Object.entries(metadata).forEach(([key, value]) => {
-      const input = emailForm?.querySelector(`[name="metadata__${key}"]`);
-      if (input instanceof HTMLInputElement) input.value = value;
-    });
 
     output.hidden = false;
     output.focus({ preventScroll: true });

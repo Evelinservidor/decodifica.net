@@ -14,11 +14,11 @@ export interface Props {
 const {
   eyebrow = 'Siguiente paso',
   title = 'Convierte esta lectura en acción',
-  description = 'Guarda los recursos útiles y apúntate al filtro Decodifica para volver a lo importante cuando quieras probar algo nuevo.',
+  description = 'Guarda los recursos útiles para volver a lo importante cuando quieras probar algo nuevo.',
   primaryHref = '/recursos/',
   primaryLabel = 'Ver recursos gratis',
-  secondaryHref = '/newsletter/',
-  secondaryLabel = 'Recibir el filtro Decodifica',
+  secondaryHref,
+  secondaryLabel,
 } = Astro.props;
 
 ---
@@ -39,12 +39,14 @@ const {
       >
         {primaryLabel}
       </a>
+      {secondaryHref && secondaryLabel && (
       <a
         href={secondaryHref}
         class="action-secondary pressable inline-flex items-center justify-center rounded-lg border border-dark-500 px-4 py-2.5 text-sm font-semibold text-dark-100 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 focus:ring-offset-dark-800"
       >
         {secondaryLabel}
       </a>
+      )}
     </div>
   </div>
 </aside>

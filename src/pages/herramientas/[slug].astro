@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import FaqSection from '~/components/FaqSection.astro';
 import { detailedTools, tools } from '~/data/tools';
 import { siteConfig } from '~/lib/site-config';
@@ -83,9 +82,6 @@ const softwareLd = {
         <div class="mt-5 grid gap-2">
           <a href={tool.officialUrl} target="_blank" rel="noopener" data-track="official_tool_click" data-track-label={tool.slug} data-track-component="tool_detail" class="cta-primary pressable inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold">
             Ver página oficial
-          </a>
-          <a href="#newsletter" class="action-secondary pressable inline-flex items-center justify-center rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300">
-            Recibir el filtro
           </a>
         </div>
       </aside>
@@ -199,13 +195,6 @@ const softwareLd = {
       </a>
     </section>
 
-    <div id="newsletter" class="mt-12">
-      <NewsletterForm
-        title={`Recibe el filtro Decodifica sobre ${tool.name}`}
-        description="Solo cuando haya algo que merezca la pena: qué herramienta mirar, para qué sirve y qué comprobar antes de pagar o subir datos."
-        buttonLabel="Recibir el filtro"
-      />
-    </div>
   </article>
 
   <script type="application/ld+json" set:html={JSON.stringify(softwareLd)} />

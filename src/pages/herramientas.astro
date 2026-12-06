@@ -1,7 +1,6 @@
 ---
 import { enlace, estaRedirigida } from '~/lib/poda-seo';
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import NewsletterForm from '~/components/NewsletterForm.astro';
 import { tools } from '~/data/tools';
 import { toolUseCases } from '~/data/tool-use-cases';
 import { toolComparisons } from '~/data/tool-comparisons';
@@ -58,11 +57,6 @@ const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herram
         <p class="mt-4 text-xs text-dark-300">Actualizado: {updatedAt}</p>
       </div>
 
-      <NewsletterForm
-        title="Recibe nuevas fichas"
-        description="Te avisamos cuando añadamos herramientas útiles, comparativas y recursos para probarlas mejor."
-        buttonLabel="Seguir la biblioteca"
-      />
     </header>
 
     <section class="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4" aria-label="Utilidades gratuitas">
@@ -272,13 +266,6 @@ const useCaseHref = (slug: string) => enlace(legacyUseCases.has(slug) ? `/herram
       </ol>
     </section>
 
-    <div class="mt-12" id="newsletter">
-      <NewsletterForm
-        title="No pruebes herramientas al azar"
-        description="Apúntate y recibe el filtro Decodifica: qué herramienta mirar, para qué sirve y qué comprobar antes de pagar."
-        buttonLabel="Recibir el filtro"
-      />
-    </div>
   </div>
 
   <script>

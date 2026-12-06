@@ -15,6 +15,8 @@ const sitemapExcludedPaths = new Set([
   // Página suelta de Reseña Lista (servicio aparte): noindex, sin enlaces desde la web.
   '/resena-lista',
   '/resena-lista/escribir',
+  // Boletín cerrado el 07-12-2026: página de aviso con noindex, sin enlaces.
+  '/newsletter',
 ]);
 
 // Limpieza del plan SEO (docs/plan-seo.md): fuera del sitemap las páginas con noindex
