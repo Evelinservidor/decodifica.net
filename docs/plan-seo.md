@@ -14,6 +14,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - La mitad de la web son fichas cortas. Google valora la web entera: mejor pocos temas, a fondo y bien enlazados.
 
 ## Cómo se trabaja
+- **Demanda con datos (desde el 06-12-2026, Jordi):** antes de elegir, mirar el último `docs/demanda/AAAA-MM-DD.md`
+  (búsquedas al mes en España y México, de Semrush, que pone Jarvis cada mes). Dentro de un grupo, va antes lo que más se
+  busca y se puede ganar; si algo de la cola casi no se busca (< 50/mes en España y México), se salta y se dice en el informe.
+  Los grupos siguen mandando: el volumen solo ordena dentro de ellos.
 - **Solo se escribe dentro de los grupos de abajo**, aunque fuera haya búsquedas con mucho más volumen.
 - Cada grupo tiene una **guía principal** (la llamamos «pilar»: responde a lo general y enlaza a todos sus apoyos) y
   **artículos de apoyo** (cada uno responde a una pregunta concreta).
@@ -52,8 +56,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Límites del plan gratis de Claude y cómo aprovecharlos. Nota (30-11-2026): el pilar ya tiene un apartado con
     esto y la herramienta del mes de diciembre («Planes gratis de IA») lo cubrirá en parte; antes de escribirlo, mirar si
     aporta algo más que esos dos (si no, pasar a «Proyectos de Claude»).
-  - [ ] Proyectos de Claude: qué son y para qué sirven. **Toca el 07-12-2026** (Jordi, 30-11: «pon el que tú creas
-    mejor»; se adelanta a «Límites del plan gratis»).
+  - [ ] Proyectos de Claude: qué son y para qué sirven. (Iba el 07-12; Jordi, 06-12: se cambia por Claude Cowork, porque
+    «proyectos de claude» se busca ~10 veces al mes en España; ver docs/demanda/2026-12-06.md.)
   - [ ] Claude vs Gemini: cuál elegir según para qué
   - [ ] Conectores de Claude explicados sin jerga
   - [ ] Crear tu primera skill paso a paso (solo si no pisa a Claude Skills; si lo pisa, va como sección dentro)
@@ -62,7 +66,11 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     incluye en el plan Free; el autocompletado de España y México sugiere «prompts para claude design»). Antes, comprobar
     que hay ayuda oficial con pasos. (13-11-2026: Sheets y Whiteboards ya tienen ayuda oficial con pasos, pero no están
     en Free.)
-  - [ ] Idea (16-11-2026): Claude Cowork: qué es, cuánto cuesta y para qué sirve sin programar. El autocompletado de
+  - [ ] **TOCA EL 07-12-2026** (Jordi, 06-12): Claude Cowork: qué es, cuánto cuesta y para qué sirve sin programar.
+    Demanda (Semrush, 06-12): «claude cowork» 12.100/mes en España y 4.400 en México. Incluir la novedad oficial: las
+    tareas programadas de Cowork se ejecutan en la nube aunque la computadora esté apagada (centro de ayuda, 05-12), y
+    «la trampa»: si la tarea usa una carpeta local, se marca «Requiere esta computadora». Fuente de partida y datos
+    comprobados: el guion de ejemplo del estudio de cortos (Repaso del móvil, GUION-1-cowork-nube). Idea original (16-11): El autocompletado de
     España y México sugiere «claude cowork es gratis», «precio», «descargar», «para qué sirve», «en español» y «claude
     cowork vs claude code». Hoy es un apartado de la guía de Claude Code; el centro de ayuda tiene una guía con pasos.
 
