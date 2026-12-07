@@ -409,5 +409,15 @@
     "etiqueta": "Android Auto",
     "fondo": "noche",
     "alt": "Logos de Gemini y Google Maps: guía de Gemini en Android Auto, cómo se activa y si se puede quitar"
+  },
+  "claude-cowork-que-es": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude"
+    ],
+    "gancho": "Sigue trabajando *con el portátil cerrado*",
+    "etiqueta": "Tareas programadas",
+    "fondo": "rosa",
+    "alt": "Logo de Claude sobre fondo rosa: guía de Claude Cowork, qué es, cuánto cuesta y cómo programar tareas que siguen en la nube"
   }
 }
