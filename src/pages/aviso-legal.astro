@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import { siteConfig } from '~/lib/site-config';
+import { avisoAmazon } from '~/data/afiliados';
 ---
 
 <BaseLayout
@@ -9,12 +10,17 @@ import { siteConfig } from '~/lib/site-config';
 >
   <article class="prose prose-invert mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
     <h1>Aviso legal</h1>
-    <p><em>Última actualización: 6 de julio de 2026</em></p>
+    <p><em>Última actualización: 7 de diciembre de 2026</em></p>
 
     <h2>1. Titular del sitio</h2>
     <p>
       Este sitio web, disponible en <strong>decodifica.net</strong>, es un proyecto editorial gestionado por <strong>Jordi Castañeira</strong> bajo la marca Decodifica.
     </p>
+    <ul>
+      <li>Titular: Jordi Castañeira</li>
+      <li>NIF: 20483942G</li>
+      <li>Domicilio: Carretera Partida Les Planetes, 89 · Vilafamés (Castellón de la Plana) · España</li>
+    </ul>
     <p>
       Email de contacto: <a href={`mailto:${siteConfig.author.email}`}>{siteConfig.author.email}</a>.
     </p>
@@ -26,7 +32,7 @@ import { siteConfig } from '~/lib/site-config';
 
     <h2>3. Uso del sitio</h2>
     <p>
-      El usuario se compromete a usar la web de forma licita, respetuosa y sin intentar danar, sobrecargar o interferir en su funcionamiento.
+      El usuario se compromete a usar la web de forma lícita, respetuosa y sin intentar dañar, sobrecargar o interferir en su funcionamiento.
     </p>
 
     <h2>4. Propiedad intelectual</h2>
@@ -39,12 +45,18 @@ import { siteConfig } from '~/lib/site-config';
       Decodifica enlaza a documentación, productos, servicios y fuentes externas. No controlamos esos sitios ni somos responsables de sus contenidos, políticas o cambios posteriores.
     </p>
 
-    <h2>6. Responsabilidad del contenido</h2>
+    <h2 id="afiliados">6. Enlaces de afiliado</h2>
+    <p>
+      Algunas páginas incluyen enlaces de afiliado, siempre señalados como tales junto al enlace. Si compras o te das de alta a través de uno de ellos, Decodifica puede recibir una comisión. A ti no te cuesta más, y no cambia lo que contamos de cada herramienta: solo los ponemos donde ya la recomendábamos por sus méritos, y lo que afirmamos sigue llevando su fuente.
+    </p>
+    <p>{avisoAmazon}</p>
+
+    <h2>7. Responsabilidad del contenido</h2>
     <p>
       El contenido se publica con vocación informativa y práctica. No constituye asesoramiento profesional legal, fiscal, médico, financiero ni técnico crítico. Antes de tomar decisiones importantes, verifica la información en fuentes oficiales o consulta a un profesional.
     </p>
 
-    <h2>7. Contacto legal</h2>
+    <h2>8. Contacto legal</h2>
     <p>
       Para consultas legales, privacidad, colaboraciones o solicitudes relacionadas con contenidos publicados, escribe a <a href={`mailto:${siteConfig.author.email}`}>{siteConfig.author.email}</a>.
     </p>

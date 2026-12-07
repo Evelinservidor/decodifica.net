@@ -1,0 +1,28 @@
+// Enlaces de afiliado de Decodifica (07-12-2026).
+// Regla: solo donde ya recomendamos la herramienta por méritos propios, siempre marcado como «enlace de afiliado»
+// y con rel="sponsored". Una entrada con url vacía no hace nada: la ficha sigue enlazando a la web oficial.
+// Para activar un programa basta con pegar aquí el enlace que da su panel (Jordi).
+
+export type Afiliado = { programa: string; url: string };
+
+export const afiliadosHerramientas: Record<string, Afiliado> = {
+  granola: { programa: 'Granola (Dub Partners)', url: '' },
+  gamma: { programa: 'Gamma (PartnerStack)', url: '' },
+  elevenlabs: { programa: 'ElevenLabs (PartnerStack)', url: '' },
+};
+
+export function afiliadoDe(slug: string): Afiliado | null {
+  const a = afiliadosHerramientas[slug];
+  return a && a.url ? a : null;
+}
+
+// Amazon Afiliados (Amazon.es). Solo enlaces a búsquedas genéricas, nunca a un producto que no hayamos comprobado.
+export const amazonTag = 'jorgecastaner-21';
+export const amazonActivo = true;
+
+export function amazonBusqueda(texto: string): string {
+  return `https://www.amazon.es/s?k=${encodeURIComponent(texto)}&tag=${amazonTag}`;
+}
+
+export const avisoAmazon =
+  'En calidad de Afiliado de Amazon, Decodifica obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables.';
