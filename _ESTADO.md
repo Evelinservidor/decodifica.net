@@ -388,3 +388,23 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     No se ha añadido el script a mano con el token `a33a65e5…` que propuso Jarvis: la misma cabecera lo bloquearía y,
     con la inyección automática activa, habría dos medidores con tokens distintos. Si Jordi prefiere el manual, hay que
     desactivar antes la automática en Cloudflare.
+- **07-12-2026 (semana 8 del plan SEO; primer lunes: herramienta del mes, grupo A y repaso mensual):** rama
+  `agente/2026-12-07`, pull request #89 (espera a Jordi). El informe de Google no llegó (vigilado de 12:54 a 13:54
+  UTC; tercera semana seguida con retraso): se usó el del 30-11 (datos hasta el 27-11).
+  - **Herramienta del mes:** `/herramientas/planes-gratis-ia/` («Planes gratis de IA: qué te dan hoy», grupos A y C;
+    datos en `src/data/planes-gratis-ia.ts`, consultados el 07-12; ChatGPT, Claude, Gemini, Copilot, DeepSeek y Mistral
+    Vibe por país y función). Fusionada en ella `/blog/alternativas-gratis-chatgpt-2026/` (redirección y
+    `poda-seo.json`; portada e imágenes quitadas) y `/blog/ia-gratis-silicon-valley/` va directo; enlaces internos
+    cambiados. Enlazada desde `/herramientas/`, el pilar A, el generador y `llms.txt` (que también recibe la
+    calculadora de IA local). Juez de fuentes: 14 puntos, todos arreglados.
+  - **Nuevo (grupo A):** `claude-cowork-que-es` («Claude Cowork: qué es, cuánto cuesta y para qué sirve»; portada rosa,
+    3 imágenes, reel en `docs/redes/2026-12-07.md`). Juez de fuentes: 6 puntos, todos arreglados.
+  - **Títulos:** Claude Skills («descargarlas») e IA local («y offline»). **Artículo antiguo:** 5 prompts para crear tu
+    web con IA (Bolt al día; título sin «copy-paste»).
+  - **Repaso mensual:** Claude Skills (las de documentos ya son Apache 2.0: corregido, captura nueva), LM Studio
+    (precios con las novedades de Bionic+ y Pro, captura nueva), portada de GPT-Live a «herramienta». Plantillas: sin
+    datos de Discover.
+  - Nicaragua: las dos fuentes oficiales de Anthropic no coinciden; la guía de Claude, la de Cowork y la herramienta lo
+    dicen. Informe: `docs/informes/2026-12-07.md`.
+  - Pendiente: que Jordi decida si el agente puede lanzar el informe de Google cuando no llega. Semana que viene
+    (14-12): pieza del grupo B, «Pasar audio a texto en tu ordenador» (Whisper).
