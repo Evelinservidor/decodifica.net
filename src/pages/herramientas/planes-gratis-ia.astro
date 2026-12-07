@@ -49,9 +49,10 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
       <h2>Cómo leer el resultado</h2>
       <ul>
         <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Copilot, DeepSeek y Mistral no publican lista (solo excluyen países con sanciones o embargo, sin nombrarlos): por eso salen como «no consta» y no los quitamos del resultado.</li>
-        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Casi ninguna da un número fijo de mensajes: los límites suelen depender de lo largo que sea el chat, de los archivos que subas y del modelo, y se renuevan cada cierto número de horas.</li>
-        <li><strong>Tus chats:</strong> si la empresa usa lo que escribes para entrenar sus modelos en el plan gratis y dónde se apaga. Ningún plan gratis está pensado para datos personales de otras personas o de clientes.</li>
-        <li><strong>Si pagas:</strong> el primer plan de pago y su precio en la web oficial, sin impuestos salvo que se diga. El precio final de tu país lo verás al pagar.</li>
+        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Casi ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; las demás no dicen cada cuánto.</li>
+        <li><strong>Sin cuenta:</strong> ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo. Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué funciones da sin cuenta. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
+        <li><strong>Tus chats:</strong> si la empresa usa lo que escribes para entrenar sus modelos en el plan gratis y dónde se apaga, cuando lo publica.</li>
+        <li><strong>Si pagas:</strong> el primer plan de pago y el precio que publica su web: en euros si hay precio oficial para España y, si no, en dólares. Decimos si lleva impuestos solo cuando la web lo dice. En tu país el precio puede ser otro, o el plan puede no existir.</li>
       </ul>
 
       <h2>Todos los planes gratis, de un vistazo</h2>
@@ -81,15 +82,13 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
         <li><strong>Investigar un tema con fuentes:</strong> Gemini (Deep Research está en el plan gratis, aunque puede no estar en horas de mucha demanda) o ChatGPT (investigación avanzada, limitada). En Claude y en Copilot no está gratis.</li>
         <li><strong>Escribir y revisar documentos:</strong> Claude, con Artifacts, proyectos, memoria y archivos que crea y edita; o cualquiera de los otros si ya lo usas.</li>
         <li><strong>Crear imágenes:</strong> Gemini (Nano Banana 2), ChatGPT y Copilot las crean gratis con límites; Mistral Vibe, «básicas».</li>
-        <li><strong>Que no entrenen con lo que escribes:</strong> Copilot dice que no lo hace en su app nueva. En los demás, apágalo en los ajustes que te indicamos en cada tarjeta antes de empezar.</li>
-        <li><strong>Desde Venezuela:</strong> de los que publican lista de países, solo Gemini.</li>
-        <li><strong>Gastar lo mínimo si se te queda corto:</strong> Google AI Plus (4,99 € al mes en España) o ChatGPT Go (8 US$). DeepSeek no tiene plan de pago para el chat.</li>
+        <li><strong>Que no entrenen con lo que escribes:</strong> Copilot dice que no lo hace en su app nueva. En los demás, apágalo antes de empezar (más abajo, en las preguntas).</li>
       </ul>
 
       <h2>Cuándo no usar ninguna</h2>
       <ul>
         <li><strong>Decisiones médicas, legales o de dinero:</strong> úsalas para preparar preguntas o resumir, pero la decisión la valida un profesional.</li>
-        <li><strong>Datos personales de otros o de clientes:</strong> ningún plan gratis está pensado para eso. Si no puedes evitarlo, quita antes nombres y datos; aquí explicamos <a href="/blog/2026-07-25-ia-local-oculta-datos/">cómo ocultar datos personales antes de usar una IA</a>.</li>
+        <li><strong>Datos personales de otros o de clientes:</strong> mejor no: en cinco de los seis, lo que escribes puede usarse para entrenar si no lo apagas. Si no puedes evitarlo, quita antes nombres y datos; aquí explicamos <a href="/blog/2026-07-25-ia-local-oculta-datos/">cómo ocultar datos personales antes de usar una IA</a>.</li>
         <li><strong>Privacidad máxima (salud, despachos, información de empresa):</strong> mejor un modelo en tu propio ordenador, sin enviar nada a la nube: lo contamos en la <a href="/blog/ia-local-sin-internet/">guía de IA local</a> y puedes ver qué cabe en tu equipo con <a href="/herramientas/ia-local-mi-ordenador/">esta calculadora</a>.</li>
         <li><strong>Datos de última hora (precios, resultados, normas recién publicadas):</strong> aunque busquen en internet, comprueba la cifra en la fuente original.</li>
       </ul>
@@ -98,7 +97,7 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
       <FaqSection questionClass="pregunta" items={faq} />
 
       <h2 id="fuentes">Fuentes</h2>
-      <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar.</p>
+      <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar; si algo no te cuadra, manda la web oficial.</p>
       <ul>
         {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
       </ul>
@@ -114,7 +113,7 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
   </div>
   <script>
     type Estado = 'si' | 'no' | 'no-consta';
-    type Plan = { id: string; nombre: string; empresa: string; web: string; resumen: string; limite: string; cuenta: string; entrenamiento: string; pago: string; funciones: Record<string, Estado>; paises: Record<string, Estado>; notaPaises?: string };
+    type Plan = { id: string; nombre: string; empresa: string; web: string; resumen: string; limite: string; cuenta: string; entrenamiento: string; pago: string; funciones: Record<string, Estado>; sinCuentaFunciones?: Record<string, Estado>; paises: Record<string, Estado>; notaPaises?: string };
     const datos = JSON.parse(document.getElementById('datos-planes')?.textContent || '{}') as { planes: Plan[]; funciones: { id: string; nombre: string }[]; paises: { id: string; nombre: string }[] };
     const form = document.getElementById('planes') as HTMLFormElement | null;
     const pais = document.getElementById('pais') as HTMLSelectElement | null;
@@ -140,9 +139,12 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
       const p = pais.value;
       const nombrePais = datos.paises.find((x) => x.id === p)?.nombre || p;
       const marcadas = Array.from(form.querySelectorAll<HTMLInputElement>('input[name="funcion"]:checked')).map((i) => i.value);
+      const sinCuenta = marcadas.includes('sinCuenta');
+      // Si pides usarlo sin cuenta, cada función se mira como la dan sin cuenta (si la fuente lo dice).
+      const estadoDe = (plan: Plan, id: string): Estado => (sinCuenta && id !== 'sinCuenta' && plan.sinCuentaFunciones?.[id]) || plan.funciones[id] || 'no-consta';
       const filas = datos.planes.map((plan, orden) => {
         const enPais: Estado = plan.paises[p] || 'no-consta';
-        const estados = marcadas.map((f) => plan.funciones[f] || 'no-consta');
+        const estados = marcadas.map((f) => estadoDe(plan, f));
         const sies = estados.filter((e) => e === 'si').length;
         // Un país «no consta» (empresa sin lista publicada) no descarta el plan; uno que no está en la lista, sí.
         const cumple = enPais !== 'no' && sies === marcadas.length;
@@ -165,10 +167,10 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
         if (marcadas.length) {
           const ul = el('ul', 'marcadas');
           for (const id of marcadas) {
-            const e: Estado = f.plan.funciones[id] || 'no-consta';
+            const e: Estado = estadoDe(f.plan, id);
             const li = el('li', `estado-${e}`);
             li.appendChild(el('strong', '', `${texto[e]}: `));
-            li.appendChild(document.createTextNode(nombreFuncion(id)));
+            li.appendChild(document.createTextNode(nombreFuncion(id) + (sinCuenta && id !== 'sinCuenta' && f.plan.sinCuentaFunciones?.[id] ? ' (sin cuenta)' : '')));
             ul.appendChild(li);
           }
           tarjeta.appendChild(ul);
@@ -200,10 +202,14 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
         if (fuera.length) partes.push(`${nombres(fuera)} no ${fuera.length === 1 ? 'está' : 'están'} en su lista`);
         resumen.textContent = `En ${nombrePais}, ${partes.join('; ')}. Marca lo que necesitas para afinar.`;
       } else if (cumplen.length) {
-        resumen.textContent = `En ${nombrePais}, ${cumplen.length === 1 ? 'uno cumple' : `${cumplen.length} cumplen`} todo lo que marcaste: ${nombres(cumplen)}.`;
+        let texto = `En ${nombrePais}, ${cumplen.length === 1 ? 'uno cumple' : `${cumplen.length} cumplen`} todo lo que marcaste: ${nombres(cumplen)}.`;
+        const dudosos = cumplen.filter((f) => f.enPais === 'no-consta');
+        if (dudosos.length) texto += ` Ojo: ${nombres(dudosos)} no ${dudosos.length === 1 ? 'publica' : 'publican'} lista de países; solo ${dudosos.length === 1 ? 'dice' : 'dicen'}, sin nombrarlos, que no se ${dudosos.length === 1 ? 'puede' : 'pueden'} usar donde lo impidan las sanciones o los embargos (mira su nota).`;
+        resumen.textContent = texto;
       } else {
         resumen.textContent = `Ningún plan gratis cumple todo lo que marcaste en ${nombrePais}. Abajo van primero los que más se acercan.`;
       }
+      if (sinCuenta && marcadas.length > 1) resumen.textContent += ' Sin cuenta no tienes todas las funciones: Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué da ChatGPT sin cuenta.';
     }
 
     form?.addEventListener('change', calcular);
