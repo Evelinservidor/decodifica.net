@@ -109,7 +109,7 @@ const specs: ExpandedSpec[] = [
       },
       {
         q: '¿Mistral Vibe o DeepSeek?',
-        a: 'Los dos tienen plan gratis. La diferencia que más pesa es dónde van tus datos: Mistral los aloja por defecto en la Unión Europea y DeepSeek, según su política de privacidad, en China. Lo contamos en <a href="/blog/deepseek-app-oficial-espanol/">DeepSeek en español: cómo usarlo gratis</a>, y tienes siete opciones con sus datos oficiales en <a href="/blog/alternativas-gratis-chatgpt-2026/">alternativas gratis a ChatGPT</a>.',
+        a: 'Los dos tienen plan gratis. La diferencia que más pesa es dónde van tus datos: Mistral los aloja por defecto en la Unión Europea y DeepSeek, según su política de privacidad, en China. Lo contamos en <a href="/blog/deepseek-app-oficial-espanol/">DeepSeek en español: cómo usarlo gratis</a>, y tienes lo que da gratis cada asistente, con sus datos oficiales, en <a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>.',
       },
     ],
   },
@@ -484,7 +484,7 @@ const relatedBySlug: Record<string, Array<{ label: string; href: string }>> = {
   ],
   manus: [{ label: 'Manus vs ChatGPT: cuál es mejor', href: '/herramientas/comparativas/manus-vs-chatgpt-apps/' }],
   'mistral-le-chat': [
-    { label: 'Alternativas gratis a ChatGPT: 7 IA comparadas', href: '/blog/alternativas-gratis-chatgpt-2026/' },
+    { label: 'Planes gratis de IA: qué te dan hoy', href: '/herramientas/planes-gratis-ia/' },
     { label: 'DeepSeek en español: cómo usarlo gratis (y dónde guarda tus datos)', href: '/blog/deepseek-app-oficial-espanol/' },
     { label: 'IA local en español: sin internet y sin subir tus datos', href: '/blog/ia-local-sin-internet/' },
   ],

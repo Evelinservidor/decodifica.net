@@ -44,7 +44,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - **Apoyos que ya hay:** ✔ `/blog/claude-skills-1000-gratis/` (la página más fuerte de la web; su dirección no se toca;
   revisada el 02-11-2026) · ✔ `/blog/claude-emails-sonar-humanos/` (revisado el 19-10-2026 y el 16-11-2026: conector de Gmail) ·
   ✔ `/blog/alternativas-fable-5/` (revisado el 16-11-2026) · ✔ `/herramientas/chatgpt-vs-claude/` ·
-  ✔ `/blog/prompts-para-claude/` (02-11-2026) · ✔ `/blog/claude-code-sin-saber-programar/` (16-11-2026)
+  ✔ `/blog/prompts-para-claude/` (02-11-2026) · ✔ `/blog/claude-code-sin-saber-programar/` (16-11-2026) ·
+  ✔ `/blog/claude-instalar-artefacto-como-app/` (27-11-2026) · ✔ `/blog/claude-cowork-que-es/` (07-12-2026)
 - **Cola de apoyos nuevos** (en este orden; antes de escribir, comprobar en la web oficial que la función existe hoy y
   cómo se llama):
   - [x] ✔ (19-10-2026) Pilar: rehacer `/blog/claude-ia-que-es-gratis/` como guía completa («Claude en español: guía completa, gratis y planes»)
@@ -66,7 +67,11 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     incluye en el plan Free; el autocompletado de España y México sugiere «prompts para claude design»). Antes, comprobar
     que hay ayuda oficial con pasos. (13-11-2026: Sheets y Whiteboards ya tienen ayuda oficial con pasos, pero no están
     en Free.)
-  - [ ] **TOCA EL 07-12-2026** (Jordi, 06-12): Claude Cowork: qué es, cuánto cuesta y para qué sirve sin programar.
+  - [x] ✔ (07-12-2026) Claude Cowork → `/blog/claude-cowork-que-es/` («Claude Cowork: qué es, cuánto cuesta y para qué
+    sirve»; precios, dónde se usa, modos, tareas programadas y la trampa de la carpeta, privacidad, FAQ). Nota: la ayuda
+    dice «en reposo o la aplicación cerrada» y «cierra tu portátil», no «apagada»; «Requerir esta computadora» solo se
+    ofrece a organizaciones con acceso al ordenador. Lo que pedía Jordi el 06-12:
+    Claude Cowork: qué es, cuánto cuesta y para qué sirve sin programar.
     Demanda (Semrush, 06-12): «claude cowork» 12.100/mes en España y 4.400 en México. Incluir la novedad oficial: las
     tareas programadas de Cowork se ejecutan en la nube aunque la computadora esté apagada (centro de ayuda, 05-12), y
     «la trampa»: si la tarea usa una carpeta local, se marca «Requiere esta computadora». Fuente de partida y datos
@@ -231,7 +236,10 @@ Una al mes, el primer lunes, en lugar de la mejora de esa semana (`docs/AGENTE-S
 se usan en la propia web, gratis, sin registro y sin IA por detrás, con datos oficiales y la fecha de consulta.
 - [x] ✔ (02-11-2026) Grupo B: «¿Qué IA local puede mover tu ordenador?» → `/herramientas/ia-local-mi-ordenador/`
   (datos en `src/data/ia-local-modelos.ts`; enlazada desde el pilar B y desde `/herramientas/`).
-- [ ] Grupos A y C: «Planes gratis de IA: qué te dan hoy». Tabla viva de los planes gratis de ChatGPT, Claude, Gemini,
+- [x] ✔ (07-12-2026) Grupos A y C: «Planes gratis de IA: qué te dan hoy» → `/herramientas/planes-gratis-ia/` (datos en
+  `src/data/planes-gratis-ia.ts`; enlazada desde `/herramientas/`, el pilar A y el generador de prompts). Hecha la
+  fusión: `/blog/alternativas-gratis-chatgpt-2026/` y `/blog/ia-gratis-silicon-valley/` redirigen a ella y sus enlaces
+  internos apuntan a la herramienta. Lo que se pedía: Tabla viva de los planes gratis de ChatGPT, Claude, Gemini,
   Copilot, DeepSeek y Mistral, con límites, precio en euros y disponibilidad en cada país hispanohablante. La revisa el
   repaso del día 20.
   **Al publicarla (aprobado por Jordi el 05-12-2026, mejora 3 del repaso a fondo):** juntar en ella

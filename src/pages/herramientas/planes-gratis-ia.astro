@@ -1,0 +1,265 @@
+---
+// Herramienta del mes de diciembre de 2026 (plan de crecimiento, docs/PLAN-CRECIMIENTO-NOV-2026.md, y docs/plan-seo.md,
+// «Herramientas del mes»: grupos A y C). Datos y fuentes en src/data/planes-gratis-ia.ts. Todo se calcula en el
+// navegador: no se envía nada. Recoge lo que seguía siendo cierto de /blog/alternativas-gratis-chatgpt-2026/ (fusionada
+// aquí el 07-12-2026 con el sí de Jordi del 05-12).
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import FaqSection from '~/components/FaqSection.astro';
+import { planes, paises, funciones, fuentes, consultado, faq } from '~/data/planes-gratis-ia';
+
+const title = 'Planes gratis de IA: qué te dan ChatGPT, Gemini y Claude';
+const description = 'Elige tu país y lo que necesitas y mira qué da hoy el plan gratis de ChatGPT, Claude, Gemini, Copilot, DeepSeek y Mistral, con sus límites y fuentes.';
+const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
+---
+
+<BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
+  <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <header>
+      <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
+      <h1>Planes gratis de IA: qué te dan hoy</h1>
+      <p class="entradilla">Elige tu país y lo que necesitas, y te decimos qué da gratis cada asistente: {planes.map((p) => p.nombre).join(', ').replace(/, ([^,]*)$/, ' y $1')}. Cada dato sale de su web oficial (precios, ayuda, privacidad y lista de países), consultada el {fecha}.</p>
+    </header>
+
+    <form id="planes" class="tarjeta" novalidate>
+      <label class="campo">
+        <span>1. ¿Desde qué país lo vas a usar?</span>
+        <select id="pais">
+          {paises.map((p) => <option value={p.id} selected={p.id === 'es'}>{p.nombre}</option>)}
+        </select>
+      </label>
+      <fieldset class="campo">
+        <legend>2. ¿Qué necesitas que tenga gratis? <small>(marca las que quieras; sin marcar, salen todos)</small></legend>
+        <div class="opciones">
+          {funciones.map((f) => <label><input type="checkbox" name="funcion" value={f.id} /> {f.nombre}</label>)}
+        </div>
+      </fieldset>
+    </form>
+
+    <section id="resultado" class="tarjeta" aria-live="polite">
+      <h2>Lo que te dan gratis</h2>
+      <p id="res-resumen"></p>
+      <div id="res-lista" class="lista"></div>
+      <p class="pequeno">«No consta» quiere decir que la web oficial no lo dice, no que no exista. Los planes gratis cambian a menudo: antes de decidir, mira el enlace oficial de cada uno. El orden (primero los que cumplen todo lo que marcaste y no excluyen tu país) es un criterio nuestro, no una recomendación de ninguna empresa.</p>
+    </section>
+
+    <script type="application/json" id="datos-planes" set:html={JSON.stringify({ planes, funciones, paises })}></script>
+
+    <article class="prosa guia">
+      <h2>Cómo leer el resultado</h2>
+      <ul>
+        <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Copilot, DeepSeek y Mistral no publican lista (solo excluyen países con sanciones o embargo, sin nombrarlos): por eso salen como «no consta» y no los quitamos del resultado.</li>
+        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Casi ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; las demás no dicen cada cuánto.</li>
+        <li><strong>Sin cuenta:</strong> ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo. Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué funciones da sin cuenta. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
+        <li><strong>Tus chats:</strong> si la empresa usa lo que escribes para entrenar sus modelos en el plan gratis y dónde se apaga, cuando lo publica.</li>
+        <li><strong>Si pagas:</strong> el primer plan de pago y el precio que publica su web: en euros si hay precio oficial para España y, si no, en dólares. Decimos si lleva impuestos solo cuando la web lo dice. En tu país el precio puede ser otro, o el plan puede no existir.</li>
+      </ul>
+
+      <h2>Todos los planes gratis, de un vistazo</h2>
+      <div class="tabla"><table>
+        <thead><tr><th>Asistente</th><th>Qué da gratis</th><th>Límite publicado</th><th>Cuenta y edad</th><th>Tus chats</th><th>Primer plan de pago</th></tr></thead>
+        <tbody>
+          {planes.map((p) => (
+            <tr><td><strong>{p.nombre}</strong><br /><small>{p.empresa}</small></td><td>{p.resumen}</td><td>{p.limite}</td><td>{p.cuenta}</td><td>{p.entrenamiento}</td><td>{p.pago}</td></tr>
+          ))}
+        </tbody>
+      </table></div>
+
+      <h2>Qué función trae gratis cada uno</h2>
+      <div class="tabla"><table>
+        <thead><tr><th>Función</th>{planes.map((p) => <th>{p.nombre}</th>)}</tr></thead>
+        <tbody>
+          {funciones.map((f) => (
+            <tr><td>{f.nombre}</td>{planes.map((p) => <td class={`estado-${p.funciones[f.id]}`}>{icono[p.funciones[f.id]]}</td>)}</tr>
+          ))}
+        </tbody>
+      </table></div>
+
+      <h2>Cuál elegir según lo que quieras hacer</h2>
+      <p>Es un criterio nuestro a partir de lo que publica cada empresa, no una recomendación de ninguna de ellas:</p>
+      <ul>
+        <li><strong>Una consulta rápida sin registrarte:</strong> ChatGPT, que se puede probar sin cuenta en los países admitidos, o la web de Gemini, que deja usar algunas funciones sin iniciar sesión.</li>
+        <li><strong>Investigar un tema con fuentes:</strong> Gemini (Deep Research está en el plan gratis, aunque puede no estar en horas de mucha demanda) o ChatGPT (investigación avanzada, limitada). En Claude y en Copilot no está gratis.</li>
+        <li><strong>Escribir y revisar documentos:</strong> Claude, con Artifacts, proyectos, memoria y archivos que crea y edita; o cualquiera de los otros si ya lo usas.</li>
+        <li><strong>Crear imágenes:</strong> Gemini (Nano Banana 2), ChatGPT y Copilot las crean gratis con límites; Mistral Vibe, «básicas».</li>
+        <li><strong>Que no entrenen con lo que escribes:</strong> Copilot dice que no lo hace en su app nueva. En los demás, apágalo antes de empezar (más abajo, en las preguntas).</li>
+      </ul>
+
+      <h2>Cuándo no usar ninguna</h2>
+      <ul>
+        <li><strong>Decisiones médicas, legales o de dinero:</strong> úsalas para preparar preguntas o resumir, pero la decisión la valida un profesional.</li>
+        <li><strong>Datos personales de otros o de clientes:</strong> mejor no: en cinco de los seis, lo que escribes puede usarse para entrenar si no lo apagas. Si no puedes evitarlo, quita antes nombres y datos; aquí explicamos <a href="/blog/2026-07-25-ia-local-oculta-datos/">cómo ocultar datos personales antes de usar una IA</a>.</li>
+        <li><strong>Privacidad máxima (salud, despachos, información de empresa):</strong> mejor un modelo en tu propio ordenador, sin enviar nada a la nube: lo contamos en la <a href="/blog/ia-local-sin-internet/">guía de IA local</a> y puedes ver qué cabe en tu equipo con <a href="/herramientas/ia-local-mi-ordenador/">esta calculadora</a>.</li>
+        <li><strong>Datos de última hora (precios, resultados, normas recién publicadas):</strong> aunque busquen en internet, comprueba la cifra en la fuente original.</li>
+      </ul>
+
+      <h2>Preguntas frecuentes</h2>
+      <FaqSection questionClass="pregunta" items={faq} />
+
+      <h2 id="fuentes">Fuentes</h2>
+      <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar; si algo no te cuadra, manda la web oficial.</p>
+      <ul>
+        {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
+      </ul>
+
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a>: qué da cada plan de Claude y cómo sacarle partido.</li>
+        <li><a href="/herramientas/generador-prompts/">Generador de prompts gratis y sin registro</a>: para pedirle bien las cosas a cualquiera de estas IA.</li>
+        <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude</a>: cuál elegir según la tarea.</li>
+        <li><a href="/blog/ia-local-sin-internet/">IA local y offline</a>: si prefieres que tus textos no salgan de tu ordenador.</li>
+      </ul>
+    </article>
+  </div>
+  <script>
+    type Estado = 'si' | 'no' | 'no-consta';
+    type Plan = { id: string; nombre: string; empresa: string; web: string; resumen: string; limite: string; cuenta: string; entrenamiento: string; pago: string; funciones: Record<string, Estado>; sinCuentaFunciones?: Record<string, Estado>; paises: Record<string, Estado>; notaPaises?: string };
+    const datos = JSON.parse(document.getElementById('datos-planes')?.textContent || '{}') as { planes: Plan[]; funciones: { id: string; nombre: string }[]; paises: { id: string; nombre: string }[] };
+    const form = document.getElementById('planes') as HTMLFormElement | null;
+    const pais = document.getElementById('pais') as HTMLSelectElement | null;
+    const lista = document.getElementById('res-lista');
+    const resumen = document.getElementById('res-resumen');
+    const texto: Record<Estado, string> = { si: 'Sí', no: 'No', 'no-consta': 'No consta' };
+    const nombreFuncion = (id: string) => datos.funciones.find((f) => f.id === id)?.nombre || id;
+
+    function el(tag: string, clase: string, contenido?: string) {
+      const n = document.createElement(tag);
+      if (clase) n.className = clase;
+      if (contenido !== undefined) n.textContent = contenido;
+      return n;
+    }
+
+    function dato(dl: HTMLElement, etiqueta: string, valor: string) {
+      dl.appendChild(el('dt', '', etiqueta));
+      dl.appendChild(el('dd', '', valor));
+    }
+
+    function calcular() {
+      if (!form || !pais || !lista || !resumen) return;
+      const p = pais.value;
+      const nombrePais = datos.paises.find((x) => x.id === p)?.nombre || p;
+      const marcadas = Array.from(form.querySelectorAll<HTMLInputElement>('input[name="funcion"]:checked')).map((i) => i.value);
+      const sinCuenta = marcadas.includes('sinCuenta');
+      // Si pides usarlo sin cuenta, cada función se mira como la dan sin cuenta (si la fuente lo dice).
+      const estadoDe = (plan: Plan, id: string): Estado => (sinCuenta && id !== 'sinCuenta' && plan.sinCuentaFunciones?.[id]) || plan.funciones[id] || 'no-consta';
+      const filas = datos.planes.map((plan, orden) => {
+        const enPais: Estado = plan.paises[p] || 'no-consta';
+        const estados = marcadas.map((f) => estadoDe(plan, f));
+        const sies = estados.filter((e) => e === 'si').length;
+        // Un país «no consta» (empresa sin lista publicada) no descarta el plan; uno que no está en la lista, sí.
+        const cumple = enPais !== 'no' && sies === marcadas.length;
+        return { plan, orden, enPais, sies, cumple };
+      });
+      const rango: Record<Estado, number> = { si: 2, 'no-consta': 1, no: 0 };
+      filas.sort((a, b) => Number(b.cumple) - Number(a.cumple) || rango[b.enPais] - rango[a.enPais] || b.sies - a.sies || a.orden - b.orden);
+
+      lista.innerHTML = '';
+      for (const f of filas) {
+        const tarjeta = el('div', `plan ${f.cumple && marcadas.length ? 'plan-cumple' : f.enPais === 'no' ? 'plan-fuera' : ''}`);
+        const cabeza = el('div', 'plan-cabeza');
+        const titulo = el('h3', '', f.plan.nombre);
+        titulo.appendChild(el('small', '', ` · ${f.plan.empresa}`));
+        cabeza.appendChild(titulo);
+        const pastilla = f.enPais === 'si' ? `En ${nombrePais}: sí` : f.enPais === 'no' ? `En ${nombrePais}: no está` : `En ${nombrePais}: no consta`;
+        cabeza.appendChild(el('span', `pastilla estado-${f.enPais}`, pastilla));
+        tarjeta.appendChild(cabeza);
+        if (f.enPais !== 'si' && f.plan.notaPaises) tarjeta.appendChild(el('p', 'nota', f.plan.notaPaises));
+        if (marcadas.length) {
+          const ul = el('ul', 'marcadas');
+          for (const id of marcadas) {
+            const e: Estado = estadoDe(f.plan, id);
+            const li = el('li', `estado-${e}`);
+            li.appendChild(el('strong', '', `${texto[e]}: `));
+            li.appendChild(document.createTextNode(nombreFuncion(id) + (sinCuenta && id !== 'sinCuenta' && f.plan.sinCuentaFunciones?.[id] ? ' (sin cuenta)' : '')));
+            ul.appendChild(li);
+          }
+          tarjeta.appendChild(ul);
+        }
+        tarjeta.appendChild(el('p', '', f.plan.resumen));
+        const dl = el('dl', '');
+        dato(dl, 'Límite', f.plan.limite);
+        dato(dl, 'Cuenta', f.plan.cuenta);
+        dato(dl, 'Tus chats', f.plan.entrenamiento);
+        dato(dl, 'Si pagas', f.plan.pago);
+        tarjeta.appendChild(dl);
+        const a = el('a', 'enlace', `Web oficial de ${f.plan.nombre}`) as HTMLAnchorElement;
+        a.href = f.plan.web;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        tarjeta.appendChild(a);
+        lista.appendChild(tarjeta);
+      }
+
+      const cumplen = filas.filter((f) => f.cumple);
+      const nombres = (lista: typeof filas) => lista.map((f) => f.plan.nombre).join(', ').replace(/, ([^,]*)$/, ' y $1');
+      const enLista = filas.filter((f) => f.enPais === 'si');
+      const sinLista = filas.filter((f) => f.enPais === 'no-consta');
+      const fuera = filas.filter((f) => f.enPais === 'no');
+      if (!marcadas.length) {
+        const partes = [];
+        if (enLista.length) partes.push(`según su lista oficial de países, ${enLista.length === 1 ? 'está' : 'están'} ${nombres(enLista)}`);
+        if (sinLista.length) partes.push(`${nombres(sinLista)} no ${sinLista.length === 1 ? 'publica' : 'publican'} lista`);
+        if (fuera.length) partes.push(`${nombres(fuera)} no ${fuera.length === 1 ? 'está' : 'están'} en su lista`);
+        resumen.textContent = `En ${nombrePais}, ${partes.join('; ')}. Marca lo que necesitas para afinar.`;
+      } else if (cumplen.length) {
+        let texto = `En ${nombrePais}, ${cumplen.length === 1 ? 'uno cumple' : `${cumplen.length} cumplen`} todo lo que marcaste: ${nombres(cumplen)}.`;
+        const dudosos = cumplen.filter((f) => f.enPais === 'no-consta');
+        if (dudosos.length) texto += ` Ojo: ${nombres(dudosos)} no ${dudosos.length === 1 ? 'publica' : 'publican'} lista de países; solo ${dudosos.length === 1 ? 'dice' : 'dicen'}, sin nombrarlos, que no se ${dudosos.length === 1 ? 'puede' : 'pueden'} usar donde lo impidan las sanciones o los embargos (mira su nota).`;
+        resumen.textContent = texto;
+      } else {
+        resumen.textContent = `Ningún plan gratis cumple todo lo que marcaste en ${nombrePais}. Abajo van primero los que más se acercan.`;
+      }
+      if (sinCuenta && marcadas.length > 1) resumen.textContent += ' Sin cuenta no tienes todas las funciones: Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué da ChatGPT sin cuenta.';
+    }
+
+    form?.addEventListener('change', calcular);
+    calcular();
+  </script>
+</BaseLayout>
+
+<style>
+  .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
+  .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
+  .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
+  .tarjeta { margin-top: 28px; border: 1px solid var(--linea); background: var(--superficie); border-radius: 16px; padding: 20px; }
+  .tarjeta h2 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 24px; color: var(--tinta); }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend, .campo > span { display: block; font-weight: 700; color: var(--tinta); margin-bottom: 8px; }
+  .campo { display: block; margin-top: 18px; }
+  .campo:first-child { margin-top: 0; }
+  .campo small { display: block; font-weight: 400; color: var(--tinta-3); font-size: 14px; }
+  .opciones { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .opciones label { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; cursor: pointer; color: var(--tinta); background: var(--fondo); }
+  select { width: 100%; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+  #res-resumen { margin-top: 8px; font-size: 17px; color: var(--tinta); }
+  .lista { display: grid; gap: 14px; margin-top: 16px; }
+  /* Las tarjetas del resultado las crea el script: por eso estos selectores son globales (dentro de .herramienta). */
+  .herramienta :global(.plan) { border: 1px solid var(--linea); border-radius: 12px; padding: 14px 16px; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.55; }
+  .herramienta :global(.plan-cumple) { border-color: var(--ok); }
+  .herramienta :global(.plan-fuera) { opacity: .65; }
+  .herramienta :global(.plan-cabeza) { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; justify-content: space-between; }
+  .herramienta :global(.plan h3) { font-weight: 800; font-size: 19px; color: var(--tinta); margin: 0; }
+  .herramienta :global(.plan h3 small) { font-weight: 400; font-size: 14px; color: var(--tinta-3); }
+  .herramienta :global(.pastilla) { font-size: 13px; font-weight: 700; border-radius: 999px; padding: 2px 10px; border: 1px solid currentColor; }
+  .herramienta :global(.plan p) { margin-top: 8px; }
+  .herramienta :global(.plan .nota) { font-size: 14px; color: var(--tinta-3); }
+  .herramienta :global(.marcadas) { margin-top: 8px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .herramienta :global(.plan dl) { margin-top: 8px; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+  .herramienta :global(.plan dt) { font-weight: 700; color: var(--tinta-2); }
+  .herramienta :global(.plan dd) { margin: 0; }
+  .herramienta :global(.enlace) { display: inline-block; margin-top: 10px; font-weight: 700; color: var(--marca); }
+  .herramienta :global(.estado-si) { color: var(--ok); }
+  .herramienta :global(.estado-no) { color: var(--tinta-3); }
+  .herramienta :global(.estado-no-consta) { color: var(--aviso); }
+  .herramienta :global(.marcadas li) { font-size: 14px; }
+  .tabla { overflow-x: auto; margin-top: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
+  .herramienta td.estado-si { color: var(--ok); font-weight: 700; }
+  .herramienta td.estado-no { color: var(--tinta-3); }
+  .herramienta td.estado-no-consta { color: var(--aviso); }
+  .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
+  .guia { margin-top: 36px; }
+  .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+  @media (max-width: 520px) { .herramienta :global(.plan dl) { grid-template-columns: 1fr; } }
+</style>

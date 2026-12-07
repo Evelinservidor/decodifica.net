@@ -38,6 +38,8 @@ export const GET: APIRoute = () => {
     link('NotebookLM vs Perplexity', '/herramientas/notebooklm-vs-perplexity/', 'trabajar con documentos propios frente a buscar en la web.'),
     link('Gamma vs Canva AI', '/herramientas/gamma-vs-canva-ai/', 'presentaciones con IA: estructura frente a diseño visual.'),
     link('Generador de prompts', '/herramientas/generador-prompts/', 'ayuda a escribir prompts por tarea, contexto y resultado esperado, sin enviar datos a ninguna API.'),
+    link('Planes gratis de IA', '/herramientas/planes-gratis-ia/', 'qué da hoy el plan gratis de ChatGPT, Claude, Gemini, Copilot, DeepSeek y Mistral según tu país: límites, cuenta, entrenamiento y primer plan de pago, con fuentes oficiales.'),
+    link('¿Qué IA local puede mover tu ordenador?', '/herramientas/ia-local-mi-ordenador/', 'calculadora: según tu memoria y tu tarjeta gráfica, qué modelos abiertos caben (Gemma 4, Qwen 3.5, gpt-oss, Llama y más), con cifras de Ollama.'),
     '',
     '## Flujos de trabajo',
     '',

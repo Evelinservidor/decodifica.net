@@ -35,7 +35,7 @@ export const toolComparisons: ToolComparison[] = [
     relatedLinks: [
       { label: 'ChatGPT Work: cuándo usarlo en lugar del chat normal', href: '/blog/chatgpt-work-archivos-a-entregables/' },
       { label: 'Ficha de Manus', href: '/herramientas/manus/' },
-      { label: 'Alternativas gratis a ChatGPT', href: '/blog/alternativas-gratis-chatgpt-2026/' },
+      { label: 'Planes gratis de IA: qué te dan hoy', href: '/herramientas/planes-gratis-ia/' },
       { label: 'ChatGPT vs Claude', href: '/herramientas/chatgpt-vs-claude/' },
     ],
     sources: [
