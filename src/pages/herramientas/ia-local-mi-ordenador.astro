@@ -4,6 +4,7 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
 import { modelos, familias, fuentes, consultado, margenSistemaGb, margenGraficaGb } from '~/data/ia-local-modelos';
+import { amazonActivo, amazonBusqueda, avisoAmazon } from '~/data/afiliados';
 
 const title = '¿Qué IA local puede mover tu ordenador? Calculadora';
 const description = 'Pon tu RAM y tu tarjeta gráfica y mira qué modelos caben: Gemma 4, Qwen 3.5, gpt-oss, Llama, DeepSeek-R1 y más, con cifras de Ollama. Gratis.';
@@ -89,6 +90,18 @@ const cifra = (m: { gb: [number, number] }) => (m.gb[0] === m.gb[1] ? `${gb(m.gb
       </ul>
       <p><strong>Los márgenes son una regla prudente nuestra, no una cifra oficial:</strong> {margenSistemaGb} GB de la RAM para el sistema y los programas abiertos, y {margenGraficaGb} GB de la gráfica para el contexto, que según Ollama pide más memoria cuanto más grande es. Ninguna de las fuentes da un margen exacto. Si cierras todo lo demás, puede caberte algo más; si tienes el navegador lleno de pestañas, algo menos.</p>
       <p><strong>Qué gráficas usa Ollama:</strong> las NVIDIA con «compute capability» 5.0 o superior y controlador 550 o posterior (las de 5.0 a 6.2 piden el 570), y las AMD Radeon de su lista oficial. Además, en Windows y Linux puede usar otras gráficas (por ejemplo, Intel o AMD que no están en la lista) a través de Vulkan, que viene activado; en Windows, la mayoría de los controladores ya lo traen, y en Linux puede hacer falta instalarlo. Si tu gráfica no sirve con ninguna de las dos vías, elige «sin tarjeta gráfica aparte».</p>
+
+      {amazonActivo && (
+        <aside class="afiliado-amazon">
+          <h3>¿Te falta memoria?</h3>
+          <p>Antes de comprar nada, prueba un tamaño más pequeño del modelo: suele bastar. Si aun así quieres ampliar, en muchos ordenadores de sobremesa y en algunos portátiles se puede añadir RAM (mira en el manual de tu equipo qué tipo admite y cuánta como máximo; en los Mac con chip Apple no se puede). Para ir rápido con modelos medianos, lo que más ayuda es una tarjeta gráfica con más memoria.</p>
+          <ul>
+            <li><a href={amazonBusqueda('memoria RAM DDR4 32GB')} target="_blank" rel="sponsored noopener" data-track="affiliate_amazon_click" data-track-label="ram-ddr4">Memoria RAM DDR4 de 32 GB en Amazon</a> · <a href={amazonBusqueda('memoria RAM DDR5 32GB')} target="_blank" rel="sponsored noopener" data-track="affiliate_amazon_click" data-track-label="ram-ddr5">DDR5 de 32 GB</a> (comprueba cuál usa tu equipo; para portátil, «SO-DIMM»)</li>
+            <li><a href={amazonBusqueda('tarjeta gráfica 16GB')} target="_blank" rel="sponsored noopener" data-track="affiliate_amazon_click" data-track-label="grafica-16gb">Tarjetas gráficas de 16 GB en Amazon</a> (comprueba antes que es compatible con Ollama: arriba, «Qué gráficas usa Ollama»)</li>
+          </ul>
+          <p class="nota-afiliado">Enlaces de afiliado. {avisoAmazon} A ti no te cuesta más. <a href="/aviso-legal/#afiliados">Más información</a>.</p>
+        </aside>
+      )}
 
       <h2>Qué pide cada programa</h2>
       <p>Según la documentación de LM Studio (consultada el {fecha}):</p>
@@ -264,6 +277,9 @@ const cifra = (m: { gb: [number, number] }) => (m.gb[0] === m.gb[1] ? `${gb(m.gb
 </BaseLayout>
 
 <style>
+  .afiliado-amazon { margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid rgba(148,163,184,.35); border-radius: .75rem; }
+  .afiliado-amazon h3 { margin-top: 0; }
+  .afiliado-amazon .nota-afiliado { font-size: .8rem; opacity: .8; }
   .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
   .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
   .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
