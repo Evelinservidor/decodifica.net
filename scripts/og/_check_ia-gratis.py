@@ -25,7 +25,6 @@ for anti in ['Sora', 'Veo 3', 'Kling', 'Ray-Ban Meta', 'microchips', 'cortometra
 print('6. Internal links:')
 print('  /recursos:', '/recursos' in data)
 print('  /blog/alternativas-gratis-chatgpt-2026:', '/blog/alternativas-gratis-chatgpt-2026' in data)
-print('  buttondown (newsletter):', 'buttondown' in data)
 print()
 print('7. Total words (rough):', len(data.split()))
 print('8. File size bytes:', len(open(path, "rb").read()))

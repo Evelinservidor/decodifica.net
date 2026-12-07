@@ -31,7 +31,7 @@ Reglas para que ChatGPT, Claude, Gemini, Perplexity y Copilot entiendan la web y
 4. **llms.txt.** `/llms.txt` se genera solo en cada build con todos los artículos (`src/pages/llms.txt.ts`). Si se añade una sección nueva importante de la web (no un artículo), añadirla a mano en ese archivo.
 5. **Robots.** No tocar `public/robots.txt` para bloquear robots de buscadores de IA (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, bingbot) sin que lo decida Jordi.
 6. **/sobre/ dice la verdad.** La página explica que Jordi aprueba cada artículo nuevo y que las correcciones pequeñas se publican tras pasar las revisiones automáticas (07-12-2026). Si «Publicar sola» pasa a SÍ para los artículos nuevos, cambiar esa frase en `src/pages/sobre.astro` (y la de la caja del autor en `src/components/Articulo.astro`) en el mismo pull request.
-7. **Sin boletín.** El boletín por email se cerró el 07-12-2026 (Jordi): no añadir formularios de email ni prometer «te lo enviamos por correo» en ninguna página.
+7. **Sin formularios de email.** La web no recoge emails (Jordi, 07-12-2026): no añadir formularios de suscripción ni prometer «te lo enviamos por correo» en ninguna página.
 
 ## El plan SEO en los otros agentes
 

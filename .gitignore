@@ -61,6 +61,5 @@ $RECYCLE.BIN/
 # Local scratch
 __trash__/
 docs/backups/
-data/buttondown_emails.json
 gsc-report.txt
 public/og/blog/_*.py

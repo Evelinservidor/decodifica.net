@@ -47,7 +47,6 @@ REQUIRED_PATHS = [
     "/herramientas/deepseek/",
     "/recursos/",
     "/lead-magnets/workflows-ia-dia-a-dia.pdf",
-    "/newsletter/",
     "/comunidad/",
     "/contacto/",
     "/quienes-somos/",

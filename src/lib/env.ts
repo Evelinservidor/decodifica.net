@@ -5,7 +5,6 @@ const emptyToUndefined = (value: unknown) => (value === '' ? undefined : value);
 const envSchema = z.object({
   PUBLIC_SUPABASE_URL: z.preprocess(emptyToUndefined, z.string().url().catch('')),
   PUBLIC_SUPABASE_ANON_KEY: z.preprocess(emptyToUndefined, z.string().optional().default('')),
-  PUBLIC_BUTTONDOWN_USERNAME: z.preprocess(emptyToUndefined, z.string().optional().default('decodifica')),
   PUBLIC_SITE_URL: z.preprocess(emptyToUndefined, z.string().url().default('https://decodifica.net')),
   PUBLIC_SITE_NAME: z.preprocess(emptyToUndefined, z.string().default('Decodifica')),
 });
