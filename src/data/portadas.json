@@ -227,14 +227,14 @@
     "alt": "Logos de DeepSeek, Qwen y Kimi, tres asistentes de IA chinos que se pueden usar gratis"
   },
   "gpt-live-voz-chatgpt": {
-    "plantilla": "novedad",
+    "plantilla": "herramienta",
     "logos": [
       "openai"
     ],
     "gancho": "Voces nuevas *en español*",
-    "etiqueta": "Nuevo · 15-10-2026",
+    "etiqueta": "Modo de voz",
     "fondo": "rosa",
-    "alt": "Logo de OpenAI, la empresa de ChatGPT, en una ficha sobre fondo rosa"
+    "alt": "Logo de OpenAI, la empresa de ChatGPT, sobre fondo rosa: guía de GPT-Live, las voces en español de ChatGPT y sus límites por plan"
   },
   "ia-crea-presentaciones-completas": {
     "plantilla": "lista",
