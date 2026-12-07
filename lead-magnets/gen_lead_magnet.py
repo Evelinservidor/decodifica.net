@@ -22,7 +22,7 @@ GRAY = HexColor('#9ca3af')
 GREEN = HexColor('#10b981')
 DARK_GRAY = HexColor('#374151')
 
-OUTPUT = r'D:\gpt decodifica\_web\decodifica.net\lead-magnets\50-prompts-ia.pdf'
+OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public', 'lead-magnets', '50-prompts-ia.pdf')
 VERSION = '1.1'
 UPDATED = '10 de julio de 2026'
 UPDATED_SHORT = '10/07/2026'
@@ -143,10 +143,9 @@ comprueba los datos y revisa siempre el resultado antes de utilizarlo o comparti
 cta_text = """
 ¿TE HA GUSTADO ESTE PDF?
 
-Cada semana compartimos una tarea real, las herramientas que merece la pena
-comparar, un proceso práctico y el fallo que conviene evitar. Suscríbete:
+En la web tienes más guías prácticas, gratis y con sus fuentes:
 
-    https://buttondown.com/decodifica
+    https://decodifica.net
 
 Versión {version} · Actualizada el {updated}
 Recurso canónico: {canonical_url}

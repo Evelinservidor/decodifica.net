@@ -185,6 +185,6 @@ story.append(Paragraph('Fuentes', h1))
 for src in SOURCES:
     story.append(Paragraph('· ' + escape(src), body))
 story.append(Spacer(1, 1*cm))
-story.append(Paragraph('Recibe guías como esta por email: decodifica.net/newsletter/', intro))
+story.append(Paragraph('Más guías como esta, gratis, en decodifica.net', intro))
 doc.build(story, onFirstPage=on_cover, onLaterPages=on_page)
 print('PDF generado:', os.path.abspath(OUTPUT))

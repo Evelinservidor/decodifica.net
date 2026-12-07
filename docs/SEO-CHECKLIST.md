@@ -66,7 +66,6 @@ Marca cada item cuando esté verificado. Si falla algún item crítico, no commi
 ## Engagement
 
 - [ ] CTA claro al final:
-  - Suscripción newsletter
   - Link a post relacionado
   - Link a pillar page si aplica
   - Link al video original si es ampliación

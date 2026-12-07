@@ -17,8 +17,8 @@ DARK_BG = HexColor('#0a0a0a')
 GRAY = HexColor('#9ca3af')
 GREEN = HexColor('#10b981')
 
-OUTPUT = r'D:\gpt decodifica\_web\decodifica.net\lead-magnets\workflows-ia-dia-a-dia.pdf'
-PROMPTS_DIR = r'D:\gpt decodifica\_web\decodifica.net\lead-magnets\prompts'
+OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public', 'lead-magnets', 'workflows-ia-dia-a-dia.pdf')
+PROMPTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'prompts')
 VERSION = '1.1'
 UPDATED = '10 de julio de 2026'
 UPDATED_SHORT = '10/07/2026'
@@ -157,9 +157,8 @@ comprueba los datos y revisa siempre el resultado antes de utilizarlo.
 cta_text = """
 ¿TE HA GUSTADO ESTE PDF?
 
-Cada semana compartimos una tarea real, varias herramientas, un proceso práctico
-y el fallo que conviene evitar. Suscríbete:
-    https://buttondown.com/decodifica
+En la web tienes más guías prácticas, gratis y con sus fuentes:
+    https://decodifica.net
 
 Versión {version} · Actualizada el {updated}
 Recurso canónico: {canonical_url}

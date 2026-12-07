@@ -43,13 +43,13 @@ class WebHealthLinkTests(unittest.TestCase):
     def test_ignores_external_and_non_http_links(self) -> None:
         self.assertIsNone(
             normalize_internal_path(
-                "https://buttondown.com/decodifica",
+                "https://example.org/decodifica",
                 "https://decodifica.net/",
                 "https://decodifica.net",
             )
         )
         self.assertIsNone(normalize_internal_path("mailto:hola@decodifica.net", "https://decodifica.net/", "https://decodifica.net"))
-        self.assertIsNone(normalize_internal_path("#newsletter", "https://decodifica.net/", "https://decodifica.net"))
+        self.assertIsNone(normalize_internal_path("#indice", "https://decodifica.net/", "https://decodifica.net"))
 
     def test_maps_built_html_routes(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -66,7 +66,7 @@ class WebHealthLinkTests(unittest.TestCase):
             page.write_text(
                 """
                 <a href="/lead-magnets/workflows.pdf?download=1">PDF</a>
-                <a href="../newsletter/">Newsletter</a>
+                <a href="../contacto/">Contacto</a>
                 <a href="https://www.decodifica.net/herramientas/#top">Herramientas</a>
                 <a href="https://example.com/external">External</a>
                 """,
@@ -76,9 +76,9 @@ class WebHealthLinkTests(unittest.TestCase):
             self.assertEqual(
                 collect_built_internal_paths(repo, "https://decodifica.net"),
                 [
+                    "/contacto/",
                     "/herramientas/",
                     "/lead-magnets/workflows.pdf",
-                    "/newsletter/",
                 ],
             )
 

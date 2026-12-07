@@ -1,24 +1,21 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 5 de diciembre de 2026 (juntar páginas que se pisan y noindex, mejoras 3 y 8 del repaso).
+Última actualización: 7 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
-- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026), sin boletín: cerrado el 07-12-2026).
+- Web: `Evelinservidor/decodifica.net` (Astro + Tailwind, GitHub Pages detrás de Cloudflare, visitas con Cloudflare Web Analytics (sin cookies, desde el 05-12-2026)).
 - Estrategia y operaciones (privado, foto del 15-07-2026, solo como referencia de criterio): `Evelinservidor/decodifica-ops` (`_strategy/`, `_web/SEO-RULES.md`, `_web/scripts/seo_preflight.py`).
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
 
-## Boletín cerrado (07-12-2026, decisión de Jordi)
+## 07-12-2026
 
-- Fuera el formulario de Buttondown de todas las páginas (artículos, portada, guías, herramientas, recursos, /redes/), del
-  menú y del pie; borrado `src/components/NewsletterForm.astro`; /empieza/ ya no promete «el plan completo por email».
-- `/newsletter/` se queda como aviso «el boletín está cerrado» (noindex, fuera del sitemap, sin enlaces); `/comunidad/`,
-  `/comunidad/hilo/` y `/login/` redirigen ahora a `/blog/`.
-- /sobre/ y la caja del autor: Jordi aprueba cada artículo nuevo; las correcciones pequeñas salen tras las revisiones automáticas.
-- Privacidad y cookies al día. Los scripts `scripts/buttondown_*.py` y los documentos viejos del boletín se dejan (no los
-  ejecuta nada). Cerrar la cuenta o borrar la lista de Buttondown lo hace Jordi.
+- 07-12-2026: boletín eliminado del todo (decisión de Jordi). `/newsletter/` lleva a la portada; `/comunidad/`,
+  `/comunidad/hilo/` y `/login/` llevan a `/blog/`. La web no recoge emails: `scripts/seo_preflight.py` da error si
+  alguien vuelve a poner un formulario de suscripción.
+
 ## Plan aprobado por Jordi
 
 1. **Fase 1 · Dejar la web impecable** — **publicada el 06-10-2026** (pull request #6 fusionado; comprobado en línea).
@@ -68,7 +65,7 @@ dinero y riesgos. **Fase 1: del 9 al 30 de noviembre.**
 
 - Vídeos privados del canal antiguo quitados de 13 artículos (incrustados, tarjetas «ver el vídeo», párrafos y citas en JSON-LD). Se mantienen los vídeos públicos de terceros que se citan como fuente (PewDiePie, canales «IA PRACTICA» e «Inteligencia Artificial»).
 - Enlaces al canal antiguo eliminados: pie de página, contacto, `sameAs` del JSON-LD, `site-config.ts`, `llms.txt`. La página `/decodifica/` (canal de YouTube) redirige a `/sobre/`.
-- Comunidad y registro (Supabase ya no existe): `/comunidad/`, `/comunidad/hilo/` y `/login/` redirigen a `/newsletter/`; fuera del menú, del pie y de las llamadas a la acción; borrado `public/auth/` (configuración del proyecto Supabase muerto); privacidad y cookies sin cuentas ni comunidad.
+- Comunidad y registro (Supabase ya no existe): `/comunidad/`, `/comunidad/hilo/` y `/login/` redirigen a `/blog/`; fuera del menú, del pie y de las llamadas a la acción; borrado `public/auth/` (configuración del proyecto Supabase muerto); privacidad y cookies sin cuentas ni comunidad.
 - Tres páginas «sobre nosotros» → una: `/sobre/` reúne quién está detrás + método editorial; `/quienes-somos/` y `/decodifica/` redirigen allí.
 - Tildes restauradas en ~950 palabras de 48 archivos (textos visibles, sin tocar código ni URLs) y en encabezados («Qué cambia», «Por qué importa»…).
 - Portada: el contador de workflows dice el número real (5).
@@ -88,7 +85,7 @@ dinero y riesgos. **Fase 1: del 9 al 30 de noviembre.**
 - Limpieza de texto de plantilla, primera persona sin respaldo y restos de guion de vídeo en 12 artículos; descripciones nuevas (ninguna termina en «...»); `modifiedDate` 2026-10-06 en todo lo reescrito.
 - `alternativas-fable-5`: la suspensión de Fable 5 (12-06-2026, directiva de exportación de EE. UU.) y su vuelta (01-07-2026) están confirmadas en anthropic.com/news; el artículo lo cuenta con esas fuentes.
 - Enlaces internos apuntan directamente a las guías fusionadas. Comprobado: 0 enlaces internos rotos en la web construida.
-- Quitadas las últimas referencias a «vídeos» del canal antiguo en portada, recursos y newsletter.
+- Quitadas las últimas referencias a «vídeos» del canal antiguo en portada y recursos.
 
 ## Portadas e imágenes (14-10-2026, rama `agente/portadas-ctr`)
 
@@ -102,7 +99,7 @@ dinero y riesgos. **Fase 1: del 9 al 30 de noviembre.**
 ## Rediseño de la web (14-10-2026, rama `agente/rediseno`, pull request #14)
 
 - Jordi eligió entre 3 propuestas la **A, «Revista luminosa»**: fondo claro, las portadas ponen el color, con modo oscuro opcional. Maquetas, investigación, capturas y comprobaciones en `docs/rediseno/README.md`.
-- Plantilla común de los artículos `src/components/Articulo.astro`: cabecera, «Respuesta rápida» (a partir del «En resumen:»), índice, boletín antes de las fuentes, recursos, autor y relacionados con portada. Cajas `Caja.astro` (consejo, ojo y nota). Cada artículo lleva `const tema` (`src/lib/temas.ts`). «Lo más leído» sale de Search Console (`src/lib/mas-leidos.ts`).
+- Plantilla común de los artículos `src/components/Articulo.astro`: cabecera, «Respuesta rápida» (a partir del «En resumen:»), índice, fuentes, recursos, autor y relacionados con portada. Cajas `Caja.astro` (consejo, ojo y nota). Cada artículo lleva `const tema` (`src/lib/temas.ts`). «Lo más leído» sale de Search Console (`src/lib/mas-leidos.ts`).
 - Se cambió `docs/AGENTE-SEMANAL.md` («Cómo se escribe un artículo con el diseño nuevo») y `scripts/seo_preflight.py` da error si falta `<Articulo>` o `tema`.
 - SEO idéntico (títulos, descripciones, datos estructurados, sitemap, `llms.txt` y robots); 0 problemas de accesibilidad; LCP en el móvil por debajo de 0,75 s.
 - Pendiente: que Jordi lo apruebe y se fusione (con «Publicar sola: NO» no se fusiona solo). Faltan resúmenes en 4 artículos (`2026-07-17-hermes-agent-chino`, `2026-07-22-nano-banana-1000-prompts`, `5-atajos-ia-gratis` y `gpt-live-voz-chatgpt`); que los añada el agente semanal con fuentes.
@@ -342,8 +339,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Bionic 1.2.4 (03-12) trae conectores de Gmail, Drive y Calendar.
 - **05-12-2026 (repaso a fondo, encargo de Jordi):** rama `estudio/repaso-2026-12-05`, pull request propio (espera a
   Jordi; no se fusiona solo). Informe: `docs/informes/REPASO-A-FONDO-2026-12-05.md` (tabla por artículo, grupos,
-  competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, bloque del
-  boletín sin «cada sábado», frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».
+  competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».
   Ningún artículo tocado.
   - Para Jordi: pedir indexación a mano de 7 páginas revisadas que Google no ha releído (lista en el informe); decidir
     las fusiones (Qwen Code, NotebookLM, presentaciones, Kimi K3, alternativas gratis a ChatGPT), los noindex, la
@@ -388,7 +384,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     (token `6665845c…`), pero la cabecera `Content-Security-Policy`, que pone Cloudflare (no está en el repo), lo
     bloquea: no permite `static.cloudflareinsights.com`. Hasta que Jordi la cambie en Cloudflare, **no se cuenta nada**.
     Cabecera nueva (sin plausible.io; con Cloudflare en `script-src` y `connect-src`):
-    `default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://esm.sh; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co https://esm.sh; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self' https://buttondown.com https://*.buttondown.com; upgrade-insecure-requests`
+    `default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; img-src 'self' data: https:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://esm.sh; connect-src 'self' https://cloudflareinsights.com https://*.supabase.co https://esm.sh; frame-src https://www.youtube-nocookie.com https://www.youtube.com; form-action 'self'; upgrade-insecure-requests`
     No se ha añadido el script a mano con el token `a33a65e5…` que propuso Jarvis: la misma cabecera lo bloquearía y,
     con la inyección automática activa, habría dos medidores con tokens distintos. Si Jordi prefiere el manual, hay que
     desactivar antes la automática en Cloudflare.

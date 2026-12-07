@@ -9,7 +9,6 @@ Sitio web oficial del proyecto Decodifica. Construido con [Astro](https://astro.
 - **Framework**: [Astro 4](https://astro.build) (SSG con islands)
 - **Styling**: [Tailwind CSS 3](https://tailwindcss.com)
 - **Backend**: [Supabase](https://supabase.com) (Auth, DB, Storage, Realtime)
-- **Newsletter**: [Buttondown](https://buttondown.com)
 - **Analytics**: [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) (instalación automática desde Cloudflare, sin cookies)
 - **Hosting**: [GitHub Pages](https://pages.github.com)
 - **CI/CD**: GitHub Actions
@@ -43,7 +42,6 @@ decodifica.net/
 - Node.js >= 20
 - npm >= 10
 - Cuenta en [Supabase](https://supabase.com) (gratis)
-- Cuenta en [Buttondown](https://buttondown.com) (gratis)
 
 ### Instalación
 
@@ -59,7 +57,7 @@ npm install
 cp .env.example .env.local
 
 # Editar .env.local con tus credenciales reales
-# (SUPABASE_URL, SUPABASE_ANON_KEY, BUTTONDOWN_USERNAME)
+# (SUPABASE_URL, SUPABASE_ANON_KEY)
 
 # Arrancar dev server
 npm run dev

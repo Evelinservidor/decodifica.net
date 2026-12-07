@@ -40,7 +40,6 @@ jobs:
         env:
           PUBLIC_SUPABASE_URL: ${{ secrets.PUBLIC_SUPABASE_URL }}
           PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.PUBLIC_SUPABASE_ANON_KEY }}
-          PUBLIC_BUTTONDOWN_USERNAME: ${{ secrets.PUBLIC_BUTTONDOWN_USERNAME }}
         run: npm run build
 
       - name: Upload artifact

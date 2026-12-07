@@ -88,7 +88,7 @@ Yo redacto el post completo, Jordi valida y publica.
 - Secciones (5-7), cada una 200-400 palabras
 - Tabla comparativa o resumen al final
 - FAQ con 5-8 preguntas (schema FAQ obligatorio)
-- Conclusión + CTA newsletter
+- Conclusión + enlaces a guías relacionadas
 - **Longitud:** 2000-3500 palabras
 
 **Las 2-3 pillars planificadas:**

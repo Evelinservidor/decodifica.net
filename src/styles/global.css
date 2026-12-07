@@ -276,16 +276,8 @@ button.bg-brand-500:hover {
   transition: opacity 200ms ease;
 }
 
-.newsletter-card {
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 5%), 0 26px 70px rgb(0 0 0 / 16%);
-}
-
 .text-link {
   transition: color 180ms ease, transform 180ms var(--ease-out-emil);
-}
-
-.newsletter-input {
-  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
 }
 
 .site-main a[class~='border'][class~='bg-dark-800'],
@@ -351,8 +343,7 @@ button.bg-brand-500:hover {
 
 @media (max-width: 639px) {
 
-  .newsletter-card,
-.surface-panel,
+  .surface-panel,
 .site-main :where(section,
 aside,
 article,
@@ -419,8 +410,7 @@ octubre de 2026).
 .text-cta-400) { color: #c2410c !important; }
 :root:not([data-theme='dark']) .text-link:hover { color: #3730a3; }
 :root:not([data-theme='dark']) :is(.interactive-card,
-.surface-panel,
-.newsletter-card) { box-shadow: 0 1px 2px rgb(18 20 42 / 5%); }
+.surface-panel) { box-shadow: 0 1px 2px rgb(18 20 42 / 5%); }
 
 .contenedor { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 16px; }
 @media (min-width: 768px) { .contenedor { padding-inline: 32px; } }
@@ -481,8 +471,6 @@ h3) { margin-top: 6px; font-size: clamp(25px, 6.5vw, 38px); line-height: 1.12; }
 .fondo-azul { background: linear-gradient(135deg, #082f49, #0284c7); }
 .fondo-naranja { background: linear-gradient(135deg, #7c2d12, #ea580c); }
 .fondo-noche { background: linear-gradient(135deg, #080a14, #312e81); }
-.bloque-boletin { border-radius: 18px; padding: 24px; color: #fff; background: linear-gradient(135deg, #1e1b4b, #4f46e5); }
-.bloque-boletin p { color: #dfe3ff; }
 
 /* ---------------------------- Artículo ---------------------------- */
 .articulo-miga { font-size: 14px; color: var(--tinta-3); }

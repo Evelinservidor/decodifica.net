@@ -118,7 +118,7 @@ def audit(path: Path) -> tuple[list[str], list[str]]:
     if not re.search(r'^const\s+tema\s*=\s*["\'](chatbots|local|automatizar|oficina|crear)["\']', text, flags=re.M):
         errors.append('falta const tema = "…" (chatbots, local, automatizar, oficina o crear: src/lib/temas.ts)')
     if "embed-subscribe" in text or "NewsletterForm" in text:
-        errors.append("formulario de boletín: el boletín está cerrado desde el 07-12-2026 (Jordi)")
+        errors.append("formulario de email: la web no recoge emails (Jordi, 07-12-2026)")
 
     lower = re.sub(r"<[^>]+>", " ", body).lower()
     for phrase in BANNED:
