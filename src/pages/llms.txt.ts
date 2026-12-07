@@ -24,7 +24,7 @@ export const GET: APIRoute = () => {
     '',
     'Para quién es: personas y pequeños equipos de España, Latinoamérica y la comunidad hispanohablante de Estados Unidos que quieren usar la IA en tareas reales sin conocimientos técnicos avanzados. Está escrita en español neutro.',
     '',
-    'Cómo se hace: cada dato (precios, límites, funciones, fechas) se comprueba en la fuente oficial (documentación, página de precios, blog o repositorio oficial) y se enlaza al final del artículo en «Fuentes». Los precios indican el mes en que se consultaron y se revisan cada mes. Cada artículo muestra su fecha de publicación y la de su última revisión. Decodifica no afirma haber probado una herramienta si no hay una prueba documentada. Más detalles en https://decodifica.net/sobre/.',
+    'Cómo se hace: cada dato (precios, límites, funciones, fechas) se comprueba en la fuente oficial (documentación, página de precios, blog o repositorio oficial) y se enlaza al final del artículo en «Fuentes». Los precios indican la fecha en que se consultaron; las páginas más leídas se comprueban como mucho cada 30 días y las demás, por turnos en un repaso mensual. Cada artículo muestra su fecha de publicación y la de su última revisión. Decodifica no afirma haber probado una herramienta si no hay una prueba documentada. Más detalles en https://decodifica.net/sobre/.',
     '',
     '## Artículos',
     '',
