@@ -121,24 +121,6 @@
     "fondo": "noche",
     "alt": "Logos de Qwen, DeepSeek y Ollama, alternativas abiertas y locales a Claude Fable 5"
   },
-  "alternativas-gratis-chatgpt-2026": {
-    "plantilla": "lista",
-    "numero": "7",
-    "rotulo": "IAs gratis",
-    "logos": [
-      "gemini",
-      "claude",
-      "copilot",
-      "deepseek",
-      "qwen",
-      "mistral",
-      "huggingchat"
-    ],
-    "gancho": "Alternativas *gratis* a ChatGPT",
-    "etiqueta": "Comparativa",
-    "fondo": "indigo",
-    "alt": "Un 7 grande con «IAs gratis» y los logos de Gemini, Claude, Microsoft, DeepSeek, Qwen, Mistral y HuggingChat"
-  },
   "chatgpt-work-archivos-a-entregables": {
     "plantilla": "herramienta",
     "logos": [
