@@ -232,6 +232,11 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
     <footer class="pie">
       <div class="envoltura">
         <p>Reseña Lista · NIF 20483942G · {correo} · Servicio en línea</p>
+        <p>
+          Antes de contratar, lea los
+          <a href="https://support.google.com/business/answer/7163406?hl=es">consejos de Google para trabajar con terceros</a>.
+          El Perfil de Empresa de Google es gratuito: lo que se paga es nuestro trabajo.
+        </p>
         <p class="pie-discreto">Página alojada en decodifica.net</p>
       </div>
     </footer>
@@ -577,6 +582,10 @@ const estrellasTexto = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
       }
       .pie p {
         margin-bottom: 0.35rem;
+      }
+      .pie a {
+        color: inherit;
+        text-decoration: underline;
       }
       .pie-discreto {
         font-size: 0.8rem;
