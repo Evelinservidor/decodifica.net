@@ -44,6 +44,8 @@ const lista: ModeloLocal[] = [
   { familia: 'Gemma 4', autor: 'Google', tamano: '12b', orden: 'ollama run gemma4:12b', gb: [7.7, 8.0], imagen: true, paraEmpezar: true },
   { familia: 'Gemma 4', autor: 'Google', tamano: '26b', orden: 'ollama run gemma4:26b', gb: [16, 19], imagen: true, paraEmpezar: true },
   { familia: 'Gemma 4', autor: 'Google', tamano: '31b', orden: 'ollama run gemma4:31b', gb: [19, 20], imagen: true, paraEmpezar: true },
+  // Añadido el 08-12-2026 (agente de novedades). Página «tags» de qwen4 en Ollama: 36-37 GB la versión por defecto.
+  { familia: 'Qwen 4', autor: 'Alibaba', tamano: '35b-a3b', orden: 'ollama run qwen4:35b-a3b', gb: [36, 37], imagen: true },
   // Añadidos el 02-12-2026 (agente de los miércoles). Cifra y cuantización: página «tags» de cada modelo en Ollama.
   { familia: 'gpt-oss', autor: 'OpenAI', tamano: '20b', orden: 'ollama run gpt-oss:20b', gb: [14, 14], imagen: false },
   { familia: 'gpt-oss', autor: 'OpenAI', tamano: '120b', orden: 'ollama run gpt-oss:120b', gb: [65, 65], imagen: false },
@@ -85,6 +87,7 @@ export const margenGraficaGb = 1;
 export const fuentes = [
   { nombre: 'Biblioteca de Ollama: gemma4 (tamaños y cifra en GB)', url: 'https://ollama.com/library/gemma4/tags' },
   { nombre: 'Biblioteca de Ollama: qwen3.5 (tamaños y cifra en GB)', url: 'https://ollama.com/library/qwen3.5/tags' },
+  { nombre: 'Biblioteca de Ollama: qwen4 (tamaño y cifra en GB)', url: 'https://ollama.com/library/qwen4/tags' },
   { nombre: 'Biblioteca de Ollama: gpt-oss (tamaños y cifra en GB)', url: 'https://ollama.com/library/gpt-oss/tags' },
   { nombre: 'Biblioteca de Ollama: llama3.2 (tamaños, cifra y cuantización)', url: 'https://ollama.com/library/llama3.2/tags' },
   { nombre: 'Biblioteca de Ollama: llama3.1 (tamaños, cifra y cuantización)', url: 'https://ollama.com/library/llama3.1/tags' },
