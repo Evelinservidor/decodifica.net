@@ -175,6 +175,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - Alterna A (calculadora «¿Qué IA puede mover tu ordenador?») y B (guía de destino del corto dc que más se dispare).
 - **La calculadora YA EXISTE** (`/herramientas/ia-local-mi-ordenador/`, 02-11-2026): A es mejorarla, nunca crear otra.
 - 02-12-2026: toca A. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-02.md`.
+- 09-12-2026: toca B. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-09.md` (guía de la canción tarareada:
+  el corto la promete y no existe; una sola pieza, no un grupo nuevo).
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
