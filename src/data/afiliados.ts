@@ -8,7 +8,7 @@ export type Afiliado = { programa: string; url: string };
 export const afiliadosHerramientas: Record<string, Afiliado> = {
   granola: { programa: 'Granola (Dub Partners)', url: '' },
   gamma: { programa: 'Gamma (PartnerStack)', url: '' },
-  elevenlabs: { programa: 'ElevenLabs (PartnerStack)', url: '' },
+  elevenlabs: { programa: 'ElevenLabs (PartnerStack)', url: 'https://try.elevenlabs.io/1hh9egbvbifa' },
 };
 
 export function afiliadoDe(slug: string): Afiliado | null {

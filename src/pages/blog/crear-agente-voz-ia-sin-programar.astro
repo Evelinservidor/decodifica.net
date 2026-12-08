@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
+import { afiliadoDe } from '../../data/afiliados';
 
 const title = "Cómo crear un agente de voz con IA sin programar";
 const description = "Cinco plataformas para crear un agente de voz con IA: planes gratis, precio por minuto y tutorial con ElevenLabs. Con Retell, Vapi, OpenAI Realtime y vocode.";
@@ -114,7 +115,7 @@ const pillarLabel = "Pilar 1: Apps web";
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Tutorial: tu primer agente con ElevenLabs</h2>
     <p>Usamos ElevenLabs porque es la única de la lista con plan gratuito sin crédito que se agote: los 15 minutos se renuevan cada mes. Los nombres de los menús pueden cambiar; los pasos son los que describe su documentación.</p>
     <ol class="space-y-2">
-      <li><strong>Crea una cuenta</strong> en <a href="https://elevenlabs.io" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">elevenlabs.io</a> y entra en la sección de agentes (ElevenAgents).</li>
+      <li><strong>Crea una cuenta</strong> en <a href={afiliadoDe('elevenlabs')?.url ?? 'https://elevenlabs.io'} class="text-brand-400 hover:text-brand-300" target="_blank" rel="sponsored noopener" data-track="affiliate_tool_click" data-track-label="elevenlabs" data-track-component="tutorial_agente_voz">elevenlabs.io</a> (enlace de afiliado: si te das de alta por aquí, Decodifica puede recibir una comisión; a ti no te cuesta más y no cambia lo que contamos. <a href="/aviso-legal/#afiliados" class="text-brand-400 hover:text-brand-300">Más información</a>) y entra en la sección de agentes (ElevenAgents).</li>
       <li><strong>Crea un agente nuevo</strong> y elige el idioma principal.</li>
       <li><strong>Escribe las instrucciones (el prompt de sistema).</strong> Es lo que define qué hace el agente y qué no. Un ejemplo para una peluquería:</li>
     </ol>
