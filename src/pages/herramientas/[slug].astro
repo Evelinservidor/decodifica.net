@@ -15,7 +15,7 @@ export function getStaticPaths() {
 
 const { tool } = Astro.props;
 const detail = tool.detail;
-const afiliado = afiliadoDe(tool.slug);
+const afiliado = afiliadoDe(tool.slug, 'precios');
 const otherTools = tools
   .filter((candidate) => candidate.slug !== tool.slug && candidate.useCase === tool.useCase)
   .slice(0, 3);

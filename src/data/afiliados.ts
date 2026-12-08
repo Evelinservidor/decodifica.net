@@ -3,17 +3,29 @@
 // y con rel="sponsored". Una entrada con url vacía no hace nada: la ficha sigue enlazando a la web oficial.
 // Para activar un programa basta con pegar aquí el enlace que da su panel (Jordi).
 
-export type Afiliado = { programa: string; url: string };
+// «destinos» (opcional): enlaces personalizados del mismo programa que llevan a una página concreta (p. ej. precios).
+export type Afiliado = { programa: string; url: string; destinos?: Record<string, string> };
 
 export const afiliadosHerramientas: Record<string, Afiliado> = {
   granola: { programa: 'Granola (Dub Partners)', url: '' },
   gamma: { programa: 'Gamma (PartnerStack)', url: '' },
-  elevenlabs: { programa: 'ElevenLabs (PartnerStack)', url: 'https://try.elevenlabs.io/1hh9egbvbifa' },
+  elevenlabs: {
+    programa: 'ElevenLabs (PartnerStack)',
+    url: 'https://try.elevenlabs.io/1hh9egbvbifa',
+    // 08-12-2026, enlaces personalizados de Jordi en PartnerStack.
+    destinos: {
+      agentes: 'https://try.elevenlabs.io/decodifica-agentes', // → elevenlabs.io/agents (tutorial del agente de voz)
+      precios: 'https://try.elevenlabs.io/decodifica-precios', // → elevenlabs.io/pricing (ficha de la herramienta)
+    },
+  },
 };
 
-export function afiliadoDe(slug: string): Afiliado | null {
+// Con «destino», devuelve el enlace personalizado de esa página si existe; si no, el general.
+export function afiliadoDe(slug: string, destino?: string): Afiliado | null {
   const a = afiliadosHerramientas[slug];
-  return a && a.url ? a : null;
+  if (!a || !a.url) return null;
+  const url = (destino && a.destinos?.[destino]) || a.url;
+  return { ...a, url };
 }
 
 // Amazon Afiliados (Amazon.es). Solo enlaces a búsquedas genéricas, nunca a un producto que no hayamos comprobado.
