@@ -85,6 +85,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - **Apoyos que ya hay:** ✔ `/blog/ollama-que-es-como-usar/` (revisada el 23-11-2026: lfm3-audio, preguntas frecuentes) · ✔ `/blog/lm-studio-que-es-como-usar/` (revisada el 09-11-2026) ·
   ✔ `/blog/ollama-o-lm-studio/` (09-11-2026) ·
   ✔ `/blog/2026-07-25-ia-local-oculta-datos/` · ✔ `/blog/2026-08-01-qwen3-asr-transcribe-espanol/` (reescrito el 23-11-2026) ·
+  ✔ `/blog/qwen-4-en-tu-ordenador/` (novedad, 08-12-2026) ·
   ✔ `/blog/odysseus-pewdiepie-ia-gratis/` (reescrito el 30-11-2026) · ✔ `/blog/2026-07-17-hermes-agent-chino/` (revisado el 26-10-2026)
 - **Cola:**
   - [x] ✔ (26-10-2026) Pilar: «IA local en español» → `/blog/ia-local-sin-internet/` (la ficha `/herramientas/anythingllm/` se puso al día el mismo día: título, datos y preguntas)

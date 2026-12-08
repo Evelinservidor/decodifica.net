@@ -337,6 +337,11 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Design pasa dentro de Claude y claude.ai/design cierra el 14-12-2026 (línea del plan Free). Nota:
   `docs/novedades/2026-12-04.md`; reel: `docs/redes/2026-12-04.md`. Para la próxima revisión de la guía de LM Studio:
   Bionic 1.2.4 (03-12) trae conectores de Gmail, Drive y Calendar.
+- **08-12-2026 (agente de novedades):** rama `agente/novedad-2026-12-08`, pull request propio (espera a Jordi).
+  Novedad: Qwen 4 abierto (Qwen4-35B-A3B, 03-12-2026, Apache 2.0, en Ollama y LM Studio). Artículo nuevo
+  `qwen-4-en-tu-ordenador` (grupo B: qué es, gratis, memoria en cada programa, cómo probarlo, español sin dato oficial;
+  3 imágenes, portada `novedad`), enlazado desde `ia-local-sin-internet` y `ollama-o-lm-studio`. Qwen 4 añadido a la
+  herramienta `ia-local-mi-ordenador`. Nota: `docs/novedades/2026-12-08.md`; reel: `docs/redes/2026-12-08.md`.
 - **05-12-2026 (repaso a fondo, encargo de Jordi):** rama `estudio/repaso-2026-12-05`, pull request propio (espera a
   Jordi; no se fusiona solo). Informe: `docs/informes/REPASO-A-FONDO-2026-12-05.md` (tabla por artículo, grupos,
   competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».

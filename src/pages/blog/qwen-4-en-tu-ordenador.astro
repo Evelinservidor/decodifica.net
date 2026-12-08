@@ -1,0 +1,170 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Qwen 4 en tu ordenador: qué es y qué equipo pide";
+const description = "Qwen 4 (35B-A3B), el modelo abierto de Alibaba del 3-12-2026: gratis en Ollama y LM Studio, cuánta memoria pide en cada uno y qué se sabe del español.";
+const pubDate = "2026-12-08";
+const modifiedDate = "2026-12-08";
+const readingTime = "6 min";
+const tema = "local";
+const tags = ["qwen 4", "qwen4", "qwen4-35b-a3b", "ia local", "ollama", "lm studio", "modelos abiertos", "alibaba"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/qwen-4-en-tu-ordenador.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/blog/qwen4",
+    "https://www.qwencloud.com/models/qwen4-35b-a3b",
+    "https://ollama.com/library/qwen4/tags",
+    "https://lmstudio.ai/models/qwen4",
+    "https://lmstudio.ai/changelog/lmstudio-v0.4.30",
+    "https://ollama.com/library/qwen4",
+    "https://ollama.com/pricing",
+    "https://lmstudio.ai/pricing",
+    "https://chat.qwen.ai/",
+    "https://qwen.ai/blog?id=qwen4-max",
+  ]}
+>
+  <Articulo slug="qwen-4-en-tu-ordenador">
+
+    <p><strong>En resumen:</strong> el <strong>3 de diciembre de 2026</strong> Alibaba publicó <strong>Qwen4-35B-A3B</strong>, el primer modelo abierto de su nueva serie Qwen 4. Se descarga <strong>gratis</strong> (licencia Apache 2.0) y ya está en Ollama y en LM Studio. Lee texto e imágenes y trabaja con textos muy largos. No es para cualquier portátil: en LM Studio pide <strong>al menos 22 GB de memoria</strong> y en Ollama la versión normal ocupa <strong>36-37 GB</strong>. Ninguna fuente oficial dice todavía qué tal se maneja en español.</p>
+
+    <p>Esta guía forma parte de <a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>, donde está qué programa elegir según tu ordenador. Los datos salen de la ficha oficial del modelo, de Qwen Cloud y de las páginas de Ollama y LM Studio, consultadas el 8 de diciembre de 2026.</p>
+
+    <h2>Qué es Qwen 4 y qué trae de nuevo</h2>
+    <p>Qwen es la familia de modelos de IA de Alibaba. En noviembre presentó <strong>Qwen4-Max</strong>, su modelo grande, que se usa a través de su nube (Qwen Cloud). Lo nuevo es la primera versión <strong>abierta</strong> de esa serie: los archivos del modelo están en la cuenta oficial de Qwen en Hugging Face desde el 3 de diciembre de 2026, con licencia Apache 2.0, que permite usarlo gratis, también para trabajar. La propia ficha dice que el resto de modelos abiertos de Qwen 4 «está en camino», sin fecha.</p>
+    <p>Lo que cuenta la ficha oficial, en palabras sencillas:</p>
+    <ul>
+      <li><strong>Lee texto, imágenes y vídeo</strong> y responde con texto. En Ollama y en LM Studio aparece como modelo de texto e imagen (LM Studio avisa de que el vídeo depende del programa que uses).</li>
+      <li><strong>Textos larguísimos:</strong> admite hasta 1.048.576 tokens de contexto (el «millón de tokens»). Ojo: cuanto más texto le metes, más memoria pide; LM Studio aclara que su mínimo de 22 GB no garantiza que quepa el contexto completo.</li>
+      <li><strong>Piensa más o menos según le pidas:</strong> cuatro niveles de razonamiento (xhigh, high, low y off; high por defecto). Con «off» responde directamente, sin la fase de pensar.</li>
+      <li><strong>Para trabajos largos:</strong> Alibaba lo orienta a tareas de varios pasos, programación (sobre todo de webs, modelado 3D y juegos) y trabajo de oficina, y dice que gasta menos rondas y menos «pensamiento» que sus modelos anteriores para acabar la misma tarea.</li>
+    </ul>
+    <p>Lo de «35B-A3B» del nombre significa que tiene unos 35.000 millones de parámetros, pero en cada palabra solo usa unos 3.000 millones (el blog de Hugging Face lo cifra en unos 3.800 millones). Además lleva unos 20.000 millones de parámetros más en una tabla aparte: como explica LM Studio, el «35B» del nombre no cuenta todo lo que se descarga.</p>
+
+    <h2>¿Es gratis?</h2>
+    <p>En tu ordenador, sí: el modelo, Ollama y LM Studio son gratis, y el modelo se ejecuta en tu propio ordenador. Lo único que cuesta es tener un ordenador con memoria suficiente (siguiente apartado).</p>
+    <p>Si no tienes ese equipo, Alibaba lo vende por uso en <strong>Qwen Cloud</strong>, su plataforma de API (la ficha del modelo trae el código para conectarlo a tus programas): <strong>0,06 dólares por millón de tokens de entrada y 0,36 por millón de salida</strong> (precio de su web el 8 de diciembre de 2026). En el chat gratis de Qwen (chat.qwen.ai) el modelo que aparece por defecto el 8 de diciembre es Qwen3.7-Plus; no hemos encontrado ningún anuncio oficial de que Qwen 4 esté ahí.</p>
+
+    <h2>Qué ordenador necesitas</h2>
+    <p>Aquí está la sorpresa: el mismo modelo pide bastante distinto según el programa.</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Programa</th><th>Descarga (cifra oficial)</th><th>Memoria que pide</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>LM Studio</td><td><code>qwen/qwen4-35b-a3b</code>: 21,5 GB</td><td>«Al menos 22 GB de RAM», según su ficha.</td></tr>
+          <tr><td>Ollama</td><td><code>qwen4</code> (la versión normal): 36-37 GB</td><td>Ollama no da otra cifra: la de la tabla es la de su columna «Size / Usage».</td></tr>
+          <tr><td>Ollama, versión completa</td><td><code>qwen4:35b-a3b-bf16</code>: 114 GB</td><td>Necesitarías más de 114 GB de memoria.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <FiguraArticulo
+      src="/img/blog/qwen-4-en-tu-ordenador/lmstudio-memoria.webp"
+      alt="Captura de la ficha de Qwen4 en la web de LM Studio: la descarga qwen/qwen4-35b-a3b ocupa 21,50 GB y el recuadro Memory Requirements dice que hacen falta al menos 22 GB de RAM"
+      width={1200}
+      height={791}
+      caption="La ficha de Qwen4 en lmstudio.ai, consultada el 8 de diciembre de 2026."
+    />
+
+    <p>Ninguna de las dos webs explica la diferencia. LM Studio sí cuenta que la tabla extra de parámetros se puede sacar de la memoria principal en los programas que lo permiten, y su versión <strong>0.4.30</strong> (5 de diciembre de 2026) mejora el cálculo de memoria de estos modelos, Qwen4 incluido, y los ajustes por defecto de Qwen4.</p>
+    <p>Traducido a equipos, con la regla prudente de nuestra herramienta (dejar unos 4 GB libres para el sistema; es una regla de Decodifica, no una cifra oficial):</p>
+    <ul>
+      <li><strong>Con 16 GB de memoria:</strong> no te cabe. Mejor un modelo más pequeño, como los de Qwen 3.5 o Gemma 4.</li>
+      <li><strong>Con 32 GB:</strong> cabe la versión de LM Studio (21,5 GB); la de Ollama, no.</li>
+      <li><strong>Con 48 GB o más:</strong> cabe también la de Ollama.</li>
+    </ul>
+
+    <FiguraArticulo
+      src="/img/blog/qwen-4-en-tu-ordenador/ollama-o-lmstudio.webp"
+      alt="Cuadro comparativo de Qwen 4 35B-A3B en LM Studio (21,5 GB, pide al menos 22 GB de memoria, cabe en un equipo de 32 GB) y en Ollama (36-37 GB, orden ollama run qwen4, no cabe en un equipo de 32 GB); los dos leen imágenes"
+      width={1200}
+      height={570}
+      caption="Resumen con las cifras de Ollama y LM Studio (8-12-2026). «Cabe» deja 4 GB libres para el sistema, regla de Decodifica."
+    />
+
+    <Caja tipo="consejo">Para saber qué te cabe sin hacer cuentas, usa nuestra herramienta <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a>: eliges tu memoria y te dice qué modelos entran. Desde hoy incluye Qwen 4, con la cifra de Ollama (36-37 GB): si vas a usar LM Studio, te basta con lo que dice su ficha, 22 GB.</Caja>
+
+    <h2>Cómo probarlo en tu ordenador</h2>
+    <p><strong>Con LM Studio</strong> (tiene ventana y chat, sin escribir órdenes; guía completa en <a href="/blog/lm-studio-que-es-como-usar/">LM Studio: qué es y cómo usarlo</a>):</p>
+    <ol>
+      <li>Instala LM Studio o actualízalo a la versión 0.4.30 o posterior, que trae las mejoras de memoria y los ajustes de Qwen4.</li>
+      <li>En el buscador de modelos, busca <strong>qwen4</strong> y descarga <code>qwen/qwen4-35b-a3b</code> (21,5 GB).</li>
+      <li>Cárgalo y escríbele en el chat. Como lee imágenes, también puedes adjuntarle una captura o una foto.</li>
+    </ol>
+    <p><strong>Con Ollama</strong> (guía en <a href="/blog/ollama-que-es-como-usar/">Ollama: qué es y cómo usarlo</a>):</p>
+    <ol>
+      <li>Actualiza Ollama.</li>
+      <li>Abre la terminal y escribe <code>ollama run qwen4</code>. Descarga 36-37 GB la primera vez.</li>
+      <li>Si usas Claude Code u otros agentes, la página del modelo trae la orden para conectarlo: <code>ollama launch claude --model qwen4</code>.</li>
+    </ol>
+
+    <FiguraArticulo
+      src="/img/blog/qwen-4-en-tu-ordenador/ollama-tamanos.webp"
+      alt="Captura de la biblioteca de Ollama con las versiones de qwen4: qwen4:latest y qwen4:35b-a3b de 36 a 37 GB, q4_K_M de 37 GB y bf16 de 114 GB, todas con contexto de 1M y entrada de texto e imagen"
+      width={1200}
+      height={791}
+      caption="Las versiones de qwen4 en la biblioteca de Ollama, consultada el 8 de diciembre de 2026."
+    />
+
+    <h2>¿Funciona en español?</h2>
+    <p>No lo sabemos con datos oficiales. La ficha de Qwen4-35B-A3B no trae una lista de idiomas, ni tampoco las páginas de Ollama, LM Studio y Qwen Cloud. La ficha sí avisa de que, si se sube demasiado el ajuste <code>presence_penalty</code> (sirve para que no repita), el modelo puede <strong>mezclar idiomas</strong> en la respuesta.</p>
+    <p>Lo práctico es probarlo tú con tus tareas: pídele que resuma un texto tuyo en español, que escriba un correo formal y que te explique algo con palabras de tu país. Si cambia de idioma o suena raro, compáralo con el modelo que ya usas. En la guía de IA local tienes los que se suelen recomendar para empezar.</p>
+
+    <FaqSection
+      items={[
+        {
+          q: "¿Qwen 4 es gratis?",
+          a: "Sí, para usarlo en tu ordenador: el modelo tiene licencia Apache 2.0 y Ollama y LM Studio son gratis. Si lo usas por Qwen Cloud, el servicio de Alibaba para programadores, se paga por uso: 0,06 dólares por millón de tokens de entrada y 0,36 por millón de salida (8 de diciembre de 2026).",
+        },
+        {
+          q: "¿Funciona en un portátil normal?",
+          a: "En uno de 8 o 16 GB de memoria, no. La versión de LM Studio pide al menos 22 GB de memoria y la de Ollama ocupa 36-37 GB. Con 32 GB cabe la de LM Studio; para la de Ollama hace falta más memoria.",
+        },
+        {
+          q: "¿Habrá versiones más pequeñas de Qwen 4?",
+          a: "La ficha oficial dice que la serie de modelos abiertos Qwen 4 está en camino, pero el 8 de diciembre de 2026 solo hay publicado el 35B-A3B (y su versión FP8). No hay fechas ni tamaños anunciados.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 8 de diciembre de 2026.</p>
+    <ul>
+      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B en Hugging Face</a> (ficha oficial de Qwen): fecha de publicación (3-12-2026), licencia Apache 2.0, parámetros, contexto de 1.048.576 tokens, entradas, aviso sobre mezclar idiomas, «la serie abierta está en camino» y programas compatibles.</li>
+      <li><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener noreferrer">Welcome Qwen 4</a> (blog de Hugging Face, 4-12-2026, que colaboró con el equipo de Qwen para que funcione desde el primer día): texto, imagen y vídeo, unos 3.800 millones de parámetros activos y niveles de razonamiento.</li>
+      <li><a href="https://www.qwencloud.com/models/qwen4-35b-a3b" target="_blank" rel="noopener noreferrer">Qwen4-35B-A3B en Qwen Cloud</a>: «publicado en diciembre de 2026» y precio por uso.</li>
+      <li><a href="https://ollama.com/library/qwen4" target="_blank" rel="noopener noreferrer">qwen4 en Ollama</a>: la orden <code>ollama run qwen4</code> y la conexión con Claude Code. Sus <a href="https://ollama.com/library/qwen4/tags" target="_blank" rel="noopener noreferrer">versiones y tamaños</a>: 36-37 GB y 114 GB.</li>
+      <li><a href="https://lmstudio.ai/models/qwen4" target="_blank" rel="noopener noreferrer">Qwen4 en LM Studio</a>: descarga de 21,5 GB, «al menos 22 GB de RAM», vídeo según el programa y tabla de parámetros que se puede sacar de memoria.</li>
+      <li><a href="https://lmstudio.ai/changelog/lmstudio-v0.4.30" target="_blank" rel="noopener noreferrer">LM Studio 0.4.30</a> (5-12-2026): mejor cálculo de memoria y ajustes por defecto para Qwen4 35B-A3B.</li>
+      <li><a href="https://ollama.com/pricing" target="_blank" rel="noopener noreferrer">Precios de Ollama</a> y <a href="https://lmstudio.ai/pricing" target="_blank" rel="noopener noreferrer">de LM Studio</a>: usar modelos en tu ordenador es gratis en los dos.</li>
+      <li><a href="https://chat.qwen.ai/" target="_blank" rel="noopener noreferrer">Chat de Qwen</a>: el modelo que muestra por defecto (Qwen3.7-Plus el 8-12-2026).</li>
+      <li><a href="https://qwen.ai/research" target="_blank" rel="noopener noreferrer">Qwen Research</a> y el <a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener noreferrer">anuncio de Qwen4-Max</a>: presentado el 16-11-2026 y disponible en Qwen Cloud.</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-local-sin-internet/">IA local en español</a>: qué programa elegir según tu ordenador y qué se puede hacer sin internet.</li>
+      <li><a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio</a>: cuál te conviene, ahora que con Qwen 4 piden memoria tan distinta.</li>
+      <li><a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a>: la herramienta para ver qué modelos te caben.</li>
+    </ul>
+
+  </Articulo>
+
+</BaseLayout>

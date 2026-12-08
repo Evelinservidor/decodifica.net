@@ -401,5 +401,15 @@
     "etiqueta": "Tareas programadas",
     "fondo": "rosa",
     "alt": "Logo de Claude sobre fondo rosa: guía de Claude Cowork, qué es, cuánto cuesta y cómo programar tareas que siguen en la nube"
+  },
+  "qwen-4-en-tu-ordenador": {
+    "plantilla": "novedad",
+    "logos": [
+      "qwen"
+    ],
+    "gancho": "¿Qwen 4 cabe *en tu PC*?",
+    "etiqueta": "Gratis y abierto",
+    "fondo": "naranja",
+    "alt": "Logo de Qwen con la etiqueta NUEVO: guía de Qwen 4, el modelo abierto de Alibaba para usar en tu ordenador"
   }
 }
