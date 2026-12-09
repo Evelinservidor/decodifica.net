@@ -93,7 +93,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     según tu ordenador»; por casos, tabla punto por punto, requisitos, Claude Code, privacidad, Bionic, los dos a la vez).
     Mejora de la semana: la guía de LM Studio (0.4.28, Bionic, API de Anthropic, preguntas frecuentes).
   - [ ] Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
-  - [ ] (lo hace el agente del miércoles 09-12) Chatear con tus PDF sin subirlos a internet (AnythingLLM; aquí se fusiona la ficha `/herramientas/anythingllm/`)
+  - [x] ✔ 09-12-2026 (agente de los miércoles) Chatear con tus PDF sin subirlos a internet: `/blog/anythingllm-chatear-con-pdf/`.
+    La ficha `/herramientas/anythingllm/` enlaza a la guía; la redirección de la ficha a la guía queda propuesta (decide Jordi).
   - [ ] Pasar audio a texto en tu ordenador (Whisper y similares). Nota (23-11-2026): Qwen3-ASR tiene demo local
     (`qwen-asr-demo`). `lfm3-audio` de Ollama dice transcribir en 18 idiomas, pero Ollama no explica aún cómo pasarle
     audio: comprobarlo antes de escribir.

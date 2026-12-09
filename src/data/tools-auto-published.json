@@ -20,6 +20,10 @@
     "officialUrl": "https://github.com/Mintplex-Labs/anything-llm",
     "relatedLinks": [
       {
+        "label": "Guía paso a paso: chatea con tus PDF sin subirlos a internet",
+        "href": "/blog/anythingllm-chatear-con-pdf/"
+      },
+      {
         "label": "IA local en español: cómo usar IA en tu PC sin internet",
         "href": "/blog/ia-local-sin-internet/"
       },
