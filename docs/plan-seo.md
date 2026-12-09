@@ -93,7 +93,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     según tu ordenador»; por casos, tabla punto por punto, requisitos, Claude Code, privacidad, Bionic, los dos a la vez).
     Mejora de la semana: la guía de LM Studio (0.4.28, Bionic, API de Anthropic, preguntas frecuentes).
   - [ ] Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
-  - [ ] Chatear con tus PDF sin subirlos a internet (AnythingLLM; aquí se fusiona la ficha `/herramientas/anythingllm/`)
+  - [ ] (lo hace el agente del miércoles 09-12) Chatear con tus PDF sin subirlos a internet (AnythingLLM; aquí se fusiona la ficha `/herramientas/anythingllm/`)
   - [ ] Pasar audio a texto en tu ordenador (Whisper y similares). Nota (23-11-2026): Qwen3-ASR tiene demo local
     (`qwen-asr-demo`). `lfm3-audio` de Ollama dice transcribir en 18 idiomas, pero Ollama no explica aún cómo pasarle
     audio: comprobarlo antes de escribir.
@@ -175,8 +175,9 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - Alterna A (calculadora «¿Qué IA puede mover tu ordenador?») y B (guía de destino del corto dc que más se dispare).
 - **La calculadora YA EXISTE** (`/herramientas/ia-local-mi-ordenador/`, 02-11-2026): A es mejorarla, nunca crear otra.
 - 02-12-2026: toca A. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-02.md`.
-- 09-12-2026: toca B. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-09.md` (guía de la canción tarareada:
-  el corto la promete y no existe; una sola pieza, no un grupo nuevo).
+- 09-12-2026: iba B (guía de la canción tarareada), pero **Jordi dijo NO el 09-12-2026: no proponerla ni escribirla**.
+  Ese día el agente hace un apoyo del Grupo B: «Chatear con tus PDF sin subirlos» (`docs/encargo-miercoles-2026-12-09.md`).
+- 16-12-2026: toca A (la calculadora).
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
