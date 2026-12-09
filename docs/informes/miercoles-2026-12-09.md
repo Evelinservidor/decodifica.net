@@ -48,9 +48,24 @@ el siguiente agente añade esa línea (los enlaces internos se actualizan solos)
 - `git diff --stat origin/main`: 0 ficheros borrados.
 - Juez de fuentes: ver abajo.
 
-## Juez de fuentes
+## Juez de fuentes (una vuelta)
 
-(pendiente: se completa abajo)
+Un subagente que no escribió la guía abrió las 22 fuentes (todas abren) y el código del repositorio oficial (formatos,
+OCR y traducción al español). **Confirmó todo lo demás**: versión 1.20.0, sistemas, sin cuenta, adjuntar por defecto,
+umbral del 20 %, 16 GB de RAM y 8 núcleos, gráficas, 16.384 tokens, 25 MB del incrustador, privacidad, borrar desde «Mis
+documentos», instalación en los tres sistemas, Pro sin precio, Android, licencia MIT, formatos (.doc no), LM Studio y
+Ollama. Sin relleno, sin «lo hemos probado», nada que valga solo en un país. Respuesta a cada punto:
+
+1. Los espacios nuevos empiezan en modo «Agente», no «Chat»: **arreglado** (lo dice y explica dónde está «Consulta»).
+2. «Sin internet»: faltaban otras descargas de la primera vez (reordenador de resultados y datos de idioma del OCR):
+   **arreglado** en el texto y en la pregunta frecuente.
+3. El incrustador no «trocea» los documentos (los convierte para poder buscar): **arreglado** en los 5 sitios.
+4. Pro no «solo» quita los límites (también trae funciones futuras) y la frase de lo gratis no era literal:
+   **arreglado** («gratis para el 99 % de sus funciones; lo que hoy es gratis lo seguirá siendo»).
+5. «AVX2 lo tienen casi todos los procesadores recientes» no lo dice la fuente: **quitado**.
+6. «Ampliar el contexto pide más memoria» lo dice Ollama, no AnythingLLM: **quitado** de la parte de AnythingLLM.
+7. «Las cifras de Ollama sirven para cualquier programa» no tiene fuente: **arreglado** («son de Ollama, no de
+   AnythingLLM: solo como orientación»).
 
 ## Lo que no se pudo comprobar
 

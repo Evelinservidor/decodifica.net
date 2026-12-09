@@ -81,7 +81,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Telemetría:</strong> envía estadísticas de uso anónimas, sin tus chats ni tus documentos según su política. Se pueden apagar en los ajustes, en «Privacidad y datos».</li>
     </ul>
     <Caja tipo="ojo">AnythingLLM también deja usar modelos en la nube (OpenAI, Anthropic, Gemini y otros, con tu clave de pago). Si eliges uno, tus preguntas y el texto de los documentos que use se envían a ese servicio: ya no es «sin subirlo a internet». Para documentos delicados, comprueba en los ajustes que el proveedor de IA es el de AnythingLLM, Ollama o LM Studio en tu equipo.</Caja>
-    <p>Dos detalles más: la primera vez necesita internet para descargar el modelo de IA y el modelo que trocea los documentos (este último, unos 25 MB), y para borrar un documento del todo hay que quitarlo de «Mis documentos», no solo del espacio de trabajo, porque si no se quedan guardados su texto y sus trozos.</p>
+    <p>Dos detalles más: la primera vez necesita internet para descargar el modelo de IA y el modelo que prepara los documentos para buscar en ellos (unos 25 MB); también se descargan la primera vez que los usas el reordenador de resultados («Accuracy Optimized», más abajo) y, según su código, los datos de idioma para leer PDF escaneados. Y para borrar un documento del todo hay que quitarlo de «Mis documentos», no solo del espacio de trabajo, porque si no se quedan guardados su texto y sus trozos.</p>
 
     <h2>Qué ordenador necesitas</h2>
     <p>AnythingLLM en sí es ligero; lo que pesa es el modelo de IA. Para usar un modelo en tu equipo, su documentación recomienda:</p>
@@ -91,8 +91,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>En Mac,</strong> cualquier chip de la serie M sin nada más. Los Mac con Intel van más lentos.</li>
       <li><strong>Espacio en disco:</strong> depende del tamaño del modelo que descargues.</li>
     </ul>
-    <p>Su motor propio usa la tarjeta gráfica si puede (NVIDIA, AMD o Intel) y, en los Mac con chip de Apple, la gráfica del chip; en los Mac con Intel funciona solo con el procesador. Por defecto deja al modelo una ventana de contexto de 16.384 tokens, que se puede ampliar en los ajustes del proveedor hasta lo que admita el modelo; ampliarla pide más memoria. Otro requisito que avisa su página de errores: la base de datos que usa por defecto necesita un procesador con <strong>AVX2</strong> (lo tienen casi todos los de los últimos años; si el tuyo no, da el error «Fetch failed» al incrustar).</p>
-    <Caja tipo="consejo">Para saber qué modelos caben en tu equipo, usa nuestra herramienta <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a>: pones tu memoria y tu tarjeta gráfica y te dice qué tamaños entran. Las cifras son de Ollama, pero sirven de orientación para cualquier programa.</Caja>
+    <p>Su motor propio usa la tarjeta gráfica si puede (NVIDIA, AMD o Intel) y, en los Mac con chip de Apple, la gráfica del chip; en los Mac con Intel funciona solo con el procesador. Por defecto deja al modelo una ventana de contexto de 16.384 tokens, que se puede ampliar en los ajustes del proveedor hasta lo que admita el modelo. Otro requisito que avisa su página de errores: la base de datos que usa por defecto necesita un procesador con <strong>AVX2</strong>; si el tuyo no lo tiene, da el error «Fetch failed» al incrustar un documento.</p>
+    <Caja tipo="consejo">Para saber qué modelos caben en tu equipo, usa nuestra herramienta <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a>: pones tu memoria y tu tarjeta gráfica y te dice qué tamaños entran. Las cifras son de Ollama, no de AnythingLLM: tómalas solo como orientación.</Caja>
 
     <h2>Cómo hacerlo paso a paso</h2>
 
@@ -137,11 +137,11 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Con documentos incrustados (RAG) es lo más habitual, porque la IA solo ve unos pocos trozos. La documentación de AnythingLLM propone estos arreglos, todos en los ajustes del espacio de trabajo (el icono del engranaje):</p>
     <ul>
       <li><strong>Umbral de similitud de documentos → «Sin restricción».</strong> Por defecto descarta los trozos con poca puntuación (menos del 20 %), y a veces el que tiene la respuesta se queda fuera. Es lo primero que recomiendan cambiar si inventa o no responde.</li>
-      <li><strong>Modo «Consulta»</strong> en lugar de «Chat»: solo responde con lo que encuentra en tus documentos y te dice si no lo encuentra, en vez de rellenar con lo que sabe.</li>
+      <li><strong>Modo «Consulta»</strong> (en «Modo de chat»; los espacios nuevos empiezan en modo «Agente»): solo responde con lo que encuentra en tus documentos y te dice si no lo encuentra, en vez de rellenar con lo que sabe.</li>
       <li><strong>Búsqueda «Accuracy Optimized»</strong> (reordenar resultados): revisa más trozos y se queda con los mejores. Va algo más lenta; según sus pruebas, añade entre 0,1 y 0,5 segundos por respuesta.</li>
       <li><strong>Fijar el documento</strong> (el icono de la chincheta): mete el documento entero en cada pregunta. Solo para documentos que quepan en la memoria del modelo o que sean imprescindibles en ese espacio.</li>
     </ul>
-    <Caja tipo="nota">El modelo que trocea los documentos por defecto (all-MiniLM-L6-v2) está entrenado sobre todo con textos en inglés, y la propia documentación avisa de que un modelo pensado para inglés puede funcionar peor con otros idiomas. Si tus documentos están en español y no encuentra bien las cosas, puedes elegir otro en los ajustes (por ejemplo, uno de Ollama o LM Studio). Ojo: al cambiarlo hay que volver a incrustar todos los documentos.</Caja>
+    <Caja tipo="nota">El modelo que prepara los documentos para buscar en ellos (el «incrustador», all-MiniLM-L6-v2 por defecto) está entrenado sobre todo con textos en inglés, y la propia documentación avisa de que un modelo pensado para inglés puede funcionar peor con otros idiomas. Si tus documentos están en español y no encuentra bien las cosas, puedes elegir otro incrustador en los ajustes (por ejemplo, uno de Ollama o LM Studio). Ojo: al cambiarlo hay que volver a incrustar todos los documentos.</Caja>
 
     <h2>Qué archivos admite</h2>
     <p>Según el código de su repositorio oficial, además de PDF puede leer:</p>
@@ -162,13 +162,13 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>AnythingLLM compensa cuando quieres guardar muchos documentos ordenados por temas y volver a ellos, tocar cómo busca en ellos o elegir el modelo en cada espacio de trabajo. Las diferencias entre los dos programas, en <a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio: cuál es mejor según tu ordenador</a>.</p>
 
     <h2>¿Es gratis?</h2>
-    <p>Sí. La aplicación de escritorio es gratis, su código es abierto (licencia MIT) y no pide cuenta. Existe una suscripción <strong>Pro</strong> opcional que solo quita los límites diarios de sus funciones «Magic» (dictado, autocompletar en cualquier app y preguntar sobre lo que ves en pantalla) y la marca de agua de los documentos que genera; su documentación dice que lo demás es y seguirá siendo gratis. Chatear con tus documentos no necesita Pro. El precio de Pro no aparece en su documentación (consultado el 9-12-2026). Solo cuesta dinero si conectas un modelo de pago en la nube.</p>
+    <p>Sí. La aplicación de escritorio es gratis, su código es abierto (licencia MIT) y no pide cuenta. Existe una suscripción <strong>Pro</strong> opcional que quita los límites diarios de sus funciones «Magic» (dictado, autocompletar en cualquier app y preguntar sobre lo que ves en pantalla), quita la marca de agua de los documentos que genera y trae las funciones Pro que vayan saliendo. Su documentación dice que la app de escritorio es gratis para el 99 % de sus funciones y que lo que hoy es gratis lo seguirá siendo. Chatear con tus documentos no necesita Pro. El precio de Pro no aparece en su documentación (consultado el 9-12-2026). Solo cuesta dinero si conectas un modelo de pago en la nube.</p>
 
     <FaqSection
       items={[
         {
           q: "¿AnythingLLM funciona sin internet?",
-          a: "Sí, una vez descargados el modelo de IA y el modelo que trocea los documentos (este último, unos 25 MB la primera vez que incrustas un archivo). Su política de privacidad dice que la app de escritorio puede funcionar completamente sin conexión. Si eliges un modelo en la nube (OpenAI, Gemini…), entonces sí necesita internet y tus textos salen hacia ese servicio.",
+          a: "Sí, una vez descargados el modelo de IA y el que prepara los documentos para buscar en ellos (unos 25 MB, la primera vez que incrustas un archivo). Si usas el reordenador de resultados o lees PDF escaneados, también descargan sus datos la primera vez. Su política de privacidad dice que la app de escritorio puede funcionar completamente sin conexión. Si eliges un modelo en la nube (OpenAI, Gemini…), entonces sí necesita internet y tus textos salen hacia ese servicio.",
         },
         {
           q: "¿Puedo preguntar a varios PDF a la vez?",
@@ -176,7 +176,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Está en español?",
-          a: "La aplicación incluye traducción al español en su código; la documentación está en inglés. Que las respuestas salgan en buen español depende del modelo que elijas. Para buscar en documentos en español, ten en cuenta que el modelo que los trocea por defecto está entrenado sobre todo en inglés y se puede cambiar.",
+          a: "La aplicación incluye traducción al español en su código; la documentación está en inglés. Que las respuestas salgan en buen español depende del modelo que elijas. Para buscar en documentos en español, ten en cuenta que el modelo que los prepara para buscar en ellos está entrenado sobre todo en inglés y se puede cambiar.",
         },
         {
           q: "¿Por qué la IA dice que no encuentra algo que sí está en el PDF?",
@@ -202,7 +202,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://docs.anythingllm.com/installation-desktop/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad de AnythingLLM Desktop</a> y <a href="https://docs.anythingllm.com/features/privacy-and-data-handling" target="_blank" rel="noopener noreferrer">Privacy &amp; Data Handling</a>: documentos en tu equipo, telemetría anónima que se puede apagar y cómo borrar un documento del todo.</li>
       <li><a href="https://docs.anythingllm.com/installation-desktop/storage" target="_blank" rel="noopener noreferrer">Where is my data stored?</a>: carpetas donde guarda documentos, trozos y modelos.</li>
       <li><a href="https://docs.anythingllm.com/setup/llm-configuration/local/built-in" target="_blank" rel="noopener noreferrer">AnythingLLM Default LLM</a>: el motor propio (Lemonade y llama.cpp), gráficas compatibles y ventana de contexto de 16.384 tokens.</li>
-      <li><a href="https://docs.anythingllm.com/setup/embedder-configuration/local/built-in" target="_blank" rel="noopener noreferrer">AnythingLLM Default Embedder</a>, <a href="https://docs.anythingllm.com/setup/embedder-configuration/overview" target="_blank" rel="noopener noreferrer">Embedder Configuration</a> y <a href="https://docs.anythingllm.com/setup/vector-database-configuration/local/lancedb" target="_blank" rel="noopener noreferrer">LanceDB</a>: el modelo que trocea los documentos (25 MB, entrenado sobre todo en inglés), cambiarlo obliga a volver a incrustar, y los trozos se guardan en tu equipo.</li>
+      <li><a href="https://docs.anythingllm.com/setup/embedder-configuration/local/built-in" target="_blank" rel="noopener noreferrer">AnythingLLM Default Embedder</a>, <a href="https://docs.anythingllm.com/setup/embedder-configuration/overview" target="_blank" rel="noopener noreferrer">Embedder Configuration</a> y <a href="https://docs.anythingllm.com/setup/vector-database-configuration/local/lancedb" target="_blank" rel="noopener noreferrer">LanceDB</a>: el modelo que prepara los documentos para buscar en ellos (25 MB, entrenado sobre todo en inglés), cambiarlo obliga a volver a incrustar, y los trozos se guardan en tu equipo.</li>
       <li><a href="https://docs.anythingllm.com/features/chat-modes" target="_blank" rel="noopener noreferrer">Chat Modes</a>: modos Chat, Consulta y Agente.</li>
       <li>Instalación en <a href="https://docs.anythingllm.com/installation-desktop/macos" target="_blank" rel="noopener noreferrer">Mac</a>, <a href="https://docs.anythingllm.com/installation-desktop/windows" target="_blank" rel="noopener noreferrer">Windows</a> y <a href="https://docs.anythingllm.com/installation-desktop/linux" target="_blank" rel="noopener noreferrer">Linux</a>.</li>
       <li><a href="https://docs.anythingllm.com/fetch-failed-on-upload" target="_blank" rel="noopener noreferrer">Fetch failed error on embed</a>: el requisito de AVX2 y la descarga del modelo la primera vez.</li>
