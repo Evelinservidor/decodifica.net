@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 7 de diciembre de 2026.
+Última actualización: 9 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -413,3 +413,13 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     dicen. Informe: `docs/informes/2026-12-07.md`.
   - Pendiente: que Jordi decida si el agente puede lanzar el informe de Google cuando no llega. Semana que viene
     (14-12): pieza del grupo B, «Pasar audio a texto en tu ordenador» (Whisper).
+- **09-12-2026 (agente de los miércoles, 2.º turno; encargo: apoyo del Grupo B):** rama `agente-miercoles/2026-12-09`,
+  pull request propio (espera a Jordi). La guía de la canción tarareada NO (Jordi, 09-12). Guía nueva
+  `anythingllm-chatear-con-pdf` («AnythingLLM: chatea con tus PDF sin subirlos a internet»; demanda «anythingllm» 1.900
+  al mes en España): adjuntar o incrustar (RAG), privacidad y cuándo sí sale el documento, requisitos (enlaza la
+  calculadora), pasos en Mac, Windows y Linux, qué hacer si no encuentra la respuesta, archivos admitidos, LM Studio y
+  Ollama, Pro y 6 preguntas frecuentes; portada y 3 imágenes; reel en `docs/redes/2026-12-09.md`. Enlazada solo desde la
+  lista «Guías de este tema» del pilar B y desde la ficha `/herramientas/anythingllm/`. Marcada ✔ en `plan-seo.md`.
+  - **Para Jordi:** la redirección de la ficha `/herramientas/anythingllm/` a la guía (una línea en `poda-seo.json`)
+    queda propuesta, no aplicada (la ficha tiene apariciones y el encargo pedía no quitarla sin su visto bueno).
+  - Informe: `docs/informes/miercoles-2026-12-09.md`. **El miércoles 16-12 toca A (la calculadora).**
