@@ -7,7 +7,8 @@
 export type Afiliado = { programa: string; url: string; destinos?: Record<string, string> };
 
 export const afiliadosHerramientas: Record<string, Afiliado> = {
-  granola: { programa: 'Granola (Dub Partners)', url: '' },
+  // 09-12-2026, Jordi aceptado en Dub. Paga por cliente potencial cualificado; solo la ficha (las fuentes, enlace oficial).
+  granola: { programa: 'Granola (Dub Partners)', url: 'https://go.granola.ai/jorge' },
   gamma: { programa: 'Gamma (PartnerStack)', url: '' },
   elevenlabs: {
     programa: 'ElevenLabs (PartnerStack)',
