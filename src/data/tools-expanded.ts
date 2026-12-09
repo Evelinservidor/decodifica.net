@@ -477,7 +477,7 @@ const relatedBySlug: Record<string, Array<{ label: string; href: string }>> = {
   gemini: [{ label: 'ChatGPT vs Gemini', href: '/herramientas/comparativas/chatgpt-vs-gemini/' }],
   emergent: [{ label: 'Herramientas para crear aplicaciones', href: '/herramientas/casos/para-crear-apps/' }],
   'beautiful-ai': [{ label: 'Gamma vs Beautiful.ai', href: '/herramientas/comparativas/gamma-vs-beautiful-ai/' }],
-  ollama: [{ label: 'AnythingLLM para trabajar con modelos locales', href: '/herramientas/anythingllm/' }],
+  ollama: [{ label: 'AnythingLLM: chatea con tus PDF sin subirlos a internet', href: '/blog/anythingllm-chatear-con-pdf/' }],
   kimi: [
     { label: 'Kimi vs GLM', href: '/herramientas/comparativas/kimi-vs-glm/' },
     { label: 'DeepSeek en español: la app oficial', href: '/blog/deepseek-app-oficial-espanol/' },
