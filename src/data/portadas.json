@@ -421,5 +421,15 @@
     "etiqueta": "Gratis",
     "fondo": "verde",
     "alt": "Logo de AnythingLLM: guía para preguntar a tus PDF y documentos con una IA que funciona en tu ordenador"
+  },
+  "muse-meta-que-es": {
+    "plantilla": "novedad",
+    "logos": [
+      "muse"
+    ],
+    "gancho": "Muse de Meta, *ya en España*",
+    "etiqueta": "Gratis y de pago",
+    "fondo": "azul",
+    "alt": "Logo de Muse, el agente personal de IA de Meta, con la etiqueta NUEVO: guía de qué es, precio y privacidad"
   }
 }
