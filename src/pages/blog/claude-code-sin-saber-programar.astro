@@ -5,8 +5,8 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
 
-const title = "Claude Code sin saber programar: primeros pasos";
-const description = "Cómo usar Claude Code sin saber programar y sin terminal, desde la app de Claude: qué plan necesitas, tu primer proyecto paso a paso y cuándo conviene Cowork.";
+const title = "Claude Code para principiantes: cómo usarlo sin programar";
+const description = "Claude Code se usa sin terminal desde la app de Claude, pero no es gratis: pide Pro, desde 17 $ al mes. Tu primer proyecto paso a paso y cuándo te conviene Cowork.";
 const pubDate = "2026-11-16";
 const modifiedDate = "2026-11-16";
 const readingTime = "10 min";
@@ -192,12 +192,20 @@ const pillarLabel = "Pilar 2: Tips productividad";
           a: "Sí. La aplicación de escritorio de Claude lo incluye en la pestaña Code, sin terminal: describes en español lo que quieres y Claude crea o cambia los archivos de la carpeta que elijas. En modo Manual te enseña cada cambio antes de hacerlo. Lo que no puede hacer por ti es responsabilizarse del resultado: para algo importante, que lo revise alguien que sepa.",
         },
         {
+          q: "¿Para qué sirve Claude Code?",
+          a: "Para que Claude trabaje directamente con los archivos de una carpeta de tu ordenador: según su documentación, lee los archivos de un proyecto, los edita, ejecuta órdenes y comprueba si lo que ha hecho funciona. Para quien empieza, eso es crear algo pequeño describiéndolo con palabras (una página web de un solo archivo, una calculadora), arreglar un fallo pegando el mensaje de error o pedirle que te explique un programa que ya tienes.",
+        },
+        {
           q: "¿Claude Code es gratis?",
           a: "No con el plan gratuito de Claude: según la página de precios (noviembre de 2026), Claude Code está en Pro, Max y Ultra y en los planes de empresa. Pro cuesta 17 $ al mes con pago anual o 20 $ mes a mes, sin impuestos. También se puede pagar por uso con una cuenta de la consola de Anthropic. Otra vía, desde la terminal, es conectarlo a un modelo abierto con Ollama o LM Studio: entonces no usas los modelos de Anthropic. Si el modelo funciona en tu ordenador, hace falta mucha memoria; los modelos en la nube de Ollama necesitan créditos o un plan de pago.",
         },
         {
           q: "¿Qué diferencia hay entre Claude Code y Cowork?",
           a: "Los dos usan la misma tecnología de agente. Claude Code está pensado para crear o cambiar programas en una carpeta de tu ordenador. Cowork, para trabajo que no es programar: ordenar archivos, investigar, informes, Excel con fórmulas y presentaciones; se pide desde el mismo sitio que el chat y sigue trabajando en la nube aunque cierres. Los dos son de los planes de pago.",
+        },
+        {
+          q: "¿Funciona Claude Code en Windows?",
+          a: "Sí. La aplicación de escritorio de Claude, que trae Claude Code en la pestaña Code, tiene versión para Windows con procesador x64 y ARM64 (en Windows 10 con ARM64 hay un instalador aparte), además de Mac y, en beta, Linux. Claude Code pide al menos Windows 10 versión 1809, 4 GB de memoria y conexión a internet (documentación oficial, consultada el 10 de diciembre de 2026).",
         },
         {
           q: "¿Claude Code entiende español?",
@@ -215,7 +223,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 16 de noviembre de 2026.</p>
+    <p>Consultadas el 16 de noviembre de 2026. Los precios, los requisitos y los planes que incluyen Claude Code se comprobaron de nuevo el 10 de diciembre de 2026, sin cambios.</p>
     <ul>
       <li><a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener noreferrer">Claude Code overview</a>: qué es, dónde funciona (terminal, editores, escritorio y web), qué se le puede pedir y qué cuenta hace falta.</li>
       <li><a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener noreferrer">Get started with the desktop app</a>: planes necesarios, descargas, pestaña Code, entorno Local, carpeta, modelo, modos de permiso y primeros pasos.</li>
@@ -238,10 +246,11 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <h2>Sigue leyendo</h2>
     <ul>
       <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>: planes, límites, países, privacidad y todas las guías de este tema.</li>
-      <li><a href="/blog/prompts-para-claude/">Prompts para Claude</a>: cómo pedirle las cosas y dónde guardar tus instrucciones.</li>
+      <li><a href="/blog/prompts-para-claude/">Prompts para Claude en español</a>: cómo pedirle las cosas y dónde guardar tus instrucciones.</li>
       <li><a href="/blog/claude-cowork-que-es/">Claude Cowork</a>: si lo que quieres es un documento, una hoja de cálculo o un informe que se repita cada semana.</li>
       <li><a href="/blog/claude-skills-1000-gratis/">Claude Skills gratis</a>: procedimientos que Claude, también Claude Code, carga cuando los necesita.</li>
       <li><a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio</a>: si quieres probar Claude Code con un modelo que funciona en tu ordenador.</li>
+      <li><a href="/blog/2026-07-16-prompts-secretos-web/">5 prompts para crear tu web con IA</a>: para pedir una página por secciones y revisar cada una antes de seguir.</li>
     </ul>
 
   </Articulo>

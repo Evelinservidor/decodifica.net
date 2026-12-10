@@ -5,10 +5,10 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
 
-const title = "Claude para escribir emails que no suenen a robot";
-const description = "Cómo darle a Claude tu tono, tu relación con el destinatario y un correo de ejemplo para que escriba emails claros y naturales. Con plantillas copiables.";
+const title = "Claude para emails: escribe con tu tono y responde en Gmail";
+const description = "Cómo escribir emails con Claude que suenen a ti: el prompt con tu tono y tu destinatario, 3 plantillas para copiar y cómo contestar desde Gmail, también gratis.";
 const pubDate = "2026-06-19";
-const modifiedDate = "2026-11-16";
+const modifiedDate = "2026-12-10";
 const readingTime = "9 min";
 const tema = "oficina";
 const tags = ["emails con ia", "claude prompts", "claude gmail", "escribir correos con claude", "productividad email"];
@@ -36,7 +36,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
   <Articulo slug="claude-emails-sonar-humanos">
 
 
-    <p><strong>En resumen:</strong> un email suena a plantilla cuando la petición no lleva contexto, porque Claude no sabe cómo escribes tú ni a quién. La guía de prompts de Anthropic pide darle ese contexto: cómo escribes tú, qué relación tienes con quien lo va a leer, qué quieres conseguir y, si puedes, un correo tuyo anterior como ejemplo. Es lo que recomienda esa guía: instrucciones claras, el motivo de cada petición y ejemplos, que según Anthropic son «una de las formas más fiables» de guiar el tono. Si usas Gmail, el conector oficial deja que Claude lea el hilo y te prepare la respuesta sin copiar y pegar, y por defecto te pide permiso antes de enviar nada.</p>
+    <p><strong>En resumen:</strong> un email suena a plantilla cuando la petición no lleva contexto, porque Claude no sabe cómo escribes tú ni a quién. La guía de prompts de Anthropic pide darle ese contexto: cómo escribes tú, qué relación tienes con quien lo va a leer, qué quieres conseguir y, si puedes, un correo tuyo anterior como ejemplo. Es lo que recomienda esa guía: instrucciones claras, el motivo de cada petición y ejemplos, que según Anthropic son «una de las formas más fiables» de guiar el tono. Si usas Gmail, el conector oficial deja que Claude lea el hilo y te prepare la respuesta sin copiar y pegar, y por defecto te pide permiso antes de enviar nada. Este método sirve también para otros textos en los que importa el tono; para prompts de otras tareas, mira <a href="/blog/prompts-para-claude/">Prompts para Claude en español</a>.</p>
     <p>Esta guía forma parte de nuestra <a href="/blog/claude-ia-que-es-gratis/" class="text-brand-400 hover:text-brand-300">guía completa de Claude en español</a> (qué incluye gratis, planes, Proyectos y memoria). Si repites siempre las mismas normas, mira también <a href="/blog/claude-skills-1000-gratis/" class="text-brand-400 hover:text-brand-300">la guía de Claude Skills</a>.</p>
 
     <h2>Cuándo usar Claude para emails</h2>
@@ -199,13 +199,13 @@ Puntos: proyecto cerrado en plazo, equipo de 4 personas coordinado, cliente reno
     </p>
 
     <h2>Responder desde tu Gmail sin copiar y pegar</h2>
-    <p>Si tu correo es Gmail, Claude puede leer el hilo al que quieres contestar con el <strong>conector oficial de Gmail</strong>. Según el centro de ayuda (noviembre de 2026), los conectores de Google Workspace están para todos los usuarios de Claude en la web y en la aplicación de escritorio, también en el plan gratis.</p>
+    <p>Si tu correo es Gmail, Claude puede leer el hilo al que quieres contestar con el <strong>conector oficial de Gmail</strong>. Según el centro de ayuda (consultado el 10 de diciembre de 2026), los conectores de Google Workspace están para todos los usuarios de Claude en la web y en la aplicación de escritorio, también en el plan gratis.</p>
     <ol>
       <li>Ve a <strong>Personalizar &gt; Conectores</strong> (en inglés, <em>Customize &gt; Connectors</em>), pulsa el «+» que hay junto a «Conectores», busca <strong>Gmail</strong> y conéctalo con tu cuenta de Google.</li>
       <li>En el chat, pídeselo con tus datos y tus normas, por ejemplo: «Busca el último correo de Laura sobre la factura de octubre y prepárame un borrador de respuesta con mi estilo: de tú, máximo 100 palabras y una fecha concreta para el pago. No lo envíes».</li>
       <li>Claude busca y lee el correo, te dice en qué mensajes se ha basado (con enlace al original cuando lo hay) y redacta el borrador. Revísalo y corrige lo que haga falta, como con cualquier otro borrador.</li>
     </ol>
-    <p>Lo que puede hacer el conector, según la ayuda: buscar y leer correos, redactar borradores, ver los borradores guardados, ordenar con etiquetas y <strong>enviar, responder y reenviar</strong>. Por defecto, Claude te pide permiso antes de cada envío. En las cuentas de empresa (planes Team y Enterprise), quien administra la cuenta tiene que activar antes el conector y decide si esos envíos pueden hacerse sin preguntar. Dos límites: de los adjuntos solo ve los datos del archivo (metadatos), no el contenido, y algunos filtros avanzados de Gmail pueden no funcionar.</p>
+    <p>Lo que puede hacer el conector, según la ayuda: buscar y leer correos, redactar borradores, ver los borradores guardados, ordenar con etiquetas, <strong>abrir los adjuntos</strong> para leerlos y <strong>enviar, responder y reenviar</strong>. Por defecto, Claude te pide permiso antes de cada envío; solo en el modo Auto puede hacerlo sin preguntar (un control automático frena lo que parece arriesgado, pero la ayuda avisa de que se le puede escapar algo). Si quieres aprobar tú cada envío, usa el modo Manual. En las cuentas de empresa (planes Team y Enterprise), quien administra la cuenta tiene que activar antes el conector y decide si esos envíos pueden hacerse sin preguntar. Límites: no abre adjuntos de más de unos 12 MB, en el chat necesita activada «Ejecución de código y creación de archivos» para abrirlos, y algunos filtros avanzados de Gmail pueden no funcionar.</p>
     <Caja tipo="ojo">Privacidad: Anthropic dice que no entrena sus modelos con los datos de los conectores de Gmail, Calendar y Drive. Pero si en tu cuenta (Free, Pro, Max o Ultra) tienes activado que tus chats sirvan para entrenar, lo que copies de tus correos en el chat y las respuestas de Claude que incluyan datos de ellos sí pueden usarse. Si escribes sobre otras personas, quita los datos que no hagan falta.</Caja>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">3 plantillas copiables para empezar</h2>
@@ -274,11 +274,19 @@ Reglas: primer párrafo con el motivo, lista corta de lo que necesito, cierre co
       items={[
         {
           q: "¿Puede Claude enviar el correo por mí?",
-          a: "Sí, si conectas Gmail: el conector oficial puede enviar, responder y reenviar correos, y por defecto te pide permiso antes de cada uno. Aun así, lo más seguro es pedirle un borrador, leerlo y enviarlo cuando estés conforme.",
+          a: "Sí, si conectas Gmail: el conector oficial puede enviar, responder y reenviar correos, y por defecto te pide permiso antes de cada uno (en el modo Auto puede hacerlo sin preguntar). Aun así, lo más seguro es pedirle un borrador, leerlo y enviarlo cuando estés conforme.",
+        },
+        {
+          q: "¿Claude puede leer los adjuntos de mis correos?",
+          a: "Sí, con el conector de Gmail: según el centro de ayuda (diciembre de 2026), Claude puede abrir un adjunto de hasta unos 12 MB para leerlo o trabajar con él. En el chat hace falta tener activada «Ejecución de código y creación de archivos». En algunas cuentas de empresa la organización lo desactiva.",
+        },
+        {
+          q: "¿Sirve este método para otros textos, no solo correos?",
+          a: "Sí. Lo que hace que un texto no suene a plantilla es lo mismo: decir a quién va, qué quieres conseguir y pegar un ejemplo de cómo escribes tú. Para otras tareas (CV, estudiar, resúmenes, redes) tienes seis prompts en <a href=\"/blog/prompts-para-claude/\">Prompts para Claude en español</a>.",
         },
         {
           q: "¿Sirve todo esto en el plan gratis de Claude?",
-          a: "Casi todo. Según la página de precios y el centro de ayuda (noviembre de 2026), el plan Free incluye las preferencias de tu cuenta, hasta cinco Proyectos y el conector de Gmail, que está para todos los usuarios. La duda son las instrucciones de cada Proyecto: la ayuda se contradice sobre si son solo de pago. Si no te aparecen, usa las de tu cuenta o pega tus normas al empezar el chat.",
+          a: "Casi todo. Según la página de precios y el centro de ayuda (diciembre de 2026), el plan Free incluye las preferencias de tu cuenta, hasta cinco Proyectos y el conector de Gmail, que está para todos los usuarios. La duda son las instrucciones de cada Proyecto: la ayuda se contradice sobre si son solo de pago. Si no te aparecen, usa las de tu cuenta o pega tus normas al empezar el chat.",
         },
         {
           q: "¿Funciona con ChatGPT u otra IA en vez de Claude?",
@@ -297,12 +305,12 @@ Reglas: primer párrafo con el motivo, lista corta de lo que necesito, cierre co
 
     <h2 id="fuentes" class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
     <p>
-      Consultadas el 16 de noviembre de 2026.
+      Consultadas el 10 de diciembre de 2026.
     </p>
     <ul class="space-y-2">
       <li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Prompting best practices (documentación de Anthropic)</a>: instrucciones claras, contexto y uso de ejemplos.</li>
       <li><a href="https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Understanding Claude's personalization features (centro de ayuda)</a>: instrucciones de cuenta, de Proyecto y Skills.</li>
-      <li><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Use Google Workspace connectors (centro de ayuda)</a>: qué hace el conector de Gmail, permisos antes de enviar, límites con los adjuntos y privacidad.</li>
+      <li><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Use Google Workspace connectors (centro de ayuda)</a>: qué hace el conector de Gmail, permisos antes de enviar (y el modo Auto), adjuntos de hasta unos 12 MB y privacidad.</li>
       <li><a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Use connectors to extend Claude's capabilities (centro de ayuda)</a>: dónde se añaden los conectores (Personalizar &gt; Conectores).</li>
       <li><a href="https://claude.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Claude: planes y precios</a>: qué incluye el plan Free (preferencias de usuario, Proyectos, conectores).</li>
     </ul>
@@ -310,7 +318,7 @@ Reglas: primer párrafo con el motivo, lista corta de lo que necesito, cierre co
     <h2>Sigue leyendo</h2>
     <ul>
       <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>, para elegir plan, ver qué trae cada uno y cómo funcionan los conectores.</li>
-      <li><a href="/blog/prompts-para-claude/">Prompts para Claude</a>, con seis ejemplos para copiar (CV, entrevista, estudiar, resúmenes) y dónde guardar tus instrucciones.</li>
+      <li><a href="/blog/prompts-para-claude/">Prompts para Claude en español</a>, con seis ejemplos para copiar (CV, entrevista, estudiar, resúmenes) y dónde guardar tus instrucciones.</li>
       <li><a href="/blog/claude-skills-1000-gratis/">Claude Skills gratis</a>, para guardar tus normas de escritura y no repetirlas en cada email.</li>
       <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude</a>, si dudas qué herramienta abrir para escribir.</li>
       <li><a href="/blog/ia-organiza-pendientes/">IAs para organizar Gmail, Calendar y Notion</a>, si quieres conectar correos con tareas reales.</li>
