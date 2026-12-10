@@ -5,8 +5,8 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
 
-const title = "Prompts para Claude: ejemplos y cómo darle instrucciones";
-const description = "Seis prompts para Claude listos para copiar (CV, entrevista, estudiar, resúmenes, correos) y dónde guardar tus instrucciones: cuenta, Proyecto o Skill.";
+const title = "Prompts para Claude en español: 6 ejemplos para copiar";
+const description = "Seis prompts para Claude listos para copiar: mejorar tu CV, ensayar una entrevista, estudiar, resumir, correos y redes. Y dónde guardar tus instrucciones.";
 const pubDate = "2026-11-02";
 const modifiedDate = "2026-11-02";
 const readingTime = "9 min";
@@ -35,6 +35,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://support.claude.com/en/articles/9797557-usage-limit-best-practices",
     "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language",
     "https://claude.com/pricing",
+    "https://code.claude.com/docs/en/memory",
   ]}
 >
   <Articulo slug="prompts-para-claude">
@@ -230,6 +231,14 @@ Para cada una, dime qué foto pondrías.</pre>
           a: "La memoria viene activada por defecto en los planes Free, Pro, Max y Ultra, en la web, el escritorio y el móvil. Cada Proyecto tiene su propia memoria, y puedes desactivarla para un chat concreto en el menú «+» antes de enviar el primer mensaje.",
         },
         {
+          q: "¿Cómo consigo que Claude escriba más natural, sin sonar a máquina?",
+          a: "Dale ejemplos de cómo escribes tú: según la guía de Anthropic, los ejemplos son una de las formas más fiables de fijar el tono y el formato, y recomienda de 3 a 5. Y dile qué hacer en lugar de qué evitar: «escribe en párrafos cortos y de tú» funciona mejor que «no suenes formal». Para correos, el método completo está en <a href=\"/blog/claude-emails-sonar-humanos/\">Claude para emails</a>.",
+        },
+        {
+          q: "¿Sirven estos prompts para Claude Code?",
+          a: "Las reglas son las mismas: di qué quieres, para qué y con qué límites («un solo archivo», «no instales nada»). Lo que cambia es dónde guardas las instrucciones fijas: en Claude Code van en un archivo CLAUDE.md dentro de la carpeta del proyecto, que según su documentación Claude lee al empezar cada sesión. Un primer prompt de ejemplo, en <a href=\"/blog/claude-code-sin-saber-programar/\">Claude Code para principiantes</a>.",
+        },
+        {
           q: "¿Hace falta usar etiquetas en todos los prompts?",
           a: "No. Anthropic las recomienda cuando el prompt mezcla instrucciones, contexto, ejemplos y textos pegados, porque así Claude no los confunde. Para una pregunta corta no hacen falta.",
         },
@@ -247,14 +256,15 @@ Para cada una, dime qué foto pondrías.</pre>
       <li><a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices" target="_blank" rel="noopener noreferrer">Usage limit best practices</a>: qué gasta más uso y cómo aprovechar la caché de los Proyectos.</li>
       <li><a href="https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language" target="_blank" rel="noopener noreferrer">How to use Claude in your preferred language</a>: idiomas de la interfaz y de la conversación.</li>
       <li><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude: planes y precios</a>: qué incluye cada plan (Proyectos, Skills, preferencias de usuario, memoria y límites).</li>
+      <li><a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener noreferrer">How Claude remembers your project</a> (documentación de Claude Code, consultada el 10 de diciembre de 2026): el archivo CLAUDE.md, que Claude lee al empezar cada sesión.</li>
     </ul>
 
     <h2>Sigue leyendo</h2>
     <ul>
       <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>: planes, límites, privacidad y todas las guías de este tema.</li>
       <li><a href="/blog/claude-skills-1000-gratis/">Claude Skills gratis</a>: qué son, dónde encontrarlas y cómo crear la tuya.</li>
-      <li><a href="/blog/claude-code-sin-saber-programar/">Claude Code sin saber programar</a>: cómo pedirle un pequeño programa o una web, sin terminal.</li>
-      <li><a href="/blog/claude-emails-sonar-humanos/">Claude para escribir emails que no suenen a robot</a>: el método paso a paso con tu tono.</li>
+      <li><a href="/blog/claude-code-sin-saber-programar/">Claude Code para principiantes</a>: cómo pedirle un pequeño programa o una web, sin terminal.</li>
+      <li><a href="/blog/claude-emails-sonar-humanos/">Claude para emails</a>: el método paso a paso con tu tono y cómo contestar desde Gmail.</li>
       <li><a href="/herramientas/generador-prompts/">Generador de prompts gratis</a>: para montar un prompt rellenando cinco casillas.</li>
     </ul>
 

@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 9 de diciembre de 2026.
+Última actualización: 10 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -423,3 +423,13 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - **Para Jordi:** la redirección de la ficha `/herramientas/anythingllm/` a la guía (una línea en `poda-seo.json`)
     queda propuesta, no aplicada (la ficha tiene apariciones y el encargo pedía no quitarla sin su visto bueno).
   - Informe: `docs/informes/miercoles-2026-12-09.md`. **El miércoles 16-12 toca A (la calculadora).**
+- **10-12-2026 (agente de los jueves):** rama `agente/jueves-2026-12-10`, pull request propio, fusionado por el agente si
+  pasa preflight y build (permiso de Jordi del 06-11-2026 para los jueves). Títulos, descripciones, preguntas frecuentes y
+  enlaces en tres páginas del grupo A: Prompts para Claude («Prompts para Claude en español: 6 ejemplos para copiar»;
+  600 apariciones y 4 clics en 28 días, 0 clics en la última semana), Claude para emails («Claude para emails: escribe
+  con tu tono y responde en Gmail»; 96 y 0) y Claude Code («Claude Code para principiantes: cómo usarlo sin programar»;
+  310 y 2). Datos al día en emails: el conector de Gmail ya abre adjuntos (hasta unos 12 MB) y en modo Auto puede enviar
+  sin preguntar (`modifiedDate` 10-12). Enlaces nuevos desde el generador de prompts, «5 prompts para crear tu web» y
+  «Ollama o LM Studio». Repaso: `docs/repaso-jueves/2026-12-10.md`.
+  - Medir el 21-12 y el 28-12, desde que Google relea cada página. Ollama, primera candidata del jueves 17-12 (cambiada
+    el 23-11). n8n no mejora con su título del 19-11 (0,2-0,4 %, posición 13,9): es de posición, no de título.
