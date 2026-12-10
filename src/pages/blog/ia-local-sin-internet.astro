@@ -8,7 +8,7 @@ import Caja from '../../components/Caja.astro';
 const title = "IA local y offline: cómo usar IA en tu PC sin internet";
 const description = "Qué es la IA local, qué programa elegir (LM Studio, Ollama, Jan), cuánta memoria pide tu ordenador, qué hace sin internet y cómo empezar paso a paso.";
 const pubDate = "2026-10-26";
-const modifiedDate = "2026-10-26";
+const modifiedDate = "2026-12-10";
 const readingTime = "11 min";
 const tema = "local";
 const tags = ["ia local", "ia sin internet", "lm studio", "ollama", "jan", "gemma 4", "qwen 3.5", "privacidad"];
@@ -41,9 +41,10 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://ollama.com/blog/speech-models",
     "https://ollama.com/blog/image-generation",
     "https://ollama.com/blog/cloud-models",
+    "https://ollama.com/pricing",
     "https://ollama.com/library/gemma4/tags",
     "https://ollama.com/library/qwen3.5/tags",
-    "https://ai.google.dev/gemma/docs/core/model_card_4",
+    "https://gemma.ai/models/gemma-4/model-card/",
     "https://docs.jan.ai/desktop/quickstart",
     "https://github.com/janhq/jan",
     "https://anythingllm.com/download",
@@ -57,7 +58,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
 
     <p><strong>En resumen:</strong> La IA local es un modelo de IA abierto, como Gemma 4 de Google o Qwen 3.5 de Alibaba, que descargas una vez y funciona en tu ordenador o en tu móvil sin conexión, sin que lo que escribes salga de tu equipo. Se usa con un programa gratuito: LM Studio (con la ventana en español), Ollama (para conectarlo con otras aplicaciones), Jan (de código abierto) o, en el móvil, Google AI Edge Gallery. LM Studio recomienda 16 GB de memoria; con 8 GB, solo modelos pequeños.</p>
 
-    <p>Esta es la guía principal de Decodifica sobre IA en tu ordenador: qué es, qué programa elegir, qué equipo hace falta y qué se puede hacer sin internet. Al final tienes las guías concretas de este tema. Los datos salen de la documentación oficial de cada programa y de las fichas de los modelos, consultadas el 26 de octubre de 2026.</p>
+    <p>Esta es la guía principal de Decodifica sobre IA en tu ordenador: qué es, qué programa elegir, qué equipo hace falta y qué se puede hacer sin internet. Al final tienes las guías concretas de este tema. Los datos salen de la documentación oficial de cada programa y de las fichas de los modelos, consultadas el 26 de octubre de 2026 y comprobadas de nuevo el 10 de diciembre de 2026.</p>
 
     <h2>Qué es la IA local y qué significa «sin internet»</h2>
     <p>Para usar IA en tu ordenador hacen falta dos piezas:</p>
@@ -218,7 +219,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿La IA local es gratis?",
-          a: "Los programas de esta guía son gratuitos y los modelos abiertos se descargan sin pagar. Los modelos en la nube van aparte: Ollama incluye un poco de uso gratis al mes y el resto es de pago, y en Jan necesitan tu propia clave del proveedor.",
+          a: "Los programas de esta guía son gratuitos y los modelos abiertos se descargan sin pagar. Los modelos en la nube van aparte: en Ollama se pagan por uso o con un plan de pago que trae créditos cada mes (los modelos en tu ordenador no tienen límite), y en Jan necesitan tu propia clave del proveedor.",
         },
         {
           q: "¿Cuánta memoria RAM necesito?",
@@ -226,7 +227,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Hay IA sin internet para el móvil?",
-          a: "Sí: Google AI Edge Gallery, gratuita y de código abierto, ejecuta modelos como Gemma 4 en el móvil sin conexión. Pide Android 12 o iOS 17 o posteriores y es una versión beta experimental.",
+          a: "Sí: Google AI Edge Gallery, gratuita y de código abierto, ejecuta modelos abiertos de Google en el móvil sin conexión. Pide Android 12 o iOS 17 o posteriores y es una versión beta experimental.",
         },
         {
           q: "¿Es igual que ChatGPT?",
@@ -236,7 +237,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 26 de octubre de 2026.</p>
+    <p>Consultadas el 26 de octubre de 2026 y comprobadas de nuevo el 10 de diciembre de 2026.</p>
     <ul>
       <li><a href="https://lmstudio.ai/docs/app/offline" target="_blank" rel="noopener noreferrer">LM Studio: Offline Operation</a>: qué funciona sin internet y qué no.</li>
       <li><a href="https://lmstudio.ai/docs/app/system-requirements" target="_blank" rel="noopener noreferrer">LM Studio: System Requirements</a>: memoria, procesador y gráfica recomendados.</li>
@@ -247,9 +248,9 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://docs.ollama.com/windows" target="_blank" rel="noopener noreferrer">Ollama Docs: Windows</a> y <a href="https://docs.ollama.com/macos" target="_blank" rel="noopener noreferrer">macOS</a>: requisitos y espacio en disco.</li>
       <li><a href="https://docs.ollama.com/context-length" target="_blank" rel="noopener noreferrer">Ollama Docs: Context length</a>: el contexto pide más memoria.</li>
       <li><a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">Ollama: Download</a>: aviso sobre modelos grandes sin tarjeta gráfica y modelos <code>:cloud</code>.</li>
-      <li>Blog de Ollama: <a href="https://ollama.com/blog/new-app" target="_blank" rel="noopener noreferrer">la aplicación con chat y archivos</a>, <a href="https://ollama.com/blog/speech-models" target="_blank" rel="noopener noreferrer">modelos de voz (24-10-2026)</a>, <a href="https://ollama.com/blog/image-generation" target="_blank" rel="noopener noreferrer">creación de imágenes (experimental)</a> y <a href="https://ollama.com/blog/cloud-models" target="_blank" rel="noopener noreferrer">modelos en la nube</a>.</li>
+      <li>Blog de Ollama: <a href="https://ollama.com/blog/new-app" target="_blank" rel="noopener noreferrer">la aplicación con chat y archivos</a>, <a href="https://ollama.com/blog/speech-models" target="_blank" rel="noopener noreferrer">modelos de voz (24-10-2026)</a>, <a href="https://ollama.com/blog/image-generation" target="_blank" rel="noopener noreferrer">creación de imágenes (experimental)</a> y <a href="https://ollama.com/blog/cloud-models" target="_blank" rel="noopener noreferrer">modelos en la nube</a>; y <a href="https://ollama.com/pricing" target="_blank" rel="noopener noreferrer">sus precios</a>: la nube se paga por uso o con planes con créditos.</li>
       <li>Biblioteca de Ollama: <a href="https://ollama.com/library/gemma4/tags" target="_blank" rel="noopener noreferrer">gemma4</a> y <a href="https://ollama.com/library/qwen3.5/tags" target="_blank" rel="noopener noreferrer">qwen3.5</a>: tamaños, cifras en GB y tipo de entrada. La ficha de Qwen 3.5 recoge los 201 idiomas.</li>
-      <li><a href="https://ai.google.dev/gemma/docs/core/model_card_4" target="_blank" rel="noopener noreferrer">Ficha oficial de Gemma 4 (Google)</a>: idiomas, audio, licencia y limitaciones.</li>
+      <li><a href="https://gemma.ai/models/gemma-4/model-card/" target="_blank" rel="noopener noreferrer">Ficha oficial de Gemma 4 (Google)</a>: idiomas, audio, licencia y limitaciones.</li>
       <li><a href="https://docs.jan.ai/desktop/quickstart" target="_blank" rel="noopener noreferrer">Jan: Quickstart</a> y <a href="https://github.com/janhq/jan" target="_blank" rel="noopener noreferrer">repositorio de Jan</a>: primer arranque, modelos locales y en la nube, licencia.</li>
       <li><a href="https://anythingllm.com/download" target="_blank" rel="noopener noreferrer">AnythingLLM: Download</a> y <a href="https://docs.anythingllm.com/installation-desktop/system-requirements" target="_blank" rel="noopener noreferrer">System Requirements</a>: sistemas, privacidad y requisitos.</li>
       <li><a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer">Google AI Edge Gallery (repositorio oficial)</a> y <a href="https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery" target="_blank" rel="noopener noreferrer">su ficha en Google Play</a>: requisitos, privacidad y datos que recoge.</li>
