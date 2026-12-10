@@ -342,6 +342,11 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   `qwen-4-en-tu-ordenador` (grupo B: qué es, gratis, memoria en cada programa, cómo probarlo, español sin dato oficial;
   3 imágenes, portada `novedad`), enlazado desde `ia-local-sin-internet` y `ollama-o-lm-studio`. Qwen 4 añadido a la
   herramienta `ia-local-mi-ordenador`. Nota: `docs/novedades/2026-12-08.md`; reel: `docs/redes/2026-12-08.md`.
+- **10-12-2026 (agente de novedades, encargo de Jordi):** rama `agente/novedad-2026-12-10-muse`, pull request propio
+  (espera a Jordi). Muse, el agente personal de IA de Meta (UE y España 07-12-2026; México 05-11-2026). Artículo nuevo
+  `muse-meta-que-es` (fuera de los grupos del plan, por petición de Jordi; enlazado desde `como-quitar-la-ia` y
+  `chatgpt-work-archivos-a-entregables`). Precios oficiales en euros y pesos: Meta no los publica. Corea y Golfo (10-12):
+  sin anuncio oficial. Nota: `docs/novedades/2026-12-10.md`; reel: `docs/redes/2026-12-10.md`.
 - **05-12-2026 (repaso a fondo, encargo de Jordi):** rama `estudio/repaso-2026-12-05`, pull request propio (espera a
   Jordi; no se fusiona solo). Informe: `docs/informes/REPASO-A-FONDO-2026-12-05.md` (tabla por artículo, grupos,
   competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».
