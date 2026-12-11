@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 10 de diciembre de 2026.
+Última actualización: 11 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -347,6 +347,12 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   `muse-meta-que-es` (fuera de los grupos del plan, por petición de Jordi; enlazado desde `como-quitar-la-ia` y
   `chatgpt-work-archivos-a-entregables`). Precios oficiales en euros y pesos: Meta no los publica. Corea y Golfo (10-12):
   sin anuncio oficial. Nota: `docs/novedades/2026-12-10.md`; reel: `docs/redes/2026-12-10.md`.
+- **11-12-2026 (agente de novedades):** rama `agente/novedad-2026-12-11`, pull request propio (espera a Jordi).
+  Novedad: Claude Duet sale de la prueba (10-12-2026): sin lista de espera, Pro, Max, Ultra y Team, 153 países (México y
+  casi toda Latinoamérica sí; España y el EEE, el Reino Unido y Suiza no). Apartado de Duet reescrito en
+  `claude-ia-que-es-gratis` (captura nueva, pasos, pregunta frecuente; `modifiedDate` 11-12) y frase corregida en
+  `ia-organiza-pendientes`. Nota: `docs/novedades/2026-12-11.md`; reel: `docs/redes/2026-12-11.md`. Para la próxima
+  revisión de la guía de LM Studio: Bionic 1.2.6 (09-12).
 - **05-12-2026 (repaso a fondo, encargo de Jordi):** rama `estudio/repaso-2026-12-05`, pull request propio (espera a
   Jordi; no se fusiona solo). Informe: `docs/informes/REPASO-A-FONDO-2026-12-05.md` (tabla por artículo, grupos,
   competencia, móvil y técnica; datos de Google hasta el 27-11). Arreglos: título y descripción de la portada, frase de la web en los datos estructurados y frase de reserva de los títulos sin «probada».
