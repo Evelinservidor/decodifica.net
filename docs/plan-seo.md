@@ -67,6 +67,15 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     incluye en el plan Free; el autocompletado de España y México sugiere «prompts para claude design»). Antes, comprobar
     que hay ayuda oficial con pasos. (13-11-2026: Sheets y Whiteboards ya tienen ayuda oficial con pasos, pero no están
     en Free.)
+    **Ojo (12-12-2026, 🌐 especialista):** según la demanda del 06-12 es la siguiente del grupo A («claude design»
+    18.100/mes ES, 9.900 MX), y la web aparte **claude.ai/design cierra el 14-12-2026**: Claude Design pasa a estar
+    DENTRO de Claude. Si se escribe a partir del 14-12, se explica como parte de Claude (nunca «entra en
+    claude.ai/design») y con las páginas oficiales de ese día: ayuda «Move from standalone Claude Design to Claude»
+    (support.claude.com/en/articles/17440474), «Get started with Claude Design» (…/14604416) y la nota de novedades
+    «Claude Design has moved into Claude» (claude.com/changelog). Datos que da la ayuda el 12-12 (compruébalos):
+    mover proyectos se puede en cualquier plan, también Free; chats y comentarios no se mueven; el plan Free no incluye
+    los sistemas de diseño dentro de Claude. Lo que solo valga para quien ya usaba la web aparte (cómo mover
+    proyectos) va como una línea con enlace a la ayuda, no como el centro del artículo: después del 14-12 ya no sirve.
   - [x] ✔ (07-12-2026) Claude Cowork → `/blog/claude-cowork-que-es/` («Claude Cowork: qué es, cuánto cuesta y para qué
     sirve»; precios, dónde se usa, modos, tareas programadas y la trampa de la carpeta, privacidad, FAQ). Nota: la ayuda
     dice «en reposo o la aplicación cerrada» y «cierra tu portátil», no «apagada»; «Requerir esta computadora» solo se
