@@ -97,6 +97,7 @@ def query_analytics(
     end: date,
     dimensions: list[str],
     row_limit: int = 1000,
+    search_type: str = "web",
 ) -> list[dict[str, Any]]:
     """Query GSC for a single site + date range. Handles pagination (max 25k rows per call).
 
@@ -122,6 +123,7 @@ def query_analytics(
                 "dimensions": dimensions,
                 "rowLimit": min(row_limit, 25000),
                 "startRow": start_row,
+                "type": search_type,
             },
             timeout=60,
         )
@@ -172,6 +174,16 @@ def build_site_payload(token: str, site: str, days: int) -> dict[str, Any]:
 
     # By device
     curr_devices = query_analytics(token, site, start_curr, end_curr, ["device"], row_limit=10)
+
+    # Discover de Google (otra pestaña de Search Console, no es la búsqueda). Solo admite
+    # page/date/country y no tiene posición. Si falla o la web aún no sale, no rompe el informe.
+    try:
+        discover_pages = query_analytics(
+            token, site, start_curr, end_curr, ["page"], row_limit=100, search_type="discover"
+        )
+        discover_error = None
+    except Exception as e:  # noqa: BLE001
+        discover_pages, discover_error = [], repr(e)
 
     return {
         "site": site,
@@ -262,6 +274,15 @@ def build_site_payload(token: str, site: str, days: int) -> dict[str, Any]:
             }
             for r in curr_devices
         ],
+        "discover": {
+            "clicks": sum(r["clicks"] for r in discover_pages),
+            "impressions": sum(r["impressions"] for r in discover_pages),
+            "error": discover_error,
+            "pages": [
+                {"page": r["keys"][0], "clicks": r["clicks"], "impressions": r["impressions"]}
+                for r in discover_pages
+            ],
+        },
         "daily": [
             {
                 "date": r["keys"][0],
@@ -386,6 +407,18 @@ def main() -> int:
             f"{curr['impressions']:.0f} | {imp_delta:+.0f} | "
             f"{t['ctr_current']:.1f}% | {t['avg_position_current']:.1f} |"
         )
+    md_lines += ["", "Discover de Google (mismo periodo):"]
+    for site in sites:
+        disc = results["per_site"].get(site, {}).get("discover")
+        if not disc:
+            continue
+        if disc.get("error"):
+            md_lines.append(f"- {site}: no se pudo leer ({disc['error'][:80]})")
+        else:
+            md_lines.append(
+                f"- {site}: {disc['clicks']:.0f} clics, {disc['impressions']:.0f} apariciones, "
+                f"{len(disc['pages'])} páginas"
+            )
     md_text = "\n".join(md_lines)
     output_md = output_dir / f"{today_str}_gsc{suffix}_summary.md"
     output_md.write_text(md_text, encoding="utf-8")
