@@ -99,15 +99,13 @@
     "numero": "5",
     "rotulo": "atajos",
     "logos": [
-      "deepseek",
-      "qwen",
-      "kimi",
-      "mistral"
+      "openai",
+      "claude"
     ],
     "gancho": "Prompts *listos* para copiar",
     "etiqueta": "Gratis",
     "fondo": "verde",
-    "alt": "Un 5 grande con la palabra «atajos» y los logos de DeepSeek, Qwen, Kimi y Mistral"
+    "alt": "Un 5 grande con la palabra «atajos» y los logos de OpenAI y Claude: cinco prompts para copiar en cualquier chat de IA"
   },
   "alternativas-fable-5": {
     "plantilla": "herramienta",
