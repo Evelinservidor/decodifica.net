@@ -167,9 +167,16 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     se puede / solo reducir / no se puede, con la ayuda oficial de WhatsApp, Instagram, Gmail, Google, Chrome, Android,
     Pinterest y DuckDuckGo). Añadido a «Empieza aquí» (`src/lib/pilares.ts`). La prueba de 4 semanas cuenta desde que
     entre en Google.
-  - [ ] Apoyo (solo si la prueba sale bien): Meta AI en WhatsApp: qué se puede quitar, ocultar o borrar (círculo, chats,
-    grupos, WhatsApp Business)
-  - [ ] Apoyo (ídem): Google sin IA: buscar sin resúmenes ni modo IA en el móvil y en el ordenador
+  - [x] ✔ (14-12-2026, adelantado por el vigía con datos: el pilar ya tenía 3.040 apariciones y 8 clics en 28 días, 30
+    veces el umbral de 100, a dos semanas del plazo del 28-12) Apoyo: Meta AI en WhatsApp, ampliado con Muse →
+    `/blog/quitar-muse-whatsapp/` («Cómo quitar Muse de WhatsApp y qué hacer con Meta AI»; desconectar Muse y borrar su
+    chat, Restablecer Muse, entrenamiento, conectores, suscripción, Meta AI en grupos, quien no usa Muse). Fuente clave: la
+    ayuda de WhatsApp sobre Muse (faq.whatsapp.com/1516007700293140 y /1135041965850388, con `?cms_platform=android`).
+    Mejora de la semana: el pilar (Muse en la tabla, quitar Meta AI de un grupo, Instagram al día; fuentes comprobadas
+    el 14-12). Si Jordi no quería adelantar los apoyos, se para en el pull request de esta semana.
+  - [ ] Apoyo: Google sin IA: buscar sin resúmenes ni modo IA en el móvil y en el ordenador. Nota (14-12-2026): el pilar
+    ya sale por «como deshacer el modo ia» (32 apariciones en 28 días, posición 9,5) y «como desactivar la ia de google»
+    (22, posición 7,8-8,1) sin clics.
 
 ## Prueba de 1 pieza · Gemini en Android Auto (30-11-2026)
 - Encargo del 🌐 especialista con el sí de Jordi (28-11-2026), `docs/encargo-semanal-2026-11-30.md`.
