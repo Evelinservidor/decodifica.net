@@ -445,7 +445,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - Medir el 21-12 y el 28-12, desde que Google relea cada página. Ollama, primera candidata del jueves 17-12 (cambiada
     el 23-11). n8n no mejora con su título del 19-11 (0,2-0,4 %, posición 13,9): es de posición, no de título.
 - **14-12-2026 (semana 9 del plan SEO; pieza del grupo E adelantada por el vigía):** rama `agente/2026-12-14`, pull
-  request PR_NUM (espera a Jordi). El informe de Google llegó a tiempo (datos hasta el 11-12): 137 clics y 20.688
+  request #108 (espera a Jordi). El informe de Google llegó a tiempo (datos hasta el 11-12): 137 clics y 20.688
   apariciones en 28 días; 70 de 71 páginas en Google (fuera solo `chatgpt-vs-claude`).
   - **Nuevo (grupo E, apoyo 1):** `quitar-muse-whatsapp` («Cómo quitar Muse de WhatsApp y qué hacer con Meta AI»; n.º 1
     del vigía; portada verde, 3 imágenes, reel en `docs/redes/2026-12-14.md`). Adelantado: el pilar E tiene 3.040
