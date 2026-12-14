@@ -431,5 +431,16 @@
     "etiqueta": "Gratis y de pago",
     "fondo": "azul",
     "alt": "Logo de Muse, el agente personal de IA de Meta, con la etiqueta NUEVO: guía de qué es, precio y privacidad"
+  },
+  "quitar-muse-whatsapp": {
+    "plantilla": "herramienta",
+    "logos": [
+      "muse",
+      "whatsapp"
+    ],
+    "gancho": "Quítalo y borra *lo que sabe*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "verde",
+    "alt": "Logos de Muse y de WhatsApp sobre fondo verde: guía para quitar Muse de WhatsApp, borrar sus datos y qué hacer con Meta AI"
   }
 }
