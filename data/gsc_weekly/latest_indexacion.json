@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-14",
   "site": "sc-domain:decodifica.net",
   "sitemap": "https://decodifica.net/sitemap-0.xml",
   "sitemaps_en_search_console": [
     {
       "path": "https://decodifica.net/sitemap-index.xml",
-      "lastSubmitted": "2026-12-07T14:26:50.310Z",
-      "lastDownloaded": "2026-12-07T14:26:51.251Z",
+      "lastSubmitted": "2026-12-14T09:47:06.513Z",
+      "lastDownloaded": "2026-12-14T09:47:07.524Z",
       "isPending": false,
       "errors": "0",
       "warnings": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "75",
+          "submitted": "70",
           "indexed": "0"
         }
       ]
@@ -27,7 +27,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-01T07:54:32Z",
+      "lastCrawlTime": "2026-12-13T12:53:06Z",
       "googleCanonical": "https://decodifica.net/",
       "userCanonical": "https://decodifica.net/"
     },
@@ -38,7 +38,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-26T12:26:33Z",
+      "lastCrawlTime": "2026-12-09T13:35:07Z",
       "googleCanonical": "https://decodifica.net/aviso-legal/",
       "userCanonical": "https://decodifica.net/aviso-legal/"
     },
@@ -49,7 +49,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T15:12:50Z",
+      "lastCrawlTime": "2026-12-09T13:09:45Z",
       "googleCanonical": "https://decodifica.net/blog/",
       "userCanonical": "https://decodifica.net/blog/"
     },
@@ -60,7 +60,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-08-27T02:34:00Z",
+      "lastCrawlTime": "2026-12-09T16:31:37Z",
       "googleCanonical": "https://decodifica.net/blog/2026-07-16-prompts-secretos-web/",
       "userCanonical": "https://decodifica.net/blog/2026-07-16-prompts-secretos-web/"
     },
@@ -71,20 +71,20 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-23T08:10:19Z",
+      "lastCrawlTime": "2026-12-12T07:16:13Z",
       "googleCanonical": "https://decodifica.net/blog/2026-07-17-hermes-agent-chino/",
       "userCanonical": "https://decodifica.net/blog/2026-07-17-hermes-agent-chino/"
     },
     {
       "page": "https://decodifica.net/blog/2026-07-22-nano-banana-1000-prompts/",
-      "verdict": "NEUTRAL",
-      "coverageState": "Google no reconoce esta URL",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-09T13:52:02Z",
+      "googleCanonical": "https://decodifica.net/blog/2026-07-22-nano-banana-1000-prompts/",
+      "userCanonical": "https://decodifica.net/blog/2026-07-22-nano-banana-1000-prompts/"
     },
     {
       "page": "https://decodifica.net/blog/2026-07-25-ia-local-oculta-datos/",
@@ -126,7 +126,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-06T16:30:04Z",
+      "lastCrawlTime": "2026-12-13T10:12:47Z",
       "googleCanonical": "https://decodifica.net/blog/2026-08-01-qwen3-asr-transcribe-espanol/",
       "userCanonical": "https://decodifica.net/blog/2026-08-01-qwen3-asr-transcribe-espanol/"
     },
@@ -142,15 +142,15 @@
       "userCanonical": "https://decodifica.net/blog/alternativas-fable-5/"
     },
     {
-      "page": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/",
-      "verdict": "NEUTRAL",
-      "coverageState": "Rastreada: actualmente sin indexar",
+      "page": "https://decodifica.net/blog/anythingllm-chatear-con-pdf/",
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-29T10:44:13Z",
-      "googleCanonical": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/",
-      "userCanonical": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/"
+      "lastCrawlTime": "2026-12-09T17:46:37Z",
+      "googleCanonical": "https://decodifica.net/blog/anythingllm-chatear-con-pdf/",
+      "userCanonical": "https://decodifica.net/blog/anythingllm-chatear-con-pdf/"
     },
     {
       "page": "https://decodifica.net/blog/chatgpt-work-archivos-a-entregables/",
@@ -170,9 +170,20 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-05T06:02:34Z",
+      "lastCrawlTime": "2026-12-12T14:46:13Z",
       "googleCanonical": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
       "userCanonical": "https://decodifica.net/blog/claude-code-sin-saber-programar/"
+    },
+    {
+      "page": "https://decodifica.net/blog/claude-cowork-que-es/",
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-07T21:09:41Z",
+      "googleCanonical": "https://decodifica.net/blog/claude-cowork-que-es/",
+      "userCanonical": "https://decodifica.net/blog/claude-cowork-que-es/"
     },
     {
       "page": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
@@ -181,7 +192,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-29T05:05:07Z",
+      "lastCrawlTime": "2026-12-12T03:56:13Z",
       "googleCanonical": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
       "userCanonical": "https://decodifica.net/blog/claude-emails-sonar-humanos/"
     },
@@ -192,7 +203,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-05T11:02:34Z",
+      "lastCrawlTime": "2026-12-12T13:56:13Z",
       "googleCanonical": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
       "userCanonical": "https://decodifica.net/blog/claude-ia-que-es-gratis/"
     },
@@ -214,7 +225,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-05T04:47:34Z",
+      "lastCrawlTime": "2026-12-12T03:06:13Z",
       "googleCanonical": "https://decodifica.net/blog/claude-skills-1000-gratis/",
       "userCanonical": "https://decodifica.net/blog/claude-skills-1000-gratis/"
     },
@@ -247,7 +258,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T11:47:01Z",
+      "lastCrawlTime": "2026-12-13T02:38:43Z",
       "googleCanonical": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
       "userCanonical": "https://decodifica.net/blog/deepseek-app-oficial-espanol/"
     },
@@ -258,7 +269,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T14:43:21Z",
+      "lastCrawlTime": "2026-12-12T06:01:13Z",
       "googleCanonical": "https://decodifica.net/blog/gemini-android-auto/",
       "userCanonical": "https://decodifica.net/blog/gemini-android-auto/"
     },
@@ -280,7 +291,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-07T00:02:31Z",
+      "lastCrawlTime": "2026-12-12T22:16:13Z",
       "googleCanonical": "https://decodifica.net/blog/ia-local-sin-internet/",
       "userCanonical": "https://decodifica.net/blog/ia-local-sin-internet/"
     },
@@ -291,7 +302,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-05T21:31:27Z",
+      "lastCrawlTime": "2026-12-12T08:31:13Z",
       "googleCanonical": "https://decodifica.net/blog/ia-mejora-excel/",
       "userCanonical": "https://decodifica.net/blog/ia-mejora-excel/"
     },
@@ -324,9 +335,20 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-04T00:39:12Z",
+      "lastCrawlTime": "2026-12-13T08:57:48Z",
       "googleCanonical": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
       "userCanonical": "https://decodifica.net/blog/lm-studio-que-es-como-usar/"
+    },
+    {
+      "page": "https://decodifica.net/blog/muse-meta-que-es/",
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-10T21:20:52Z",
+      "googleCanonical": "https://decodifica.net/blog/muse-meta-que-es/",
+      "userCanonical": "https://decodifica.net/blog/muse-meta-que-es/"
     },
     {
       "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
@@ -335,7 +357,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-28T10:49:22Z",
+      "lastCrawlTime": "2026-12-12T02:16:15Z",
       "googleCanonical": "https://decodifica.net/blog/n8n-que-es-gratis/",
       "userCanonical": "https://decodifica.net/blog/n8n-que-es-gratis/"
     },
@@ -357,7 +379,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T09:21:07Z",
+      "lastCrawlTime": "2026-11-30T22:45:30Z",
       "googleCanonical": "https://decodifica.net/blog/ollama-o-lm-studio/",
       "userCanonical": "https://decodifica.net/blog/ollama-o-lm-studio/"
     },
@@ -368,7 +390,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-28T01:05:44Z",
+      "lastCrawlTime": "2026-12-09T02:40:34Z",
       "googleCanonical": "https://decodifica.net/blog/ollama-que-es-como-usar/",
       "userCanonical": "https://decodifica.net/blog/ollama-que-es-como-usar/"
     },
@@ -384,13 +406,24 @@
       "userCanonical": "https://decodifica.net/blog/prompts-para-claude/"
     },
     {
+      "page": "https://decodifica.net/blog/qwen-4-en-tu-ordenador/",
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-08T21:09:15Z",
+      "googleCanonical": "https://decodifica.net/blog/qwen-4-en-tu-ordenador/",
+      "userCanonical": "https://decodifica.net/blog/qwen-4-en-tu-ordenador/"
+    },
+    {
       "page": "https://decodifica.net/contacto/",
       "verdict": "PASS",
       "coverageState": "Enviada e indexada",
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-29T21:11:37Z",
+      "lastCrawlTime": "2026-12-12T11:01:13Z",
       "googleCanonical": "https://decodifica.net/contacto/",
       "userCanonical": "https://decodifica.net/contacto/"
     },
@@ -401,7 +434,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-27T19:09:57Z",
+      "lastCrawlTime": "2026-12-12T04:46:16Z",
       "googleCanonical": "https://decodifica.net/cookies/",
       "userCanonical": "https://decodifica.net/cookies/"
     },
@@ -423,7 +456,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T22:26:38Z",
+      "lastCrawlTime": "2026-12-12T09:46:13Z",
       "googleCanonical": "https://decodifica.net/herramientas/",
       "userCanonical": "https://decodifica.net/herramientas/"
     },
@@ -434,20 +467,9 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-08-24T01:08:17Z",
+      "lastCrawlTime": "2026-12-09T19:01:43Z",
       "googleCanonical": "https://decodifica.net/herramientas/alternativas-elevenlabs/",
       "userCanonical": "https://decodifica.net/herramientas/alternativas-elevenlabs/"
-    },
-    {
-      "page": "https://decodifica.net/herramientas/anythingllm/",
-      "verdict": "PASS",
-      "coverageState": "Enviada e indexada",
-      "indexingState": "INDEXING_ALLOWED",
-      "robotsTxtState": "ALLOWED",
-      "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T14:35:19Z",
-      "googleCanonical": "https://decodifica.net/herramientas/anythingllm/",
-      "userCanonical": "https://decodifica.net/herramientas/anythingllm/"
     },
     {
       "page": "https://decodifica.net/herramientas/beautiful-ai/",
@@ -566,7 +588,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-08-30T02:31:45Z",
+      "lastCrawlTime": "2026-12-09T14:25:51Z",
       "googleCanonical": "https://decodifica.net/herramientas/gemini/",
       "userCanonical": "https://decodifica.net/herramientas/gemini/"
     },
@@ -577,7 +599,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-14T11:08:06Z",
+      "lastCrawlTime": "2026-12-11T05:17:45Z",
       "googleCanonical": "https://decodifica.net/herramientas/generador-prompts/",
       "userCanonical": "https://decodifica.net/herramientas/generador-prompts/"
     },
@@ -621,7 +643,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-14T13:42:19Z",
+      "lastCrawlTime": "2026-12-11T08:54:49Z",
       "googleCanonical": "https://decodifica.net/herramientas/huggingchat/",
       "userCanonical": "https://decodifica.net/herramientas/huggingchat/"
     },
@@ -681,6 +703,17 @@
       "userCanonical": "https://decodifica.net/herramientas/notebooklm-vs-perplexity/"
     },
     {
+      "page": "https://decodifica.net/herramientas/planes-gratis-ia/",
+      "verdict": "PASS",
+      "coverageState": "Enviada e indexada",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-09T02:03:04Z",
+      "googleCanonical": "https://decodifica.net/herramientas/planes-gratis-ia/",
+      "userCanonical": "https://decodifica.net/herramientas/planes-gratis-ia/"
+    },
+    {
       "page": "https://decodifica.net/herramientas/plus-ai/",
       "verdict": "PASS",
       "coverageState": "Enviada e indexada",
@@ -698,7 +731,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-27T17:06:09Z",
+      "lastCrawlTime": "2026-12-12T13:13:18Z",
       "googleCanonical": "https://decodifica.net/herramientas/preflight-datos/",
       "userCanonical": "https://decodifica.net/herramientas/preflight-datos/"
     },
@@ -709,7 +742,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-30T09:56:40Z",
+      "lastCrawlTime": "2026-12-11T21:16:13Z",
       "googleCanonical": "https://decodifica.net/herramientas/qwen-code/",
       "userCanonical": "https://decodifica.net/herramientas/qwen-code/"
     },
@@ -720,7 +753,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-05T00:12:34Z",
+      "lastCrawlTime": "2026-12-09T14:42:48Z",
       "googleCanonical": "https://decodifica.net/privacidad/",
       "userCanonical": "https://decodifica.net/privacidad/"
     },
@@ -731,7 +764,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-27T22:06:12Z",
+      "lastCrawlTime": "2026-12-12T01:06:50Z",
       "googleCanonical": "https://decodifica.net/recursos/",
       "userCanonical": "https://decodifica.net/recursos/"
     },
@@ -753,7 +786,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-18T19:21:34Z",
+      "lastCrawlTime": "2026-12-12T19:46:13Z",
       "googleCanonical": "https://decodifica.net/recursos/mapas-ia/",
       "userCanonical": "https://decodifica.net/recursos/mapas-ia/"
     },
@@ -764,7 +797,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-06T22:47:31Z",
+      "lastCrawlTime": "2026-12-09T11:25:40Z",
       "googleCanonical": "https://decodifica.net/sobre/",
       "userCanonical": "https://decodifica.net/sobre/"
     }
