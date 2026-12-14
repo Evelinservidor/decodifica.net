@@ -6,3 +6,6 @@ Sites: 1 requested, 1 fetched OK
 | Site | Clicks | Clicks Δ | Impressions | Impr Δ | CTR | Avg Pos |
 |---|---|---|---|---|---|---|
 | sc-domain:decodifica.net | 181 | +176 | 25100 | +23566 | 0.7% | 9.3 |
+
+Discover de Google (mismo periodo):
+- sc-domain:decodifica.net: 0 clics, 0 apariciones, 0 páginas

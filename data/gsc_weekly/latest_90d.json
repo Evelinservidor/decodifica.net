@@ -17460,6 +17460,12 @@
           "impressions": 217
         }
       ],
+      "discover": {
+        "clicks": 0,
+        "impressions": 0,
+        "error": null,
+        "pages": []
+      },
       "daily": [
         {
           "date": "2026-09-13",

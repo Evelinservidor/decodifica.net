@@ -10,3 +10,7 @@ Sites: 5 requested, 2 fetched OK
 | https://calm-mind-meditation-souns.blogspot.com/ | ERROR | — | — | — | — | — |
 | https://pergaminosprohibidos.blogspot.com/ | ERROR | — | — | — | — | — |
 | https://jc-automation-n8n.blogspot.com/ | 0 | +0 | 0 | +0 | 0.0% | 0.0 |
+
+Discover de Google (mismo periodo):
+- sc-domain:decodifica.net: 0 clics, 0 apariciones, 0 páginas
+- https://jc-automation-n8n.blogspot.com/: 0 clics, 0 apariciones, 0 páginas

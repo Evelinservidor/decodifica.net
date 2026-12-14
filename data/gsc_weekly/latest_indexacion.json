@@ -5,8 +5,8 @@
   "sitemaps_en_search_console": [
     {
       "path": "https://decodifica.net/sitemap-index.xml",
-      "lastSubmitted": "2026-12-14T09:47:06.513Z",
-      "lastDownloaded": "2026-12-14T09:47:07.524Z",
+      "lastSubmitted": "2026-12-14T18:50:06.115Z",
+      "lastDownloaded": "2026-12-14T18:50:06.895Z",
       "isPending": false,
       "errors": "0",
       "warnings": "0",
@@ -404,6 +404,17 @@
       "lastCrawlTime": "2026-12-05T05:04:31Z",
       "googleCanonical": "https://decodifica.net/blog/prompts-para-claude/",
       "userCanonical": "https://decodifica.net/blog/prompts-para-claude/"
+    },
+    {
+      "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+      "verdict": "NEUTRAL",
+      "coverageState": "Google no reconoce esta URL",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "userCanonical": null
     },
     {
       "page": "https://decodifica.net/blog/qwen-4-en-tu-ordenador/",
