@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 11 de diciembre de 2026.
+Última actualización: 14 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -444,3 +444,21 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   «Ollama o LM Studio». Repaso: `docs/repaso-jueves/2026-12-10.md`.
   - Medir el 21-12 y el 28-12, desde que Google relea cada página. Ollama, primera candidata del jueves 17-12 (cambiada
     el 23-11). n8n no mejora con su título del 19-11 (0,2-0,4 %, posición 13,9): es de posición, no de título.
+- **14-12-2026 (semana 9 del plan SEO; pieza del grupo E adelantada por el vigía):** rama `agente/2026-12-14`, pull
+  request PR_NUM (espera a Jordi). El informe de Google llegó a tiempo (datos hasta el 11-12): 137 clics y 20.688
+  apariciones en 28 días; 70 de 71 páginas en Google (fuera solo `chatgpt-vs-claude`).
+  - **Nuevo (grupo E, apoyo 1):** `quitar-muse-whatsapp` («Cómo quitar Muse de WhatsApp y qué hacer con Meta AI»; n.º 1
+    del vigía; portada verde, 3 imágenes, reel en `docs/redes/2026-12-14.md`). Adelantado: el pilar E tiene 3.040
+    apariciones en 28 días (umbral 100, plazo 28-12). Juez de fuentes: 11 puntos, todos arreglados (entre ellos, los
+    pasos oficiales para que Meta borre su copia de Meta AI: `/reset-ai`, faq 688464770796037).
+  - **Mejora:** pilar E `como-quitar-la-ia` (Muse en la tabla, Meta AI fuera de un grupo, `/reset-ai`, Instagram al
+    día, esquema rehecho; todo comprobado el 14-12). Juez de fuentes: 10 puntos, 9 arreglados. Título y descripción sin
+    tocar: los deja el vigía para el jueves 17-12, y **el juez pide que el título no prometa quitar lo que no se puede**
+    (Meta AI y las Vistas creadas con IA): que lo tenga en cuenta el agente del jueves.
+  - **Títulos:** Arena («¿Arena AI es gratis? Qué es y cómo comparar modelos») y la guía de Claude («Claude gratis en
+    español: guía completa y planes»). Medir hacia el 11-01-2027. **Artículo antiguo:** `5-atajos-ia-gratis` («En
+    resumen», guías oficiales de OpenAI y Anthropic, captura nueva en lugar de la de Mistral; juez de fuentes: 9 puntos, todos arreglados).
+  - **Para Jordi:** grupo E adelantado (lo puede parar); la condición para pasar a 3 piezas por semana parece cumplida
+    (recomendación: esperar a enero). Informe: `docs/informes/2026-12-14.md`.
+  - **Semana que viene (21-12):** pieza del grupo B «Transcribir audio a texto sin internet» (cola «Pasar audio a texto»,
+    n.º 2 del vigía de hoy) y primera comparación de grupos 28 contra 28 días.

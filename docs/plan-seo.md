@@ -104,8 +104,9 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
   - [x] ✔ 09-12-2026 (agente de los miércoles) Chatear con tus PDF sin subirlos a internet: `/blog/anythingllm-chatear-con-pdf/`.
     La ficha `/herramientas/anythingllm/` enlaza a la guía; la redirección de la ficha a la guía queda propuesta (decide Jordi).
-  - [ ] Pasar audio a texto en tu ordenador (Whisper y similares). Nota (23-11-2026): Qwen3-ASR tiene demo local
-    (`qwen-asr-demo`). `lfm3-audio` de Ollama dice transcribir en 18 idiomas, pero Ollama no explica aún cómo pasarle
+  - [ ] Pasar audio a texto en tu ordenador (Whisper y similares). **Toca el lunes 21-12-2026** (el 14-12 el vigía le
+    dio el turno a Muse, grupo E). Búsqueda a la que enfocarla: «transcribir audio a texto sin internet». Nota
+    (23-11-2026): Qwen3-ASR tiene demo local (`qwen-asr-demo`). `lfm3-audio` de Ollama dice transcribir en 18 idiomas, pero Ollama no explica aún cómo pasarle
     audio: comprobarlo antes de escribir.
   - [ ] Modelos que funcionan bien en español en local (con datos publicados; nunca «lo hemos probado» sin prueba de Jordi)
   - [ ] Idea (26-10-2026): IA sin internet en el móvil (Google AI Edge Gallery, AnythingLLM Mobile). El autocompletado de
