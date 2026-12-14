@@ -1,0 +1,177 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Cómo quitar Muse de WhatsApp y qué hacer con Meta AI";
+const description = "El icono de Muse sale en WhatsApp, pero el agente solo existe si te registraste: cómo desconectarlo, borrar su chat y lo que sabe, y qué hacer con Meta AI.";
+const pubDate = "2026-12-14";
+const modifiedDate = "2026-12-14";
+const readingTime = "7 min";
+const tema = "oficina";
+const tags = ["quitar muse de whatsapp", "como quitar muse de whatsapp", "desactivar muse whatsapp", "eliminar muse whatsapp", "que es muse en whatsapp", "quitar meta ai whatsapp", "muse meta"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/quitar-muse-whatsapp.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://faq.whatsapp.com/1516007700293140/",
+    "https://faq.whatsapp.com/1135041965850388/",
+    "https://faq.whatsapp.com/1131618509041969/",
+    "https://faq.whatsapp.com/1207413184018819/",
+    "https://faq.whatsapp.com/2257017191175152/",
+    "https://faq.whatsapp.com/688464770796037/",
+    "https://faq.whatsapp.com/1218480120491079/",
+    "https://faq.whatsapp.com/757041863725594/",
+    "https://faq.whatsapp.com/2089630958184255/",
+    "https://www.meta.com/es-es/help/superintelligence/2225571704857152/",
+    "https://www.meta.com/es-es/help/superintelligence/1687253048996149/",
+    "https://www.meta.com/es-es/help/superintelligence/4532990443643263/",
+    "https://www.meta.com/es-es/help/subscriptions/1348439670603568/",
+    "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/",
+    "https://about.fb.com/ltam/news/2026/09/presentamos-muse-el-primer-agente-de-ia-personal-del-mundo-creado-para-todos/",
+  ]}
+>
+  <Articulo slug="quitar-muse-whatsapp">
+
+    <p><strong>En resumen:</strong> El icono de Muse aparece en la pestaña Chats, pero tu agente de Muse y su chat solo existen si te registraste (desde ese icono, desde «Probar Muse» o desde la app de Muse). Para quitarlo, abre ese chat, toca la foto del agente, elige <strong>Desconectar de (nombre del agente) › Desconectar</strong> y después borra el chat. Eso no borra lo que Muse sabe de ti: para eso está <strong>Restablecer Muse</strong> en Configuración › Controles de datos. El icono de Muse en la pestaña Chats y Meta AI no tienen ningún ajuste oficial para quitarlos (ayuda de WhatsApp y de Meta consultada el 14 de diciembre de 2026). El resto de la IA que se puede apagar, aplicación por aplicación, está en <a href="/blog/como-quitar-la-ia/">cómo quitar la IA de WhatsApp, Google y Gmail</a>.</p>
+
+
+    <h2>¿Tengo Muse en WhatsApp? Muse no es Meta AI</h2>
+    <p>En WhatsApp hay ahora dos IA de Meta distintas, y se quitan de forma distinta:</p>
+    <ul>
+      <li><strong>Meta AI</strong> es el asistente que responde preguntas: el círculo de colores de la pestaña Chats, la barra de búsqueda o @Meta AI en un grupo. La ayuda de WhatsApp lo llama «un servicio opcional», pero no trae ningún ajuste para quitarlo.</li>
+      <li><strong>Muse</strong> es el agente personal de Meta, que hace tareas por ti (correo, reservas, compras). Llegó a WhatsApp en España el 7 de diciembre de 2026 y en México el 5 de noviembre. Para usarlo hay que <strong>registrarse</strong>: desde el icono de Muse de la pestaña Chats o desde un mensaje de WhatsApp que te invita a probarlo. Al registrarte se crea tu agente y un chat con él.</li>
+    </ul>
+    <p>Así que, si nunca te registraste (ni desde el icono, ni desde «Probar Muse», ni desde su app), <strong>no tienes un agente de Muse</strong> en WhatsApp: lo que ves es el icono o la invitación. Si te registraste, tendrás un chat con tu agente (con el nombre que le pusiste) en la lista de chats. Según la ayuda, ese agente solo ve lo que le escribes o le reenvías en su chat: no puede leer tus otros chats de WhatsApp ni tus contactos, salvo que hayas dado pasos para compartírselos. Tampoco está en la aplicación WhatsApp Business.</p>
+    <p>Qué es Muse, qué cuesta y qué datos pide lo contamos en <a href="/blog/muse-meta-que-es/">Muse de Meta: qué es, cuánto cuesta y cómo usarlo</a>.</p>
+
+    <h2>¿Qué se puede quitar? La tabla</h2>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Qué</th><th>¿Se puede quitar?</th><th>Cómo, según la ayuda oficial</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tu chat con Muse en WhatsApp</td><td><strong>Sí</strong></td><td>Desconectar WhatsApp de Muse y borrar el chat (pasos abajo)</td></tr>
+          <tr><td>Lo que Muse recuerda de ti</td><td><strong>Sí</strong></td><td>Borrar mensajes, pedirle que olvide un tema o Restablecer Muse (lo borra todo)</td></tr>
+          <tr><td>Que Meta entrene su IA con tus chats con Muse</td><td><strong>Sí</strong></td><td>Apagar «Ayudarnos a mejorar nuestros modelos de IA» en Controles de datos (con la «máquina virtual segura» viene activado)</td></tr>
+          <tr><td>Conexiones de Muse (correo, calendario, Instagram…)</td><td><strong>Sí</strong></td><td>Desconectar cada servicio; Facebook, Instagram y Threads se gestionan en el Centro de cuentas</td></tr>
+          <tr><td>El icono de Muse en la pestaña Chats y la invitación a probarlo</td><td><strong>No hay ajuste oficial</strong></td><td>Solo no tocarlos: sin registrarte no se crea ningún agente</td></tr>
+          <tr><td>Meta AI (el círculo de colores)</td><td><strong>No</strong></td><td>No usarlo, borrar sus chats y pedir que borre su copia con /reset-ai</td></tr>
+          <tr><td>Meta AI dentro de un grupo</td><td><strong>Sí</strong>, si administras el grupo</td><td>Quitarla como miembro del grupo</td></tr>
+          <tr><td>Resúmenes y ayuda para escribir</td><td><strong>Sí</strong></td><td>Ajustes › Chats › Tratamiento privado (viene apagado)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <FiguraArticulo src="/img/blog/quitar-muse-whatsapp/que-se-puede-quitar.webp" alt="Esquema en tres columnas sobre Muse y Meta AI en WhatsApp: se puede quitar (el chat con Muse, lo que recuerda, el entrenamiento con tus chats, sus conexiones, Meta AI de un grupo, los resúmenes), solo no usarlo (el icono de Muse y la invitación no se pueden ocultar; sin registrarte no se crea ningún agente) y no se puede (Meta AI)" width={1200} height={997} caption="Resumen de la ayuda de WhatsApp y de Muse, consultada el 14 de diciembre de 2026." />
+
+    <h2>Cómo desconectar Muse de WhatsApp</h2>
+    <p>Solo se puede hacer desde tu <strong>teléfono principal</strong>: la ayuda dice que en WhatsApp Web no se puede conectar ni desconectar. Hay cuatro caminos y basta con uno:</p>
+    <ol>
+      <li><strong>Desde los ajustes del chat (el más directo):</strong> abre el chat con tu agente en WhatsApp, toca la foto del agente y toca <strong>Desconectar de (nombre del agente) › Desconectar</strong>.</li>
+      <li><strong>Escribiéndoselo:</strong> en ese mismo chat, escribe «Desconectar mi cuenta de WhatsApp» (o «Desvincular mi cuenta de WhatsApp») y envíalo.</li>
+      <li><strong>Desde la app de Muse:</strong> Configuración › <strong>Canales de mensajes</strong> › WhatsApp; toca el icono que aparece y después Desconectar.</li>
+      <li><strong>Desde el chat de la app de Muse:</strong> escribe «Desconectar mi canal de WhatsApp» y envíalo.</li>
+    </ol>
+    <p>Después, si quieres que desaparezca de la lista: en la pestaña Chats, mantén pulsado el chat con tu agente y elige <strong>Eliminar chat</strong>.</p>
+    <FiguraArticulo src="/img/blog/quitar-muse-whatsapp/pasos-desconectar.webp" alt="Cuatro pasos para quitar Muse de WhatsApp desde el móvil principal: abre el chat con tu agente, toca su foto, toca Desconectar de nombre del agente y confirma, y borra el chat manteniéndolo pulsado en la pestaña Chats" width={1200} height={696} />
+
+    <h2>Qué pasa al desconectarlo y al borrar el chat</h2>
+    <p>Son dos cosas distintas, y ninguna borra a tu Muse:</p>
+    <ul>
+      <li><strong>Al desconectar</strong>, ya no puedes enviarle mensajes desde WhatsApp, pero la conversación anterior se sigue viendo en WhatsApp y en la app de Muse.</li>
+      <li><strong>Al borrar el chat</strong>, según la ayuda, «solo se eliminará el historial de chat en WhatsApp».</li>
+      <li>Tu agente de Muse, su memoria, sus archivos y sus conexiones siguen existiendo en la nube de Meta, y puedes seguir usándolo desde la app o desde muse.ai. Para borrarlo hay que dar el paso siguiente.</li>
+    </ul>
+    <FiguraArticulo src="/img/blog/quitar-muse-whatsapp/ayuda-whatsapp-desconectar.webp" alt="Captura de la ayuda oficial de WhatsApp: Cómo conectar o desconectar tu cuenta de WhatsApp de Muse, que explica que al desconectar se sigue viendo la conversación anterior pero no se pueden enviar mensajes nuevos, y que eliminar el chat solo borra el historial en WhatsApp" width={1200} height={885} caption="Servicio de ayuda de WhatsApp, consultado el 14 de diciembre de 2026." />
+
+    <h2>Cómo borrar lo que Muse sabe de ti</h2>
+    <p>El servicio de ayuda de Muse da varias opciones, de menos a más:</p>
+    <ul>
+      <li><strong>Preguntarle y pedirle que lo borre.</strong> La ayuda dice que es «la forma más sencilla»: pregúntale qué ha guardado de ti y pídele que lo elimine, o que «olvide» un tema. Lo hace «en la medida de lo posible».</li>
+      <li><strong>Borrar mensajes o chats sueltos:</strong> mantén pulsado un mensaje › Eliminar. Los chats paralelos se borran desde la pestaña Chats de la app, con el menú de tres puntos.</li>
+      <li><strong>Desconectar servicios:</strong> en el chat de WhatsApp, foto del agente › Conectores; o en la app, Configuración › Conectores. Facebook, Instagram y Threads se conectan solos si están en el mismo Centro de cuentas, y se gestionan allí. Ojo: según la ayuda, lo que Muse ya usó de ese servicio puede quedarse en sus recuerdos y en tu historial.</li>
+      <li><strong>Restablecer Muse</strong> (lo borra todo): en la app, Configuración › <strong>Controles de datos</strong> › Restablecer Muse › Restablecer. Borra para siempre el historial, los archivos y las tareas activas, y <strong>no se puede deshacer</strong>. Si quieres guardar una copia, antes tienes en el mismo sitio «Descargar tus datos de Muse».</li>
+    </ul>
+    <Caja tipo="ojo">La propia ayuda avisa: «Es posible que, después de eliminar algo de Muse, el agente aún recuerde la información que haya aprendido de lo eliminado». Y si pagaste una suscripción, ni cerrar sesión ni borrar la app de Muse la cancelan: se cancela en la app de Muse (perfil › Menú › Configuración › Administrar suscripción) o en muse.ai, o en la tienda (App Store o Google Play) si la compraste allí. Sigue activa hasta que acaba el periodo de facturación y Meta no devuelve la parte que quede, salvo que la ley lo exija.</Caja>
+    <p><strong>Si solo te preocupa el entrenamiento:</strong> en Configuración › Controles de datos, apaga «Ayudarnos a mejorar nuestros modelos de IA» y confirma con Desactivar. Según la ayuda, si usas Muse con una «máquina virtual segura», viene <strong>activado</strong> la primera vez, y al apagarlo el cambio vale también para lo que ya le habías dicho. Si lo usas con una «máquina virtual confidencial», tus chats no se usan para entrenar. Y si ya te habías opuesto a que Meta use tus datos para su IA, este ajuste se apaga solo.</p>
+    <p>La opción más radical es eliminar tu cuenta de Meta desde el Centro de cuentas: borra todo lo asociado a esa cuenta, Muse incluido, así que piénsalo si también usas Facebook o Instagram con ella.</p>
+
+    <h2>¿Y Meta AI? Lo que sí se puede hacer</h2>
+    <p>Para Meta AI la ayuda de WhatsApp sigue sin traer un interruptor (consultada el 14 de diciembre de 2026). Lo que sí está en tu mano:</p>
+    <ul>
+      <li><strong>No usarla y borrar sus chats.</strong> Meta solo lee los mensajes que mencionan a @Meta AI o que alguien decide compartir con ella. Para borrar el chat de tu móvil: en la pestaña Chats, mantén pulsado el chat con Meta AI › Eliminar chat (no se puede recuperar).</li>
+      <li><strong>Que Meta borre su copia de lo que le enviaste:</strong> abre el chat con Meta AI, escribe <strong>/reset-ai</strong> y envíalo. Con <strong>/reset-all-ais</strong> se restablecen todos tus chats con Meta AI, también los de grupos. No funciona en los chats de incógnito con Meta AI, porque esos no se guardan.</li>
+      <li><strong>Quitarla de un grupo</strong> si eres administrador: abre el grupo, toca su nombre, baja hasta los miembros, toca Meta AI › Quitar del grupo › OK (en iPhone, Quitar del grupo › Quitar). Mientras está en un grupo, puede leer los mensajes nuevos de ese grupo.</li>
+      <li><strong>Apagar los resúmenes y la ayuda para escribir:</strong> Ajustes › Chats › Tratamiento privado. Vienen apagados de fábrica.</li>
+      <li><strong>Que nadie las use en un chat:</strong> la opción Chat restringido. En un grupo la activa un administrador; en un chat de dos, cualquiera de los dos.</li>
+    </ul>
+    <p>Lo mismo para Gmail, Google, Chrome o Android está en <a href="/blog/como-quitar-la-ia/">la guía completa de qué IA se puede quitar</a>.</p>
+
+    <h2>Si otra persona usa Muse con tus mensajes</h2>
+    <p>Aunque tú no uses Muse, la ayuda de Meta explica que puede recibir información tuya si otra persona le reenvía tus mensajes, conecta su calendario con reuniones en las que estás o si respondes a un correo que su Muse te envió desde una dirección @muse.ai (o le escribes a esa dirección). Meta dice que esa información no la vincula a ninguna cuenta de Meta. Si te preocupa que tus datos aparezcan en una respuesta de su IA, Meta tiene un formulario específico, también para quien no usa sus productos: uno para la Unión Europea y algunos países más (como Brasil, Ecuador o el Reino Unido) y otro para todos los demás países, México, Argentina o Colombia incluidos. Los dos están enlazados en esa misma página de ayuda («Información para personas que no usan Muse»).</p>
+
+    <FaqSection
+      items={[
+        {
+          q: "¿Cómo quito Muse de WhatsApp?",
+          a: "Abre el chat con tu agente de Muse, toca la foto del agente y elige Desconectar de (nombre del agente) › Desconectar. Después, en la pestaña Chats, mantén pulsado ese chat y toca Eliminar chat. Solo se puede hacer desde el teléfono principal, no desde WhatsApp Web (ayuda de WhatsApp, 14-12-2026).",
+        },
+        {
+          q: "¿Si borro el chat de Muse se borra Muse?",
+          a: "No. Borrar el chat solo elimina el historial en WhatsApp, y desconectar solo impide escribirle desde WhatsApp. Tu agente, su memoria y sus archivos siguen existiendo. Para borrarlo todo: Configuración › Controles de datos › Restablecer Muse, que no se puede deshacer.",
+        },
+        {
+          q: "¿Se puede quitar el icono de Muse de WhatsApp?",
+          a: "La ayuda de WhatsApp no describe ningún ajuste para ocultarlo (consultada el 14-12-2026). Sin registrarte no se crea ningún agente de Muse ni ningún chat: basta con no tocar el icono ni la invitación a probarlo.",
+        },
+        {
+          q: "¿Muse puede leer mis chats de WhatsApp?",
+          a: "Según la ayuda de WhatsApp, tu agente de Muse solo ve su propio chat: lo que le escribes y lo que decides reenviarle o compartir con él. No puede leer tus otros chats ni ver tus contactos a menos que des pasos adicionales para compartirlos.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 14 de diciembre de 2026.</p>
+    <ul>
+      <li><a href="https://faq.whatsapp.com/1516007700293140/" target="_blank" rel="noopener">WhatsApp: Cómo conectar o desconectar tu cuenta de WhatsApp de Muse</a></li>
+      <li><a href="https://faq.whatsapp.com/1135041965850388/" target="_blank" rel="noopener">WhatsApp: Cómo crear y administrar tu agente de Muse a través de WhatsApp</a></li>
+      <li><a href="https://faq.whatsapp.com/1131618509041969/" target="_blank" rel="noopener">WhatsApp: Información sobre cómo chatear con tu agente de Muse</a></li>
+      <li><a href="https://faq.whatsapp.com/1207413184018819/" target="_blank" rel="noopener">WhatsApp: Disponibilidad de las experiencias con la IA (Muse no está en WhatsApp Business)</a></li>
+      <li><a href="https://faq.whatsapp.com/2257017191175152/" target="_blank" rel="noopener">WhatsApp: Información acerca de Meta AI</a></li>
+      <li><a href="https://faq.whatsapp.com/688464770796037/" target="_blank" rel="noopener">WhatsApp: Cómo eliminar tus chats con Meta AI (comandos /reset-ai y /reset-all-ais)</a></li>
+      <li><a href="https://faq.whatsapp.com/1218480120491079/" target="_blank" rel="noopener">WhatsApp: Cómo añadir o quitar Meta AI como miembro de un grupo</a></li>
+      <li><a href="https://faq.whatsapp.com/757041863725594/" target="_blank" rel="noopener">WhatsApp: Cómo activar o desactivar las funciones de tratamiento privado</a></li>
+      <li><a href="https://faq.whatsapp.com/2089630958184255/" target="_blank" rel="noopener">WhatsApp: Información acerca del tratamiento privado (Chat restringido)</a></li>
+      <li><a href="https://www.meta.com/es-es/help/superintelligence/2225571704857152/" target="_blank" rel="noopener">Meta: Cómo administrar tus datos de Muse</a></li>
+      <li><a href="https://www.meta.com/es-es/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">Meta: Cómo funciona Muse con los conectores</a></li>
+      <li><a href="https://www.meta.com/es-es/help/superintelligence/4532990443643263/" target="_blank" rel="noopener">Meta: Información para personas que no usan Muse</a></li>
+      <li><a href="https://www.meta.com/es-es/help/subscriptions/1348439670603568/" target="_blank" rel="noopener">Meta: Cancelar tu suscripción a Muse</a></li>
+      <li><a href="https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/" target="_blank" rel="noopener">Meta: Llega a España Muse (7-12-2026)</a></li>
+      <li><a href="https://about.fb.com/ltam/news/2026/09/presentamos-muse-el-primer-agente-de-ia-personal-del-mundo-creado-para-todos/" target="_blank" rel="noopener">Meta Latinoamérica: Presentamos Muse (actualización de México del 5-11-2026)</a></li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/como-quitar-la-ia/">Cómo quitar la IA de WhatsApp, Google y Gmail</a></li>
+      <li><a href="/blog/muse-meta-que-es/">Muse de Meta: qué es, cuánto cuesta y cómo usarlo</a></li>
+      <li><a href="/blog/gemini-android-auto/">Gemini en Android Auto: cómo activarlo y si se puede quitar</a></li>
+      <li><a href="/blog/2026-07-25-ia-local-oculta-datos/">Oculta datos personales antes de usar ChatGPT con Presidio</a></li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>

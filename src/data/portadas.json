@@ -99,15 +99,13 @@
     "numero": "5",
     "rotulo": "atajos",
     "logos": [
-      "deepseek",
-      "qwen",
-      "kimi",
-      "mistral"
+      "openai",
+      "claude"
     ],
     "gancho": "Prompts *listos* para copiar",
     "etiqueta": "Gratis",
     "fondo": "verde",
-    "alt": "Un 5 grande con la palabra «atajos» y los logos de DeepSeek, Qwen, Kimi y Mistral"
+    "alt": "Un 5 grande con la palabra «atajos» y los logos de OpenAI y Claude: cinco prompts para copiar en cualquier chat de IA"
   },
   "alternativas-fable-5": {
     "plantilla": "herramienta",
@@ -431,5 +429,16 @@
     "etiqueta": "Gratis y de pago",
     "fondo": "azul",
     "alt": "Logo de Muse, el agente personal de IA de Meta, con la etiqueta NUEVO: guía de qué es, precio y privacidad"
+  },
+  "quitar-muse-whatsapp": {
+    "plantilla": "herramienta",
+    "logos": [
+      "muse",
+      "whatsapp"
+    ],
+    "gancho": "Quítalo y borra *lo que sabe*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "verde",
+    "alt": "Logos de Muse y de WhatsApp sobre fondo verde: guía para quitar Muse de WhatsApp, borrar sus datos y qué hacer con Meta AI"
   }
 }

@@ -5,11 +5,11 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 
 const title = "5 atajos de IA para correos, traducciones y tareas";
 const description = "Cinco prompts listos para copiar: resumir correos, crear plantillas de respuesta, buscar con fuentes, traducir con contexto y dividir un proyecto en tareas.";
-const modifiedDate = "2026-10-06";
+const modifiedDate = "2026-12-14";
 const pubDate = "2026-07-22";
 const readingTime = "4 min";
 const tema = "oficina";
-const tags = ["atajos IA", "productividad con IA", "DeepSeek", "Qwen", "Kimi", "Mistral", "prompts", "resumir correos"];
+const tags = ["atajos IA", "prompts para copiar", "productividad con IA", "resumir correos con IA", "traducir con IA", "prompts", "ChatGPT", "Claude"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -24,19 +24,15 @@ const pillarLabel = "Pilar 2: Tips productividad";
   section={pillarLabel}
   keywords={tags}
   citations={[
-    "https://chat.deepseek.com/",
-    "https://qwen.ai/",
-    "https://www.kimi.com/",
-    "https://chat.mistral.ai/",
+    "https://help.openai.com/es-es/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+    "https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/claude-prompting-best-practices",
   ]}
 >
   <Articulo slug="5-atajos-ia-gratis">
 
+    <p><strong>En resumen:</strong> cinco prompts para copiar y adaptar a tareas que se repiten: sacar la acción de un correo largo, una plantilla de respuesta, buscar con fuentes, traducir sin perder el tono y convertir un proyecto en tareas. Están escritos con los consejos generales de las guías oficiales de OpenAI y de Anthropic: decir con claridad qué quieres, dar contexto, pedir un formato concreto y revisar la respuesta. Si quieres montar los tuyos, el <a href="/herramientas/generador-prompts/">generador de prompts</a> te guía paso a paso.</p>
 
-
-
-    <p>No necesitas otra colección de cien prompts. Estos cinco atajos están pensados para tareas que se repiten: leer correos, contestar mensajes parecidos, buscar información, traducir con contexto y ordenar un proyecto que todavía está en tu cabeza.</p>
-    <p>La idea es sencilla: copiar una instrucción, adaptarla con tus datos y medir si de verdad reduce trabajo. Puedes probarlos en asistentes como DeepSeek, Qwen, Kimi o Mistral; la mejor opción será la que te obligue a corregir menos. Revisa en cada servicio qué ofrece su plan gratuito, porque las condiciones cambian.</p>
+    <p>Son texto para pegar en el chat de IA que uses (qué da gratis cada uno hoy, en <a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>); el 3 necesita un chat con la búsqueda en internet activada. Lo que queda de tu parte es cambiar lo que va entre corchetes por tus datos y medir si de verdad te ahorra trabajo: abajo explicamos cómo.</p>
 
     <FiguraArticulo
       src="/img/blog/5-atajos-ia-gratis/cinco-atajos-ia-resumen.webp"
@@ -44,25 +40,25 @@ const pillarLabel = "Pilar 2: Tips productividad";
       width={1200}
       height={779}
     />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">1. Sacar la acción de un correo largo</h2>
+    <h2>1. Sacar la acción de un correo largo</h2>
     <p><strong>Prompt para copiar:</strong> Resume este correo en tres frases: una con la acción que me piden, otra con el plazo y otra con lo que tengo que responder. Si falta alguno de esos datos, indícalo claramente. Correo: [PEGA AQUÍ EL TEXTO].</p>
-    <p>Este formato evita un resumen bonito pero poco útil. La salida debe decir qué hacer, cuándo y qué respuesta falta. Antes de actuar, vuelve al correo original para comprobar nombres, fechas y cantidades.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">2. Crear una respuesta reutilizable</h2>
+    <p>Antes de actuar, vuelve al correo original para comprobar nombres, fechas y cantidades.</p>
+    <h2>2. Crear una respuesta reutilizable</h2>
     <p><strong>Prompt para copiar:</strong> Crea una plantilla para responder a clientes que piden un presupuesto. Empieza dando las gracias, confirma que hemos recibido la solicitud, indica que enviaremos el presupuesto en menos de 48 horas y termina con un tono profesional pero cercano. Deja entre corchetes los datos que debo cambiar en cada envío.</p>
     <p>Guarda la plantilla solo después de revisarla. Los campos variables deben quedar visibles para no enviar el nombre, la fecha o el importe de otra persona.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">3. Buscar información con fuentes</h2>
+    <h2>3. Buscar información con fuentes</h2>
     <p><strong>Prompt para copiar:</strong> Busca información actualizada sobre [TEMA], en español y de los últimos seis meses. Devuélveme cinco fuentes principales con título, enlace, fecha y un resumen de dos frases. Separa lo confirmado de lo que sea una interpretación.</p>
-    <p>Pedir enlaces no garantiza que sean correctos. Abre cada fuente y comprueba que respalda exactamente el resumen. Para decisiones importantes, da prioridad a documentación oficial, repositorios y páginas del fabricante.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">4. Traducir sin perder el contexto</h2>
+    <p>Úsalo en un chat con la búsqueda en internet activada. Pedir enlaces no garantiza que sean correctos. Abre cada fuente y comprueba que respalda exactamente el resumen. Para decisiones importantes, da prioridad a documentación oficial, repositorios y páginas del fabricante.</p>
+    <h2>4. Traducir sin perder el contexto</h2>
     <p><strong>Prompt para copiar:</strong> Traduce este texto a [IDIOMA]. Mantén un tono [FORMAL/CERCANO/TÉCNICO]. Conserva nombres propios y cifras. Para términos técnicos, usa el equivalente habitual del sector y marca cualquier expresión ambigua antes de decidir. Texto: [PEGA AQUÍ EL TEXTO].</p>
-    <p>La ventaja frente a una traducción literal está en definir tono, sector y palabras que no deben cambiar. Si el documento tiene consecuencias legales, médicas o comerciales, la revisión humana sigue siendo obligatoria.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">5. Convertir un proyecto en tareas</h2>
+    <p>El prompt fija el tono, el sector y lo que no debe cambiar. Para el tono, la ayuda de OpenAI recomienda indicarlo con adjetivos como «formal», «cercano» o «profesional». Si el documento tiene consecuencias legales, médicas o comerciales, la revisión humana sigue siendo obligatoria.</p>
+    <h2>5. Convertir un proyecto en tareas</h2>
     <p><strong>Prompt para copiar:</strong> Necesito completar [PROYECTO]. Mi rol es [ROL], dispongo de [RECURSOS] y el plazo es [FECHA]. Crea una lista de tareas por prioridad, con duración estimada, dependencias y un resultado verificable para cada paso. Señala qué información falta antes de empezar.</p>
     <p>La IA puede proponer el orden, pero no conoce tu calendario ni tus restricciones reales. Ajusta las estimaciones y convierte cada tarea grande en una salida que puedas comprobar.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo saber si realmente ahorran tiempo</h2>
+    <h2>Cómo saber si realmente ahorran tiempo</h2>
     <p>Prueba cada atajo con una tarea que ya ibas a hacer. Cronometra el flujo completo, incluida la revisión. Si la IA tarda un minuto pero después necesitas diez para corregirla, el ahorro no es real.</p>
     <p>Tres criterios para compararlos:</p>
-    <ul class="space-y-2">
+    <ul>
       <li>tiempo total hasta una salida utilizable;</li>
       <li>número de errores o datos que has tenido que corregir;</li>
       <li>facilidad para repetir el proceso la semana siguiente.</li>
@@ -74,34 +70,39 @@ const pillarLabel = "Pilar 2: Tips productividad";
       width={1200}
       height={770}
     />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué IA elegir</h2>
-    <p>No hay un ganador universal. Ejecuta el mismo prompt en dos herramientas y conserva la que siga mejor el formato, cite fuentes utilizables y necesite menos correcciones. Para información sensible, revisa también la política de datos antes de pegar el contenido.</p>
+    <h2>Lo que recomiendan las guías oficiales</h2>
+    <p>Las guías de OpenAI y de Anthropic dan consejos generales para escribir prompts. No hablan de estos cinco en concreto, pero sirven para adaptarlos a tu caso:</p>
+    <ul>
+      <li><strong>Claro y con contexto.</strong> La ayuda de OpenAI pide prompts «claros y específicos» y con «suficiente contexto para que el modelo entienda lo que estás pidiendo». La guía de Anthropic lo explica con una imagen: trata al modelo como a un empleado brillante pero nuevo, que no conoce tus normas. Por eso conviene cambiar los corchetes por datos concretos y, si hace falta, añadir quién eres o para quién es la respuesta, como hace el prompt 5 con el rol y el plazo.</li>
+      <li><strong>Formato y restricciones.</strong> Anthropic recomienda ser específico sobre el formato de salida y las restricciones que quieres. Es lo que hacen las «tres frases» del correo o la lista con duración y dependencias del proyecto.</li>
+      <li><strong>Ir afinando.</strong> OpenAI habla de «refinamiento iterativo»: revisar la respuesta y cambiar el prompt (más contexto, otra redacción) hasta que sirva.</li>
+    </ul>
 
     <FiguraArticulo
-      src="/img/blog/5-atajos-ia-gratis/chat-mistral-le-chat-sin-cuenta.webp"
-      alt="Pantalla de inicio del chat de Mistral en chat.mistral.ai, en español, con el cuadro Haz una pregunta listo para pegar uno de los prompts"
+      src="/img/blog/5-atajos-ia-gratis/ayuda-openai-buenos-prompts.webp"
+      alt="Captura de la ayuda de OpenAI en español, Buenas prácticas de ingeniería de prompts para ChatGPT: apartados Sé claro y específico y Refinamiento iterativo, y en el índice, Solicitar un tono diferente"
       width={1200}
-      height={491}
-      caption="Chat de Mistral en chat.mistral.ai (captura de octubre de 2026)."
+      height={754}
+      caption="Ayuda de OpenAI, consultada el 14 de diciembre de 2026."
     />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>Empieza por el atajo que resuelva una tarea repetida esta semana. Guarda el prompt junto a un ejemplo bueno y anota qué tuviste que corregir. Así dejas de coleccionar trucos y construyes un pequeño sistema que sí puedes reutilizar.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes y herramientas</h2>
-    <ul class="space-y-2">
-      <li><a href="https://chat.deepseek.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://chat.deepseek.com/</a></li>
-      <li><a href="https://qwen.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://qwen.ai/</a></li>
-      <li><a href="https://www.kimi.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://www.kimi.com/</a></li>
-      <li><a href="https://chat.mistral.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://chat.mistral.ai/</a></li>
+
+    <h2>Qué IA elegir</h2>
+    <p>Ejecuta el mismo prompt en dos herramientas y quédate con la que siga mejor el formato, cite fuentes utilizables y necesite menos correcciones. Si falla en las dos, ajusta el prompt antes de probar otra. Guarda el prompt que te sirva junto a un ejemplo bueno. Para información sensible, revisa antes la política de datos del servicio: qué hace cada plan gratis con tus chats está en <a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>.</p>
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 14 de diciembre de 2026.</p>
+    <ul>
+      <li><a href="https://help.openai.com/es-es/articles/10032626-prompt-engineering-best-practices-for-chatgpt" target="_blank" rel="noopener">OpenAI: Buenas prácticas de ingeniería de prompts para ChatGPT</a> (claro y específico, refinar, pedir un tono)</li>
+      <li><a href="https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">Anthropic: Mejores prácticas de prompting</a> (sé claro y directo, formato de salida)</li>
     </ul>
 
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
-        <ul class="space-y-2">
-      <li><a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">Planes gratis de IA: qué te dan hoy</a>, para comparar opciones antes de pagar o instalar nada.</li>
-      <li><a href="/herramientas/qwen-code/" class="text-brand-400 hover:text-brand-300">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, si te interesa la parte más práctica de agentes y modelos chinos.</li>
-      <li><a href="/blog/ia-mejora-excel/" class="text-brand-400 hover:text-brand-300">IA para Excel y hojas de cálculo</a>, si tu problema está en datos, fórmulas o reporting.</li>
+    <h2>Sigue leyendo</h2>
+        <ul>
+      <li><a href="/herramientas/generador-prompts/">Generador de prompts gratis y sin registro</a>, para crear los tuyos con la misma estructura.</li>
+      <li><a href="/blog/prompts-para-claude/">Prompts para Claude en español: 6 ejemplos para copiar</a>, si usas Claude.</li>
+      <li><a href="/herramientas/planes-gratis-ia/">Planes gratis de IA: qué te dan hoy</a>, para comparar opciones antes de pagar o instalar nada.</li>
+      <li><a href="/blog/ia-mejora-excel/">IA para Excel y hojas de cálculo</a>, si tu problema está en datos, fórmulas o reporting.</li>
     </ul>
-
 
   </Articulo>
 
