@@ -88,3 +88,23 @@ jobs:
 
       - name: Reenviar el sitemap a Search Console
         run: python scripts/gsc_enviar_sitemap.py
+
+  # 15-12-2026 (Jordi): avisa a Bing y a los buscadores de IndexNow de las páginas nuevas o
+  # cambiadas (scripts/indexnow_enviar.py). Igual que el de Google: si falla, la web ya está publicada.
+  avisar-indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Avisar a IndexNow
+        run: python scripts/indexnow_enviar.py
