@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-16",
+    "titulo": "Tu web sin programar con Claude Code: tres modos, y uno engaña",
+    "serie": "corto",
+    "numero_serie": 20,
+    "resumen": "Tu web sin programar con Claude Code: tres modos, y uno engaña",
+    "fuentes": [],
+    "guia": "/blog/claude-code-sin-saber-programar/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/2267166773841101",
+      "instagram": "https://www.instagram.com/reel/DhAl_xcoG3P/",
+      "tiktok": null,
+      "bluesky": "https://bsky.app/profile/jc-ia.bsky.social/post/3n4rxk2rdr72o"
+    }
+  },
+  {
     "fecha": "2026-12-15",
     "titulo": "Entras a bajar LM Studio y te ofrecen otra app: qué es Bionic y qué es gratis",
     "serie": "corto",
