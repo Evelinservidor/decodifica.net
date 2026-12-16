@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 14 de diciembre de 2026.
+Última actualización: 16 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -462,3 +462,11 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     (recomendación: esperar a enero). Informe: `docs/informes/2026-12-14.md`.
   - **Semana que viene (21-12):** pieza del grupo B «Transcribir audio a texto sin internet» (cola «Pasar audio a texto»,
     n.º 2 del vigía de hoy) y primera comparación de grupos 28 contra 28 días.
+- **16-12-2026 (agente de los miércoles, 3.er turno, tarea A):** rama `agente-miercoles/2026-12-16`, pull request propio
+  (espera a Jordi). Calculadora `/herramientas/ia-local-mi-ordenador/` (194 apariciones y 4 clics en 28 días): «En
+  resumen» y tabla «Qué cabe según tu memoria» (8 a 64 GB y gráficas de 8 a 24 GB) calculados al construir la web;
+  9 tamaños para programar (Qwen2.5-Coder, Qwen3-Coder 30b, Devstral Small 2, Qwen3-Coder-Next); contexto máximo de
+  cada modelo y la tabla de contexto de Ollama; filtros «para programar» y «leen imágenes»; 2 preguntas frecuentes.
+  Qwen 4 pasa a 37 GB; el resto de cifras, igual (todo comprobado el 16-12). Título y descripción sin tocar. También la
+  tarjeta de `/herramientas/` y su línea de `llms.txt`. Informe: `docs/informes/miercoles-2026-12-16.md`. **El miércoles
+  23-12 toca B.**

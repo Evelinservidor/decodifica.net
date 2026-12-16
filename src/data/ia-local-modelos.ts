@@ -22,7 +22,7 @@ export interface ModeloLocal {
   orden: string; // la orden de Ollama para descargarlo
   gb: [number, number]; // mínimo y máximo del rango de la biblioteca de Ollama
   /** Cuantización de la versión por defecto: la etiqueta con el mismo identificador en la biblioteca de Ollama. Vacía
-   * si ninguna etiqueta comparte su identificador (Gemma 4, gpt-oss y Qwen 3.5 salvo 122b). */
+   * si ninguna etiqueta comparte su identificador (Gemma 4, gpt-oss, Qwen 4 y Qwen 3.5 salvo 122b). */
   cuant?: string;
   /** «Context window» de la etiqueta en la biblioteca de Ollama: el máximo de texto que admite el modelo. No es el
    * contexto con el que Ollama lo abre por defecto (eso depende de la memoria de la gráfica: docs «Context length»). */

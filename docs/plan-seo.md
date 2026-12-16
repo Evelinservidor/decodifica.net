@@ -195,7 +195,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - 02-12-2026: toca A. Encargo del 🌐 especialista: `docs/encargo-miercoles-2026-12-02.md`.
 - 09-12-2026: iba B (guía de la canción tarareada), pero **Jordi dijo NO el 09-12-2026: no proponerla ni escribirla**.
   Ese día el agente hace un apoyo del Grupo B: «Chatear con tus PDF sin subirlos» (`docs/encargo-miercoles-2026-12-09.md`).
-- 16-12-2026: toca A (la calculadora).
+- 16-12-2026: A hecha: resumen «qué cabe según tu memoria» visible sin el formulario, 9 tamaños para programar
+  (Qwen2.5-Coder, Qwen3-Coder, Devstral Small 2, Qwen3-Coder-Next), contexto máximo de cada modelo y filtros nuevos
+  (`docs/informes/miercoles-2026-12-16.md`).
+- 23-12-2026: toca B (corto que mejor fue en `docs/marcador/`). 30-12-2026: A.
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
