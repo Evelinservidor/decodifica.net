@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 16 de diciembre de 2026.
+Última actualización: 17 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -470,3 +470,12 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Qwen 4 pasa a 37 GB; el resto de cifras, igual (todo comprobado el 16-12). Título y descripción sin tocar. También la
   tarjeta de `/herramientas/` y su línea de `llms.txt`. Informe: `docs/informes/miercoles-2026-12-16.md`. **El miércoles
   23-12 toca B.**
+- **17-12-2026 (agente de los jueves):** rama `agente/jueves-2026-12-17`, pull request propio, fusionado por el agente si
+  pasa preflight y build (permiso de Jordi del 06-11-2026 para los jueves). Títulos, descripciones, preguntas frecuentes y
+  enlaces en tres páginas: Ollama («Ollama: qué es, para qué sirve y cómo usarlo en tu PC»; 1.451 apariciones y 5 clics
+  en 28 días), IA para Excel («IA para Excel gratis: qué opciones hay y cuál elegir»; 136 y 1) y Gemini en Google Maps
+  («Gemini en Google Maps: cómo usarlo en Android e iPhone»; 67 y 0; datos al día: andando y en moto, manos libres en
+  iPhone, sin CarPlay; `modifiedDate` 17-12). Enlaces nuevos desde Claude Cowork y Gemini en Android Auto. Repaso:
+  `docs/repaso-jueves/2026-12-17.md`.
+  - **Aviso:** LM Studio (título del 03-12) baja de 13 a 4 clics en su primera semana con el título nuevo, en la misma
+    posición. Si el 21-12 se confirma, proponer volver a «qué es» delante. Cómo quitar la IA, para el jueves 07-01.

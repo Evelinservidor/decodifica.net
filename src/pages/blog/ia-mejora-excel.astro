@@ -6,11 +6,11 @@ import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
 import ReviewMethodology from '../../components/ReviewMethodology.astro';
 
-const title = "IA para Excel: cuál elegir y cuáles tienen plan gratis";
-const description = "Copilot, Gemini en Sheets, ChatGPT, Quadratic y Equals: cuál encaja según tu caso, cuáles tienen plan gratis y cómo hacer tu primera fórmula con IA.";
+const title = "IA para Excel gratis: qué opciones hay y cuál elegir";
+const description = "ChatGPT para Excel y Quadratic tienen plan gratis; Copilot, Gemini en Sheets y Claude piden pago. Cuál te encaja, sus precios y tu primera fórmula con IA.";
 const pubDate = "2026-06-23";
 const modifiedDate = "2026-10-20";
-const tags = ["ia para excel", "copilot en excel", "excel ia", "chatgpt para excel", "gemini en sheets", "quadratic"];
+const tags = ["ia para excel", "ia para excel gratis", "claude para excel", "copilot en excel", "excel ia", "chatgpt para excel", "gemini en sheets", "quadratic"];
 const readingTime = "11 min";
 const tema = "oficina";
 const pillar = "tips-productividad";
@@ -44,11 +44,13 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://gemini.google/subscriptions/",
     "https://www.quadratichq.com/pricing",
     "https://equals.com/pricing/",
+    "https://claude.com/claude-for-excel",
+    "https://claude.com/pricing",
   ]}
 >
   <Articulo slug="ia-mejora-excel">
 
-    <p><strong>En resumen:</strong> si ya tienes Microsoft 365, la IA más directa es Copilot en Excel, que hoy se usa desde su panel (el icono de Copilot, abajo a la derecha): le pides en español una columna de fórmulas, un gráfico o una tabla dinámica y la crea. La función <code>=COPILOT()</code> ya no existe: Microsoft la retiró el 14 de septiembre de 2026. Gratis, de las cinco opciones, solo hay ChatGPT para Excel (uso limitado en los planes Free y Go) y Quadratic (plan Personal); Copilot y Gemini en Sheets necesitan un plan de pago que los incluya.</p>
+    <p><strong>En resumen:</strong> si ya tienes Microsoft 365, la IA más directa es Copilot en Excel, que hoy se usa desde su panel (el icono de Copilot, abajo a la derecha): le pides en español una columna de fórmulas, un gráfico o una tabla dinámica y la crea. La función <code>=COPILOT()</code> ya no existe: Microsoft la retiró el 14 de septiembre de 2026. Gratis, de las cinco opciones, solo hay ChatGPT para Excel (uso limitado en el plan Free de ChatGPT) y Quadratic (plan Personal); Copilot y Gemini en Sheets necesitan un plan de pago que los incluya.</p>
 
     <ReviewMethodology reviewed="20 de octubre de 2026" task="crear, revisar y aplicar fórmulas o cambios en una hoja de cálculo" />
 
@@ -180,7 +182,19 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Necesito pagar para usar IA en Excel?",
-          a: "Para Copilot en Excel, sí: hace falta Microsoft 365 Personal, Family o Premium, o una suscripción de empresa compatible. ChatGPT para Excel tiene uso limitado en los planes gratis de ChatGPT (Free y Go). Quadratic tiene un plan Personal gratis, aunque es otra hoja de cálculo, no Excel.",
+          a: "Para Copilot en Excel, sí: hace falta Microsoft 365 Personal, Family o Premium, o una suscripción de empresa compatible. ChatGPT para Excel tiene uso limitado en el plan gratis de ChatGPT (Free) y en Go, su plan barato de pago. Quadratic tiene un plan Personal gratis, aunque es otra hoja de cálculo, no Excel.",
+        },
+        {
+          q: "¿Cuál es la mejor IA para Excel gratis?",
+          a: "Dentro del propio Excel, ChatGPT para Excel: es el complemento oficial de OpenAI y funciona con la cuenta gratis de ChatGPT (Free), con uso limitado (también en Go, el plan barato de pago); también está para Google Sheets. Si te vale otra hoja de cálculo, Quadratic tiene un plan Personal gratis con IA limitada. Datos comprobados el 17 de diciembre de 2026 en la ayuda de OpenAI y en la página de precios de Quadratic.",
+        },
+        {
+          q: "¿Hay IA para Excel gratis sin registrarse?",
+          a: "Entre las de esta guía, no. ChatGPT para Excel pide iniciar sesión con tu cuenta de ChatGPT (la gratis sirve), Quadratic pide crear una cuenta gratis y Copilot necesita una suscripción de Microsoft 365. Lo que sí puedes hacer es pedir la fórmula en un chat de IA y copiarla tú en la celda.",
+        },
+        {
+          q: "¿Se puede usar Claude en Excel?",
+          a: "Sí, con el complemento Claude for Excel, que Anthropic tiene en todos sus planes de pago, no en el gratis. El más barato, Pro, cuesta 17 $ al mes pagando el año (200 $) o 20 $ mes a mes, sin impuestos (claude.com, consultado el 17 de diciembre de 2026). Si quieres que Claude te entregue la hoja hecha, mira <a href=\"/blog/claude-cowork-que-es/\">Claude Cowork</a>.",
         },
         {
           q: "¿Puede la IA romper mis fórmulas?",
@@ -209,11 +223,13 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li>ChatGPT para Excel: <a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets" rel="noopener" target="_blank">centro de ayuda de OpenAI</a> (planes, límites e instalación) y <a href="https://openai.com/index/chatgpt-for-excel/" rel="noopener" target="_blank">anuncio de OpenAI</a> (disponibilidad general desde el 5 de mayo de 2026); precio de Plus en <a href="https://help.openai.com/en/articles/6950777" rel="noopener" target="_blank">What is ChatGPT Plus?</a>.</li>
       <li>Quadratic: <a href="https://www.quadratichq.com/pricing" rel="noopener" target="_blank">quadratichq.com/pricing</a>.</li>
       <li>Equals: <a href="https://equals.com/pricing/" rel="noopener" target="_blank">equals.com/pricing</a>.</li>
+      <li>Claude en Excel: <a href="https://claude.com/claude-for-excel" rel="noopener" target="_blank">Claude for Microsoft 365</a> (disponible en todos los planes de pago) y <a href="https://claude.com/pricing" rel="noopener" target="_blank">precios de Claude</a>. Consultadas el 17 de diciembre de 2026, igual que, de nuevo, la ayuda de ChatGPT para Excel y los precios de Quadratic (sin cambios).</li>
     </ul>
 
     <h2>Sigue leyendo</h2>
     <ul>
       <li><a href="/blog/claude-ia-que-es-gratis/#claude-sheets-y-whiteboards-hojas-de-calculo-y-pizarras">Claude Sheets</a>, la hoja de cálculo que Claude crea dentro del chat y exporta a Excel (beta del 10 de noviembre de 2026, solo en planes de pago).</li>
+      <li><a href="/blog/claude-cowork-que-es/">Claude Cowork</a>, si prefieres que la IA te entregue el archivo de Excel hecho, con fórmulas y varias pestañas.</li>
       <li><a href="/blog/ia-organiza-pendientes/">IA para organizar tareas y correos</a>, si además de Excel quieres ordenar correos y reuniones.</li>
       <li><a href="/blog/claude-emails-sonar-humanos/">Claude para escribir emails que no suenen a robot</a>, para contar bien lo que sale de tus hojas.</li>
       <li><a href="/blog/ia-crea-presentaciones-completas/">IA para presentaciones</a>, si después tienes que convertir tus datos en diapositivas.</li>

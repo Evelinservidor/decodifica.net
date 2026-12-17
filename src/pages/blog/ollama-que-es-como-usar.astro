@@ -5,13 +5,13 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import Caja from '../../components/Caja.astro';
 import FaqSection from '../../components/FaqSection.astro';
 
-const title = "Ollama: qué es y cómo usar modelos de IA en local";
-const description = "Qué es Ollama, qué ordenador necesitas, las órdenes básicas, cómo hacer que lea textos en voz alta en español, precios de la nube y diferencias con LM Studio.";
+const title = "Ollama: qué es, para qué sirve y cómo usarlo en tu PC";
+const description = "Ollama es gratis y de código abierto: descarga modelos como Gemma 4 o Qwen 4 y los usa en tu PC sin internet. Qué ordenador pide, órdenes, Claude Code y su nube.";
 const pubDate = "2026-10-12";
 const modifiedDate = "2026-11-23";
 const readingTime = "10 min";
 const tema = "local";
-const tags = ["ollama", "ia local", "modelos abiertos", "lm studio", "gemma 4", "ollama voz", "phonon", "texto a voz"];
+const tags = ["ollama", "que es ollama", "ollama cloud", "ollama claude code", "ia local", "modelos abiertos", "lm studio", "gemma 4", "ollama voz", "phonon", "texto a voz"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -37,6 +37,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://ollama.com/pricing",
     "https://ollama.com/download",
     "https://ollama.com/library/gemma4",
+    "https://ollama.com/library/qwen4/tags",
+    "https://docs.ollama.com/integrations/claude-code",
     "https://ollama.com/blog/speech-models",
     "https://docs.ollama.com/capabilities/speech",
     "https://ollama.com/library/phonon",
@@ -222,6 +224,18 @@ const pillarLabel = "Pilar 2: Tips productividad";
           a: "Mac con macOS Sonoma (14) o posterior, Windows 10 22H2 o posterior, o Linux; al menos 4 GB libres para el programa y bastantes más para los modelos. La memoria decide qué modelos puedes mover: la calculadora <a href=\"/herramientas/ia-local-mi-ordenador/\">¿Qué IA local puede mover tu ordenador?</a> te lo dice con tus datos.",
         },
         {
+          q: "¿Qué es Ollama Cloud y cuánto cuesta?",
+          a: "Son los modelos que Ollama ejecuta en sus servidores en lugar de en tu ordenador: su nombre acaba en :cloud (por ejemplo, gemma4:cloud) y necesitan una cuenta de Ollama. Se pagan por uso o con los planes Pro (20 $ al mes, o 200 $ al año), Max (100 $ al mes) y Team (500 $ al mes), según su página de precios consultada el 17 de diciembre de 2026. Ollama dice que no usa tus mensajes de la nube para entrenar modelos.",
+        },
+        {
+          q: "¿Se puede usar Claude Code con Ollama?",
+          a: "Sí. La orden ollama launch claude abre Claude Code con un modelo de Ollama, local o de su nube. Para proyectos grandes, la documentación de Ollama pide un contexto de 64k (64.000 tokens) o más. Si no has usado nunca Claude Code, empieza por <a href=\"/blog/claude-code-sin-saber-programar/\">Claude Code para principiantes</a>.",
+        },
+        {
+          q: "¿Puedo usar Qwen 4 con Ollama?",
+          a: "Sí: ollama run qwen4 lo descarga y lo abre. Pero pide un ordenador potente: la versión que se descarga por defecto ocupa 37 GB y la misma sin comprimir (bf16), 114 GB (ficha de Ollama, consultada el 17 de diciembre de 2026). Qué equipo necesitas y alternativas más ligeras, en <a href=\"/blog/qwen-4-en-tu-ordenador/\">Qwen 4 en tu ordenador</a>.",
+        },
+        {
           q: "¿Ollama habla español?",
           a: "Los modelos que descarga entienden y escriben en español (cada uno a su nivel). Para leer en voz alta hay un modelo de Phonon en español, solo para Mac con chip Apple, y lfm3-audio, que lee en voz alta en español también en Windows y Linux. La documentación oficial de Ollama está en inglés.",
         },
@@ -240,6 +254,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://docs.ollama.com/cloud" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: Cloud</a>: modelos en la nube y tratamiento de datos.</li>
       <li><a href="https://ollama.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama: Pricing</a> y <a href="https://ollama.com/download" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Download</a>: planes, instalación y aviso sobre modelos grandes.</li>
       <li><a href="https://ollama.com/library/gemma4" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama: gemma4</a>: tamaños disponibles del modelo de ejemplo.</li>
+      <li><a href="https://ollama.com/library/qwen4/tags" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama: qwen4</a> y <a href="https://docs.ollama.com/integrations/claude-code" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: Claude Code</a>: tamaños de Qwen 4 y cómo abrir Claude Code con Ollama (consultadas el 17 de diciembre de 2026, igual que la página de precios).</li>
       <li><a href="https://ollama.com/blog/speech-models" target="_blank" rel="noopener noreferrer">Speech models in Ollama (anuncio de Ollama, 24-10-2026)</a>: Phonon, idiomas, licencias, solo macOS por ahora y versión 0.40.11.</li>
       <li><a href="https://docs.ollama.com/capabilities/speech" target="_blank" rel="noopener noreferrer">Ollama Docs: Speech</a>: órdenes, voces, guardar en WAV, API y límites.</li>
       <li><a href="https://ollama.com/library/phonon" target="_blank" rel="noopener noreferrer">Ollama: phonon</a>: modelos por idioma, tamaños, memoria, licencias y requisito de Apple Silicon.</li>
@@ -256,6 +271,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="/herramientas/ia-local-mi-ordenador/" class="text-brand-400 hover:text-brand-300">¿Qué IA local puede mover tu ordenador?</a>, la calculadora para elegir el tamaño de modelo.</li>
       <li><a href="/blog/lm-studio-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">LM Studio: qué es y cómo usar IA local en tu ordenador</a>.</li>
       <li><a href="/blog/ollama-o-lm-studio/" class="text-brand-400 hover:text-brand-300">Ollama o LM Studio: cuál es mejor según tu ordenador</a>, para elegir entre los dos.</li>
+      <li><a href="/blog/qwen-4-en-tu-ordenador/" class="text-brand-400 hover:text-brand-300">Qwen 4 en tu ordenador: qué es y qué equipo pide</a>, el modelo abierto más reciente de Alibaba, también en Ollama.</li>
+      <li><a href="/blog/anythingllm-chatear-con-pdf/" class="text-brand-400 hover:text-brand-300">AnythingLLM: chatea con tus PDF sin subirlos a internet</a>, que puede usar los modelos que ya tienes en Ollama.</li>
       <li><a href="/blog/alternativas-fable-5/" class="text-brand-400 hover:text-brand-300">Alternativas a Claude Fable 5: modelos abiertos y locales</a>, para elegir qué modelo descargar.</li>
       <li><a href="/blog/2026-07-25-ia-local-oculta-datos/" class="text-brand-400 hover:text-brand-300">Ocultar datos personales con Presidio</a>, otra herramienta que funciona en tu ordenador.</li>
       <li><a href="/blog/2026-08-01-qwen3-asr-transcribe-espanol/" class="text-brand-400 hover:text-brand-300">Qwen3-ASR</a>, para pasar audio a texto en español.</li>
