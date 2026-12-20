@@ -7,7 +7,7 @@ import FaqSection from '../../components/FaqSection.astro';
 const title = "DeepSeek en español: cómo usarlo gratis en la web o la app";
 const description = "Sí: DeepSeek se usa gratis en chat.deepseek.com y en su app, con español entre sus idiomas. Cómo instalar la oficial y no una copia, y qué hace con tus datos.";
 const pubDate = "2026-07-07";
-const modifiedDate = "2026-11-12";
+const modifiedDate = "2026-12-20";
 const readingTime = "10 min";
 const tema = "chatbots";
 const tags = ["deepseek en español", "deepseek app", "ia china gratis", "Qwen", "Kimi", "GLM", "privacidad IA"];
@@ -26,6 +26,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
   keywords={tags}
   citations={[
     "https://www.deepseek.com/en/",
+    "https://api-docs.deepseek.com/news/news261214",
     "https://api-docs.deepseek.com/news/news261017",
     "https://api-docs.deepseek.com/news/news260910",
     "https://www.deepseek.com/en/download/",
@@ -42,7 +43,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://huggingface.co/moonshotai/Kimi-K3",
     "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
     "https://www.kimi.com/user/agreement/en/userPrivacy?version=v2",
-    "https://apps.apple.com/app/kimi-kimi-k3-is-live/id6474233312",
+    "https://play.google.com/store/apps/details?id=com.moonshot.kimichat",
     "https://docs.z.ai/legal-agreement/privacy-policy",
     "https://x.com/brian_armstrong/status/2070670644577280109",
     "https://the-decoder.com/coinbase-joins-the-rush-to-chinese-ai-models-as-western-labs-face-a-pricing-stress-test/",
@@ -51,7 +52,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
   <Articulo slug="deepseek-app-oficial-espanol">
 
 
-    <p><strong>En resumen:</strong> DeepSeek, Qwen y Kimi se pueden usar sin pagar desde el navegador o desde su app oficial, y las apps de DeepSeek y Kimi tienen el español entre sus idiomas en las tiendas. La diferencia importante está en otro sitio: DeepSeek dice en su política de privacidad que guarda tus datos en China; Qwen, en Singapur; y Kimi, para quien vive fuera de China, que pueden salir de tu país, sin decir adónde. Esta guía reúne lo que dicen las webs, tiendas y políticas oficiales (las de DeepSeek y Kimi, comprobadas de nuevo el 12 de noviembre de 2026), cómo instalar la app correcta, tres prompts para probarlos y los casos en los que es mejor no usarlos.</p>
+    <p><strong>En resumen:</strong> DeepSeek, Qwen y Kimi se pueden usar sin pagar desde el navegador o desde su app oficial; la app de DeepSeek tiene el español entre sus idiomas en el App Store y las fichas de Google Play de DeepSeek y Kimi están en español. La diferencia importante está en otro sitio: DeepSeek dice en su política de privacidad que guarda tus datos en China; Qwen, en Singapur; y Kimi, para quien vive fuera de China, que pueden salir de tu país, sin decir adónde. Esta guía reúne lo que dicen las webs, tiendas y políticas oficiales (las de DeepSeek y Kimi, comprobadas de nuevo el 12 de noviembre de 2026), cómo instalar la app correcta, tres prompts para probarlos y los casos en los que es mejor no usarlos.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Resumen rápido: qué ofrece cada uno hoy</h2>
     <div class="not-prose overflow-x-auto">
@@ -68,7 +69,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
           <tr class="border-b border-dark-700">
             <td class="py-2 pr-4">DeepSeek</td>
             <td class="py-2 pr-4">chat.deepseek.com y app (iOS, Android)</td>
-            <td class="py-2 pr-4">DeepSeek-V4.1-Flash-1017</td>
+            <td class="py-2 pr-4">DeepSeek-V4.1-Flash-1214</td>
             <td class="py-2">República Popular China</td>
           </tr>
           <tr class="border-b border-dark-700">
@@ -92,12 +93,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
         </tbody>
       </table>
     </div>
-    <p class="text-sm text-dark-300">DeepSeek y Kimi, consultados el 12 de noviembre de 2026; Qwen y GLM, en octubre de 2026. Cambian a menudo: revisa la web oficial antes de decidir.</p>
+    <p class="text-sm text-dark-300">DeepSeek y el modelo de Kimi, consultados el 20 de diciembre de 2026; el resto de Kimi, el 12 de noviembre de 2026; Qwen y GLM, en octubre de 2026. Cambian a menudo: revisa la web oficial antes de decidir.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">DeepSeek: web, app y modelo actual</h2>
     <p>DeepSeek es la empresa china (Hangzhou DeepSeek Artificial Intelligence Co., Ltd., según su ficha en el App Store) que publica los modelos DeepSeek y un asistente de chat. Se usa sin pagar en <a href="https://chat.deepseek.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">chat.deepseek.com</a> o con la app; la ficha de Google Play la describe como el asistente oficial de DeepSeek "¡gratis!".</p>
     <ul class="space-y-2">
-      <li><strong>Modelo:</strong> la web <a href="https://www.deepseek.com/en/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">deepseek.com</a> destaca DeepSeek-V4.1-Flash, anunciado el 10 de septiembre de 2026 con comprensión de imágenes nativa y actualizado el 17 de octubre de 2026 a la versión <a href="https://api-docs.deepseek.com/news/news261017" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1017</a>, que según DeepSeek ya funciona en la web, la app y la API. La serie V4 (abril de 2026) llevó el contexto de 1 millón de tokens a "todos los servicios oficiales de DeepSeek" y separó un modo Experto y un modo Instantáneo en el chat. La web no detalla qué versión exacta responde en el chat gratuito en cada momento.</li>
+      <li><strong>Modelo:</strong> la web <a href="https://www.deepseek.com/en/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">deepseek.com</a> destaca DeepSeek-V4.1-Flash, anunciado el 10 de septiembre de 2026 con comprensión de imágenes nativa actualizado el 17 de octubre de 2026 (versión 1017) y de nuevo el 14 de diciembre de 2026 a la versión <a href="https://api-docs.deepseek.com/news/news261214" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214</a>, que según DeepSeek ya funciona en la web, la app y la API, sin cambiar el precio de la API. DeepSeek dice que esta versión mejora sobre todo en tareas largas de agente, como manejar el ordenador con un programa como DeepSeek Harness. La serie V4 (abril de 2026) llevó el contexto de 1 millón de tokens a "todos los servicios oficiales de DeepSeek" y separó un modo Experto y un modo Instantáneo en el chat. La web no detalla qué versión exacta responde en el chat gratuito en cada momento.</li>
       <li><strong>Español:</strong> la ficha del App Store incluye el español entre los idiomas de la app y la de Google Play está traducida al español.</li>
       <li><strong>En el ordenador:</strong> la <a href="https://www.deepseek.com/en/download/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de descargas</a> ofrece la app de chat solo para iPhone y Android; en Windows o Mac se usa chat.deepseek.com en el navegador. Lo que sí se descarga para Windows (64 bits) y Mac con chip de Apple es <a href="https://www.deepseek.com/en/harness/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek Harness</a>, otro programa: un agente de código abierto, en vista previa, para trabajar con archivos de tu ordenador y programar.</li>
       <li><strong>API:</strong> es de pago por tokens y aparte del chat. Si te interesa ese uso, la <a href="/herramientas/deepseek/" class="text-brand-400 hover:text-brand-300">ficha de DeepSeek</a> resume precio, privacidad y alternativas.</li>
@@ -140,8 +141,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Kimi es el asistente de Moonshot AI (Beijing Moonshot Technology Co., Ltd.). Se usa en <a href="https://www.kimi.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">kimi.com</a> y en su app.</p>
     <ul class="space-y-2">
       <li><strong>Modelo:</strong> <a href="https://www.moonshot.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">moonshot.ai</a> presenta como su modelo más reciente <a href="https://www.kimi.ai/blog/kimi-k3-1-pro" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Kimi K3.1 Pro</a> (24 de octubre de 2026), de pesos abiertos y con contexto de 1 millón de tokens. Llega después de Kimi K3 (16 de julio de 2026): 2,8 billones de parámetros, multimodal y con el mismo contexto. Los pesos de Kimi K3 están en <a href="https://huggingface.co/moonshotai/Kimi-K3" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hugging Face</a> con una licencia propia («Kimi K3 License») y 104.000 millones de parámetros activos, y la ficha recomienda ejecutarlo con motores de servidor (vLLM, SGLang o TokenSpeed). Con ese tamaño no es un modelo para instalar en un ordenador de casa: para la mayoría, lo práctico es usarlo en kimi.com.</li>
-      <li><strong>Gratis y de pago:</strong> la <a href="https://apps.apple.com/app/kimi-kimi-k3-is-live/id6474233312" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">app en el App Store</a> es de descarga gratuita, pero ofrece suscripciones de pago (en la ficha de EE. UU., entre 19 y 199 dólares). No hemos podido leer en una página oficial los límites exactos del uso sin pagar.</li>
-      <li><strong>Español:</strong> la ficha del App Store incluye el español entre sus 16 idiomas.</li>
+      <li><strong>App:</strong> en Android está en <a href="https://play.google.com/store/apps/details?id=com.moonshot.kimichat" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Google Play</a> con el desarrollador Moonshot AI (paquete <code>com.moonshot.kimichat</code>). La ficha del App Store que citábamos ya no se abre en la tienda de EE. UU. y el 20 de diciembre de 2026 no encontramos allí la app oficial, así que hemos quitado lo que decíamos de ella (precios de las suscripciones e idiomas). Si usas iPhone, entra desde kimi.com en lugar de buscar por nombre. No hemos podido leer en una página oficial los límites exactos del uso sin pagar.</li>
+      <li><strong>Español:</strong> la ficha de Google Play está en español (consultada el 20 de diciembre de 2026).</li>
     </ul>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-4">Y GLM (Z.ai)</h3>
@@ -250,7 +251,8 @@ Tarea 3: [...]
     <p class="text-sm text-dark-300">Consultadas el 6 de octubre de 2026; las de DeepSeek y Kimi, de nuevo el 12 de noviembre de 2026.</p>
     <ul class="space-y-2">
       <li><a href="https://www.deepseek.com/en/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek, web oficial</a>: modelo destacado y acceso al chat y a la app.</li>
-      <li><a href="https://api-docs.deepseek.com/news/news261017" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1017, anuncio oficial (17 de octubre de 2026)</a>: la nueva versión llega a la web, la app y la API.</li>
+      <li><a href="https://api-docs.deepseek.com/news/news261214" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214, anuncio oficial (14 de diciembre de 2026)</a>: la versión actual en la web, la app y la API (consultado el 20 de diciembre de 2026).</li>
+      <li><a href="https://api-docs.deepseek.com/news/news261017" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1017, anuncio oficial (17 de octubre de 2026)</a>: la versión anterior.</li>
       <li><a href="https://www.deepseek.com/en/download/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek, página de descargas</a>: app de chat para iPhone y Android y DeepSeek Harness para Windows y Mac.</li>
       <li><a href="https://www.deepseek.com/en/harness/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek Harness</a>: qué es (agente de código abierto en vista previa).</li>
       <li><a href="https://api-docs.deepseek.com/quick_start/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Precios de la API de DeepSeek</a>: pago por millón de tokens.</li>
@@ -265,7 +267,7 @@ Tarea 3: [...]
       <li><a href="https://www.kimi.ai/blog/kimi-k3-1-pro" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Kimi K3.1 Pro, anuncio oficial</a></li>
       <li><a href="https://huggingface.co/moonshotai/Kimi-K3" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Kimi K3 en Hugging Face</a> (licencia, parámetros y motores recomendados; consultado el 5 de diciembre de 2026)</li>
       <li><a href="https://www.kimi.ai/user/agreement/userPrivacy?version=v2" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Política de privacidad de Kimi fuera de China continental</a> y <a href="https://www.kimi.com/user/agreement/en/userPrivacy?version=v2" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">la de China continental</a></li>
-      <li><a href="https://apps.apple.com/app/kimi-kimi-k3-is-live/id6474233312" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Kimi en el App Store</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.moonshot.kimichat" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Kimi en Google Play</a></li>
       <li><a href="https://docs.z.ai/legal-agreement/privacy-policy" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Política de privacidad de Z.ai</a></li>
       <li><a href="https://x.com/brian_armstrong/status/2070670644577280109" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Brian Armstrong (Coinbase) en X, 27 de junio de 2026</a></li>
       <li><a href="https://the-decoder.com/coinbase-joins-the-rush-to-chinese-ai-models-as-western-labs-face-a-pricing-stress-test/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">The Decoder sobre Coinbase y los modelos chinos</a></li>
