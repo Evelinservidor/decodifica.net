@@ -8,7 +8,7 @@ import FaqSection from '../../components/FaqSection.astro';
 const title = "Ollama: qué es, para qué sirve y cómo usarlo en tu PC";
 const description = "Ollama es gratis y de código abierto: descarga modelos como Gemma 4 o Qwen 4 y los usa en tu PC sin internet. Qué ordenador pide, órdenes, Claude Code y su nube.";
 const pubDate = "2026-10-12";
-const modifiedDate = "2026-11-23";
+const modifiedDate = "2026-12-20";
 const readingTime = "10 min";
 const tema = "local";
 const tags = ["ollama", "que es ollama", "ollama cloud", "ollama claude code", "ia local", "modelos abiertos", "lm studio", "gemma 4", "ollama voz", "phonon", "texto a voz"];
@@ -58,7 +58,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
 
     <p>Esta guía forma parte de nuestra <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">guía de IA local en español</a>: qué programa elegir, qué ordenador hace falta y qué se puede hacer sin internet.</p>
 
-    <p>Los datos de esta guía salen de la documentación oficial de Ollama, su página de precios y su licencia, consultadas el 12 de octubre de 2026 y comprobadas de nuevo el 23 de noviembre de 2026.</p>
+    <p>Los datos de esta guía salen de la documentación oficial de Ollama, su página de precios y su licencia, consultadas el 12 de octubre de 2026 y comprobadas de nuevo el 20 de diciembre de 2026.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es Ollama y para qué sirve</h2>
     <p>Ollama hace dos cosas: descarga y ejecuta modelos de IA en tu equipo, y los ofrece a otras aplicaciones mediante un servidor local (en la dirección <code>http://localhost:11434</code>). Es útil si quieres:</p>
@@ -176,12 +176,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
     </ul>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Modelos en la nube y precios</h2>
-    <p>Además de lo local, Ollama ofrece modelos que se ejecutan en sus servidores, rápidos en cualquier ordenador y sin descargar nada. En la aplicación se reconocen porque su nombre termina en <code>:cloud</code> (por ejemplo, <code>gemma4:cloud</code>). Precios consultados el 23 de noviembre de 2026 (los mismos que publicamos el 27 de octubre):</p>
+    <p>Además de lo local, Ollama ofrece modelos que se ejecutan en sus servidores, rápidos en cualquier ordenador y sin descargar nada. En la aplicación se reconocen porque su nombre termina en <code>:cloud</code> (por ejemplo, <code>gemma4:cloud</code>). Precios consultados el 20 de diciembre de 2026:</p>
     <ul class="space-y-2">
       <li><strong>Pago por uso (0 $):</strong> los modelos locales, gratis y sin suscripción; los de la nube se pagan por lo que uses (el precio va por millón de tokens y cambia según el modelo) y con hasta 3 peticiones a la vez. Algunos modelos cuestan la mitad fuera de horas punta: entre semana antes de las 12:00 y después de las 18:00 (hora UTC) y todo el fin de semana.</li>
       <li><strong>Pro (20 $/mes, o 200 $ al año, que salen a 16,67 $ al mes):</strong> 60 $ de créditos al mes y acceso a los modelos «pro» más grandes.</li>
-      <li><strong>Max (100 $/mes):</strong> 300 $ de créditos al mes y hasta 10 peticiones simultáneas.</li>
-      <li><strong>Team (500 $/mes, en acceso anticipado):</strong> usuarios ilimitados y 1.000 $ de créditos al mes para todo el equipo.</li>
+      <li><strong>Max (100 $/mes):</strong> 300 $ de créditos al mes, acceso anticipado a los modelos más nuevos y hasta 10 peticiones simultáneas.</li>
+      <li><strong>Team (500 $/mes):</strong> usuarios ilimitados, 1.000 $ de créditos al mes para todo el equipo y hasta 10 peticiones simultáneas.</li>
     </ul>
 
     <FiguraArticulo
@@ -213,7 +213,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       items={[
         {
           q: "¿Ollama es gratis?",
-          a: "Sí para usar modelos en tu ordenador: el programa es gratuito y de código abierto (licencia MIT) y los modelos locales no tienen suscripción. Lo que se paga son los modelos en su nube: por uso, o con los planes Pro (20 $ al mes), Max (100 $ al mes) y Team (500 $ al mes), según su página de precios (noviembre de 2026).",
+          a: "Sí para usar modelos en tu ordenador: el programa es gratuito y de código abierto (licencia MIT) y los modelos locales no tienen suscripción. Lo que se paga son los modelos en su nube: por uso, o con los planes Pro (20 $ al mes), Max (100 $ al mes) y Team (500 $ al mes), según su página de precios (consultada el 20 de diciembre de 2026).",
         },
         {
           q: "¿Ollama funciona sin internet?",
@@ -225,7 +225,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Qué es Ollama Cloud y cuánto cuesta?",
-          a: "Son los modelos que Ollama ejecuta en sus servidores en lugar de en tu ordenador: su nombre acaba en :cloud (por ejemplo, gemma4:cloud) y necesitan una cuenta de Ollama. Se pagan por uso o con los planes Pro (20 $ al mes, o 200 $ al año), Max (100 $ al mes) y Team (500 $ al mes), según su página de precios consultada el 17 de diciembre de 2026. Ollama dice que no usa tus mensajes de la nube para entrenar modelos.",
+          a: "Son los modelos que Ollama ejecuta en sus servidores en lugar de en tu ordenador: su nombre acaba en :cloud (por ejemplo, gemma4:cloud) y necesitan una cuenta de Ollama. Se pagan por uso o con los planes Pro (20 $ al mes, o 200 $ al año), Max (100 $ al mes) y Team (500 $ al mes), según su página de precios consultada el 20 de diciembre de 2026. Ollama dice que no usa tus mensajes de la nube para entrenar modelos.",
         },
         {
           q: "¿Se puede usar Claude Code con Ollama?",
@@ -243,7 +243,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
 
     <h2 id="fuentes" class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <p>Consultadas el 12 de octubre de 2026; precios, requisitos, contexto, privacidad y lo de la voz, comprobados de nuevo el 23 de noviembre de 2026.</p>
+    <p>Consultadas el 12 de octubre de 2026; precios, requisitos, contexto, privacidad y lo de la voz, comprobados de nuevo el 20 de diciembre de 2026.</p>
     <ul class="space-y-2">
       <li><a href="https://docs.ollama.com/quickstart" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: Quickstart</a>: primeros pasos, conexión con aplicaciones y agentes.</li>
       <li><a href="https://docs.ollama.com/cli" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: CLI Reference</a>: órdenes run, pull, ls, ps, stop y rm.</li>

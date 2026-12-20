@@ -479,3 +479,10 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   `docs/repaso-jueves/2026-12-17.md`.
   - **Aviso:** LM Studio (título del 03-12) baja de 13 a 4 clics en su primera semana con el título nuevo, en la misma
     posición. Si el 21-12 se confirma, proponer volver a «qué es» delante. Cómo quitar la IA, para el jueves 07-01.
+- **20-12-2026 (repaso mensual):** rama `agente/mensual-2026-12`. Datos que caducan: ninguna se pasaba; Ollama comprobada
+  igual (caducaba el 23-12; el plan Team ya no está «en acceso anticipado»). ChatGPT Work rehecho tras el cambio del
+  14-12 (sin pestañas Chat y Work; título y descripción nuevos, imagen vieja quitada) y la frase falsa en Muse y en
+  Manus vs ChatGPT. DeepSeek al día (V4.1-Flash-1214) y ficha de Kimi en el App Store rota (404; ahora Google Play).
+  Salud: `/blog/` ya no repite el título de la portada. Informe: `docs/repaso-mensual/2026-12.md`. **Próximas en
+  caducar:** Gemini en Android Auto el 30-12; LM Studio y Claude Skills el 06-01. Pendiente: presentaciones, Qwen y GLM,
+  y la herramienta Planes gratis de IA (datos del 07-12).
