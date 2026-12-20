@@ -28,12 +28,12 @@ export const toolComparisons: ToolComparison[] = [
     modifiedDate: '2026-11-20',
     left: 'manus',
     right: 'chatgpt',
-    verdict: 'Manus está pensado para encargarle una tarea de varias etapas y recibir el resultado terminado (un informe, una web, unas diapositivas), trabajando por su cuenta en un entorno en la nube. ChatGPT encaja mejor cuando quieres ir paso a paso en una conversación, con tus archivos y apps dentro de un asistente general; para pedirle un entregable completo tiene el modo Work. Manus tiene plan gratis con 300 créditos al día (hasta 1.500 al mes) y sus planes de pago empiezan en 20 $ al mes (consultado el 20-11-2026).',
+    verdict: 'Manus está pensado para encargarle una tarea de varias etapas y recibir el resultado terminado (un informe, una web, unas diapositivas), trabajando por su cuenta en un entorno en la nube. ChatGPT encaja mejor cuando quieres ir paso a paso en una conversación, con tus archivos y apps dentro de un asistente general; para pedirle un entregable completo se sube el nivel de razonamiento en la misma conversación (desde el 14-12-2026 ya no hay pestaña Work aparte). Manus tiene plan gratis con 300 créditos al día (hasta 1.500 al mes) y sus planes de pago empiezan en 20 $ al mes (consultado el 20-11-2026).',
     chooseLeft: ['La tarea tiene etapas y un entregable claro (informe, web, presentación).', 'Puedes revisar el plan y las acciones antes de dar el resultado por bueno.', 'Necesitas que siga trabajando sin ti (investigar cientos de fuentes a la vez, «Wide Research», es del plan Pro).'],
     chooseRight: ['Ya pagas y trabajas en ChatGPT.', 'Prefieres ir paso a paso y corregir sobre la marcha.', 'Quieres más control de la conversación.'],
     sharedRisks: ['Concede el mínimo acceso.', 'Nada irreversible sin confirmación.', 'Revisa fuentes y acciones.'],
     relatedLinks: [
-      { label: 'ChatGPT Work: cuándo usarlo en lugar del chat normal', href: '/blog/chatgpt-work-archivos-a-entregables/' },
+      { label: 'ChatGPT Work ya no es una pestaña: cómo usarlo ahora', href: '/blog/chatgpt-work-archivos-a-entregables/' },
       { label: 'Ficha de Manus', href: '/herramientas/manus/' },
       { label: 'Planes gratis de IA: qué te dan hoy', href: '/herramientas/planes-gratis-ia/' },
       { label: 'ChatGPT vs Claude', href: '/herramientas/chatgpt-vs-claude/' },
@@ -48,7 +48,7 @@ export const toolComparisons: ToolComparison[] = [
       { label: 'A note to our users: la separación de Meta (blog de Manus)', href: 'https://manus.im/blog/a-note-to-our-users' },
       { label: 'Manus Resumes Independent Operations (blog de Manus)', href: 'https://manus.im/blog/manus-resumes-independent-operations' },
       { label: 'Apps de Manus para ordenador y móvil', href: 'https://manus.im/download' },
-      { label: 'ChatGPT Work (OpenAI)', href: 'https://openai.com/chatgpt-work/' },
+      { label: 'Chat y Work juntos en ChatGPT (ayuda de OpenAI)', href: 'https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt' },
     ],
     faq: [
       {
@@ -57,7 +57,7 @@ export const toolComparisons: ToolComparison[] = [
       },
       {
         q: '¿Qué es mejor, Manus o ChatGPT?',
-        a: 'Depende de la tarea. Según la propia Manus, trabaja como agente en su propio entorno en la nube (con archivos y terminal) y está pensado para entregar el trabajo terminado. ChatGPT es un asistente general en el que tú guías cada paso; para entregables completos a partir de tus archivos tiene <a href="/blog/chatgpt-work-archivos-a-entregables/">ChatGPT Work</a>. La forma justa de decidir es darles a los dos la misma tarea pequeña y comparar cuánto tienes que corregir.',
+        a: 'Depende de la tarea. Según la propia Manus, trabaja como agente en su propio entorno en la nube (con archivos y terminal) y está pensado para entregar el trabajo terminado. ChatGPT es un asistente general en el que tú guías cada paso; para entregables completos a partir de tus archivos se sube el nivel de razonamiento en la misma conversación (lo que antes era <a href="/blog/chatgpt-work-archivos-a-entregables/">ChatGPT Work</a>). La forma justa de decidir es darles a los dos la misma tarea pequeña y comparar cuánto tienes que corregir.',
       },
       {
         q: '¿Manus es de Meta?',

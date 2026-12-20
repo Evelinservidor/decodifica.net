@@ -2,14 +2,15 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import Caja from '../../components/Caja.astro';
 
-const title = "ChatGPT Work: cuándo usarlo en lugar del chat normal";
-const description = "Cuándo conviene pasar del chat de ChatGPT al modo Work para pedir un informe o una presentación completa, y tres comprobaciones para revisar el resultado.";
-const modifiedDate = "2026-10-06";
+const title = "ChatGPT Work ya no es una pestaña: cómo usarlo ahora";
+const description = "ChatGPT quitó las pestañas Chat y Work el 14-12-2026. Cómo pedir hoy un informe o una presentación, qué gasta tu límite de uso y cómo revisar el resultado.";
+const modifiedDate = "2026-12-20";
 const pubDate = "2026-07-13";
-const readingTime = "4 min";
+const readingTime = "5 min";
 const tema = "chatbots";
-const tags = ["ia", "herramientas ia", "ChatGPT Work: cuándo dejar el chat y pedir un entregable completo"];
+const tags = ["ia", "herramientas ia", "ChatGPT Work", "ChatGPT sin pestaña Work", "entregables con ChatGPT"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -24,61 +25,83 @@ const pillarLabel = "Pilar 2: Tips productividad";
   section={pillarLabel}
   keywords={tags}
   citations={[
-    "https://openai.com/chatgpt-work/",
-    "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
-    "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt-and-codex",
-    "https://openai.com/index/gpt-5-6/",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+    "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
+    "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
   ]}
 >
   <Articulo slug="chatgpt-work-archivos-a-entregables">
 
+    <p><strong>En resumen:</strong> desde el 14 de diciembre de 2026 ChatGPT ya no tiene pestañas Chat y Work separadas: todo se hace en la misma conversación. Para pedir un informe, una presentación o una web, pulsa el nombre del modelo y sube el razonamiento a medio o más (o deja que ChatGPT lo suba solo). Llega a Pro y Business; a Plus, poco a poco. Antes de fiarte del resultado, comprueba que indica qué archivos ha usado, que tres cifras coinciden con el original y que se puede editar sin romperlo.</p>
 
+    <Caja tipo="nota">Este artículo explicaba cuándo elegir la pestaña Work en lugar del chat normal. Esa elección ya no existe: lo que hacía Work se consigue ahora subiendo el nivel de razonamiento en cualquier conversación. Datos consultados el 20-12-2026 en las notas de versión y la ayuda de OpenAI.</Caja>
 
+    <h2>Qué ha pasado con ChatGPT Work</h2>
+    <p>OpenAI lo anunció en sus notas de versión del 14-12-2026: quita las pestañas Chat y Work para que «de una pregunta rápida a tu proyecto más ambicioso» se haga todo en una conversación. Lo que cambia:</p>
+    <ul>
+      <li><strong>Mismos modelos.</strong> Tienes los mismos que antes en tu plan. Se eligen pulsando el nombre del modelo en la caja de mensaje, que abre un deslizador con el nivel de razonamiento.</li>
+      <li><strong>Las herramientas de Work, desde «medio».</strong> Con razonamiento medio o superior, ChatGPT puede hacer diapositivas, crear webs, crear o editar archivos en la nube y usar su navegador para hacer cosas en internet. Qué herramientas ves depende de tu plan, de los permisos de tu espacio de trabajo y de los ajustes del proyecto.</li>
+      <li><strong>Puede subir el nivel solo.</strong> Si empiezas en Instant (el modelo rápido de siempre) y pides algo complejo, ChatGPT puede pasar a más razonamiento por su cuenta o proponértelo. Si no quieres que lo haga solo, se desactiva en Ajustes → General («Higher Intelligence» en la ayuda en inglés). Desactivarlo no devuelve la pestaña Work.</li>
+      <li><strong>Codex sigue aparte</strong> en la aplicación de escritorio de ChatGPT, para programar.</li>
+    </ul>
+    <p><strong>Quién lo tiene:</strong> según la ayuda de OpenAI, ya está en Pro y en los espacios Business que lo admiten; en Plus llega poco a poco (en web, móvil y escritorio), así que puede que todavía veas las dos pestañas. En Enterprise es una beta que activa el administrador. OpenAI no dice nada de los planes Free y Go en este cambio.</p>
+    <p>Si aún ves las pestañas Chat y Work, la propia ayuda dice que empieces en Work para tareas como comparar propuestas y convertir la comparación en diapositivas.</p>
 
-    <p><strong>En resumen:</strong> usa ChatGPT Work cuando quieras un entregable concreto (un informe, una presentación o un dashboard) a partir de varios archivos; para respuestas rápidas, sigue en el chat normal. Antes de fiarte del resultado, comprueba tres cosas: que indica qué archivos ha usado, que tres cifras coinciden con el original y que puedes editarlo sin romperlo.</p>
-    <p>ChatGPT Work no intenta darte una respuesta más larga: cambia la unidad de trabajo. En lugar de encadenar prompts para resumir, calcular, diseñar y copiar resultados entre aplicaciones, defines un entregable y revisas el plan antes de ejecutarlo.</p>
-    <p>Lo que hay que vigilar en ese tipo de entregable es que conserve las cifras, indique de qué archivos sale cada dato y se pueda editar después.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo usar Work y cuándo seguir en Chat</h2>
-    <p>Chat sirve para una respuesta rápida: entender un concepto, corregir un párrafo o explorar una idea. Work tiene más sentido cuando puedes nombrar un resultado concreto, aportar varios archivos y comprobar el entregable con una lista corta.</p>
-    <p>Buenos casos iniciales son un informe de una página, una presentación breve o un dashboard construido a partir de datos que ya conoces. Evita empezar con pagos, envíos externos o cambios irreversibles.</p>
+    <h2>Cómo pedir un entregable ahora</h2>
+    <p>Un entregable es algo que puedes nombrar y revisar: un informe de una página, cinco diapositivas, una tabla resumen. Los pasos, con los nombres de la ayuda de OpenAI:</p>
+    <ol>
+      <li>Pulsa el nombre del modelo en la caja de mensaje para abrir el deslizador.</li>
+      <li>Mueve el deslizador a <strong>medio</strong> o más. No hace falta cambiar de modelo: el modelo por defecto admite Instant y los niveles altos.</li>
+      <li>Sube los archivos y describe el resultado: qué formato, cuántas páginas o diapositivas y de qué archivos tiene que salir cada dato.</li>
+      <li>Para preguntas rápidas en la misma conversación, vuelve a Instant antes del siguiente mensaje (el nivel alto se queda puesto si no lo cambias).</li>
+    </ol>
+    <FiguraArticulo src="/img/blog/chatgpt-work-archivos-a-entregables/entregable-chatgpt-sin-pestana-work.webp" alt="Esquema de cuatro pasos para pedir un entregable en ChatGPT sin la pestaña Work: abrir el deslizador del modelo, subirlo a medio o más, describir el entregable con los archivos y volver a Instant para preguntas rápidas" width={1200} height={617} />
+    <p>El modelo que antes se usaba en Work sigue disponible en web y escritorio: al pulsar el nombre del modelo, en «Modelos anteriores» («Older Models» en la ayuda en inglés), aparece como «GPT-6.2 Sol Work» si tu plan lo tiene.</p>
 
-    <FiguraArticulo src="/img/blog/chatgpt-work-archivos-a-entregables/chat-o-work-cuando-usar-cada-uno.webp" alt="Comparativa entre el chat normal de ChatGPT, para respuestas rápidas, y ChatGPT Work, para un informe de una página, una presentación breve o un dashboard revisando antes el plan" width={1200} height={674} />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">El plan es parte del control</h2>
-    <p>Antes de transformar veinte archivos, revisa qué fuentes va a usar, qué pasos propone y qué formato va a entregar. Corregir el enfoque en ese punto cuesta menos que reconstruir una presentación completa con datos mal interpretados.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">La prueba de tres comprobaciones</h2>
-    <p>Elige un archivo real sin información sensible y pide dos salidas: un informe de una página y una presentación de cinco diapositivas. Después comprueba:</p>
+    <h2>Qué gasta tu límite de uso</h2>
+    <p>Con el cambio, ChatGPT y Codex comparten un mismo límite de uso en Pro, en los puestos Standard y Premium de Business y en las cuentas Plus que ya tienen el uso compartido. Lo que dice la ayuda:</p>
+    <ul>
+      <li><strong>No gasta:</strong> los chats de texto en Instant son ilimitados (con controles contra abusos), aunque busques en internet, preguntes por archivos subidos o use Python.</li>
+      <li><strong>Sí gasta:</strong> el razonamiento alto, los modelos avanzados, la voz y crear imágenes. Si una conversación empieza en Instant y ChatGPT sube el nivel para hacer las diapositivas, ese paso cuenta.</li>
+      <li><strong>Dónde mirarlo:</strong> Ajustes → Uso muestra cuánto te queda y cuándo se renueva. En Plus y en Business Standard hay un límite de cinco horas además del semanal; en Pro y Business Premium, solo el semanal.</li>
+      <li><strong>Si se acaba:</strong> puedes seguir en Instant. Para lo demás, esperar a que se renueve o, en Plus y Pro, comprar créditos donde se ofrezcan.</li>
+    </ul>
+
+    <h2>La prueba de tres comprobaciones</h2>
+    <p>Antes de usar un entregable, haz una prueba con un archivo real sin información sensible: pide un informe de una página y una presentación de cinco diapositivas. Después comprueba:</p>
     <ol>
       <li>Si identifica los archivos utilizados.</li>
       <li>Si tres cifras del entregable coinciden con el original.</li>
       <li>Si puedes modificar una diapositiva sin romper el resto.</li>
     </ol>
-    <p>Si falla alguna, reduce el alcance y vuelve a Chat. Si mantiene procedencia, números y formato editable, puedes ampliar el alcance poco a poco.</p>
+    <p>Si falla alguna, pide partes más pequeñas (primero el resumen, luego las diapositivas) y revisa cada una. Si mantiene la procedencia, los números y un formato editable, puedes ampliar el alcance poco a poco.</p>
+    <FiguraArticulo src="/img/blog/chatgpt-work-archivos-a-entregables/tres-comprobaciones-entregable-chatgpt-work.webp" alt="Pasos de la prueba de tres comprobaciones de un entregable de ChatGPT: archivo sin datos sensibles, que identifique los archivos usados, que tres cifras coincidan y que una diapositiva se edite sin romper el resto" width={1200} height={617} />
 
-    <FiguraArticulo src="/img/blog/chatgpt-work-archivos-a-entregables/tres-comprobaciones-entregable-chatgpt-work.webp" alt="Pasos de la prueba de tres comprobaciones de ChatGPT Work: archivo sin datos sensibles, que identifique los archivos usados, que tres cifras coincidan y que una diapositiva se edite sin romper el resto" width={1200} height={617} />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Plugins, contexto y permisos</h2>
-    <p>Conectar más herramientas no mejora automáticamente el resultado. Usa solo las fuentes necesarias para el entregable y conserva los permisos del sistema de origen. Cuanto más amplio sea el acceso, más importante es revisar el plan y la salida.</p>
-    <p>La disponibilidad de Work y de cada integración depende del plan y de la aplicación (web, móvil o escritorio). Consulta los artículos de ayuda de OpenAI enlazados abajo antes de planificar un flujo con él.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué no conviene delegar de principio a fin</h2>
-    <p>Una presentación interna es revisable. Un pago, un envío público o una modificación irreversible necesita confirmación humana explícita. La velocidad deja de ser una ventaja si el sistema ejecuta una acción correcta sobre datos equivocados.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>ChatGPT Work merece una prueba cuando la salida es un entregable que puedes nombrar y verificar. Si las cifras coinciden con el archivo original y el formato se deja corregir, puede ahorrarte pasos. Si exige supervisar cada paso, el chat normal sigue siendo la opción más segura.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
+    <h2>Plugins, contexto y permisos</h2>
+    <p>Conectar más aplicaciones no mejora por sí solo el resultado. Usa solo las fuentes que necesita el entregable. Según la ayuda de OpenAI, el directorio de plugins está en todos los planes, pero instalar o usar cada uno depende del plan, del espacio de trabajo, del rol y del país, e instalarlo no salta los permisos de la aplicación conectada.</p>
+
+    <h2>Qué no conviene delegar de principio a fin</h2>
+    <p>Con razonamiento alto, ChatGPT puede abrir su navegador y empezar a hacer cosas por ti (la ayuda pone el ejemplo de cancelar una suscripción). Una presentación interna se revisa antes de usarla; un pago, un envío público o un cambio que no se puede deshacer necesita que lo confirmes tú. Si no quieres que pase a actuar sin preguntar, desactiva el cambio automático de nivel en Ajustes → General.</p>
+
+    <h2>¿Dónde están mis chats y archivos de Work?</h2>
+    <p>Entra con la misma cuenta y el mismo espacio de trabajo. En el escritorio, en «Recientes» o en el proyecto donde estaban; en la web o el móvil, buscando el chat o el proyecto. Si una tarea se hizo solo en tu ordenador, abre la aplicación de escritorio en ese ordenador y mira la carpeta donde guardaste el archivo.</p>
+
+    <h2 id="fuentes">Fuentes</h2>
     <ul class="space-y-2">
-      <li><a href="https://openai.com/chatgpt-work/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://openai.com/chatgpt-work/</a></li>
-      <li><a href="https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app</a></li>
-      <li><a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt-and-codex" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/20001256-plugins-in-chatgpt-and-codex</a></li>
-      <li><a href="https://openai.com/index/gpt-5-6/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://openai.com/index/gpt-5-6/</a></li>
+      <li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">Notas de versión de ChatGPT (14-12-2026: «Chat and Work are now in one place»)</a>, consultadas el 20-12-2026.</li>
+      <li><a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt" target="_blank" rel="noopener noreferrer">Ayuda de OpenAI: Bringing Chat and Work together in ChatGPT</a> (deslizador, herramientas, límite de uso, chats antiguos), consultada el 20-12-2026.</li>
+      <li><a href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt" target="_blank" rel="noopener noreferrer">Ayuda de OpenAI: Agentic tools in ChatGPT</a> (planes donde ya está y qué hacer si aún ves las pestañas), consultada el 20-12-2026.</li>
+      <li><a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt" target="_blank" rel="noopener noreferrer">Ayuda de OpenAI: Plugins in ChatGPT</a>, consultada el 20-12-2026.</li>
     </ul>
 
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
+    <h2>Sigue leyendo</h2>
     <ul class="space-y-2">
-      <li><a href="/herramientas/chatgpt/" class="text-brand-400 hover:text-brand-300">Ficha de ChatGPT en Decodifica</a>, con planes y casos de uso.</li>
-      <li><a href="/herramientas/chatgpt-vs-claude/" class="text-brand-400 hover:text-brand-300">ChatGPT frente a Claude</a>, si estás eligiendo asistente para trabajo con documentos.</li>
-      <li><a href="/blog/muse-meta-que-es/" class="text-brand-400 hover:text-brand-300">Muse de Meta</a>, el agente que hace tareas por ti y se puede empezar a usar gratis.</li>
-      <li><a href="/recursos/" class="text-brand-400 hover:text-brand-300">Recursos gratuitos de Decodifica</a>, para prompts, workflows y plantillas que puedes aplicar después de leer.</li>
+      <li><a href="/herramientas/chatgpt/">Ficha de ChatGPT en Decodifica</a>, con planes y casos de uso.</li>
+      <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT frente a Claude</a>, si estás eligiendo asistente para trabajo con documentos.</li>
+      <li><a href="/blog/ia-crea-presentaciones-completas/">IA para presentaciones</a>, si lo que necesitas son diapositivas y quieres comparar opciones gratis.</li>
+      <li><a href="/blog/muse-meta-que-es/">Muse de Meta</a>, el agente que hace tareas por ti y se puede empezar a usar gratis.</li>
     </ul>
-
 
   </Articulo>
 
