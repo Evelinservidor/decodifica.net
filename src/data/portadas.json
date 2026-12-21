@@ -39,7 +39,7 @@
     "gancho": "Oculta tus *datos* antes de ChatGPT",
     "etiqueta": "Privacidad",
     "fondo": "verde",
-    "alt": "Captura de la web oficial de Presidio, la herramienta de Microsoft para anonimizar datos, con su logo"
+    "alt": "Captura de la web oficial de Presidio, la herramienta de código abierto para ocultar datos personales, con su logo"
   },
   "2026-07-26-arena-ai-modelos-gratis": {
     "plantilla": "herramienta",
@@ -440,5 +440,15 @@
     "etiqueta": "Ayuda oficial",
     "fondo": "verde",
     "alt": "Logos de Muse y de WhatsApp sobre fondo verde: guía para quitar Muse de WhatsApp, borrar sus datos y qué hacer con Meta AI"
+  },
+  "transcribir-audio-sin-internet": {
+    "plantilla": "herramienta",
+    "logos": [
+      "vibe"
+    ],
+    "gancho": "Audio a texto *sin internet*",
+    "etiqueta": "Gratis",
+    "fondo": "azul",
+    "alt": "Logo de Vibe, un programa gratuito para pasar un audio a texto en tu ordenador, sin internet"
   }
 }
