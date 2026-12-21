@@ -9,7 +9,7 @@ Del sitemap: 72 páginas. En Google (verdict PASS): 69.
 
 ## Sitemaps enviados a Search Console
 
-- https://decodifica.net/sitemap-index.xml: enviado 2026-12-20T17:55:20.966Z, leído por Google 2026-12-20T17:55:21.574Z, errores 0
+- https://decodifica.net/sitemap-index.xml: enviado 2026-12-21T11:44:02.846Z, leído por Google 2026-12-21T11:44:03.868Z, errores 0
 
 ## Las que no están en Google
 
