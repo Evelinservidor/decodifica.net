@@ -16,6 +16,17 @@ Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente ori
   `/comunidad/hilo/` y `/login/` llevan a `/blog/`. La web no recoge emails: `scripts/seo_preflight.py` da error si
   alguien vuelve a poner un formulario de suscripción.
 
+## 21-12-2026: vuelve la guía de NotebookLM
+
+- Encargo suelto aprobado por Jordi (21-12-2026), rama `agente/notebooklm-vuelve`. `/blog/notebooklm-guia-2026/` vuelve a
+  ser página propia (era una redirección desde el pull request #84, 05-12): sin noindex, con su canónica y en el sitemap.
+  Motivo: en Bing daba 21-42 clics por semana y cayó a 7 al redirigirla. **No volver a fusionarla sin mirar antes Bing**,
+  no solo Google.
+- Texto recuperado de `f993dcb` y datos comprobados el 21-12-2026 en la ayuda de Google. La guía explica cómo se usa y
+  `/herramientas/notebooklm-vs-perplexity/` compara: un enlace en cada sentido. Las demás redirecciones, sin tocar
+  (`notebooklm-google-openai` sigue yendo a la comparativa).
+- Medir en Bing a las 4 semanas de publicarla.
+
 ## Plan aprobado por Jordi
 
 1. **Fase 1 · Dejar la web impecable** — **publicada el 06-10-2026** (pull request #6 fusionado; comprobado en línea).

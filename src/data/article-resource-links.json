@@ -129,7 +129,6 @@
   ],
   "notebooklm-guia-2026": [
     { "kind": "Herramienta", "label": "Ficha de NotebookLM", "description": "Consulta el veredicto rápido, la privacidad y las alternativas revisadas.", "href": "/herramientas/notebooklm/" },
-    { "kind": "Comparativa", "label": "NotebookLM vs Perplexity", "description": "Distingue una respuesta anclada en tus fuentes de una búsqueda web.", "href": "/herramientas/notebooklm-vs-perplexity/" },
     { "kind": "Workflow", "label": "Investigar con fuentes", "description": "Aplica un proceso completo para no perder citas entre búsqueda y redacción.", "href": "/workflows/investigar-con-fuentes/" }
   ],
   "odysseus-pewdiepie-ia-gratis": [

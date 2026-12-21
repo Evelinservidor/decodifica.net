@@ -1,3 +1,410 @@
 ---
-return Astro.redirect('/herramientas/notebooklm-vs-perplexity/', 301);
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import ReviewMethodology from '../../components/ReviewMethodology.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+
+const title = "NotebookLM (Gemini Notebook): qué es y cómo usarlo";
+const description = "Qué es NotebookLM, ahora Gemini Notebook: cómo crear un cuaderno, qué fuentes admite, qué genera, límites del plan gratuito y cuándo elegir otra IA.";
+const pubDate = "2026-06-17";
+const modifiedDate = "2026-12-21";
+const tags = ["notebooklm", "gemini notebook", "google ia", "herramientas ia gratis", "productividad ia"];
+const readingTime = "10 min";
+const tema = "chatbots";
+const pillar = "apps-web";
+const pillarLabel = "Pilar 1: Apps web";
 ---
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/notebooklm-guia-2026.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html",
+    "https://support.google.com/gemininotebook/answer/16164461",
+    "https://support.google.com/gemininotebook/answer/16213268",
+    "https://support.google.com/gemininotebook/answer/17670842",
+    "https://support.google.com/gemininotebook/answer/16215270",
+    "https://support.google.com/gemininotebook/answer/16206563",
+    "https://support.google.com/gemininotebook/answer/16179559",
+    "https://support.google.com/gemininotebook/answer/18784282",
+    "https://support.google.com/gemininotebook/answer/16212820",
+    "https://support.google.com/gemininotebook/answer/16454555",
+    "https://support.google.com/gemininotebook/answer/16212283",
+    "https://support.google.com/gemininotebook/answer/18323649",
+    "https://support.google.com/gemininotebook/answer/16958963",
+    "https://support.google.com/gemininotebook/answer/16757456",
+    "https://support.google.com/gemininotebook/answer/16758265",
+    "https://support.google.com/gemininotebook/answer/18945748",
+    "https://support.google.com/gemininotebook/answer/19048732",
+    "https://support.google.com/gemininotebook/answer/16261963",
+    "https://support.google.com/gemininotebook/answer/16296687",
+    "https://support.google.com/gemininotebook/answer/17003757",
+    "https://support.google.com/gemininotebook/answer/17513891",
+    "https://support.google.com/gemininotebook/answer/17004255",
+    "https://one.google.com/intl/es_es/about/google-ai-plans/",
+  ]}
+>
+  <Articulo slug="notebooklm-guia-2026">
+
+    <ReviewMethodology reviewed="21 de diciembre de 2026" task="contrastar funciones, fuentes admitidas, idiomas, límites y planes de NotebookLM con la documentación oficial de Google" />
+
+
+    <section class="respuesta-rapida" aria-label="Respuesta rápida">
+      <p class="respuesta-rapida-titulo">Respuesta rápida · Lo esencial sobre NotebookLM</p>
+      <ul>
+        <li><strong>Nuevo nombre:</strong> Google renombró NotebookLM como <strong>Gemini Notebook</strong> el 16 de julio de 2026. Es el mismo producto; la antigua dirección notebooklm.google redirige a <a href="https://notebook.google/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">notebook.google</a>.</li>
+        <li><strong>Gratis con una cuenta de Google:</strong> el plan estándar permite 100 cuadernos y 50 fuentes por cuaderno; cada fuente admite hasta 500.000 palabras o 200 MB.</li>
+        <li><strong>El uso no se cuenta por audios ni preguntas:</strong> depende de lo que pidas. La cuota se recarga cada 5 horas hasta un límite semanal; Google AI Plus la duplica y Google AI Pro la multiplica por cuatro.</li>
+        <li><strong>En español:</strong> las respuestas del chat, los informes y los resúmenes de audio salen en español de España, de Latinoamérica o de México, entre más de 80 idiomas.</li>
+        <li><strong>Para qué sirve:</strong> preguntar a tus documentos y recibir respuestas con citas, y convertirlos en resúmenes de audio y vídeo, mapas mentales, informes, tarjetas didácticas (flashcards), cuestionarios, presentaciones e infografías.</li>
+      </ul>
+    </section>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es NotebookLM (ahora Gemini Notebook)</h2>
+    <p>
+      Google lo define en su centro de ayuda como un asistente de investigación con IA. Funciona por cuadernos: cada cuaderno reúne las fuentes de un proyecto (PDF, Google Docs, webs, vídeos de YouTube, audios…) y el chat responde a partir de ellas, con citas en línea que llevan al fragmento concreto. Cada cuaderno es independiente: la herramienta no cruza información entre cuadernos distintos.
+    </p>
+    <p>
+      La diferencia con un chat generalista está en el origen de la respuesta. Según la ayuda oficial, NotebookLM está diseñado para responder con la información de las fuentes que has subido; si lo que preguntas no está en ellas, puede decirte que no puede responder. Las citas facilitan comprobar cada afirmación, pero no la garantizan: Google advierte de que la herramienta puede cometer errores.
+    </p>
+    <p>
+      Ojo con un cambio reciente: el chat ya puede <strong>buscar en la web</strong>, ejecutar código y crear archivos descargables (Word, Excel, PowerPoint, PDF, gráficos), con fuentes o sin ellas. Google lo describe como <a href="https://support.google.com/gemininotebook/answer/16179559?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">funciones experimentales</a>, y su ayuda no aclara qué incluye cada plan. Si quieres que el chat no busque en la web, abre <strong>Configurar chat</strong> dentro del cuaderno y <a href="https://support.google.com/gemininotebook/answer/18784282?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">desactiva la aplicación web</a>: seguirá usando las páginas que tú hayas añadido como fuente.
+    </p>
+    <p>
+      El cambio de nombre llegó con la integración en el resto de productos de Google. Según el <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">anuncio oficial</a>, sigue siendo un producto independiente, pero tus cuadernos aparecen también en la app de Gemini y se sincronizan entre ambas. En julio de 2026, Google cifraba su uso en más de 30 millones de personas y 600.000 organizaciones. Los cuadernos también aparecen en el <a href="https://support.google.com/gemininotebook/answer/17513891?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Modo IA de la Búsqueda de Google</a>, aunque esa integración por ahora solo funciona en inglés y no está disponible en el Espacio Económico Europeo (España incluida).
+    </p>
+
+    <FiguraArticulo
+      src="/img/blog/notebooklm-guia-2026/web-gemini-notebook-portada.webp"
+      alt="Captura de la portada de notebook.google con el nuevo nombre Gemini Notebook, el lema Entiende cualquier cosa y el botón Probar Gemini Notebook"
+      width={1200}
+      height={604}
+      caption="Portada de notebook.google, la web oficial de Gemini Notebook (captura de octubre de 2026)."
+    />
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Para qué usar NotebookLM</h2>
+    <p>
+      Encaja cuando el material de partida importa: documentos largos que quieres consultar varias veces y cuyas respuestas necesitas poder rastrear hasta la fuente.
+    </p>
+
+    <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
+      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
+        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Estudiar</p>
+        <h3 class="mt-2 font-display text-xl font-bold text-white">Libros, apuntes y papers</h3>
+        <p class="mt-2 text-sm text-dark-200">Subes el material y generas una guía de estudio, tarjetas didácticas, cuestionarios con tres niveles de dificultad y un audio para repasar.</p>
+      </div>
+      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
+        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Trabajo</p>
+        <h3 class="mt-2 font-display text-xl font-bold text-white">Reuniones y proyectos</h3>
+        <p class="mt-2 text-sm text-dark-200">Reúnes briefs, actas y propuestas, y pides los puntos abiertos o un informe que puedes exportar a Documentos de Google.</p>
+      </div>
+      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
+        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Investigación</p>
+        <h3 class="mt-2 font-display text-xl font-bold text-white">Fuentes y discrepancias</h3>
+        <p class="mt-2 text-sm text-dark-200">Comparas documentos, localizas acuerdos y desacuerdos, y compruebas en la cita de dónde sale cada idea.</p>
+      </div>
+      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
+        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Contenido</p>
+        <h3 class="mt-2 font-display text-xl font-bold text-white">Vídeos, audios y PDFs</h3>
+        <p class="mt-2 text-sm text-dark-200">Importas la transcripción de vídeos públicos de YouTube o de tus grabaciones y la conviertes en notas consultables.</p>
+      </div>
+    </div>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo usar NotebookLM paso a paso</h2>
+    <p>
+      No hay que instalar nada en el equipo: funciona en el navegador con una cuenta personal de Google o con una cuenta de trabajo o centro educativo, si el administrador lo ha activado. Hay que tener la edad mínima de consentimiento digital del país (en Workspace for Education está disponible para todas las edades).
+    </p>
+    <ol>
+      <li>Entra en <a href="https://notebook.google/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">notebook.google</a> (o en notebooklm.google, que redirige allí) con tu cuenta de Google.</li>
+      <li>Pulsa <strong>Crear un notebook nuevo</strong> (Google llama «notebook» a cada cuaderno). Usa un cuaderno por proyecto: como no se comparte información entre cuadernos, mezclar temas solo empeora las respuestas.</li>
+      <li>Añade fuentes: sube archivos, importa desde Google Drive, pega una URL web o de YouTube, pega texto, o escribe una pregunta en el buscador de fuentes para que te proponga webs o archivos de tu Drive. Empieza con pocos documentos clave.</li>
+      <li>Revisa el resumen que aparece en el panel de <strong>Chat</strong> y pide primero un mapa del contenido, por ejemplo: "Dame los temas principales y qué fuente sostiene cada uno".</li>
+      <li>Haz preguntas concretas. La ayuda oficial recomienda nombrar la fuente cuando hay varias seleccionadas: mejor "¿Qué conclusiones aparecen en el informe de marzo?" que "Resume esto". También puedes marcar solo ciertas fuentes en el panel para limitar la búsqueda.</li>
+      <li>Usa el panel <strong>Studio</strong> para generar formatos (audio, vídeo, informes, tarjetas didácticas…). Se crean en segundo plano, así que puedes seguir trabajando mientras tanto.</li>
+    </ol>
+    <FiguraArticulo
+      src="/img/blog/notebooklm-guia-2026/pasos-crear-cuaderno-notebooklm.webp"
+      alt="Esquema con los cinco pasos para crear tu primer cuaderno en NotebookLM: entrar en notebook.google, pulsar Crear un notebook nuevo, añadir fuentes, preguntar en el panel Chat y generar formatos en Studio"
+      width={1200}
+      height={796}
+    />
+    <p>
+      Para trabajar con otras personas, pulsa <strong>Compartir</strong> y añade su correo como lector o editor. Con una cuenta personal puedes compartir cada cuaderno con hasta 50 usuarios, o hacerlo público con un enlace.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué fuentes admite NotebookLM</h2>
+    <p>
+      Según la <a href="https://support.google.com/gemininotebook/answer/16215270?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de fuentes del centro de ayuda</a> (consultada el 21 de diciembre de 2026), acepta:
+    </p>
+    <ul>
+      <li><strong>Documentos:</strong> PDF, Word (docx), texto (txt), Markdown (md), CSV, PowerPoint (pptx) y ePub.</li>
+      <li><strong>Google Drive:</strong> Documentos, Presentaciones (hasta 100 diapositivas) y Hojas de cálculo (hasta 100.000 tokens). Se sincronizan cada pocos minutos con el original.</li>
+      <li><strong>Webs:</strong> solo se importa el texto de la página; no las imágenes, los vídeos incrustados ni las subpáginas. Las webs con muro de pago no funcionan.</li>
+      <li><strong>YouTube:</strong> vídeos públicos con subtítulos (subidos por el autor o automáticos). Se importa solo la transcripción; los vídeos sin voz no funcionan y los subidos hace menos de 72 horas pueden fallar.</li>
+      <li><strong>Audio:</strong> MP3, WAV, M4A, OGG y muchos otros formatos. Se transcribe al importarlo; el español está entre los idiomas admitidos.</li>
+      <li><strong>Imágenes:</strong> JPG, PNG, WEBP, HEIC y otros formatos, aunque Google avisa de que algunos tipos de imagen funcionan peor.</li>
+      <li><strong>Otros:</strong> texto pegado, notas propias, libros comprados en Google Play Libros (solo el texto) y chats de Gemini vinculados al cuaderno.</li>
+    </ul>
+    <p>
+      Cada fuente puede tener hasta 500.000 palabras o 200 MB si es un archivo subido. En YouTube no hay límite de duración mientras la transcripción no supere ese número de palabras.
+    </p>
+    <p>
+      Si aún no tienes el material, el propio cuaderno lo busca. <strong>Fast Research</strong> te da una lista de webs o de archivos de tu Drive para elegir. <strong>Deep Research</strong> consulta cientos de webs y redacta un informe con sus fuentes, que puedes importar (solo para mayores de 18 años).
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué puede generar: audio, vídeo, mapas y más</h2>
+    <ul>
+      <li><strong>Resumen de audio (Audio Overview):</strong> tus fuentes contadas como una conversación. Hay <a href="https://support.google.com/gemininotebook/answer/16212820?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">cuatro formatos</a>: <em>Información detallada</em> (dos presentadores, el predeterminado), <em>Resumen</em> (una voz, menos de dos minutos), <em>Crítica</em> (evaluación constructiva de un texto) y <em>Debate</em> (dos posturas enfrentadas). Puedes elegir idioma, darle instrucciones y descargarlo. El modo interactivo, en el que preguntas en voz alta a los presentadores, solo funciona en inglés, igual que el ajuste de duración.</li>
+      <li><strong>Resumen de vídeo (Video Overview):</strong> convierte las fuentes en un vídeo con <a href="https://support.google.com/gemininotebook/answer/16454555?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">formato</a> <em>Explicación</em>, <em>Corto</em> (unos 60 segundos) o <em>Cinematográfico</em> (solo en inglés y para mayores de 18 años). A veces tarda más de 30 minutos en generarse.</li>
+      <li><strong>Mapas mentales:</strong> un <a href="https://support.google.com/gemininotebook/answer/16212283?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">diagrama de los temas principales</a>; al pulsar un nodo, pregunta sobre ese tema en el chat. No están disponibles en la app móvil.</li>
+      <li><strong>Informes y tablas de datos:</strong> preguntas frecuentes, guía de estudio, resumen o uno a tu medida, exportables a Documentos de Google; las tablas, a Hojas de cálculo. En la web hay además <a href="https://support.google.com/gemininotebook/answer/18323649?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">informes interactivos</a>, con material de estudio dentro.</li>
+      <li><strong>Tarjetas didácticas (flashcards) y cuestionarios:</strong> con <a href="https://support.google.com/gemininotebook/answer/16958963?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">dificultad fácil, intermedia o difícil</a>. Las tarjetas guardan tu progreso, permiten repasar solo las que te costaron y se descargan en CSV.</li>
+      <li><strong>Presentaciones e infografías:</strong> las <a href="https://support.google.com/gemininotebook/answer/16757456?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">presentaciones</a> se descargan en PDF y las <a href="https://support.google.com/gemininotebook/answer/16758265?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">infografías</a>, en PNG. Solo para mayores de 18 años.</li>
+      <li><strong>Sitios y cómics:</strong> los <a href="https://support.google.com/gemininotebook/answer/18945748?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sitios</a> son páginas interactivas, como un panel de control, que se piden desde el chat (mayores de 18 años). Los <a href="https://support.google.com/gemininotebook/answer/19048732?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">cómics</a> cuentan las ideas de tus fuentes en viñetas y se crean desde Studio.</li>
+    </ul>
+    <p>
+      Todo esto es contenido generado por IA y Google advierte que puede contener errores. Antes de usar un resumen para estudiar o decidir, contrasta los puntos clave con la fuente citada.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">NotebookLM en español</h2>
+    <p>
+      El <a href="https://support.google.com/gemininotebook/answer/16261963?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">centro de ayuda</a> habla de más de 80 idiomas y separa tres variantes: español (España), español (Latinoamérica) y español (México). Las tres sirven también para los resúmenes de audio y para los vídeos de los formatos Explicación y Corto.
+    </p>
+    <p>
+      El idioma de salida se toma de tu cuenta de Google, pero se cambia en <strong>Configuración → Idioma de salida</strong>. Afecta a las respuestas del chat, las guías de estudio y los resúmenes de audio; en los de vídeo también puedes elegir el idioma al crearlos. Así puedes tener fuentes en inglés y pedir el resultado en español.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Límites del plan gratuito y precio del plan de pago</h2>
+    <p>
+      Según la <a href="https://support.google.com/gemininotebook/answer/16213268?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de planes del centro de ayuda</a>, consultada el 21 de diciembre de 2026 (Google indica que los límites pueden cambiar):
+    </p>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="border-b border-dark-600">
+            <th class="text-left p-2 text-white">Plan</th>
+            <th class="text-left p-2 text-white">Cuadernos</th>
+            <th class="text-left p-2 text-white">Fuentes por cuaderno</th>
+            <th class="text-left p-2 text-white">Cuota de uso</th>
+          </tr>
+        </thead>
+        <tbody class="text-dark-200">
+          <tr class="border-b border-dark-700">
+            <td class="p-2">Estándar (gratis)</td>
+            <td class="p-2">100</td>
+            <td class="p-2">50</td>
+            <td class="p-2">Estándar</td>
+          </tr>
+          <tr class="border-b border-dark-700">
+            <td class="p-2">Google AI Plus</td>
+            <td class="p-2">200</td>
+            <td class="p-2">100</td>
+            <td class="p-2">2 veces la estándar</td>
+          </tr>
+          <tr class="border-b border-dark-700">
+            <td class="p-2">Google AI Pro</td>
+            <td class="p-2">500</td>
+            <td class="p-2">300</td>
+            <td class="p-2">4 veces la estándar</td>
+          </tr>
+          <tr>
+            <td class="p-2">Google AI Ultra</td>
+            <td class="p-2">500</td>
+            <td class="p-2">500 (plan de 20 TB) o 600 (plan de 30 TB)</td>
+            <td class="p-2">5 o 20 veces la de Pro, según la suscripción</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-sm text-dark-300 mt-2">Fuente: centro de ayuda de Gemini Notebook, páginas de planes y de límites de uso. Consultado el 21 de diciembre de 2026. Las notas que escribes tú se cuentan aparte: hasta 500 por cuaderno en el plan gratis.</p>
+    <FiguraArticulo
+      src="/img/blog/notebooklm-guia-2026/planes-gemini-notebook-limites.webp"
+      alt="Captura de la página de planes de Gemini Notebook: límites estándar gratis, dos veces más con Google AI Plus, cuatro veces más con Google AI Pro y entre 5 y 20 veces los de Pro con Google AI Ultra"
+      width={1200}
+      height={791}
+      caption="Página de planes de notebook.google (captura del 21 de diciembre de 2026)."
+    />
+
+    <ul>
+      <li><strong>Cómo funciona la cuota:</strong> la <a href="https://support.google.com/gemininotebook/answer/17670842?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de límites de uso</a> explica que el gasto depende de la complejidad de lo que pides, el modelo, la función y la longitud de la conversación. Se recarga cada 5 horas hasta alcanzar un tope semanal. Tu consumo aparece en <strong>Configuración → Uso</strong>, y Studio enseña el coste previsto antes de generar.</li>
+      <li><strong>Generar más tarde:</strong> si agotas la cuota, en la web puedes dejar en cola lo que pidas en Studio. Puede tardar un par de horas.</li>
+      <li><strong>Lo que no cuenta:</strong> los informes, audios o vídeos que a veces se generan automáticamente al añadir las primeras fuentes no consumen cuota.</li>
+      <li><strong>Precio:</strong> los límites altos vienen con los planes de IA de Google. En España, su <a href="https://one.google.com/intl/es_es/about/google-ai-plans/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de planes</a> muestra AI Plus a 4,99 € al mes, AI Pro a 21,99 € y AI Ultra a 99,99 € o 219,99 €, según el uso. En Estados Unidos, Plus cuesta 4,99 US$ y Pro, 19,99 US$. En otros países el precio cambia y puede que no estén todos los planes: míralo en esa página desde tu país.</li>
+    </ul>
+    <p>
+      En la práctica, el plan gratuito basta para probar la herramienta y para uso personal con pocos cuadernos. Plantéate pagar solo si necesitas más de 50 fuentes por cuaderno o agotas la cuota de forma habitual.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">4 flujos de trabajo para probar</h2>
+    <p>
+      Cada flujo parte de un conjunto pequeño de fuentes. Comprueba las citas y quédate con el resultado solo si mejora lo que ya haces.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-8 mb-3">1. Estudiar un libro o un paper</h3>
+    <p>
+      Sube el PDF o el capítulo que toca. Genera un mapa mental para ver la estructura, una guía de estudio y un cuestionario de dificultad media. Si quieres repasar mientras haces otra cosa, pide un resumen de audio en formato <em>Resumen</em> (menos de dos minutos) o <em>Información detallada</em>, y descárgalo para escucharlo sin conexión desde la app móvil. Repasa con las tarjetas y luego practica solo las que fallaste.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-8 mb-3">2. Preparar una reunión o un proyecto</h3>
+    <p>
+      Añade la propuesta, el brief y las actas anteriores (desde Drive se mantienen sincronizadas). Pregunta: "¿Qué puntos siguen abiertos?" o "¿Qué objeciones aparecen y en qué documento?". Si lo tienes que compartir, genera un informe y expórtalo a Documentos de Google. Ojo: lo que cambies en el documento exportado no se actualiza en el cuaderno, y los permisos de compartir no se trasladan.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-8 mb-3">3. Investigar un tema antes de escribir</h3>
+    <p>
+      Crea un cuaderno solo con fuentes primarias (puedes buscarlas desde el propio panel de fuentes). Pide "¿En qué coinciden estas fuentes sobre X?" y "¿Dónde se contradicen?". El formato <em>Debate</em> del resumen de audio enfrenta las posturas. Abre cada cita antes de publicar.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-8 mb-3">4. Convertir vídeos y grabaciones en notas</h3>
+    <p>
+      Pega la URL de un vídeo público de YouTube con subtítulos o sube la grabación de una clase o reunión. NotebookLM trabaja con la transcripción, así que puedes preguntar por el contenido y pedir una tabla de datos con las decisiones y los responsables, exportable a Hojas de cálculo de Google. Si el vídeo no tiene subtítulos o su idioma no está admitido, la importación falla.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo elegir otra herramienta</h2>
+    <p>
+      NotebookLM encaja cuando ya tienes los documentos y quieres trabajar con ellos. Si lo que te falta es encontrar la información, mira la <a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-400 hover:text-brand-300">comparativa NotebookLM vs Perplexity</a>. Y para redactar o conversar sin un conjunto fijo de fuentes te sirve más un asistente general: en <a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">Planes gratis de IA</a> ves qué da cada uno sin pagar.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿NotebookLM y Gemini Notebook son lo mismo?</h3>
+    <p>
+      Sí. Google cambió el nombre el 16 de julio de 2026. Los cuadernos, los enlaces compartidos y las funciones se mantienen, y notebooklm.google redirige a notebook.google. En la app móvil puede que tengas que actualizar para ver el nuevo nombre.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿NotebookLM es gratis?</h3>
+    <p>
+      Sí, con una cuenta de Google. El plan estándar incluye 100 cuadernos, 50 fuentes por cuaderno y una cuota de uso que se recarga cada 5 horas hasta un límite semanal. Google AI Plus, Pro y Ultra amplían cuadernos, fuentes y cuota. Los límites pueden cambiar: consulta la página de planes del centro de ayuda.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Funciona en español?</h3>
+    <p>
+      Sí. El idioma de salida se elige en Configuración y existen variantes de español de España, de Latinoamérica y de México. Los resúmenes de audio se pueden generar en español; el modo interactivo del audio y los vídeos cinematográficos, de momento, solo en inglés.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Qué diferencia hay entre NotebookLM y la app de Gemini?</h3>
+    <p>
+      Gemini es el asistente generalista de Google. NotebookLM responde a partir de las fuentes de cada cuaderno, con citas. Tus cuadernos también <a href="https://support.google.com/gemininotebook/answer/17003757?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">aparecen en la app de Gemini</a> y puedes chatear con ellos desde allí, salvo los compartidos. En Gemini, las respuestas pueden mezclar tus fuentes con la búsqueda web, y los audios, vídeos y demás formatos de Studio solo se crean en NotebookLM.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Google usa mis documentos para entrenar la IA?</h3>
+    <p>
+      Según la <a href="https://support.google.com/gemininotebook/answer/17004255?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ayuda oficial</a>, no se usan para entrenar directamente sus modelos salvo que envíes comentarios (Me gusta o No me gusta). En ese caso, personas de Google pueden revisar esa interacción, con tus archivos incluidos, y se conserva hasta 3 años. Con cuentas de Google Workspace, los archivos, preguntas y respuestas no los revisan personas ni se usan para entrenar modelos de IA. Si chateas con tus cuadernos desde la app de Gemini o el Modo IA, esas conversaciones siguen las reglas de privacidad de esos servicios.
+    </p>
+
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">¿Hay app para el móvil?</h3>
+    <p>
+      Sí, para <a href="https://support.google.com/gemininotebook/answer/16296687?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Android 10 o posterior</a> y para iPhone y iPad con iOS 17 o posterior. Está en España, México, Argentina, Colombia, Perú, Estados Unidos y muchos otros países. Permite preguntar a tus fuentes, escuchar resúmenes de audio sin conexión, repasar con tarjetas y cuestionarios, y ver presentaciones e infografías. No hace todo lo de la web: no crea notas, mapas mentales, informes ni tablas de datos, y solo admite como fuente PDF, webs, YouTube, audio y texto pegado.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes y referencias</h2>
+    <p>
+      Datos consultados el 21 de diciembre de 2026. Planes, límites y disponibilidad pueden cambiar; comprueba siempre las páginas oficiales:
+    </p>
+    <ul>
+      <li><strong>Blog de Google: NotebookLM pasa a llamarse Gemini Notebook</strong> (16 de julio de 2026): <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">blog.google</a></li>
+      <li><strong>Google Workspace Updates: el cambio de nombre y las redirecciones</strong>: <a href="https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">workspaceupdates.googleblog.com</a></li>
+      <li><strong>Ayuda: qué es Gemini Notebook, países e idiomas</strong>: <a href="https://support.google.com/gemininotebook/answer/16164461?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16164461</a></li>
+      <li><strong>Ayuda: planes, cuadernos y fuentes por plan</strong>: <a href="https://support.google.com/gemininotebook/answer/16213268?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16213268</a></li>
+      <li><strong>Ayuda: límites de uso</strong>: <a href="https://support.google.com/gemininotebook/answer/17670842?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/17670842</a></li>
+      <li><strong>Ayuda: tipos de fuentes y límites por fuente</strong>: <a href="https://support.google.com/gemininotebook/answer/16215270?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16215270</a></li>
+      <li><strong>Ayuda: crear y compartir un cuaderno, y el panel Studio</strong>: <a href="https://support.google.com/gemininotebook/answer/16206563?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16206563</a></li>
+      <li><strong>Ayuda: el chat y sus funciones experimentales</strong>: <a href="https://support.google.com/gemininotebook/answer/16179559?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16179559</a></li>
+      <li><strong>Ayuda: aplicaciones conectadas y búsqueda web</strong>: <a href="https://support.google.com/gemininotebook/answer/18784282?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/18784282</a></li>
+      <li><strong>Ayuda: resúmenes de audio</strong>: <a href="https://support.google.com/gemininotebook/answer/16212820?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16212820</a></li>
+      <li><strong>Ayuda: resúmenes de vídeo</strong>: <a href="https://support.google.com/gemininotebook/answer/16454555?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16454555</a></li>
+      <li><strong>Ayuda: mapas mentales</strong>: <a href="https://support.google.com/gemininotebook/answer/16212283?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16212283</a></li>
+      <li><strong>Ayuda: informes</strong>: <a href="https://support.google.com/gemininotebook/answer/18323649?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/18323649</a></li>
+      <li><strong>Ayuda: tarjetas didácticas y cuestionarios</strong>: <a href="https://support.google.com/gemininotebook/answer/16958963?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16958963</a></li>
+      <li><strong>Ayuda: presentaciones</strong>: <a href="https://support.google.com/gemininotebook/answer/16757456?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16757456</a></li>
+      <li><strong>Ayuda: infografías</strong>: <a href="https://support.google.com/gemininotebook/answer/16758265?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16758265</a></li>
+      <li><strong>Ayuda: sitios</strong>: <a href="https://support.google.com/gemininotebook/answer/18945748?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/18945748</a></li>
+      <li><strong>Ayuda: cómics (en inglés)</strong>: <a href="https://support.google.com/gemininotebook/answer/19048732?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/19048732</a></li>
+      <li><strong>Ayuda: idioma de salida</strong>: <a href="https://support.google.com/gemininotebook/answer/16261963?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16261963</a></li>
+      <li><strong>Ayuda: app móvil</strong>: <a href="https://support.google.com/gemininotebook/answer/16296687?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/16296687</a></li>
+      <li><strong>Ayuda: cuadernos en la app de Gemini</strong>: <a href="https://support.google.com/gemininotebook/answer/17003757?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/17003757</a></li>
+      <li><strong>Ayuda: cuadernos en el Modo IA de la Búsqueda</strong>: <a href="https://support.google.com/gemininotebook/answer/17513891?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/17513891</a></li>
+      <li><strong>Ayuda: privacidad y términos</strong>: <a href="https://support.google.com/gemininotebook/answer/17004255?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">support.google.com/gemininotebook/answer/17004255</a></li>
+      <li><strong>Planes de IA de Google y precios</strong>: <a href="https://one.google.com/intl/es_es/about/google-ai-plans/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">one.google.com/about/google-ai-plans</a></li>
+    </ul>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Conclusión</h2>
+    <p>
+      NotebookLM (Gemini Notebook) tiene sentido si trabajas con documentos largos que necesitas consultar con citas y convertir en material de estudio o de trabajo. Pruébalo gratis con un cuaderno de tres a cinco fuentes y una pregunta concreta. Si las citas te ahorran tiempo de revisión frente a tu método actual, incorpóralo; si no, sigue con lo que ya usas.
+    </p>
+    <p>
+      Si quieres prompts y flujos para aplicarlo, los tienes en los <a href="/recursos/" class="text-brand-400 hover:text-brand-300">recursos gratuitos de Decodifica</a>. Para dudas o sugerencias, escribe desde <a href="/contacto/" class="text-brand-400 hover:text-brand-300">contacto</a>.
+    </p>
+
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué leer después</h2>
+    <ul>
+      <li><a href="/herramientas/notebooklm/" class="text-brand-400 hover:text-brand-300">Ficha de NotebookLM</a>, con precio, privacidad y alternativas.</li>
+      <li><a href="/herramientas/para-estudiar/" class="text-brand-400 hover:text-brand-300">Herramientas IA para estudiar</a>, para ver el caso de uso completo.</li>
+      <li><a href="/blog/ia-organiza-pendientes/" class="text-brand-400 hover:text-brand-300">IAs para organizar Gmail, Calendar y Notion</a>, si quieres llevarlo a la productividad diaria.</li>
+    </ul>
+
+
+  </Articulo>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿NotebookLM y Gemini Notebook son lo mismo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Google cambió el nombre el 16 de julio de 2026. Los cuadernos, los enlaces compartidos y las funciones se mantienen, y notebooklm.google redirige a notebook.google."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿NotebookLM es gratis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, con una cuenta de Google. El plan estándar incluye 100 cuadernos, 50 fuentes por cuaderno y una cuota de uso que se recarga cada 5 horas hasta un límite semanal. Google AI Plus, Pro y Ultra amplían cuadernos, fuentes y cuota. Los límites pueden cambiar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Funciona en español?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. El idioma de salida se elige en Configuración y existen variantes de español de España, de Latinoamérica y de México. Los resúmenes de audio se pueden generar en español; el modo interactivo del audio y los vídeos cinematográficos, de momento, solo en inglés."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué diferencia hay entre NotebookLM y la app de Gemini?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gemini es el asistente generalista de Google. NotebookLM responde a partir de las fuentes de cada cuaderno, con citas. Tus cuadernos también aparecen en la app de Gemini, salvo los compartidos. En Gemini, las respuestas pueden mezclar tus fuentes con la búsqueda web, y los audios, vídeos y demás formatos de Studio solo se crean en NotebookLM."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Google usa mis documentos para entrenar la IA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Según la ayuda oficial, no se usan para entrenar directamente sus modelos salvo que envíes comentarios; en ese caso, personas de Google pueden revisar esa interacción y se conserva hasta 3 años. Con cuentas de Google Workspace, los archivos, preguntas y respuestas no los revisan personas ni se usan para entrenar modelos de IA. Si chateas con tus cuadernos desde la app de Gemini o el Modo IA, esas conversaciones siguen las reglas de privacidad de esos servicios."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay app para el móvil?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, para Android 10 o posterior y para iPhone y iPad con iOS 17 o posterior. Permite preguntar a tus fuentes, escuchar resúmenes de audio sin conexión, repasar con tarjetas y cuestionarios, y ver presentaciones e infografías. No crea notas, mapas mentales, informes ni tablas de datos, y solo admite como fuente PDF, webs, YouTube, audio y texto pegado."
+        }
+      }
+    ]
+  })} />
+
+</BaseLayout>
