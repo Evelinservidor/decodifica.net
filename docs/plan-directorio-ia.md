@@ -145,23 +145,7 @@ Las tres cosas a la vez: 200 búsquedas al mes o más **y que sigan vivas en los
 
 **La prueba de que funciona:** la bibliotecaria Jessamyn West tiene una página así en inglés (NoToAI.org) y la biblioteca de la universidad MacEwan (Canadá) la recomienda a sus alumnos; lo he comprobado. **La prueba en contra:** nuestro cuaderno ya vio que «quitar Muse», como artículo suelto, no encajaba para pedir enlaces. Y Muse no encontró ninguna biblioteca en español que enlace hoy a páginas de este tipo.
 
-**A quién:** bibliotecas universitarias, profesores y formación digital, protección de datos, privacidad y software libre, consumidores.
-
-Diez sitios en español que ya enlazan algo parecido (borrar cuentas, condiciones de uso, oponerse a la IA de Meta):
-| Sitio | Qué enlaza | Comprobado |
-|---|---|---|
-| Universo Abierto (Univ. de Salamanca) | Nuestros «Planes gratis de IA» | Sí. Ya nos enlazó: el primero |
-| Privacy Guides en español | JustDeleteMe | Sí |
-| Broken Privacy | JustDeleteMe y tosdr.org | Sí |
-| Cuídate / Deviannt (Chile) | JustDeleteMe | Sí |
-| OCU | Formularios para oponerse a la IA de Meta | Sí, pero sin buzón para esto |
-| Ecoescuela, Gobierno de Canarias | Formulario de Meta | Muse |
-| Mosaic, UOC | ToS;DR | Muse (2014, antigua) |
-| Educación 3.0 | Privacidad de Gemini y Copilot | Muse. Ya tiene un correo nuestro del 16-12: no escribir otro hasta ver qué dice |
-| Microsiervos | ToS;DR | Muse (2019) |
-| Global Voices en español | JustDeleteMe | Muse (2013, antigua) |
-
-Además, fuera de la lista: **NoToAI.org** pide en su página que le manden añadidos; se le puede ofrecer la versión en español. Siempre con el botón de Jordi, desde colaboraciones@decodifica.net y como mucho 5 al día.
+**A quién:** la lista de sitios está fuera del repositorio.
 
 ## 4. Cómo se mantiene (sin turnos nuevos)
 
@@ -186,7 +170,6 @@ Además, fuera de la lista: **NoToAI.org** pide en su página que le manden aña
 | Lun 04-01 | Directorio: tabla (solo filas comprobadas, 40 como meta), filtros, apartados y cifra | Agente del lunes, como herramienta de enero | unos 50 min |
 | Mié 06-01 | Gemini en Android | Agente del miércoles | 15-30 min |
 | Lun 11-01 | Google sin IA (ya estaba en la cola) | Agente del lunes | 15-30 min |
-| 12-01 → 05-02 | 10-15 correos | Especialista web, con el botón de Jordi | — |
 | **Lun 08-02** | **Se decide** | Jordi | — |
 
 *Estimado con los turnos de diciembre, de la hora de arranque a la propuesta: 49 min «Planes gratis» (con otro artículo), 28 min la guía de Muse y 14 min AnythingLLM. No hay dato de cuánto cupo de Claude gasta cada turno. Las filas que faltan por abrir pueden alargar el primero.
@@ -201,7 +184,6 @@ Además, fuera de la lista: **NoToAI.org** pide en su página que le manden aña
 - **Menos de 30 → se para:** se queda como está, con el repaso mensual.
 - Para comparar: Gemini en Android Auto dio 24 clics de Google en 28 días.
 
-**Enlaces, el 8 de marzo:** 2 webs distintas o más = la idea de Jordi se cumple. Con 0, seguiría solo por sus visitas. Hasta hoy, unos 12 correos han dado 1 enlace.
 
 ## 6. Riesgos y lo que no haríamos
 
@@ -223,5 +205,4 @@ Además, fuera de la lista: **NoToAI.org** pide en su página que le manden aña
 ## Fuentes
 - Repositorio: plan-seo.md, demanda del 06-12, vigía y marcador del 21-12, informe de Google (21-11 a 18-12) y las 4 guías. Cloudflare, 14 a 21-12. Cuaderno de la web y estrategia del 20-12.
 - Semrush, 21-12 (gastó unas 2.500 unidades; quedan unas 17.100).
-- Muse: [aplicaciones](https://muse.ai/thread/bb39a492-5f5f-46b1-aca5-f508977a16ae) y [directorios y enlaces](https://muse.ai/thread/d66e620a-48b1-4a08-ad73-6e59da3fceb3).
 - Abiertas hoy: [useofmuse.com](https://useofmuse.com/), [NoToAI](https://www.librarian.net/NoToAI/), [MacEwan](https://libguides.macewan.ca/ai/turning_off_genai), [Path Around the World](https://www.patharoundtheworld.com/turn-off-ai/), [Pryv](https://www.pryv.ai/tools/turn-off-ai-checklist), [Skuto](https://skuto.app/es/herramientas/desactivar-ia/), [EFF](https://eff.org/pages/i-want-opt-out-ai-tools-or-training-made-big-tech).
