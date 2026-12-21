@@ -293,6 +293,17 @@
     "fondo": "rosa",
     "alt": "Captura de la web oficial de n8n con su logo"
   },
+  "notebooklm-guia-2026": {
+    "plantilla": "herramienta",
+    "captura": "notebooklm.webp",
+    "logos": [
+      "notebooklm"
+    ],
+    "gancho": "Pregunta a *tus documentos*",
+    "etiqueta": "Gemini Notebook",
+    "fondo": "azul",
+    "alt": "Captura de la web de Gemini Notebook (antes NotebookLM) con su logo"
+  },
   "odysseus-pewdiepie-ia-gratis": {
     "plantilla": "herramienta",
     "captura": "odysseus.webp",
