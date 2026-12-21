@@ -43,7 +43,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   resumen mensual.
 - **Apoyos que ya hay:** ✔ `/blog/claude-skills-1000-gratis/` (la página más fuerte de la web; su dirección no se toca;
   revisada el 02-11-2026) · ✔ `/blog/claude-emails-sonar-humanos/` (revisado el 19-10-2026 y el 16-11-2026: conector de Gmail) ·
-  ✔ `/blog/alternativas-fable-5/` (revisado el 16-11-2026) · ✔ `/herramientas/chatgpt-vs-claude/` ·
+  ✔ `/blog/alternativas-fable-5/` (revisado el 16-11-2026; título nuevo el 21-12-2026) · ✔ `/herramientas/chatgpt-vs-claude/` ·
   ✔ `/blog/prompts-para-claude/` (02-11-2026) · ✔ `/blog/claude-code-sin-saber-programar/` (16-11-2026) ·
   ✔ `/blog/claude-instalar-artefacto-como-app/` (27-11-2026) · ✔ `/blog/claude-cowork-que-es/` (07-12-2026)
 - **Cola de apoyos nuevos** (en este orden; antes de escribir, comprobar en la web oficial que la función existe hoy y
@@ -92,9 +92,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - **Pilar:** ✔ `/blog/ia-local-sin-internet/` «IA local en español: cómo usar IA en tu PC sin internet» (qué programa
   elegir según tu ordenador, qué se puede hacer y qué no, privacidad). Publicado el 26-10-2026.
 - **Apoyos que ya hay:** ✔ `/blog/ollama-que-es-como-usar/` (revisada el 23-11-2026: lfm3-audio, preguntas frecuentes) · ✔ `/blog/lm-studio-que-es-como-usar/` (revisada el 09-11-2026) ·
-  ✔ `/blog/ollama-o-lm-studio/` (09-11-2026) ·
-  ✔ `/blog/2026-07-25-ia-local-oculta-datos/` · ✔ `/blog/2026-08-01-qwen3-asr-transcribe-espanol/` (reescrito el 23-11-2026) ·
-  ✔ `/blog/qwen-4-en-tu-ordenador/` (novedad, 08-12-2026) ·
+  ✔ `/blog/ollama-o-lm-studio/` (09-11-2026; revisada el 21-12-2026) ·
+  ✔ `/blog/transcribir-audio-sin-internet/` (21-12-2026) ·
+  ✔ `/blog/2026-07-25-ia-local-oculta-datos/` (reescrito el 21-12-2026) · ✔ `/blog/2026-08-01-qwen3-asr-transcribe-espanol/` (reescrito el 23-11-2026) ·
+  ✔ `/blog/qwen-4-en-tu-ordenador/` (novedad, 08-12-2026) · ✔ `/blog/anythingllm-chatear-con-pdf/` (09-12-2026) ·
   ✔ `/blog/odysseus-pewdiepie-ia-gratis/` (reescrito el 30-11-2026) · ✔ `/blog/2026-07-17-hermes-agent-chino/` (revisado el 26-10-2026)
 - **Cola:**
   - [x] ✔ (26-10-2026) Pilar: «IA local en español» → `/blog/ia-local-sin-internet/` (la ficha `/herramientas/anythingllm/` se puso al día el mismo día: título, datos y preguntas)
@@ -104,10 +105,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
   - [x] ✔ 09-12-2026 (agente de los miércoles) Chatear con tus PDF sin subirlos a internet: `/blog/anythingllm-chatear-con-pdf/`.
     La ficha `/herramientas/anythingllm/` enlaza a la guía; la redirección de la ficha a la guía queda propuesta (decide Jordi).
-  - [ ] Pasar audio a texto en tu ordenador (Whisper y similares). **Toca el lunes 21-12-2026** (el 14-12 el vigía le
-    dio el turno a Muse, grupo E). Búsqueda a la que enfocarla: «transcribir audio a texto sin internet». Nota
-    (23-11-2026): Qwen3-ASR tiene demo local (`qwen-asr-demo`). `lfm3-audio` de Ollama dice transcribir en 18 idiomas, pero Ollama no explica aún cómo pasarle
-    audio: comprobarlo antes de escribir.
+  - [x] ✔ (21-12-2026) Pasar audio a texto en tu ordenador → `/blog/transcribir-audio-sin-internet/` («Transcribir audio a
+    texto sin internet, gratis y en tu PC»; Vibe y noScribe, iPhone, Mac, WhatsApp y Pixel, lo que no sirve, cómo repasar
+    el texto). Comprobado: Ollama ya transcribe archivos WAV, pero con `gemma4:e2b` y desde la terminal (no nombra
+    `lfm3-audio`); la voz de LM Studio Bionic es solo dictado, que se sepa. Mejora de la semana: Ollama vs LM Studio.
   - [ ] Modelos que funcionan bien en español en local (con datos publicados; nunca «lo hemos probado» sin prueba de Jordi)
   - [ ] Idea (26-10-2026): IA sin internet en el móvil (Google AI Edge Gallery, AnythingLLM Mobile). El autocompletado de
     Google en España y México sugiere «ia local android», «ia sin internet apk» e «ia sin internet para celular»; hoy es
