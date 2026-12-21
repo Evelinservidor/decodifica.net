@@ -176,6 +176,10 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     ayuda de WhatsApp sobre Muse (faq.whatsapp.com/1516007700293140 y /1135041965850388, con `?cms_platform=android`).
     Mejora de la semana: el pilar (Muse en la tabla, quitar Meta AI de un grupo, Instagram al día; fuentes comprobadas
     el 14-12). Si Jordi no quería adelantar los apoyos, se para en el pull request de esta semana.
+  - [x] ✔ (21-12-2026, encargo suelto aprobado por Jordi; primera pieza de `docs/plan-directorio-ia.md`) Apoyo: Gemini en el
+    móvil → `/blog/quitar-gemini-movil/` («Cómo quitar Gemini del móvil Android, paso a paso»; asistente, botón de encendido
+    en Samsung, Xiaomi y Motorola, «Hey Google», la app, Mensajes, qué se pierde, historial). Se queda con «desactivar /
+    desinstalar / quitar gemini» en el móvil; el coche sigue en `/blog/gemini-android-auto/`. Sin páginas por marca.
   - [ ] Apoyo: Google sin IA: buscar sin resúmenes ni modo IA en el móvil y en el ordenador. Nota (14-12-2026): el pilar
     ya sale por «como deshacer el modo ia» (32 apariciones en 28 días, posición 9,5) y «como desactivar la ia de google»
     (22, posición 7,8-8,1) sin clics.

@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Cómo quitar Gemini del móvil Android, paso a paso";
+const description = "Desactivar Gemini como asistente, sacarlo del botón de encendido, apagar «Hey Google» y borrar la app, con lo que cambia en Samsung, Xiaomi y Motorola.";
+const pubDate = "2026-12-21";
+const modifiedDate = "2026-12-21";
+const readingTime = "8 min";
+const tema = "oficina";
+const tags = ["quitar gemini del móvil", "desactivar gemini", "como desactivar gemini", "desinstalar gemini", "desactivar gemini xiaomi", "quitar gemini samsung", "quitar gemini del botón de apagado"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/quitar-gemini-movil.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://support.google.com/gemini/answer/16938321?hl=es",
+    "https://support.google.com/gemini/thread/396052272/?hl=en",
+    "https://support.google.com/gemini/answer/14554984?hl=es",
+    "https://support.google.com/gemini/answer/14579631?hl=es",
+    "https://support.google.com/gemini/answer/14579026?hl=es",
+    "https://support.google.com/gemini/answer/13278892?hl=es&co=GENIE.Platform%3DAndroid",
+    "https://support.google.com/gemini/answer/13594961?hl=es",
+    "https://support.google.com/messages/answer/14599070?hl=es",
+    "https://support.google.com/android/answer/14508957?hl=es",
+    "https://support.google.com/googleplay/answer/13627402?hl=es",
+    "https://support.google.com/googleplay/answer/13627571?hl=es",
+    "https://www.samsung.com/es/support/mobile-devices/how-to-customize-the-side-button-with-new-features-on-your-galaxy-phone-and-tablet/",
+    "https://www.samsung.com/mx/support/mobile-devices/how-to-customize-the-side-button-with-new-features-on-your-galaxy-phone-and-tablet/",
+    "https://www.samsung.com/co/support/mobile-devices/how-to-configure-the-default-applications-on-your-galaxy-j2-core/",
+    "https://www.samsung.com/us/support/answer/ANS10001575/",
+    "https://www.mi.com/es/support/faq/details/KA-1042297/",
+    "https://www.mi.com/global/support/faq/details/KA-492679/",
+    "https://www.mi.com/es/support/faq/details/KA-1041691/",
+    "https://help.motorola.com/hc/3659/17/global/es-es/T2005233848.html",
+    "https://help.motorola.com/hc/3736/16/global/es-us/T2005233848.html",
+    "https://help.motorola.com/hc/3656/15/global/es-es/CG1982542856.html",
+    "https://help.motorola.com/hc/5520/16/global/es-es/CG1839279351.html",
+  ]}
+>
+  <Articulo slug="quitar-gemini-movil">
+
+    <p><strong>En resumen:</strong> para quitar Gemini de un móvil Android, entra en <strong>Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de asistente digital</strong> y elige <strong>Ninguna</strong> u otro asistente. Borrar la app no basta: según la ayuda de Google, Gemini sigue siendo el asistente aunque la elimines. Si solo te molesta que salte al mantener pulsado el botón de encendido o al decir «Hey Google», cada cosa tiene su propio ajuste. Y tenlo en cuenta antes de empezar: <strong>ya no se puede volver al Asistente de Google</strong> en teléfonos y tablets (ayuda oficial consultada el 21 de diciembre de 2026).</p>
+
+    <h2>Qué ajuste necesitas</h2>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Lo que quieres</th><th>Qué tocar</th><th>Qué sigue ahí</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Que Gemini deje de ser el asistente</td><td>Aplicación de asistente digital › Ninguna</td><td>La app Gemini, si la tienes instalada</td></tr>
+          <tr><td>Que no salte con el botón de encendido</td><td>Los ajustes del botón (cambian con la marca)</td><td>«Hey Google» y la app</td></tr>
+          <tr><td>Que no responda a «Hey Google»</td><td>App Gemini › Ajustes</td><td>El botón y la app</td></tr>
+          <tr><td>Quitar el icono y la app</td><td>Google Play › Desinstalar</td><td>Gemini como asistente, si no lo cambiaste antes</td></tr>
+          <tr><td>Quitarlo de Mensajes de Google</td><td>Ajustes de Mensajes › Gemini en Mensajes</td><td>Lo demás, igual</td></tr>
+          <tr><td>Borrar lo que le has contado</td><td>Historial de Gemini › Eliminar</td><td>Las conversaciones que ya revisó una persona, hasta 3 años</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Si quieres quitarlo todo, el orden importa: borra primero el historial y apaga «Hey Google», porque los dos se hacen desde la app Gemini (el historial, también desde la web); después cambia el asistente y deja la app para el final.</p>
+
+    <FiguraArticulo src="/img/blog/quitar-gemini-movil/orden-para-quitar-gemini.webp" alt="Esquema en cinco pasos para quitar Gemini de un móvil Android: borrar el historial de Gemini, apagar «Hey Google», elegir Ninguna como aplicación de asistente digital, cambiar el botón de encendido y desinstalar la app al final" width={1200} height={749} caption="El orden para quitarlo todo. El orden es nuestro; cada paso sale de la ayuda de Google, consultada el 21 de diciembre de 2026." />
+
+    <h2>Que Gemini deje de ser el asistente</h2>
+    <p>Es el cambio principal. Los pasos de Google:</p>
+    <ol>
+      <li>Abre <strong>Ajustes</strong> en el móvil o la tablet.</li>
+      <li>Toca <strong>Aplicaciones › Aplicaciones predeterminadas › Aplicación de asistente digital</strong>.</li>
+      <li>Toca <strong>Aplicación de asistente digital predeterminada</strong>. Verás marcado <strong>«Google»</strong>, no «Gemini»: es normal, Gemini funciona dentro de la app de Google.</li>
+      <li>Elige <strong>Ninguna</strong> u otro asistente que tengas instalado.</li>
+    </ol>
+    <p>Los nombres cambian según el fabricante. Si no lo encuentras, escribe «asistente digital» en el buscador de Ajustes. Para deshacerlo, vuelve al mismo sitio y elige Google.</p>
+
+    <h2>Quitar Gemini del botón de encendido</h2>
+    <p>La ruta general de Google es <strong>Ajustes › Sistema › Gestos › Mantener pulsado el botón de encendido</strong>, y ahí eliges qué hace. La opción «Asistente digital» abre el asistente que tengas puesto. Google avisa de que los pasos varían y remite a cada marca. Esto es lo que dice cada una:</p>
+
+    <h3>Samsung</h3>
+    <p>Samsung lo llama <strong>Botón Función</strong> (en algunas páginas, botón lateral), y dice que la pulsación larga viene puesta para abrir Gemini (o el Asistente de Google donde no hay Gemini), aunque puede variar con el modelo y la región. Para cambiarlo:</p>
+    <ol>
+      <li>Ajustes › <strong>Funciones avanzadas › Botón Función › Pulsación larga</strong>.</li>
+      <li>Elige el <strong>menú de encendido</strong> u otro asistente.</li>
+    </ol>
+    <p>Mientras la pulsación larga abra un asistente o Bixby, ese botón no sirve para apagar el móvil: hay que mantener pulsados <strong>Botón Función + bajar volumen</strong> o usar el panel rápido. El asistente predeterminado está en Ajustes › Aplicaciones › <strong>Elegir aplic. predeterminadas</strong>. Y Bixby va aparte: según Samsung, sigue activo aunque cambies ese ajuste.</p>
+
+    <h3>Xiaomi, Redmi y POCO</h3>
+    <p>La ayuda de Xiaomi en España, con el Xiaomi 14T Pro de ejemplo, sitúa el ajuste aquí:</p>
+    <ol>
+      <li>Ajustes › <strong>Configuración adicional › Atajos de gestos › Iniciar asistente digital</strong>.</li>
+      <li>Apaga <strong>«Mantén pulsado el botón de encendido durante 0.5s»</strong>.</li>
+    </ol>
+    <p>La página que explica cómo apagarlo está en inglés y llama a esa pantalla «Launch Google Assistant»; el resto de la ruta coincide. No hemos encontrado una página oficial con estos pasos para Redmi ni POCO, así que ahí los nombres pueden ser otros.</p>
+
+    <h3>Motorola</h3>
+    <ol>
+      <li>Ajustes › <strong>Gestos › Botón de encendido › Mantener pulsado</strong> (en Latinoamérica, «Tecla de encendido › Mantener presionado»).</li>
+      <li>Elige <strong>Menú de encendido</strong>, para apagar y reiniciar, o <strong>Ninguna acción</strong> (en Latinoamérica, «Sin acción»).</li>
+    </ol>
+    <p>Con cualquier opción que no sea el menú de encendido, el móvil se apaga con <strong>encendido + subir volumen</strong>. El asistente se cambia en Ajustes › Aplicaciones › Aplicaciones predeterminadas › Asistente digital. Algunos modelos, como el razr 60 ultra, tienen además una tecla propia para Moto AI, que no es Gemini: en Ajustes › Gestos › Clave de IA, elige «Ninguna acción» en los dos gestos, «Mantener pulsado» y «Dos toques».</p>
+
+    <FiguraArticulo src="/img/blog/quitar-gemini-movil/boton-encendido-por-marca.webp" alt="Cuadro con la ruta para quitar Gemini del botón de encendido según la marca: Google, Samsung, Xiaomi y Motorola" width={1200} height={730} caption="Rutas de la ayuda oficial de Google, Samsung, Xiaomi y Motorola, consultadas el 21 de diciembre de 2026." />
+
+    <h2>Apagar «Hey Google» y quitarlo de la pantalla de bloqueo</h2>
+    <p>Los dos ajustes están en la app Gemini. Ábrela, toca <strong>Menú</strong> (a la izquierda) › <strong>tu foto › Ajustes</strong> y entra en:</p>
+    <ul>
+      <li><strong>Hablar con Gemini con solo usar la voz:</strong> desactiva «Hey Google».</li>
+      <li><strong>Gemini en la pantalla de bloqueo:</strong> desactiva «Usar Gemini sin desbloquear el dispositivo».</li>
+    </ul>
+    <p>Para borrar también el modelo de tu voz que se creó al configurarlo, ve a Menú › tu foto › Gestionar tu cuenta de Google › Datos y privacidad › <strong>Voice Match › Eliminar modelo de Voice Match</strong>.</p>
+
+    <h2>Desinstalar la app Gemini</h2>
+    <p>Cambia antes el asistente. Google lo advierte: si eliminas la app, «no se quitará automáticamente Gemini como asistente digital predeterminado». Su Centro de Privacidad explica que Gemini se aloja en la app de Google, incluso si descargas la app Gemini.</p>
+    <FiguraArticulo src="/img/blog/quitar-gemini-movil/ayuda-google-asistente.webp" alt="Captura de la ayuda de Gemini: si eliminas la aplicación móvil Gemini, no se quitará automáticamente como asistente digital predeterminado; y ya no puedes cambiar al Asistente de Google en teléfonos y tablets" width={770} height={569} caption="Los dos avisos de la ayuda de Gemini: borrar la app no basta y no se vuelve al Asistente (consultada el 21 de diciembre de 2026)." />
+    <ol>
+      <li>Abre <strong>Google Play</strong> y toca tu perfil, arriba a la derecha.</li>
+      <li>Toca <strong>Gestionar aplicaciones y dispositivo › Gestionar</strong>.</li>
+      <li>Elige Gemini y toca <strong>Desinstalar</strong>.</li>
+    </ol>
+    <p>Si no aparece «Desinstalar», puede que venga de fábrica. Google dice que algunas aplicaciones preinstaladas no se pueden borrar y que en algunos teléfonos sí se pueden inhabilitar, para que no salgan en la lista; cómo hacerlo depende del fabricante. Si te arrepientes, puedes volver a instalarla.</p>
+
+    <h2>Quitar Gemini de Mensajes de Google</h2>
+    <p>Es un ajuste aparte, dentro de la app de SMS de Google:</p>
+    <ol>
+      <li>Abre <strong>Mensajes de Google</strong> y toca tu foto, arriba.</li>
+      <li>Entra en <strong>Ajustes de Mensajes › Gemini en Mensajes</strong>.</li>
+      <li>Desactiva <strong>«Mostrar botón de Gemini»</strong>.</li>
+    </ol>
+    <p>Si llegaste a chatear con él, abre esa conversación › Más › <strong>Eliminar conversación</strong>. Así se borra de Mensajes y también del Historial de Gemini. Al revés no funciona: si la borras del historial, sigue en Mensajes. Google recuerda que esas conversaciones <strong>no están cifradas de extremo a extremo</strong>.</p>
+
+    <h2>Qué deja de funcionar</h2>
+    <p>Si eliges «Ninguna» u otro asistente en lugar de Google, pierdes lo que depende de ese ajuste:</p>
+    <ul>
+      <li><strong>Abrir Gemini con la voz o con un gesto,</strong> y pedirle por voz que mande un mensaje o encienda las luces.</li>
+      <li><strong>Preguntarle por lo que hay en la pantalla.</strong></li>
+      <li><strong>Rodea para buscar</strong> (en Latinoamérica, «Busca con un círculo»), la función de rodear algo en la pantalla para buscarlo: Google pide que su app sea el asistente digital predeterminado. Si la usas, no pongas «Ninguna»: quita solo el botón y «Hey Google».</li>
+    </ul>
+    <p>La app Gemini, si la conservas, se sigue abriendo desde su icono. Para el coche, mira <a href="/blog/gemini-android-auto/">qué se puede quitar de Gemini en Android Auto</a>.</p>
+
+    <h2>Lo que no tiene vuelta atrás: el Asistente de Google</h2>
+    <p>Google anunció que, desde el <strong>4 de septiembre de 2026</strong>, la mayoría de usuarios ya no puede usar el Asistente de Google en su teléfono o tablet, ni volver a él. La página para gestionar Gemini lo confirma: «Ya no puedes cambiar al Asistente de Google en teléfonos y tablets».</p>
+    <p>Verás guías que dicen lo contrario, y no solo de terceros: otras dos páginas de la ayuda de Google todavía cuentan que se puede volver, y una de Xiaomi da los pasos. Como el anuncio habla de «la mayoría» de usuarios, puedes mirar si te sale «Cambiar al Asistente de Google» en la app Gemini (Menú › tu foto). Si no aparece, lo que vale es el aviso de Google: ya no se puede. Los demás ajustes de esta guía sí se pueden deshacer; las conversaciones que borres, no.</p>
+
+    <h2>Qué guarda Google y cómo borrarlo</h2>
+    <p>Quitar la app no borra tus conversaciones: el historial se guarda en tu cuenta de Google. Si tienes 18 años o más, viene <strong>activado</strong>, y lo que pasa de 18 meses se elimina solo (se puede cambiar a 3 o 36 meses, o a nunca).</p>
+    <ol>
+      <li>En la app Gemini, toca Menú › tu foto › <strong>Historial de Gemini</strong>. Si ya no tienes la app, entra en <a href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">myactivity.google.com/product/gemini</a>.</li>
+      <li>Para borrarlo todo, toca <strong>Eliminar › Desde siempre</strong>.</li>
+      <li>Para que no guarde más, toca <strong>Activado › Desactivar</strong>, o «Desactivar y eliminar historial» para hacer las dos cosas a la vez.</li>
+    </ol>
+    <Caja tipo="ojo">Hay dos cosas que no controlas. Con el historial apagado, Google sigue guardando cada conversación unos dos meses. Y las que haya revisado una persona se separan de tu cuenta, se conservan hasta tres años y no se borran al eliminar tu historial.</Caja>
+    <p>Si sigues usando Gemini pero no quieres que entrene sus modelos con lo que escribes, en Ajustes › Historial desmarca «Contenido de la conversación, incluidos el texto y las subidas», que viene marcado para los mayores de 18, y confirma con «Desactivar». Tus conversaciones futuras dejan de usarse para entrenar modelos, salvo que envíes comentarios sobre una respuesta, pero Google avisa de que las seguirá revisando y usando para mejorar sus servicios de otras formas.</p>
+
+    <h2>¿Cambia algo en España y en Latinoamérica?</h2>
+    <p>Los pasos y el aviso de que no se vuelve al Asistente son los mismos en la ayuda para España y en la de Latinoamérica. Cambian los nombres que usa Google; Samsung y Motorola también dicen «Ajustes» en Latinoamérica:</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Español de España</th><th>Español de Latinoamérica</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ajustes › Aplicaciones › Aplicaciones predeterminadas</td><td>Configuración › Apps › Apps predeterminadas</td></tr>
+          <tr><td>Aplicación de asistente digital</td><td>App de asistente digital</td></tr>
+          <tr><td>Mantener pulsado el botón de encendido</td><td>Mantener presionado el botón de encendido</td></tr>
+          <tr><td>Eliminar › Desde siempre</td><td>Borrar › Todo el período</td></tr>
+          <tr><td>Rodea para buscar</td><td>Busca con un círculo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La app Gemini y Gemini en Mensajes figuran como disponibles en España, México y el resto de países hispanohablantes de América, menos <strong>Cuba</strong>, que no está en ninguna de las dos listas. También cambia la empresa que presta el servicio: en España es Google Ireland Limited; en Latinoamérica, Google LLC.</p>
+
+    <FaqSection
+      items={[
+        {
+          q: "¿Puedo desinstalar Gemini del todo?",
+          a: "Puedes desinstalar la app si tu móvil lo permite, pero eso no la quita como asistente. Elige antes «Ninguna» u otro asistente en Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de asistente digital. Si venía de fábrica, puede que solo se pueda inhabilitar, según el fabricante.",
+        },
+        {
+          q: "¿Cómo desactivo Gemini en un Xiaomi?",
+          a: "Para que no salte con el botón: Ajustes › Configuración adicional › Atajos de gestos › Iniciar asistente digital, y apaga «Mantén pulsado el botón de encendido durante 0.5s». Para que deje de ser el asistente, cambia la aplicación de asistente digital predeterminada en Ajustes. Los nombres pueden variar según el modelo.",
+        },
+        {
+          q: "¿Por qué mi Samsung abre Gemini en vez de apagarse?",
+          a: "Porque la pulsación larga del Botón Función viene puesta para abrir Gemini. Cámbiala al menú de encendido en Ajustes › Funciones avanzadas › Botón Función › Pulsación larga. Mientras tanto, mantén pulsados Botón Función y bajar volumen para apagarlo.",
+        },
+        {
+          q: "¿Puedo volver al Asistente de Google?",
+          a: "No, según la ayuda de Gemini consultada el 21-12-2026: ya no se puede cambiar al Asistente de Google en teléfonos y tablets. Google anunció el cambio para la mayoría de usuarios desde el 4 de septiembre de 2026. Algunas páginas de ayuda aún muestran los pasos antiguos.",
+        },
+        {
+          q: "¿Quitar Gemini borra mis conversaciones?",
+          a: "No. Están en tu cuenta de Google. Bórralas en Historial de Gemini o en myactivity.google.com/product/gemini, con Eliminar › Desde siempre. Las que haya revisado una persona se conservan hasta tres años, separadas de tu cuenta.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 21 de diciembre de 2026. Los pasos salen de la ayuda oficial; los menús pueden cambiar con el modelo y la versión de Android.</p>
+    <ul>
+      <li><a href="https://support.google.com/gemini/answer/16938321?hl=es" target="_blank" rel="noopener">Google: Gestionar la aplicación Gemini en un dispositivo Android o eliminarla</a> (y su <a href="https://support.google.com/gemini/answer/16938321?hl=es-419" target="_blank" rel="noopener">versión para Latinoamérica</a>)</li>
+      <li><a href="https://support.google.com/gemini/thread/396052272/?hl=en" target="_blank" rel="noopener">Google: anuncio del fin del Asistente en móviles (comunidad de Gemini, en inglés, editado el 5-8-2026)</a></li>
+      <li><a href="https://support.google.com/gemini/answer/14554984?hl=es" target="_blank" rel="noopener">Google: Empezar a usar la aplicación móvil Gemini</a> (aún con los pasos antiguos para volver al Asistente)</li>
+      <li><a href="https://support.google.com/gemini/answer/14579631?hl=es" target="_blank" rel="noopener">Google: Qué puedes hacer con la aplicación móvil Gemini</a> (Voice Match; también con la indicación antigua)</li>
+      <li><a href="https://support.google.com/gemini/answer/14579026?hl=es" target="_blank" rel="noopener">Google: Disponibilidad de la aplicación móvil de Gemini</a></li>
+      <li><a href="https://support.google.com/gemini/answer/13278892?hl=es&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Google: Gestionar y eliminar tu historial en las aplicaciones de Gemini</a> (y su <a href="https://support.google.com/gemini/answer/13278892?hl=es-419&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">versión para Latinoamérica</a>)</li>
+      <li><a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Google: Centro de Privacidad de las Aplicaciones de Gemini</a></li>
+      <li><a href="https://support.google.com/messages/answer/14599070?hl=es" target="_blank" rel="noopener">Google: Usar Gemini en Mensajes de Google</a></li>
+      <li><a href="https://support.google.com/android/answer/14508957?hl=es" target="_blank" rel="noopener">Google: Rodea para buscar</a> (en Latinoamérica, <a href="https://support.google.com/android/answer/14508957?hl=es-419" target="_blank" rel="noopener">Busca con un círculo</a>)</li>
+      <li><a href="https://support.google.com/googleplay/answer/13627402?hl=es" target="_blank" rel="noopener">Google: Eliminar aplicaciones de un dispositivo Android</a> e <a href="https://support.google.com/googleplay/answer/13627571?hl=es" target="_blank" rel="noopener">inhabilitar las que venían incluidas</a></li>
+      <li><a href="https://www.samsung.com/es/support/mobile-devices/how-to-customize-the-side-button-with-new-features-on-your-galaxy-phone-and-tablet/" target="_blank" rel="noopener">Samsung España: personalizar el Botón Función</a> y <a href="https://www.samsung.com/mx/support/mobile-devices/how-to-customize-the-side-button-with-new-features-on-your-galaxy-phone-and-tablet/" target="_blank" rel="noopener">la misma página de Samsung México</a></li>
+      <li><a href="https://www.samsung.com/co/support/mobile-devices/how-to-configure-the-default-applications-on-your-galaxy-j2-core/" target="_blank" rel="noopener">Samsung Colombia: cambiar las aplicaciones predeterminadas</a> y <a href="https://www.samsung.com/us/support/answer/ANS10001575/" target="_blank" rel="noopener">Samsung EE. UU.: cambiar el asistente (en inglés)</a></li>
+      <li><a href="https://www.mi.com/es/support/faq/details/KA-1042297/" target="_blank" rel="noopener">Xiaomi España: iniciar Gemini en el Xiaomi 14T Pro</a></li>
+      <li><a href="https://www.mi.com/global/support/faq/details/KA-492679/" target="_blank" rel="noopener">Xiaomi: quitar el Asistente del botón de encendido (en inglés)</a></li>
+      <li><a href="https://www.mi.com/es/support/faq/details/KA-1041691/" target="_blank" rel="noopener">Xiaomi España: cambiar entre Gemini y el Asistente de Google</a> (aún con los pasos antiguos)</li>
+      <li><a href="https://help.motorola.com/hc/3659/17/global/es-es/T2005233848.html" target="_blank" rel="noopener">Motorola: el botón de encendido (moto g57, España)</a> y <a href="https://help.motorola.com/hc/3736/16/global/es-us/T2005233848.html" target="_blank" rel="noopener">la versión para Latinoamérica (moto g77 power)</a></li>
+      <li><a href="https://help.motorola.com/hc/3656/15/global/es-es/CG1982542856.html" target="_blank" rel="noopener">Motorola: aplicaciones predeterminadas (moto g56 5G)</a> y <a href="https://help.motorola.com/hc/5520/16/global/es-es/CG1839279351.html" target="_blank" rel="noopener">Clave de IA (razr 60 ultra)</a></li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/como-quitar-la-ia/">Cómo quitar la IA de WhatsApp, Google y Gmail</a>: qué se apaga y qué no en cada aplicación</li>
+      <li><a href="/blog/quitar-muse-whatsapp/">Cómo quitar Muse de WhatsApp y qué hacer con Meta AI</a></li>
+      <li><a href="/blog/gemini-android-auto/">Gemini en Android Auto: cómo activarlo y si se puede quitar</a></li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>
