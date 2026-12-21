@@ -2,16 +2,43 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
 
 const title = "Oculta datos personales antes de usar ChatGPT con Presidio";
-const description = "Cómo usar Presidio, herramienta open source, para sustituir correos, teléfonos, IBAN o NIF por etiquetas antes de pegar un documento en ChatGPT, y sus límites.";
-const modifiedDate = "2026-10-06";
+const description = "Presidio, gratis y de código abierto, cambia nombres, correos, IBAN o NIF por etiquetas en tu ordenador. Cómo ponerlo en español, qué se le escapa y sus límites.";
 const pubDate = "2026-07-24";
-const readingTime = "4 min";
+const modifiedDate = "2026-12-21";
+const readingTime = "6 min";
 const tema = "local";
-const tags = ["Decodifica", "ChatGPT", "IA local", "Presidio", "anonimizar documentos", "ocultar datos personales", "privacidad inteligencia artificial", "datos personales ChatGPT"];
+const tags = ["ocultar datos personales", "anonimizar documentos", "presidio", "ia local", "privacidad", "datos personales chatgpt"];
 const pillar = "apps-web";
 const pillarLabel = "Pilar 1: Apps web";
+
+const codigo = `from presidio_analyzer import AnalyzerEngine
+from presidio_analyzer.nlp_engine import NlpEngineProvider
+from presidio_anonymizer import AnonymizerEngine
+
+config = {
+    "nlp_engine_name": "spacy",
+    "models": [{"lang_code": "es", "model_name": "es_core_news_md"}],
+}
+motor = NlpEngineProvider(nlp_configuration=config).create_engine()
+analizador = AnalyzerEngine(nlp_engine=motor, supported_languages=["es"])
+
+texto = open("documento.txt", encoding="utf-8").read()
+hallazgos = analizador.analyze(text=texto, language="es")
+limpio = AnonymizerEngine().anonymize(text=texto, analyzer_results=hallazgos)
+
+open("documento-limpio.txt", "w", encoding="utf-8").write(limpio.text)
+for h in hallazgos:
+    print(h.entity_type, texto[h.start:h.end])`;
+
+const codigoTelefono = `from presidio_analyzer.predefined_recognizers import PhoneRecognizer, EsPassportRecognizer
+
+analizador.registry.add_recognizer(
+    PhoneRecognizer(supported_language="es", supported_regions=["ES", "MX"]))
+analizador.registry.add_recognizer(EsPassportRecognizer())`;
 ---
 
 <BaseLayout
@@ -25,68 +52,65 @@ const pillarLabel = "Pilar 1: Apps web";
   keywords={tags}
   citations={[
     "https://presidio.dataprivacystack.org/",
-    "https://github.com/data-privacy-stack/presidio",
-    "https://presidio.dataprivacystack.org/anonymizer/",
+    "https://presidio.dataprivacystack.org/installation/",
+    "https://presidio.dataprivacystack.org/analyzer/languages/",
     "https://presidio.dataprivacystack.org/supported_entities/",
+    "https://presidio.dataprivacystack.org/anonymizer/",
+    "https://presidio.dataprivacystack.org/faq/",
+    "https://presidio.dataprivacystack.org/project_transition/",
+    "https://github.com/data-privacy-stack/presidio",
+    "https://huggingface.co/spaces/presidio/presidio_demo",
+    "https://spacy.io/models/es",
+    "https://github.com/john-kurkowski/tldextract",
+    "https://lmstudio.ai/docs/app/offline",
+    "https://docs.anythingllm.com/setup/llm-configuration/overview",
   ]}
 >
   <Articulo slug="2026-07-25-ia-local-oculta-datos">
 
+    <p><strong>En resumen:</strong> Presidio es un programa gratuito y de código abierto (licencia MIT) que busca datos personales en un texto y los cambia por etiquetas, como <code>&lt;PERSON&gt;</code> o <code>&lt;IBAN_CODE&gt;</code>, <strong>en tu ordenador</strong>, antes de que pegues ese texto en ChatGPT, Claude o Gemini. Tiene dos pegas: se usa con Python, no con una ventana, y <strong>viene preparado para inglés</strong>, así que para textos en español hay que decírselo. Y no lo encuentra todo: su documentación avisa de que no hay garantía de que detecte toda la información sensible. Revisa siempre el resultado.</p>
 
-    <section class="respuesta-rapida" aria-label="Respuesta rápida">
-      <p class="respuesta-rapida-titulo">Respuesta rápida · En dos líneas</p>
-      <ul>
-        <li><strong>Filtro local:</strong> Presidio sustituye correos, teléfonos e IBAN antes de enviar el texto a una IA externa.</li>
-        <li><strong>Ejemplo:</strong> Presidio tiene una demo oficial en Hugging Face para probar la detección con texto de ejemplo antes de instalar nada.</li>
-        <li><strong>Límite:</strong> nombres ambiguos, firmas, imágenes y PDF escaneados pueden necesitar OCR, reglas propias y revisión humana.</li>
-        <li><strong>Decisión:</strong> sirve como barrera previa; no es una garantía de anonimato ni de cumplimiento legal.</li>
-      </ul>
-    </section>
+    <p>Esta guía forma parte de <a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>. Los datos salen de la documentación y el código de Presidio (versión 2.2.366, del 27 de octubre de 2026), consultados el 21 de diciembre de 2026.</p>
 
-    <p>Esta guía forma parte de nuestra <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">guía de IA local en español</a>: qué programa elegir, qué ordenador hace falta y qué se puede hacer sin internet.</p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión rápida</h2>
-    <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Úsalo si</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Filtras documentos reales</h3>
-        <p class="mt-2 text-sm text-dark-200">Contratos, facturas, soporte o RRHH pueden conservar su utilidad sin compartir cada identificador.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Pruébalo con</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Datos ficticios conocidos</h3>
-        <p class="mt-2 text-sm text-dark-200">Incluye un nombre, correos, teléfono e IBAN para medir aciertos, omisiones y falsos positivos.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Vigila</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Nombres, firmas y escaneos</h3>
-        <p class="mt-2 text-sm text-dark-200">La detección depende del idioma, el formato, el OCR y los reconocedores configurados.</p>
-      </div>
-    </div>
-
-    <p>Pegar un contrato, una factura o una ficha de cliente en ChatGPT puede exponer datos que el modelo no necesita para resumir, clasificar o extraer tareas. La alternativa práctica es filtrar el texto antes: Presidio funciona en local, detecta identificadores y los sustituye por etiquetas revisables.</p>
-    <p>No convierte cualquier documento en anónimo ni garantiza cumplimiento legal. Sí añade una barrera útil entre el archivo original y una IA externa.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué hace Presidio</h2>
-    <p>Presidio es un proyecto de código abierto con licencia MIT, mantenido ahora en la organización Data Privacy Stack de GitHub. Tiene cuatro módulos: el analizador localiza información personal en texto; el anonimizador decide qué hacer con cada hallazgo; el Image Redactor la elimina de imágenes mediante OCR, y Presidio Structured trabaja con datos tabulares. Se ejecuta en local con Python, en Docker o en Kubernetes.</p>
+    <h2>Qué hace Presidio</h2>
+    <p>Trabaja en dos pasos. El <strong>analizador</strong> localiza los datos personales: combina patrones (la forma de un correo o de un IBAN), dígitos de control, palabras cercanas y un modelo que reconoce nombres de personas y lugares. El <strong>anonimizador</strong> decide qué hacer con cada uno: cambiarlo por una etiqueta, borrarlo, taparlo con asteriscos o cifrarlo para poder recuperarlo después.</p>
+    <p>Con las etiquetas, el texto sigue sirviendo: la IA entiende que ahí hay un teléfono o una cuenta, pero no ve cuál. Además de texto, tiene módulos para tapar datos en imágenes y para tablas.</p>
+    <p>Lo creó Microsoft, pero ya no es suyo: hoy lo mantiene una comunidad independiente, Data Privacy Stack. Si sigues una guía antigua que use Docker, las imágenes de <code>mcr.microsoft.com</code> ya no se actualizan: las nuevas están en <code>ghcr.io/data-privacy-stack</code>.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-25-ia-local-oculta-datos/web-oficial-presidio.webp"
-      alt="Captura de la web oficial de Presidio by Data Privacy Stack, que lo presenta como módulos de identificación y anonimización de datos privados en texto e imágenes"
+      alt="Captura de la web oficial de Presidio by Data Privacy Stack, que lo presenta como módulos de identificación y anonimización de datos privados en texto e imágenes y avisa de que ya es un proyecto de la comunidad"
       width={1200}
       height={791}
-      caption="Portada de presidio.dataprivacystack.org, en inglés (captura de octubre de 2026)."
+      caption="Portada de presidio.dataprivacystack.org, en inglés (captura del 21 de diciembre de 2026)."
     />
-    <p>Los operadores del anonimizador incluyen <code>replace</code> (sustituir, el predeterminado), <code>redact</code> (eliminar), <code>mask</code> (enmascarar con un carácter), <code>hash</code>, <code>encrypt</code> y funciones personalizadas.</p>
-    <p>Con el operador de sustitución, un correo, un teléfono y un IBAN desaparecen del texto original y se convierten en etiquetas como <code>&lt;EMAIL_ADDRESS&gt;</code>, <code>&lt;PHONE_NUMBER&gt;</code> e <code>&lt;IBAN_CODE&gt;</code>. El contenido útil permanece, pero la identidad queda separada antes de que el texto toque ChatGPT, Claude o Gemini.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">El flujo correcto antes de subir un documento</h2>
-    <p>Úsalo como un paso previo y revisable:</p>
-    <ol>
-      <li>Extraer el texto del documento sin enviarlo todavía a una IA externa.</li>
-      <li>Analizarlo con Presidio en el propio equipo.</li>
-      <li>Sustituir los datos detectados por etiquetas coherentes.</li>
-      <li>Comparar el original con la versión filtrada.</li>
-      <li>Corregir manualmente lo que falte y solo entonces enviar la copia anonimizada.</li>
-    </ol>
+
+    <h2>Ojo con el español: hay que activarlo</h2>
+    <p>La documentación dice que, tal como viene, Presidio trae reconocedores y modelos <strong>para inglés</strong>. La <a href="https://huggingface.co/spaces/presidio/presidio_demo" target="_blank" rel="noopener noreferrer">demo oficial en Hugging Face</a> también avisa de que solo admite inglés: vale para ver cómo funciona, no para juzgar qué tal lo hace con un contrato en español (y es una web, así que no pegues ahí datos reales).</p>
+    <p>Los reconocedores del <strong>NIF</strong> y el <strong>NIE</strong> solo se ponen en marcha si le dices que el texto está en español. El del <strong>pasaporte español</strong> existe, pero viene apagado.</p>
+
+    <FiguraArticulo
+      src="/img/blog/2026-07-25-ia-local-oculta-datos/presidio-entidades-espana-nif-nie.webp"
+      alt="Tabla de entidades de España en la documentación de Presidio: ES_NIF y ES_NIE con patrón, contexto y dígito de control, y ES_PASSPORT con patrón y contexto"
+      width={721}
+      height={251}
+      caption="Entidades de España en la lista oficial de Presidio (captura de octubre de 2026; sin cambios el 21-12-2026)."
+    />
+
+    <Caja tipo="ojo"><strong>Si estás en Latinoamérica:</strong> en su lista de documentos por país no hay ninguno de México, Colombia, Argentina, Chile ni Perú. La CURP, el RFC, el CUIT o el RUT no tienen reconocedor propio: tendrás que taparlos a mano o crear uno. Tampoco tapa por sí solo las cuentas bancarias de esos cinco países (la CLABE, el CBU o el CCI), porque no son números IBAN. Correos, tarjetas e IP no dependen del país.</Caja>
+
+    <h2>Cómo usarlo con un texto en español</h2>
+    <p>Hace falta Python 3.11 o posterior (hasta la 3.14). En la terminal, instala Presidio y el modelo de español de spaCy, el que reconoce nombres y lugares:</p>
+    <pre><code>pip install presidio_analyzer presidio_anonymizer
+python -m spacy download es_core_news_md</code></pre>
+    <p>Guarda el texto que quieres limpiar como <code>documento.txt</code> y, en la misma carpeta, este programa como <code>ocultar.py</code>:</p>
+    <pre><code>{codigo}</code></pre>
+    <p>Al ejecutar <code>python ocultar.py</code> se crea <code>documento-limpio.txt</code> con las etiquetas, y en pantalla sale la lista de lo que ha encontrado. Una vez instalado, funciona sin conexión. Si lo ejecutas así puede aparecer un error largo que nombra <code>public_suffix_list</code>: es que no ha podido poner al día una lista pública de terminaciones de internet (.com, .es, .mx) y sigue con la copia que trae; tu texto no viaja en esa descarga.</p>
+    <p><strong>Los teléfonos, aparte.</strong> Por defecto busca números con el formato de Estados Unidos, Reino Unido, Alemania, Francia, Israel, India, Canadá y Brasil. Un móvil español escrito sin el +34 no entra en esa lista. Para añadir España y México, y encender el pasaporte español, pega esto justo después de la línea que empieza por <code>analizador =</code>. Si tus textos son de otro país, pon su código de dos letras: <code>"CO"</code>, <code>"AR"</code>, <code>"CL"</code>, <code>"PE"</code>…</p>
+    <pre><code>{codigoTelefono}</code></pre>
+
+    <h2>Revísalo siempre antes de enviarlo</h2>
+    <p>Presidio lo dice en su portada: como usa detección automática, «no hay garantía de que encuentre toda la información sensible». El orden seguro es este:</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-25-ia-local-oculta-datos/flujo-anonimizar-antes-de-chatgpt.webp"
@@ -94,53 +118,68 @@ const pillarLabel = "Pilar 1: Apps web";
       width={1200}
       height={770}
     />
-    <p>Las etiquetas conservan el sentido. ChatGPT puede entender que existe un teléfono o una cuenta bancaria sin recibir el valor real. Además, usar la misma etiqueta para la misma persona o entidad ayuda a mantener relaciones dentro del documento.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué detecta mejor</h2>
-    <p>Los identificadores con una forma clara son los candidatos más fáciles. Su lista de entidades admitidas incluye correos, teléfonos, direcciones IP, tarjetas de crédito, IBAN y nombres de persona, además de reconocedores por país; para España, NIF, NIE y pasaporte. Presidio combina patrones, validación de dígitos de control, reglas de contexto y modelos de reconocimiento de entidades, y se puede ampliar con reconocedores propios.</p>
 
-    <FiguraArticulo
-      src="/img/blog/2026-07-25-ia-local-oculta-datos/presidio-entidades-espana-nif-nie.webp"
-      alt="Tabla de entidades de España en la documentación de Presidio: ES_NIF y ES_NIE con patrón, contexto y dígito de control, y ES_PASSPORT con patrón y contexto"
-      width={721}
-      height={251}
-      caption="Entidades de España en la lista oficial de entidades admitidas por Presidio (captura de octubre de 2026)."
+    <p>Al comparar, mira sobre todo esto:</p>
+    <ul>
+      <li><strong>Nombres:</strong> los localiza un modelo, no una regla fija, así que puede saltarse alguno o tapar palabras que no son un nombre.</li>
+      <li><strong>Direcciones:</strong> busca lugares (ciudades, provincias, países), no direcciones postales enteras. El número, el piso o el código postal pueden quedarse a la vista.</li>
+      <li><strong>Números sin formato conocido:</strong> referencias de cliente, matrículas, expedientes o documentos de otros países.</li>
+      <li><strong>PDF escaneados y fotos:</strong> el programa de arriba solo lee texto. Para imágenes hay otro módulo, que necesita un lector de texto (OCR) instalado aparte.</li>
+      <li><strong>Lo que identifica sin ser un dato suelto:</strong> «el alcalde de…», un cargo único o una fecha muy concreta pueden delatar a alguien aunque no quede ningún nombre.</li>
+    </ul>
+    <p>Haz la primera prueba con un texto inventado que lleve un nombre, dos teléfonos, un IBAN y un NIF. Ojo: Presidio comprueba los dígitos de control, así que un IBAN o un NIF con números al azar no lo marcará aunque funcione bien. Usa uno de ejemplo que sea válido, como el NIF <code>12345678Z</code> o el IBAN <code>ES91 2100 0418 4502 0005 1332</code>.</p>
+
+    <h2>¿Te compensa?</h2>
+    <ul>
+      <li><strong>Sí,</strong> si limpias muchos documentos parecidos (facturas, incidencias, fichas de clientes) y tú o alguien de tu equipo se maneja con Python.</li>
+      <li><strong>No,</strong> si es un documento suelto: tardas menos en cambiar los datos con «Buscar y reemplazar» de tu editor de textos.</li>
+      <li><strong>Tampoco,</strong> si el documento no debería salir de tu equipo de ninguna manera. Ahí lo que toca es una IA que funcione en tu ordenador, como <a href="/blog/lm-studio-que-es-como-usar/">LM Studio</a> o <a href="/blog/anythingllm-chatear-con-pdf/">AnythingLLM para preguntar a tus PDF</a>. Con un modelo local, el texto no sale de tu ordenador; en AnythingLLM comprueba que has elegido uno local, porque también admite modelos en la nube.</li>
+    </ul>
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Presidio es gratis?",
+          a: "Sí. Es de código abierto con licencia MIT y se instala en tu ordenador sin cuenta. Su documentación aclara que no es un producto oficial de ninguna empresa y que no lleva garantía.",
+        },
+        {
+          q: "¿Funciona en español?",
+          a: "Sí, pero no de serie. Hay que instalar un modelo de español (por ejemplo, es_core_news_md de spaCy) e indicarle que el idioma es «es». Solo así busca también el NIF y el NIE. La demo de Hugging Face solo admite inglés.",
+        },
+        {
+          q: "¿Con esto cumplo la ley de protección de datos?",
+          a: "No por sí solo. Presidio avisa de que puede dejar datos sin detectar y recomienda usar otras protecciones además. Si trabajas con datos de clientes, pacientes o empleados, consúltalo con quien lleve la protección de datos en tu empresa.",
+        },
+        {
+          q: "¿Hay una versión con ventana, sin programar?",
+          a: "La documentación lo define como una biblioteca para programadores, no como un servicio listo para usar. La demo web tiene ventana, pero solo admite inglés y no es sitio para datos reales.",
+        },
+      ]}
     />
-    <p>Ahí está también su límite. Un nombre común, una firma dentro de una imagen, una dirección escrita de forma rara o un PDF escaneado pueden pasar inadvertidos. El sistema depende del idioma, del formato y de los reconocedores configurados. La propia documentación advierte que, al usar detección automática, no hay garantía de que encuentre toda la información sensible.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo probarlo sin confiarte</h2>
-    <p>Empieza con datos ficticios que puedas comprobar: un texto corto con un nombre, dos correos, un teléfono, un IBAN y una referencia que no deba ocultarse. Después mide tres cosas:</p>
-    <ul class="space-y-2">
-      <li>cuántos datos sensibles encuentra;</li>
-      <li>cuánto contenido legítimo oculta por error;</li>
-      <li>si la salida sigue sirviendo para la tarea que quieres hacer con IA.</li>
-    </ul>
-    <p>La prueba debe incluir casos difíciles: nombres españoles, abreviaturas, varias personas, números parecidos a un teléfono y campos dentro de tablas. Si el documento es un PDF escaneado, primero hace falta OCR; esa capa también puede introducir errores.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Dónde encaja de verdad</h2>
-    <p>Tiene sentido en flujos con contratos, facturas, tickets de soporte, expedientes, recursos humanos o historiales de clientes cuando necesitas resumir, clasificar o extraer información sin compartir cada identificador.</p>
-    <p>No lo tomes como permiso automático para subir cualquier archivo. Si el documento contiene secretos comerciales, datos médicos, información legal sensible o material que no debería salir del equipo, la decisión puede seguir siendo no enviarlo a un servicio externo.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>Presidio no apaga el riesgo, pero cambia el orden de las operaciones: primero separas información e identidad, luego revisas y solo después decides si una IA externa necesita ver la versión filtrada.</p>
-    <p>Trátalo como un filtro previo, no como un sello de anonimización. Para datos con estructura clara puede ahorrar trabajo; para nombres ambiguos, firmas, imágenes y formatos raros necesita reglas adicionales y una revisión humana final.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <ul class="space-y-2">
-      <li><a href="https://presidio.dataprivacystack.org/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://presidio.dataprivacystack.org/</a></li>
-      <li><a href="https://github.com/data-privacy-stack/presidio" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://github.com/data-privacy-stack/presidio</a></li>
-      <li><a href="https://presidio.dataprivacystack.org/anonymizer/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Presidio: operadores del anonimizador</a></li>
-      <li><a href="https://presidio.dataprivacystack.org/supported_entities/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Presidio: entidades admitidas</a></li>
-      <li><a href="https://huggingface.co/spaces/presidio/presidio_demo" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Demo oficial de Presidio en Hugging Face</a></li>
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 21 de diciembre de 2026.</p>
+    <ul>
+      <li><a href="https://presidio.dataprivacystack.org/" target="_blank" rel="noopener noreferrer">Presidio: portada de la documentación</a>: qué hace, módulos y el aviso de que no lo encuentra todo.</li>
+      <li><a href="https://presidio.dataprivacystack.org/installation/" target="_blank" rel="noopener noreferrer">Installing Presidio</a>: versiones de Python, instalación y cambio de las imágenes de Docker.</li>
+      <li><a href="https://presidio.dataprivacystack.org/analyzer/languages/" target="_blank" rel="noopener noreferrer">PII detection in different languages</a>: configuración en inglés por defecto y cómo añadir el español.</li>
+      <li><a href="https://presidio.dataprivacystack.org/supported_entities/" target="_blank" rel="noopener noreferrer">PII entities supported by Presidio</a>: datos que reconoce, también por países.</li>
+      <li><a href="https://presidio.dataprivacystack.org/anonymizer/" target="_blank" rel="noopener noreferrer">Presidio Anonymizer</a>: sustituir, borrar, enmascarar o cifrar.</li>
+      <li><a href="https://presidio.dataprivacystack.org/faq/" target="_blank" rel="noopener noreferrer">Preguntas frecuentes de Presidio</a> y <a href="https://presidio.dataprivacystack.org/project_transition/" target="_blank" rel="noopener noreferrer">el paso a proyecto de la comunidad</a>.</li>
+      <li><a href="https://github.com/data-privacy-stack/presidio" target="_blank" rel="noopener noreferrer">Repositorio oficial</a>: licencia MIT, versión 2.2.366, reconocedores activos por idioma (<code>default_recognizers.yaml</code>) países de los teléfonos (<code>phone_recognizer.py</code>) y países con IBAN (<code>iban_patterns.py</code>).</li>
+      <li><a href="https://huggingface.co/spaces/presidio/presidio_demo" target="_blank" rel="noopener noreferrer">Demo oficial en Hugging Face</a>: «solo admite inglés».</li>
+      <li><a href="https://spacy.io/models/es" target="_blank" rel="noopener noreferrer">Modelos de español de spaCy</a> y <a href="https://github.com/john-kurkowski/tldextract" target="_blank" rel="noopener noreferrer">tldextract</a>, la pieza que descarga la lista de terminaciones de internet y lleva una copia dentro.</li>
+      <li><a href="https://lmstudio.ai/docs/app/offline" target="_blank" rel="noopener noreferrer">LM Studio: Offline Operation</a> y <a href="https://docs.anythingllm.com/setup/llm-configuration/overview" target="_blank" rel="noopener noreferrer">AnythingLLM: modelos</a>: lo que escribes en LM Studio no sale del equipo, y AnythingLLM admite modelos locales y en la nube.</li>
     </ul>
 
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
-    <ul class="space-y-2">
-      <li><a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">IA local en español: cómo usar IA en tu PC sin internet</a>, la guía principal de este tema.</li>
-      <li><a href="/blog/lm-studio-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">LM Studio: qué es y cómo usar IA local</a>, si prefieres que tus textos no salgan de tu ordenador.</li>
-      <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-400 hover:text-brand-300">NotebookLM: cómo usarlo y cuándo elegir Perplexity</a>, para decidir cuándo usarlo con documentos, audio y fuentes propias.</li>
-      <li><a href="/blog/ia-organiza-pendientes/" class="text-brand-400 hover:text-brand-300">IAs para organizar Gmail, Calendar y Notion</a>, si quieres llevar el aprendizaje a productividad diaria.</li>
-      <li><a href="/recursos/" class="text-brand-400 hover:text-brand-300">Recursos gratuitos de Decodifica</a>, para prompts, workflows y plantillas que puedes aplicar después de leer.</li>
-      <li><a href="/blog/ollama-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">Ollama: qué es y cómo usar modelos de IA en local</a>, para que tus textos no salgan de tu ordenador.</li>
-      <li><a href="/blog/como-quitar-la-ia/" class="text-brand-400 hover:text-brand-300">Cómo quitar la IA de WhatsApp, Google y Gmail</a>, qué se puede apagar de verdad en cada aplicación según su ayuda oficial.</li>
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-local-sin-internet/">IA local en español</a>, la guía principal de este tema.</li>
+      <li><a href="/blog/transcribir-audio-sin-internet/">Transcribir audio a texto sin internet</a>: pasar una grabación a texto sin subirla a ninguna web.</li>
+      <li><a href="/herramientas/preflight-datos/">Antes de subir datos, comprueba el riesgo</a>: cinco preguntas para decidir si un documento puede ir a una IA en la nube.</li>
+      <li><a href="/blog/como-quitar-la-ia/">Cómo quitar la IA de WhatsApp, Google y Gmail</a>: qué se puede apagar en cada aplicación.</li>
     </ul>
-
 
   </Articulo>
 

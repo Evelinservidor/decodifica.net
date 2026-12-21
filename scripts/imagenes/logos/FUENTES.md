@@ -35,3 +35,4 @@ Iconos descargados de la web oficial de cada herramienta con `scripts/imagenes/l
 - `anythingllm.png`: https://anythingllm.com
 - `whatsapp.png`: https://www.whatsapp.com/
 - `muse.png`: https://muse.ai/
+- `vibe.png`: https://thewh1teagle.github.io/vibe/

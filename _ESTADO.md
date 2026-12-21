@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 17 de diciembre de 2026.
+Última actualización: 21 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -497,3 +497,20 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Salud: `/blog/` ya no repite el título de la portada. Informe: `docs/repaso-mensual/2026-12.md`. **Próximas en
   caducar:** Gemini en Android Auto el 30-12; LM Studio y Claude Skills el 06-01. Pendiente: presentaciones, Qwen y GLM,
   y la herramienta Planes gratis de IA (datos del 07-12).
+- **21-12-2026 (semana 10 del plan SEO, grupo B):** rama `agente/2026-12-21`, pull request #118 (espera a Jordi). El
+  informe de Google llegó a tiempo (datos hasta el 18-12): 237 clics y 33.545 apariciones en 28 días; 69 de 72 páginas en
+  Google (fuera: `chatgpt-vs-claude`, `notebooklm-vs-perplexity` y `qwen-code`). El del vigía llegó hacia las 21:00.
+  - **Nuevo (grupo B):** `transcribir-audio-sin-internet` («Transcribir audio a texto sin internet, gratis y en tu PC»; n.º
+    1 del vigía; Vibe, noScribe, iPhone, Mac, WhatsApp y Pixel; portada azul, 3 imágenes, reel en
+    `docs/redes/2026-12-21.md`). Corregida la guía de Ollama, que decía que no se le podía pasar un audio.
+  - **Mejora:** `ollama-o-lm-studio` (título y descripción nuevos, versiones y precios al día, audio a texto).
+    **Artículo antiguo:** `2026-07-25-ia-local-oculta-datos` reescrito (Presidio viene en inglés: ahora trae la
+    configuración en español). Juez de fuentes en los cuatro artículos con datos nuevos.
+  - **Títulos:** «Ollama vs LM Studio: cuál es mejor según tu ordenador» y «Alternativas a Claude Fable 5 gratis y en tu
+    ordenador». Medir hacia el 18-01-2027.
+  - **Primera comparación de grupos (28 contra 28 días):** A 5.302 apariciones y 32 clics (antes 1.287 y 12); B 10.368 y 73
+    (1.158 y 7); C 414 y 7 (108 y 4); E 10.825 y 68, casi todo de la guía de Muse; Gemini al volante 1.313 y 25.
+  - **Para Jordi:** pedir a mano la indexación de `como-quitar-la-ia` (de 1.757 apariciones a 5) y de
+    `claude-instalar-artefacto-como-app`; decidir hacia el 28-12 el grupo «IA al volante» (umbral superado); 3 piezas por
+    semana, sigue pendiente (recomendación: enero). Informe: `docs/informes/2026-12-21.md`.
+  - **Semana que viene (28-12):** grupo A, «Claude Design: qué es, si es gratis y cómo se usa» (n.º 2 del vigía).

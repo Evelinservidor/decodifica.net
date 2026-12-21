@@ -4,9 +4,9 @@ import Articulo from '../../components/Articulo.astro';
 import ReviewMethodology from '../../components/ReviewMethodology.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 
-const title = "Alternativas a Claude Fable 5: modelos abiertos y locales";
-const description = "Qué pasó con la suspensión de Claude Fable 5 en junio de 2026 y qué modelos abiertos y locales (Qwen, DeepSeek, Gemma) sirven como plan B.";
-const modifiedDate = "2026-11-16";
+const title = "Alternativas a Claude Fable 5 gratis y en tu ordenador";
+const description = "Gemma 4 se descarga gratis y funciona en tu ordenador con Ollama o LM Studio, desde 4,6 GB; Qwen pide más memoria. Cómo preparar un plan B a Claude Fable 5.";
+const modifiedDate = "2026-12-21";
 const pubDate = "2026-07-07";
 const readingTime = "4 min";
 const tema = "chatbots";
@@ -31,16 +31,23 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://huggingface.co/Qwen",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
-    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "https://lmstudio.ai/pricing",
+    "https://ollama.com/library/qwen3.8",
+    "https://ollama.com/library/qwen4",
+    "https://lmstudio.ai/docs/bionic/accounts-plans-and-billing",
     "https://deepmind.google/models/gemma",
+    "https://huggingface.co/google/gemma-4-12B-it",
+    "https://ollama.com/library/gemma4",
+    "https://ollama.com/library/deepseek-r1",
     "https://ollama.com/download",
     "https://lmstudio.ai/",
   ]}
 >
   <Articulo slug="alternativas-fable-5">
 
-    <ReviewMethodology reviewed="16 de noviembre de 2026" task="revisar alternativas abiertas y locales tras la suspensión temporal de Fable 5" />
+    <ReviewMethodology reviewed="21 de diciembre de 2026" task="revisar alternativas abiertas y locales tras la suspensión temporal de Fable 5" />
 
 
 
@@ -61,15 +68,15 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
     <p><strong>Actualizado el 10 de noviembre de 2026:</strong> desde el 9 de noviembre, el modelo más capaz de Anthropic para trabajo técnico es <strong>Claude Fable 5.2</strong>, que la página oficial de Fable presenta para Pro, Max, Ultra, Team y Enterprise (el plan gratis no está en esa lista). Qué cambia y cuánto cuesta en cada plan, en <a href="/blog/claude-ia-que-es-gratis/#claude-fable-5-2-que-es-y-quien-puede-usarlo" class="text-brand-400 hover:text-brand-300">la guía de Claude en español</a>.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Alternativas abiertas y locales a Claude</h2>
-    <p>Estas opciones publican sus pesos o permiten ejecutar modelos en tu propio equipo. Así no dependes de un solo proveedor; si te sirven para tu tarea, lo dice la prueba que proponemos más abajo.</p>
+    <p>Las tres primeras son modelos que se pueden descargar; las dos últimas, los programas para usarlos en tu equipo.</p>
     <ul class="space-y-2">
-      <li><strong>Qwen (Alibaba):</strong> su organización en Hugging Face publica familias como Qwen3.8 (texto e imagen; el de 27.000 millones de parámetros, con licencia Apache 2.0), Qwen-Image 2.1 para crear imágenes y Qwen3-TTS para voz. Revisa la licencia en la ficha de cada modelo.</li>
-      <li><strong>DeepSeek-V4-Pro:</strong> modelo de mezcla de expertos con 1,6 billones de parámetros (49.000 millones activos por consulta), contexto de un millón de tokens y licencia MIT. Sus pesos se descargan desde Hugging Face, aunque por tamaño no es un modelo para un portátil. Desde el 13 de agosto de 2026, la versión oficial es DeepSeek-V4-Pro-0813, que sustituye a la preliminar con las mismas cifras y licencia. La más reciente de la serie en Hugging Face, DeepSeek-V4.1-Flash-1017 (subida el 17 de octubre de 2026), también tiene licencia MIT y contexto de un millón de tokens, pero ocupa unos 763.000 millones de parámetros: tampoco es para un portátil.</li>
-      <li><strong>Gemma 4 (Google DeepMind):</strong> modelos abiertos en tamaños E2B, E4B, 12B, 26B y 31B. Según Google, las pequeñas (E2B y E4B) están pensadas para móviles y dispositivos con poca memoria, y las de 12B a 31B, para ordenadores personales; se pueden usar con Ollama o LM Studio.</li>
-      <li><strong>Ollama:</strong> herramienta para descargar y ejecutar modelos abiertos en local; tiene instalador para macOS, Linux y Windows (guía en <a href="/blog/ollama-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">Ollama: qué es y cómo usarlo</a>).</li>
-      <li><strong>LM Studio:</strong> aplicación de escritorio para ejecutar modelos locales (lo explicamos paso a paso en <a href="/blog/lm-studio-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">LM Studio: qué es y cómo usar IA local</a>); según su web, su agente Bionic puede usar además modelos abiertos grandes como GLM 5.2, Kimi K3 y DeepSeek V4 Pro. Ojo: esos no funcionan en tu ordenador, sino en la nube de LM Studio, alojada en EE. UU., con el plan Bionic+ (20 dólares al mes, según su página de precios).</li>
+      <li><strong>Qwen (Alibaba):</strong> su organización en Hugging Face publica familias como Qwen3.8 (el de 27.000 millones de parámetros entiende texto e imagen y tiene licencia Apache 2.0), Qwen-Image 2.1 para crear imágenes y Qwen3-TTS para voz. Desde el 3 de diciembre de 2026 está también <a href="/blog/qwen-4-en-tu-ordenador/" class="text-brand-400 hover:text-brand-300">Qwen 4 (35B-A3B)</a>, con licencia Apache 2.0. Son grandes: en Ollama, Qwen3.8 de 27.000 millones ocupa 18-19 GB y Qwen 4, 37 GB. Ojo con la licencia: la de Qwen-Image 2.1 es solo para uso no comercial.</li>
+      <li><strong>DeepSeek-V4-Pro:</strong> modelo de mezcla de expertos con 1,6 billones de parámetros (49.000 millones activos), contexto de un millón de tokens y licencia MIT. Sus pesos se descargan desde Hugging Face, aunque por tamaño no es un modelo para un portátil. Desde el 13 de agosto de 2026, la versión oficial es DeepSeek-V4-Pro-0813, que sustituye a la preliminar, también con licencia MIT. La más reciente de la serie en Hugging Face, DeepSeek-V4.1-Flash-1214 (14 de diciembre de 2026), también tiene licencia MIT y contexto de un millón de tokens, pero sus archivos ocupan unos 510 GB: tampoco es para un portátil. Para un ordenador normal, DeepSeek tiene modelos más antiguos y pequeños, como <code>deepseek-r1:8b</code>, que en Ollama ocupa 5,2 GB.</li>
+      <li><strong>Gemma 4 (Google DeepMind):</strong> modelos abiertos en tamaños E2B, E4B, 12B, 26B y 31B. Según Google, las pequeñas (E2B y E4B) están pensadas para móviles y dispositivos con poca memoria, y las de 12B a 31B, para ordenadores personales. Son gratis, con licencia Apache 2.0. En Ollama, el E2B ocupa desde 4,6 GB; el 12B, unos 8 GB; y el 31B, 19-20 GB.</li>
+      <li><strong>Ollama:</strong> herramienta para descargar y ejecutar modelos abiertos en local; tiene instalador para macOS, Linux y Windows. También ofrece modelos en su nube, que llevan «cloud» en el nombre: esos no se quedan en tu equipo (guía en <a href="/blog/ollama-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">Ollama: qué es y cómo usarlo</a>).</li>
+      <li><strong>LM Studio:</strong> aplicación de escritorio para ejecutar modelos locales (lo explicamos paso a paso en <a href="/blog/lm-studio-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">LM Studio: qué es y cómo usar IA local</a>); según su web, su agente Bionic puede usar además modelos abiertos grandes, como Kimi K3. Ojo: esos no funcionan en tu ordenador, sino en la nube de LM Studio, y piden una cuenta con créditos. El plan Bionic+, de 20 dólares al mes, los da alojados en EE. UU. (consultado el 21 de diciembre de 2026).</li>
     </ul>
-    <p>Si dudas entre los dos programas, mira <a href="/blog/ollama-o-lm-studio/" class="text-brand-400 hover:text-brand-300">Ollama o LM Studio: cuál es mejor según tu ordenador</a>. Y para saber qué modelos caben en tu equipo antes de descargar nada, usa la calculadora <a href="/herramientas/ia-local-mi-ordenador/" class="text-brand-400 hover:text-brand-300">¿Qué IA local puede mover tu ordenador?</a>. Lo básico de la IA en tu PC, en <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">IA local en español</a>.</p>
+    <p>Si dudas entre los dos programas, mira <a href="/blog/ollama-o-lm-studio/" class="text-brand-400 hover:text-brand-300">Ollama vs LM Studio: cuál es mejor según tu ordenador</a>. Y para saber qué modelos caben en tu equipo antes de descargar nada, usa la calculadora <a href="/herramientas/ia-local-mi-ordenador/" class="text-brand-400 hover:text-brand-300">¿Qué IA local puede mover tu ordenador?</a>. Lo básico de la IA en tu PC, en <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">IA local en español</a>.</p>
 
     <FiguraArticulo
       src="/img/blog/alternativas-fable-5/descarga-ollama-macos-linux-windows.webp"
@@ -79,11 +86,11 @@ const pillarLabel = "Pilar 2: Tips productividad";
       caption="Página de descarga de ollama.com (captura de octubre de 2026)."
     />
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo preparar un plan B</h2>
-    <p>Una forma sencilla de medir cuánto dependes de un modelo cerrado:</p>
+    <p>Prueba ahora, sin prisa, si una alternativa hace tu tarea:</p>
     <ol>
       <li>Escoge una tarea repetida: resumir documentos, escribir una respuesta, generar ideas o analizar un texto largo.</li>
       <li>Hazla primero con tu modelo habitual y guarda el resultado.</li>
-      <li>Repítela con una alternativa abierta, por ejemplo Gemma 4 en Ollama o LM Studio, o un modelo Qwen.</li>
+      <li>Repítela con una alternativa abierta, por ejemplo Gemma 4 en Ollama o LM Studio, o Qwen si tu ordenador tiene memoria de sobra.</li>
       <li>Compara calidad, tiempo, privacidad, coste y facilidad para repetir el flujo.</li>
     </ol>
     <FiguraArticulo
@@ -94,20 +101,20 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
     <p>Si la alternativa resuelve la mayor parte de la tarea, ya tienes un respaldo útil. Si requiere demasiada configuración o baja mucho la calidad, sigue siendo una opción de laboratorio y no de uso diario.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Para quién tiene sentido</h2>
-    <p>Tiene sentido para quien usa IA cada semana en tareas importantes, trabaja con datos sensibles o mantiene automatizaciones en las que una interrupción de acceso detiene el trabajo. Qué modelo abierto te sirve lo decide la prueba de arriba con tu propia tarea, no una tabla de resultados.</p>
+    <p>Tiene sentido para quien usa IA cada semana en tareas importantes, trabaja con datos sensibles o mantiene automatizaciones en las que una interrupción de acceso detiene el trabajo.</p>
     <p>Si no quieres tocar configuración, modelos ni programas como Ollama o LM Studio, empieza por <a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">alternativas que funcionan en la web</a> antes de montar nada en tu ordenador.</p>
     <h2 id="fuentes">Fuentes</h2>
     <ul class="space-y-2">
       <li><a href="https://www.anthropic.com/news/fable-mythos-access" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Anthropic: comunicado sobre la directiva para suspender el acceso a Fable 5 y Mythos 5</a></li>
       <li><a href="https://www.anthropic.com/news/redeploying-fable-5" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Anthropic: Redeploying Claude Fable 5</a></li>
       <li><a href="https://www.anthropic.com/claude/fable" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Anthropic: página oficial de Claude Fable</a></li>
-      <li><a href="https://huggingface.co/Qwen" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Qwen en Hugging Face</a></li>
-      <li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4-Pro en Hugging Face</a> (preliminar), <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4-Pro-0813</a> (versión oficial) y <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1017</a></li>
-      <li><a href="https://deepmind.google/models/gemma" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Google DeepMind: Gemma</a></li>
+      <li><a href="https://huggingface.co/Qwen" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Qwen en Hugging Face</a>, <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ficha de Qwen 4 (35B-A3B)</a> y tamaños en Ollama de <a href="https://ollama.com/library/qwen3.8" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Qwen3.8</a> y <a href="https://ollama.com/library/qwen4" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Qwen 4</a></li>
+      <li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4-Pro en Hugging Face</a> (preliminar), <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4-Pro-0813</a> (versión oficial) y <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-V4.1-Flash-1214</a>, y <a href="https://ollama.com/library/deepseek-r1" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">DeepSeek-R1 en Ollama</a></li>
+      <li><a href="https://deepmind.google/models/gemma" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Google DeepMind: Gemma</a>, <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ficha de Gemma 4 12B</a> (licencia) y <a href="https://ollama.com/library/gemma4" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Gemma 4 en Ollama</a> (tamaños)</li>
       <li><a href="https://ollama.com/download" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama: descarga</a></li>
-      <li><a href="https://lmstudio.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">LM Studio</a> y <a href="https://lmstudio.ai/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sus precios</a> (Bionic+ y la nube en EE. UU.)</li>
+      <li><a href="https://lmstudio.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">LM Studio</a> y <a href="https://lmstudio.ai/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sus precios</a> (Bionic+ y la nube en EE. UU.) y la <a href="https://lmstudio.ai/docs/bionic/accounts-plans-and-billing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">documentación de Bionic</a> (créditos)</li>
     </ul>
-    <p class="text-sm text-dark-300">Fuentes consultadas el 16 de noviembre de 2026 (los comunicados sobre la suspensión, el 6 de octubre).</p>
+    <p class="text-sm text-dark-300">Fuentes consultadas el 21 de diciembre de 2026.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
     <ul class="space-y-2">
@@ -116,7 +123,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">IA local en español</a>, para usar modelos abiertos en tu ordenador sin internet.</li>
       <li><a href="/herramientas/deepseek/" class="text-brand-400 hover:text-brand-300">Ficha de DeepSeek</a>, una de las alternativas con pesos abiertos.</li>
       <li><a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">Planes gratis de IA: qué te dan hoy</a>, para comparar opciones antes de depender de un solo modelo.</li>
-      <li><a href="/herramientas/qwen-code/" class="text-brand-400 hover:text-brand-300">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, para ver cómo los modelos chinos también entran en flujos de trabajo reales.</li>
+      <li><a href="/herramientas/qwen-code/" class="text-brand-400 hover:text-brand-300">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, el agente para programar de la misma familia.</li>
     </ul>
 
 

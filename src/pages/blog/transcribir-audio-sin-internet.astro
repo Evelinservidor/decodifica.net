@@ -1,0 +1,241 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Transcribir audio a texto sin internet, gratis y en tu PC";
+const description = "Cómo pasar un audio a texto sin subirlo a ninguna web: Vibe y noScribe, gratis para Windows, Mac y Linux, y lo que ya traen el iPhone, el Mac y WhatsApp.";
+const pubDate = "2026-12-21";
+const modifiedDate = "2026-12-21";
+const readingTime = "8 min";
+const tema = "local";
+const tags = ["transcribir audio a texto", "transcribir sin internet", "vibe", "noscribe", "whisper", "ia local", "notas de voz"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/transcribir-audio-sin-internet.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://thewh1teagle.github.io/vibe/",
+    "https://thewh1teagle.github.io/vibe/docs",
+    "https://thewh1teagle.github.io/vibe/models",
+    "https://thewh1teagle.github.io/vibe/changelog",
+    "https://github.com/thewh1teagle/vibe",
+    "https://github.com/thewh1teagle/vibe/blob/main/website/public/privacy_policy.md",
+    "https://noscribe.de/es/",
+    "https://noscribe.de/es/docs/usage/",
+    "https://noscribe.de/es/docs/faq/",
+    "https://noscribe.de/es/docs/download-installation/",
+    "https://github.com/openai/whisper",
+    "https://github.com/openai/whisper/blob/main/model-card.md",
+    "https://support.apple.com/es-es/guide/iphone/iph00953a982/ios",
+    "https://support.apple.com/es-es/guide/notes/apdb5106e334/4.13/mac/27",
+    "https://support.apple.com/es-es/guide/voice-memos/vm4a03609f0d/4.0/mac/27",
+    "https://developer.apple.com/videos/play/wwdc2025/277/",
+    "https://faq.whatsapp.com/241617298315321/?cms_platform=android",
+    "https://support.google.com/pixelphone/answer/16267698?hl=es",
+    "https://support.google.com/pixelphone/answer/16267367?hl=es",
+    "https://support.google.com/pixelphone/answer/16267668?hl=es",
+    "https://support.google.com/store/answer/2462844?hl=es",
+    "https://support.google.com/accessibility/android/answer/9158064?hl=es",
+    "https://support.microsoft.com/es-es/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc",
+    "https://support.microsoft.com/es-es/accessibility/windows/use-live-captions-to-better-understand-audio",
+    "https://support.microsoft.com/es-es/word/transcribe-your-recordings",
+    "https://lmstudio.ai/docs/bionic/voice-input",
+    "https://docs.ollama.com/capabilities/audio",
+    "https://docs.ollama.com/api/openai-compatibility",
+    "https://www.audacityteam.org/download/openvino/",
+  ]}
+>
+  <Articulo slug="transcribir-audio-sin-internet">
+
+    <p><strong>En resumen:</strong> para pasar un archivo de audio a texto en tu ordenador, sin internet y gratis, la opción más sencilla es <strong>Vibe</strong> (Windows, Mac y Linux, con la app en español): arrastras el archivo y te da el texto. Si es una entrevista delicada y quieres que el programa lo traiga todo dentro desde el principio, <strong>noScribe</strong>. Y si solo quieres leer una nota de voz de WhatsApp o una grabación del iPhone, no instales nada: ya lo hacen ellos. Es una de las tareas que puedes hacer con <a href="/blog/ia-local-sin-internet/">IA local, en tu PC y sin internet</a>.</p>
+
+    <p>«Sin internet» tiene letra pequeña: hace falta conexión <strong>una vez</strong>, para descargar el programa y el modelo de IA que reconoce la voz. A partir de ahí, el audio se queda en tu equipo. Los datos salen de las webs y la documentación oficiales, consultadas el 21 de diciembre de 2026.</p>
+
+    <h2>Qué usar según lo que tengas</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Lo que quieres pasar a texto</th>
+          <th>Con qué</th>
+          <th>Qué debes saber</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Un archivo de audio o vídeo, en Windows, Mac o Linux</td>
+          <td><strong>Vibe</strong></td>
+          <td>Gratis. La primera vez descarga 1,6 GB.</td>
+        </tr>
+        <tr>
+          <td>Una entrevista larga o delicada, con varias voces</td>
+          <td><strong>noScribe</strong></td>
+          <td>Gratis. Unos 3 GB, con los modelos incluidos. Tarda.</td>
+        </tr>
+        <tr>
+          <td>Algo que vas a grabar con tu iPhone o tu Mac</td>
+          <td><strong>Notas de Voz</strong> o <strong>Notas</strong></td>
+          <td>iPhone 12 o posterior, con iOS 18 o posterior; en el Mac, Notas pide chip M1 o posterior.</td>
+        </tr>
+        <tr>
+          <td>Una nota de voz de WhatsApp que has recibido</td>
+          <td><strong>El propio WhatsApp</strong></td>
+          <td>Hay que activarlo. En Android y en iPhone con iOS 16 o posterior.</td>
+        </tr>
+        <tr>
+          <td>Algo que vas a grabar con un Google Pixel</td>
+          <td><strong>Grabadora</strong></td>
+          <td>En español, desde el Pixel 6.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Vibe: arrastrar el audio y listo</h2>
+    <p>Vibe es un programa gratuito y de código abierto (licencia MIT) con ventana, sin comandos. Por dentro usa <strong>Whisper</strong>, el modelo de reconocimiento de voz que OpenAI publicó para que cualquiera lo descargue. La versión actual es la 3.4.0, del 2 de diciembre de 2026.</p>
+
+    <FiguraArticulo
+      src="/img/blog/transcribir-audio-sin-internet/pasos-vibe.webp"
+      alt="Esquema de cinco pasos para pasar un audio a texto con Vibe: instalarlo en Windows, Mac o Linux; esperar a que baje el modelo de 1,6 GB, solo la primera vez; arrastrar el audio o el vídeo; elegir Español y pulsar Transcribir; y repasar, copiar o exportar a Word, PDF, texto o subtítulos"
+      width={1200}
+      height={717}
+      caption="Los pasos, según la web, la documentación y los textos en español de Vibe 3.4.0 (21-12-2026)."
+    />
+
+    <ol>
+      <li><strong>Descárgalo</strong> con el botón «Download» de <a href="https://thewh1teagle.github.io/vibe/" target="_blank" rel="noopener noreferrer">su web oficial</a>. Pide Windows 8 o posterior, macOS 13.3 o posterior, o un Linux como Ubuntu 22.04. En Mac hay un archivo para los chips de Apple (M1 y posteriores) y otro para Intel; la primera vez, haz clic derecho sobre la app en Aplicaciones y elige «Abrir».</li>
+      <li><strong>Ábrelo con internet y espera.</strong> La primera vez descarga el modelo recomendado, Whisper Large v3 Turbo, que ocupa <strong>1,6 GB</strong>. La app avisa: «¡Esto solo ocurre una vez!».</li>
+      <li><strong>Arrastra el archivo a la ventana.</strong> Admite, entre otros, MP3, M4A, WAV, OGG, OPUS y FLAC, y vídeos MP4, MOV o MKV. También puedes soltar una carpeta entera y los hace uno detrás de otro.</li>
+      <li><strong>Comprueba que el idioma pone «Español»</strong> (si la app se te ha abierto en inglés, estará en inglés) y pulsa <strong>«Transcribir»</strong>.</li>
+      <li><strong>Copia el texto o expórtalo:</strong> Word (DOCX), PDF, texto sin formato o subtítulos (SRT y VTT), entre otros.</li>
+    </ol>
+    <p>Si hablan varias personas, busca en las opciones «Reconocer hablantes»: separa hasta 8 voces y necesita otra descarga, de unos 25 MB.</p>
+
+    <FiguraArticulo
+      src="/img/blog/transcribir-audio-sin-internet/modelos-vibe.webp"
+      alt="Captura de la página de modelos de Vibe con el idioma español elegido: Whisper Large v3 Turbo, marcado como recomendado, 1.6 GB; Parakeet TDT 0.6B v3, 485 MB; Orukeet 0.6B, 740 MB; y Nemotron 3.5 ASR Streaming, 496 MB"
+      width={1200}
+      height={791}
+      caption="Los modelos que ofrece Vibe para grabaciones en español. El recomendado es el que descarga al empezar (21-12-2026)."
+    />
+
+    <p><strong>Si tu ordenador va justo,</strong> en esa página hay modelos más pequeños: Parakeet ocupa 485 MB y Vibe lo describe como «muy rápido»; Whisper Tiny ocupa 78 MB, pero avisa de que es «menos preciso».</p>
+
+    <Caja tipo="ojo">Dos ajustes que conviene mirar si el audio es delicado. Uno: Vibe envía <strong>estadísticas de uso anónimas</strong> (por ejemplo, que ha empezado una transcripción o que ha habido un error). Su política dice que nunca incluyen el audio ni el texto, y se apagan en Configuración › Privacidad. Dos: la función de <strong>resumir</strong> viene apagada; si la activas con Claude o con OpenAI, el texto sí sale hacia sus servidores. Para resumir sin internet, deja conectar <a href="/blog/ollama-que-es-como-usar/">Ollama</a>.</Caja>
+
+    <h2>noScribe: para entrevistas y grabaciones delicadas</h2>
+    <p>noScribe lo hace un sociólogo e investigador, Kai Dröge, para transcribir entrevistas. También es gratis y de código abierto (GPL-3.0), y su web está en español. Esto es lo que lo hace distinto:</p>
+    <ul>
+      <li><strong>Trae los modelos dentro del instalador.</strong> Por eso pesa unos 3 GB, y por eso no tiene que bajar nada después.</li>
+      <li><strong>Está pensado para entrevistas:</strong> además de distinguir quién habla, puede marcar las pausas y tú decides si escribe los «eh».</li>
+      <li><strong>Trae un editor aparte</strong> para corregir mientras escuchas (aún no está traducido).</li>
+    </ul>
+
+    <FiguraArticulo
+      src="/img/blog/transcribir-audio-sin-internet/noscribe.webp"
+      alt="Captura de la web oficial de noScribe en español, con el aviso de que alguien vende transcripciones de pago con un dominio parecido y la lista de características: gratis y de código abierto, sin nube, reconocimiento de hablantes, unos 60 idiomas, Windows, macOS y Linux"
+      width={1200}
+      height={791}
+      caption="La web oficial, noscribe.de, avisa de que hay otra dirección parecida que cobra y no es suya (21-12-2026)."
+    />
+
+    <p>Funciona en Windows 10 y 11, en Mac con chip de Apple y macOS 14 o posterior, y en Linux, aunque ahí su autor avisa de que depende mucho de la distribución. En Windows sale un aviso de «editor desconocido»; su autor explica que hay que pulsar «Más información» y «Ejecutar de todas formas». Hazlo solo si lo has bajado de <a href="https://noscribe.de/es/docs/download-installation/" target="_blank" rel="noopener noreferrer">noscribe.de</a>.</p>
+    <p><strong>Ve con tiempo:</strong> según su web, una hora de entrevista tarda entre <strong>una y tres horas</strong> en transcribirse, y más en equipos antiguos. Deja poner varios archivos en cola, por ejemplo por la noche. En audios largos puede perder la puntuación y las mayúsculas: si te pasa, su autor aconseja dividirlos. El resultado se guarda en un archivo que se abre con Word, en texto o en subtítulos VTT.</p>
+
+    <h2>Sin instalar nada: iPhone, Mac, WhatsApp y Pixel</h2>
+    <h3>iPhone y Mac</h3>
+    <p>En el <strong>iPhone 12 o posterior, con iOS 18 o posterior</strong>, la app <strong>Notas de Voz</strong> transcribe tus grabaciones en español: toca la grabación, abre su menú y elige «Copiar transcripción». En el <strong>Mac</strong> también está en Notas de Voz y en <strong>Notas</strong>, que pide un chip M1 o posterior y tener el equipo en uno de los idiomas admitidos (el español lo es). Apple avisa de que no está disponible en todos los países.</p>
+    <p>La ayuda de Apple no dice si necesita conexión. En una charla para desarrolladores de 2025, la empresa explicó que el modelo de voz que usan estas apps funciona por completo en el dispositivo.</p>
+
+    <h3>Notas de voz de WhatsApp</h3>
+    <p>WhatsApp puede escribir debajo de cada nota de voz lo que dice. Viene apagado: en el móvil, ve a <strong>Ajustes › Chats › Transcripciones de mensajes de voz</strong>, actívalo y elige español. Luego mantén pulsado el mensaje y toca <strong>Transcribir</strong> (en Android está dentro del menú). En el iPhone hace falta iOS 16 o posterior y tener Siri activado. Según su ayuda, el texto se genera en tu teléfono y ni WhatsApp puede leerlo, y quien te mandó la nota no ve la transcripción. Para WhatsApp Web, la ayuda dice que la función puede no estar disponible todavía.</p>
+
+    <h3>Google Pixel</h3>
+    <p>La app <strong>Grabadora</strong> transcribe mientras graba. En español, solo desde el <strong>Pixel 6</strong>. El audio se procesa en el teléfono, con dos excepciones: si activas la copia de seguridad, las grabaciones se guardan también fuera del teléfono, y si pides «volver a transcribir», el audio puede pasar por los servidores de Google. En la lista de Google de países donde vende el Pixel está España, pero ninguno de Latinoamérica.</p>
+
+    <h2>Lo que parece que sirve y no sirve</h2>
+    <ul>
+      <li><strong>El dictado de Windows (tecla Windows + H):</strong> necesita internet. La ayuda de Microsoft dice que usa su servicio de voz en línea.</li>
+      <li><strong>Los subtítulos en directo de Windows 11:</strong> funcionan sin conexión y en español, pero no se guardan en ningún sitio. Sirven para leer mientras escuchas, no para quedarte con el texto.</li>
+      <li><strong>«Transcribir» de Word:</strong> requiere internet y una suscripción de Microsoft 365, y envía tu audio a Microsoft. Tiene un tope de 300 minutos de audio subido al mes (más con licencia de Copilot).</li>
+      <li><strong>La voz de LM Studio (Bionic):</strong> funciona sin conexión, pero su documentación solo habla de <strong>dictar</strong> con el micrófono. No dice nada de abrir archivos de audio.</li>
+      <li><strong>Audacity con el complemento de OpenVINO:</strong> sirve para transcribir, pero hoy la propia web de Audacity avisa de que no es compatible con su última versión.</li>
+    </ul>
+
+    <h2>¿Y Whisper u Ollama?</h2>
+    <p><a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreferrer">Whisper</a>, tal como lo publica OpenAI, no tiene ventana: se instala con Python y otro programa llamado ffmpeg, y se usa escribiendo órdenes. Vibe y noScribe llevan ese mismo modelo dentro con botones, así que si no programas no te falta nada.</p>
+    <p><strong>Ollama</strong> también puede: su documentación explica cómo pasarle un audio al modelo Gemma 4 E2B. Pero no tiene botón para eso: se hace desde la terminal o con código, y con archivos WAV. Tiene sentido si ya lo usas para otras cosas. Y si te manejas con Python, está <a href="/blog/2026-08-01-qwen3-asr-transcribe-espanol/">Qwen3-ASR</a>.</p>
+
+    <h2>Repasa el texto antes de fiarte</h2>
+    <p>En las pruebas que publica OpenAI con su modelo grande (large-v3), el español es de los idiomas que mejor le salen: se equivoca en entre <strong>3 y 5 palabras de cada 100</strong>, según la colección de audios. Para la versión Turbo, que es la que usan Vibe y noScribe, OpenAI habla de una pérdida mínima de precisión, sin dar la cifra en español. Son audios de prueba: con ruido o gente hablando a la vez, espera más fallos.</p>
+    <p>Lo que puede fallar, según el autor de noScribe y OpenAI:</p>
+    <ul>
+      <li><strong>Los nombres poco comunes</strong> de personas y organizaciones, la jerga y las palabras de otros idiomas. Corrígelos con buscar y reemplazar.</li>
+      <li><strong>Las frases inventadas.</strong> A veces escribe algo que suena bien y nadie ha dicho. Es el error más peligroso, porque no se nota leyendo: comprueba con el audio las frases importantes.</li>
+      <li><strong>Las frases repetidas</strong> en bucle. Pasa pocas veces; el autor de noScribe aconseja transcribir trozos más cortos y juntarlos.</li>
+      <li><strong>Dos personas a la vez.</strong> Puede perder una parte o ponérsela a quien no es.</li>
+    </ul>
+    <p>Lo que más ayuda se hace al grabar: el móvil cerca de quien habla, las ventanas cerradas y poco ruido de fondo.</p>
+    <Caja tipo="nota">Que el audio no salga de tu ordenador no te da permiso para grabar a nadie. OpenAI pide no usar Whisper con grabaciones hechas sin consentimiento, y desaconseja usarlo para tomar decisiones importantes sobre personas. Pide permiso antes de grabar.</Caja>
+
+    <h2>Cómo comprobar que funciona sin internet</h2>
+    <p>Apaga el wifi (o quita el cable) y transcribe un audio corto. Si sale el texto, el trabajo se ha hecho en tu equipo. Es la prueba que propone el propio autor de noScribe, y vale igual para Vibe una vez descargado el modelo. Si se queda parada, no saques conclusiones todavía: puede necesitar internet para transcribir o faltarle por descargar el modelo. Y si el audio es muy delicado, deja el ordenador sin conexión mientras trabajas.</p>
+
+    <FaqSection
+      items={[
+        {
+          q: "¿Hay límite de minutos?",
+          a: "En la documentación de Vibe y de noScribe no aparece ningún límite de duración ni de número de archivos: el trabajo lo hace tu ordenador. Lo que manda es el tiempo que tarde. En Ollama, si lo usas desde un programa (su API), el tope es de 2 horas o 512 MB por archivo.",
+        },
+        {
+          q: "¿Qué ordenador necesito?",
+          a: "Vibe dice que no pide nada especial y funciona sin tarjeta gráfica, aunque con ella va más rápido. noScribe pide Windows 10 o posterior, o un Mac con chip de Apple y macOS 14. En un equipo modesto también funciona, solo que tarda más: prueba antes con un audio de un par de minutos.",
+        },
+        {
+          q: "¿Puedo hacerlo en un móvil Android que no sea Pixel?",
+          a: "Para las notas de voz de WhatsApp, sí, dentro de la propia app. Para otros audios, lo más sencillo es pasarlos al ordenador. Google tiene la app Transcripción instantánea, que en algunos móviles descarga idiomas para usarlos sin conexión, pero su ayuda no confirma que el español esté entre ellos.",
+        },
+        {
+          q: "¿Sirve para poner subtítulos a un vídeo?",
+          a: "Sí. Vibe acepta el vídeo directamente y exporta en SRT y VTT, los formatos de subtítulos más comunes. Tiene además un modo de «marcas de tiempo estables» para que cuadren mejor, unas 4 veces más lento.",
+        },
+        {
+          q: "¿Puedo pasar el texto a una IA para que lo resuma?",
+          a: "Sí, pero si usas ChatGPT, Claude o Gemini, el texto sale de tu ordenador. Para que no salga, Vibe se puede conectar con Ollama, que resume en tu equipo. Si el texto tiene nombres o teléfonos y necesitas una IA en la nube, ocúltalos antes.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 21 de diciembre de 2026.</p>
+    <ul>
+      <li>Vibe: <a href="https://thewh1teagle.github.io/vibe/" target="_blank" rel="noopener noreferrer">web oficial</a>, <a href="https://thewh1teagle.github.io/vibe/docs" target="_blank" rel="noopener noreferrer">documentación</a> (sistemas, instalación, marcas de tiempo estables), <a href="https://thewh1teagle.github.io/vibe/models" target="_blank" rel="noopener noreferrer">modelos</a> (tamaños), <a href="https://thewh1teagle.github.io/vibe/changelog" target="_blank" rel="noopener noreferrer">cambios</a> (versión 3.4.0), <a href="https://github.com/thewh1teagle/vibe" target="_blank" rel="noopener noreferrer">repositorio</a> (licencia, formatos, idioma y servicios para resumir) y <a href="https://github.com/thewh1teagle/vibe/blob/main/website/public/privacy_policy.md" target="_blank" rel="noopener noreferrer">política de privacidad</a>.</li>
+      <li>noScribe: <a href="https://noscribe.de/es/" target="_blank" rel="noopener noreferrer">web oficial en español</a>, <a href="https://noscribe.de/es/docs/download-installation/" target="_blank" rel="noopener noreferrer">descarga e instalación</a>, <a href="https://noscribe.de/es/docs/usage/" target="_blank" rel="noopener noreferrer">uso</a> (errores habituales) y <a href="https://noscribe.de/es/docs/faq/" target="_blank" rel="noopener noreferrer">preguntas frecuentes</a> (sistemas y la prueba de apagar el wifi).</li>
+      <li>OpenAI: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreferrer">Whisper</a> (instalación, versión Turbo y errores por idioma) y su <a href="https://github.com/openai/whisper/blob/main/model-card.md" target="_blank" rel="noopener noreferrer">ficha del modelo</a> (frases inventadas y usos que desaconseja).</li>
+      <li>Apple: transcripciones de Notas de Voz <a href="https://support.apple.com/es-es/guide/iphone/iph00953a982/ios" target="_blank" rel="noopener noreferrer">en el iPhone</a> y <a href="https://support.apple.com/es-es/guide/voice-memos/vm4a03609f0d/4.0/mac/27" target="_blank" rel="noopener noreferrer">en el Mac</a>, <a href="https://support.apple.com/es-es/guide/notes/apdb5106e334/4.13/mac/27" target="_blank" rel="noopener noreferrer">Notas en el Mac</a> y la <a href="https://developer.apple.com/videos/play/wwdc2025/277/" target="_blank" rel="noopener noreferrer">charla para desarrolladores de 2025</a>.</li>
+      <li>WhatsApp: <a href="https://faq.whatsapp.com/241617298315321/?cms_platform=android" target="_blank" rel="noopener noreferrer">transcripciones de los mensajes de voz</a>.</li>
+      <li>Google: Grabadora del Pixel, <a href="https://support.google.com/pixelphone/answer/16267698?hl=es" target="_blank" rel="noopener noreferrer">idiomas</a>, <a href="https://support.google.com/pixelphone/answer/16267367?hl=es" target="_blank" rel="noopener noreferrer">qué hace con el audio</a> y <a href="https://support.google.com/pixelphone/answer/16267668?hl=es" target="_blank" rel="noopener noreferrer">copia de seguridad</a>; <a href="https://support.google.com/store/answer/2462844?hl=es" target="_blank" rel="noopener noreferrer">países donde vende el Pixel</a>, y <a href="https://support.google.com/accessibility/android/answer/9158064?hl=es" target="_blank" rel="noopener noreferrer">Transcripción instantánea</a>.</li>
+      <li>Microsoft: <a href="https://support.microsoft.com/es-es/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc" target="_blank" rel="noopener noreferrer">escritura por voz</a>, <a href="https://support.microsoft.com/es-es/accessibility/windows/use-live-captions-to-better-understand-audio" target="_blank" rel="noopener noreferrer">subtítulos en directo</a> y <a href="https://support.microsoft.com/es-es/word/transcribe-your-recordings" target="_blank" rel="noopener noreferrer">Transcribir en Word</a>.</li>
+      <li><a href="https://lmstudio.ai/docs/bionic/voice-input" target="_blank" rel="noopener noreferrer">LM Studio: voz en Bionic</a>, <a href="https://docs.ollama.com/capabilities/audio" target="_blank" rel="noopener noreferrer">Ollama: audio</a> con sus <a href="https://docs.ollama.com/api/openai-compatibility" target="_blank" rel="noopener noreferrer">límites</a>, y <a href="https://www.audacityteam.org/download/openvino/" target="_blank" rel="noopener noreferrer">Audacity: complementos OpenVINO</a>.</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-local-sin-internet/">IA local en español</a>: qué más puedes hacer en tu PC sin conexión y qué programa elegir.</li>
+      <li><a href="/blog/anythingllm-chatear-con-pdf/">Chatear con tus PDF sin subirlos</a>: cuando ya tienes el texto y quieres hacerle preguntas.</li>
+      <li><a href="/blog/2026-07-25-ia-local-oculta-datos/">Ocultar datos personales con Presidio</a>: para quitar nombres y teléfonos antes de pasar un texto a una IA en la nube.</li>
+    </ul>
+
+  </Articulo>
+
+</BaseLayout>
