@@ -16,6 +16,16 @@ Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente ori
   `/comunidad/hilo/` y `/login/` llevan a `/blog/`. La web no recoge emails: `scripts/seo_preflight.py` da error si
   alguien vuelve a poner un formulario de suscripción.
 
+## 21-12-2026: guía «Cómo quitar Gemini del móvil Android»
+
+- Encargo suelto aprobado por Jordi (21-12-2026), rama `agente/gemini-quitar-movil`: `/blog/quitar-gemini-movil/`, la primera
+  pieza del directorio (`docs/plan-directorio-ia.md`, en el mismo pull request). Enlazada desde el apartado de Android de
+  `/blog/como-quitar-la-ia/` y desde `/blog/gemini-android-auto/`, sin tocar sus títulos.
+- Para el repaso del día 20: la ayuda de Google se contradice sobre volver al Asistente (16938321 y el anuncio de la comunidad
+  396052272 dicen que no; 14554984 y 14579631 aún dan los pasos, igual que Xiaomi KA-1041691).
+- Sin confirmar, y por eso fuera o dicho en la guía: pasos oficiales de Xiaomi para Redmi y POCO; en qué móviles se puede
+  desinstalar la app si venía de fábrica; qué hacen el reloj y los auriculares si se elige «Ninguna».
+
 ## 21-12-2026: vuelve la guía de NotebookLM
 
 - Encargo suelto aprobado por Jordi (21-12-2026), rama `agente/notebooklm-vuelve`. `/blog/notebooklm-guia-2026/` vuelve a

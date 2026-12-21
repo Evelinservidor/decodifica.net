@@ -461,5 +461,13 @@
     "etiqueta": "Gratis",
     "fondo": "azul",
     "alt": "Logo de Vibe, un programa gratuito para pasar un audio a texto en tu ordenador, sin internet"
+  },
+  "quitar-gemini-movil": {
+    "plantilla": "herramienta",
+    "logos": ["gemini"],
+    "gancho": "Borrar la app *no basta*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "azul",
+    "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
   }
 }
