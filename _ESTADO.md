@@ -486,7 +486,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   Salud: `/blog/` ya no repite el título de la portada. Informe: `docs/repaso-mensual/2026-12.md`. **Próximas en
   caducar:** Gemini en Android Auto el 30-12; LM Studio y Claude Skills el 06-01. Pendiente: presentaciones, Qwen y GLM,
   y la herramienta Planes gratis de IA (datos del 07-12).
-- **21-12-2026 (semana 10 del plan SEO, grupo B):** rama `agente/2026-12-21`, pull request @@PR@@ (espera a Jordi). El
+- **21-12-2026 (semana 10 del plan SEO, grupo B):** rama `agente/2026-12-21`, pull request #118 (espera a Jordi). El
   informe de Google llegó a tiempo (datos hasta el 18-12): 237 clics y 33.545 apariciones en 28 días; 69 de 72 páginas en
   Google (fuera: `chatgpt-vs-claude`, `notebooklm-vs-perplexity` y `qwen-code`). El del vigía llegó hacia las 21:00.
   - **Nuevo (grupo B):** `transcribir-audio-sin-internet` («Transcribir audio a texto sin internet, gratis y en tu PC»; n.º
