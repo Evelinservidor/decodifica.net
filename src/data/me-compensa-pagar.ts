@@ -44,6 +44,8 @@ export interface PlanPago {
   mes: number;
   moneda: 'US$' | '€';
   nota?: string;
+  /** El precio al mes es el de la App Store de España: su web no enseña el de pagar mes a mes. */
+  soloTienda?: boolean;
   anual?: string;
   /** Lo que sale en «Compras dentro de la app» de la App Store. */
   appEs?: string;
@@ -211,7 +213,7 @@ export const ias: Ia[] = [
     id: 'perplexity',
     nombre: 'Perplexity',
     planes: [
-      { id: 'pro', nombre: 'Perplexity Pro', mes: 22, moneda: '€', nota: 'en la App Store; el de su web no lo hemos podido leer', appEs: '22,00 €', appMx: '399 MXN' },
+      { id: 'pro', nombre: 'Perplexity Pro', mes: 22, moneda: '€', soloTienda: true, nota: 'su web solo enseña el precio con pago anual', anual: '17 US$ al mes', appEs: '22,00 €', appMx: '399 MXN' },
     ],
     limite: 'Búsquedas básicas «prácticamente ilimitadas»; 3 búsquedas Pro al día; archivos con cupo semanal, sin cifra.',
     tareas: {
@@ -278,7 +280,7 @@ export function evaluar(ia: Ia, marcadas: Marcadas): Resultado {
 const numero = (n: number) => n.toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 });
 /** Los precios en euros son los de España; en otros países pueden ser otros. */
 export const cifra = (p: PlanPago) => `${numero(p.mes)}\u00a0${p.moneda}`;
-export const precio = (p: PlanPago) => `${cifra(p)} al mes${p.moneda === '€' ? ' en España' : ''}`;
+export const precio = (p: PlanPago) => `${cifra(p)} al mes${p.soloTienda ? ' en la App Store de España' : p.moneda === '€' ? ' en España' : ''}`;
 export const alAnio = (p: PlanPago) => `${numero(p.mes * 12)}\u00a0${p.moneda}`;
 export const lista = (n: string[], y = 'y') => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} ${y} ${n[n.length - 1]}`);
 
@@ -367,11 +369,11 @@ export function consejo(marcadas: Marcadas, elegida = ''): { titular: string; te
     }
     if (r.veredicto === 'paga' && r.plan) return { titular: `Con ${n}, para eso te hace falta ${r.plan.nombre}`, texto: `Cuesta ${precio(r.plan)}. El gratis no llega para ${que('paga', 'duda')}. ${r.siguiente ? `${avisoSube(r)} ` : ''}Antes de pagar, mira abajo si otra IA te lo da gratis.` };
     if (r.veredicto === 'duda') return { titular: `Con ${n}, no se puede asegurar`, texto: `Sus páginas oficiales no dejan claro si el gratis incluye ${que('duda')}. ${r.plan ? `Con ${planYPrecio(r.plan)}, sí.` : 'Compruébalo en el gratis antes de pagar nada.'}` };
-    return { titular: `${n} no cubre todo lo que marcas, ni pagando`, texto: `En los planes que hemos mirado no entra ${que('no')}. Mira las demás.` };
+    return { titular: `${n} no cubre todo lo que marcas, ni pagando`, texto: `En los planes que hemos mirado falta esto: ${que('no')}. Mira las demás.` };
   }
 
   if (de('basta').length) return { titular: 'No te hace falta pagar', texto: `Según lo que publica cada empresa, para lo que marcas te basta el plan gratis de ${nombres(de('basta'))}.${supuesto(de('basta'))}` };
-  if (de('prueba').length) return { titular: 'Empieza gratis: todavía no pagues', texto: `El plan gratis de ${nombres(de('prueba'))} trae todo lo que marcas, pero la empresa no publica cuánto te deja hacer. Úsalo un par de semanas y paga solo si el límite te corta a menudo.` };
+  if (de('prueba').length) return { titular: 'Empieza gratis: todavía no pagues', texto: `El plan gratis de ${nombres(de('prueba'))} trae todo lo que marcas, pero ${de('prueba').length > 1 ? 'esas empresas no publican cuánto te dejan' : 'la empresa no publica cuánto te deja'} hacer. Úsalo un par de semanas y paga solo si el límite te corta a menudo.` };
   const pagar = de('paga');
   if (pagar.length) {
     const primera = pagar[0];
@@ -441,6 +443,7 @@ export const fuentes: { nombre: string; url: string }[] = [
   { nombre: 'Mistral: precios', url: 'https://mistral.ai/pricing/' },
   { nombre: 'Mistral: límites de Vibe para programar', url: 'https://docs.mistral.ai/vibe/code/web/limits-and-lifecycle' },
   { nombre: 'Perplexity: qué plan elegir', url: 'https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you' },
+  { nombre: 'Perplexity: precios (en español)', url: 'https://www.perplexity.ai/pro' },
   { nombre: 'Perplexity: qué es Perplexity Pro', url: 'https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro' },
   { nombre: 'Perplexity: investigación profunda (en español)', url: 'https://www.perplexity.ai/help-center/es/articles/10738684-que-es-el-modo-research' },
   { nombre: 'Perplexity: carga de archivos (en español)', url: 'https://www.perplexity.ai/help-center/es/articles/10354807-carga-de-archivos' },

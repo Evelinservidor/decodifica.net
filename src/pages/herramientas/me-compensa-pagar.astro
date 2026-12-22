@@ -101,8 +101,8 @@ const planes = ias.flatMap((ia) => ia.planes);
           {planes.map((p) => (
             <tr>
               <td><strong>{p.nombre}</strong></td>
-              <td>{p.id === 'pro' && p.nombre.startsWith('Perplexity') ? 'No lo hemos podido leer' : <>{cifra(p)}{(p.moneda === '€' || p.nota) && <small> · {[p.moneda === '€' && 'España', p.nota].filter(Boolean).join(', ')}</small>}</>}</td>
-              <td>{p.id === 'pro' && p.nombre.startsWith('Perplexity') ? '—' : alAnio(p)}</td>
+              <td>{p.soloTienda ? 'Solo enseña el del pago anual' : <>{cifra(p)}{(p.moneda === '€' || p.nota) && <small> · {[p.moneda === '€' && 'España', p.nota].filter(Boolean).join(', ')}</small>}</>}</td>
+              <td>{p.soloTienda ? '—' : alAnio(p)}</td>
               <td>{p.anual ?? '—'}</td>
               <td>{p.appEs ?? '—'}</td>
               <td>{p.appMx ?? '—'}</td>
