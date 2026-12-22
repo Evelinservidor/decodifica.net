@@ -469,5 +469,60 @@
     "etiqueta": "Ayuda oficial",
     "fondo": "azul",
     "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+  },
+  "claude-design-que-es": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude"
+    ],
+    "gancho": "Tu cartel, *sin saber diseñar*",
+    "etiqueta": "En el plan gratis",
+    "fondo": "naranja",
+    "alt": "Logo de Claude sobre fondo naranja: guía de Claude Design, qué es, qué incluye gratis y cómo hacer un cartel paso a paso"
+  },
+  "tiktok-entrenar-ia-videos": {
+    "plantilla": "herramienta",
+    "logos": [
+      "tiktok"
+    ],
+    "gancho": "¿Puedes decir *que no*?",
+    "etiqueta": "España y Latam",
+    "fondo": "noche",
+    "alt": "Logo de TikTok sobre fondo oscuro: guía sobre los términos del 14 de enero de 2027 y el uso de tus vídeos para entrenar su IA"
+  },
+  "ordenador-para-ia-local": {
+    "plantilla": "herramienta",
+    "casillas": [
+      "8 GB: modelos pequeños",
+      "16 GB: para empezar bien",
+      "32 GB: modelos medianos"
+    ],
+    "gancho": "¿Tu PC *puede* con la IA?",
+    "etiqueta": "Sin internet",
+    "fondo": "verde",
+    "alt": "Tarjeta con tres casillas: 8 GB, modelos pequeños; 16 GB, para empezar bien; 32 GB, modelos medianos"
+  },
+  "ia-movil-sin-internet": {
+    "plantilla": "herramienta",
+    "logos": [
+      "ai-edge-gallery",
+      "anythingllm",
+      "locally-ai"
+    ],
+    "gancho": "IA en *modo avión*",
+    "etiqueta": "Android y iPhone",
+    "fondo": "verde",
+    "alt": "Logos de Google AI Edge Gallery, AnythingLLM y Locally AI, tres aplicaciones para usar IA en el móvil sin conexión"
+  },
+  "claude-o-gemini": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude",
+      "gemini"
+    ],
+    "gancho": "Cuál abrir *para cada tarea*",
+    "etiqueta": "Comparativa",
+    "fondo": "verde",
+    "alt": "Logos de Claude y Gemini, los dos asistentes de IA que compara la guía por tareas, precio y privacidad"
   }
 }

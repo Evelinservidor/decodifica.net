@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 21 de diciembre de 2026.
+Última actualización: 22 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -15,6 +15,16 @@ Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente ori
 - 07-12-2026: boletín eliminado del todo (decisión de Jordi). `/newsletter/` lleva a la portada; `/comunidad/`,
   `/comunidad/hilo/` y `/login/` llevan a `/blog/`. La web no recoge emails: `scripts/seo_preflight.py` da error si
   alguien vuelve a poner un formulario de suscripción.
+
+## 22-12-2026: cinco guías nuevas
+
+- Encargo suelto, publicadas con el sí de Jordi (22-12-2026), pull requests #121 a #125: `/blog/claude-design-que-es/`,
+  `/blog/tiktok-entrenar-ia-videos/`, `/blog/ordenador-para-ia-local/`, `/blog/ia-movil-sin-internet/` y
+  `/blog/claude-o-gemini/`. Enlazadas desde sus guías pilar, la calculadora de IA local y ChatGPT vs Claude. No repetirlas.
+- Repasar: `claude-o-gemini` el 31-12-2026 (acaba el plan gratis de Google para universitarios) y `tiktok-entrenar-ia-videos`
+  el 14-01-2027 (entran en vigor los términos).
+- Pendiente de mirar en la calculadora: dice que LM Studio no publica memoria por modelo (sus fichas dan un mínimo) y usa para
+  Gemma 4 E2B y E4B la cifra de las versiones para Mac.
 
 ## 21-12-2026: guía «Cómo quitar Gemini del móvil Android»
 
