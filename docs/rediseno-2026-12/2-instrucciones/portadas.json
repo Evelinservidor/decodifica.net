@@ -1,0 +1,145 @@
+[
+ {
+  "slug": "claude-design-que-es",
+  "encuadre": "pared",
+  "rotulo": "Claude Design está en el plan gratis de Claude",
+  "frase": "El ejemplo es el cartel de una cena de vecinos",
+  "alt": "Dibujo: una mano sujeta un móvil en el que Claude ha hecho el cartel de una cena; al lado, el mismo cartel, ya en la puerta de la nevera",
+  "recorte": [800, 130, 790],
+  "escena": [
+   {"pieza": "nevera", "x": 1080, "y": 1230, "tamano": 1.15},
+   {"pieza": "nota", "x": 884, "y": 476, "giro": -5, "dibujo": "casa"},
+   {"pieza": "iman", "x": 878, "y": 282},
+   {"pieza": "nota", "x": 1336, "y": 930, "giro": 5},
+   {"pieza": "cartel", "x": 1140, "y": 884, "tamano": 1.25, "giro": 3, "palabra": "CENA"},
+   {"pieza": "iman", "x": 1164, "y": 392, "tamano": 1.2},
+   {"pieza": "movil-en-mano", "x": 420, "y": 700, "tamano": 1.05, "giro": -6, "dentro": {"pantalla": "lienzo", "logos": ["claude"], "palabra": "CENA"}}
+  ]
+ },
+ {
+  "slug": "claude-o-gemini",
+  "encuadre": "panel",
+  "rotulo": "Claude o Gemini, tarea por tarea",
+  "frase": "elige Claude si trabajas con documentos largos o quieres que conteste tus correos de Gmail desde el chat; elige Gemini si quieres estudiar con cuestionarios, investigar con informes, crear imágenes o manejar un móvil Android con la voz",
+  "alt": "Dibujo: el mando giratorio de una lavadora. Hacia el lado de Claude, un correo y un documento; hacia el lado de Gemini, una imagen y un móvil",
+  "recorte": [360, -20, 880],
+  "escena": [
+   {"pieza": "panel-lavadora", "x": 800, "y": 410, "logos": ["claude", "gemini"]}
+  ]
+ },
+ {
+  "slug": "ia-movil-sin-internet",
+  "encuadre": "interior",
+  "rotulo": "Pon el modo avión y pregúntale algo",
+  "frase": "Si contesta, está funcionando dentro del teléfono",
+  "alt": "Dibujo: un móvil con el modo avión encendido, apoyado en la mesita de un avión, junto a la ventanilla. En la pantalla, tres aplicaciones: Locally AI, AnythingLLM y Google AI Edge Gallery",
+  "recorte": [560, 30, 860],
+  "escena": [
+   {"pieza": "ventanilla", "x": 390, "y": 372, "tamano": 1.2},
+   {"pieza": "bandeja-avion", "x": 1090, "y": 812},
+   {"pieza": "taza", "x": 1370, "y": 762, "tamano": 1.2},
+   {"pieza": "movil", "x": 930, "y": 792, "tamano": 1.12, "giro": -7, "pantalla": "avion", "logos": ["locally-ai", "anythingllm", "ai-edge-gallery"]}
+  ]
+ },
+ {
+  "slug": "ordenador-para-ia-local",
+  "encuadre": "despiece",
+  "rotulo": "Basta un ordenador normal con 16 GB de memoria",
+  "frase": "para usar IA sin internet basta un ordenador normal con 16 GB de memoria RAM",
+  "alt": "Dibujo: un portátil desmontado por capas. Entre el teclado y la base queda la memoria, con el rótulo 16 GB",
+  "recorte": [330, 40, 880],
+  "escena": [
+   {"pieza": "portatil-despiezado", "x": 800, "y": 470, "palabra": "16 GB"}
+  ]
+ },
+ {
+  "slug": "tiktok-entrenar-ia-videos",
+  "encuadre": "suelo",
+  "rotulo": "Qué cambia el 14 de enero",
+  "frase": "No hemos encontrado ningún botón para apagarlo",
+  "alt": "Dibujo: una caja de cartón con el logotipo de TikTok, llena de vídeos, y uno que se ha quedado fuera. En la pared, un calendario marca el 14 de enero",
+  "suelo": 805,
+  "recorte": [170, 40, 860],
+  "escena": [
+   {"pieza": "calendario", "x": 1410, "y": 74, "tamano": 1.05, "dia": "14", "mes": "ENE"},
+   {"pieza": "caja", "x": 560, "apoya": "suelo", "tamano": 1.1, "logos": ["tiktok"], "dentro": [
+     {"pieza": "video", "x": -170, "y": 130, "giro": -15},
+     {"pieza": "video", "x": 170, "y": 110, "giro": 12},
+     {"pieza": "video", "x": 4, "y": 60, "giro": -3}
+   ]},
+   {"pieza": "video", "x": 1310, "apoya": "suelo", "tamano": 1.05, "giro": 9, "color": true}
+  ]
+ },
+ {
+  "slug": "quitar-gemini-movil",
+  "encuadre": "cerca",
+  "rotulo": "Borrar la app no basta",
+  "frase": "elige Ninguna u otro asistente",
+  "alt": "Dibujo: una mano saca del costado de un móvil una tarjeta con el logotipo de Gemini. En la pantalla queda el hueco",
+  "recorte": [560, 0, 860],
+  "escena": [
+   {"pieza": "tarjeta-sim", "nombre": "tarjeta", "x": 1105, "y": 430, "tamano": 1.35, "logos": ["gemini"]},
+   {"pieza": "movil", "x": 330, "y": 1130, "tamano": 1.7, "pantalla": "hueco"},
+   {"pieza": "mano-pellizca", "toca": "tarjeta.borde", "desde": "derecha", "tamano": 1.15}
+  ]
+ },
+ {
+  "slug": "transcribir-audio-sin-internet",
+  "encuadre": "mesa",
+  "rotulo": "Arrastras el archivo y te da el texto",
+  "frase": "A partir de ahí, el audio se queda en tu equipo",
+  "alt": "Dibujo: un micrófono y un portátil sobre una mesa. En la pantalla, con el logotipo de Vibe, el sonido se convierte en renglones de texto. Delante, el cable de internet está desenchufado",
+  "suelo": 706,
+  "recorte": [560, 0, 880],
+  "escena": [
+   {"pieza": "microfono", "x": 300, "apoya": "suelo", "tamano": 1.12},
+   {"pieza": "portatil", "x": 930, "apoya": "suelo", "tamano": 1.12, "pantalla": "onda-texto", "logos": ["vibe"]},
+   {"pieza": "cable-de-red", "x": 520, "y": 816, "tamano": 1.05}
+  ]
+ },
+ {
+  "slug": "quitar-muse-whatsapp",
+  "encuadre": "pared",
+  "rotulo": "Cómo desconectar Muse de WhatsApp",
+  "frase": "abre el chat con tu agente en WhatsApp, toca la foto del agente y toca Desconectar",
+  "alt": "Dibujo: una mano desenchufa de un móvil con WhatsApp el cable de un cargador que lleva el logotipo de Muse",
+  "recorte": [415, -60, 1010],
+  "escena": [
+   {"pieza": "movil", "x": 560, "y": 506, "tamano": 0.8, "pantalla": "lista", "logos": ["whatsapp"]},
+   {"pieza": "cargador", "x": 1220, "y": 300, "tamano": 1.35, "logos": ["muse"]},
+   {"cable": "M560 720C560 880 760 920 900 840C1060 740 1000 520 1190 420", "ancho": 34},
+   {"pieza": "conector", "x": 560, "y": 552},
+   {"pieza": "mano-pellizca", "x": 560, "y": 686, "desde": "abajo", "tamano": 0.95, "abre": 96}
+  ]
+ },
+ {
+  "slug": "muse-meta-que-es",
+  "encuadre": "suelo",
+  "rotulo": "Te pide permiso antes de actuar",
+  "frase": "Antes de enviar un correo o comprar algo te pide aprobación",
+  "alt": "Dibujo: de una caja con el logotipo de Muse salen tres brazos con un sobre, un calendario y una bolsa de la compra. Al lado, una persona tiene el dedo sobre un botón",
+  "suelo": 840,
+  "recorte": [120, 10, 880],
+  "escena": [
+   {"pieza": "caja", "x": 540, "apoya": "suelo", "tamano": 1.0, "logos": ["muse"], "dentro": [
+     {"pieza": "mano-pellizca", "x": -190, "y": -300, "giro": 70, "tamano": 0.5, "largo": 330, "manga_negra": false, "agarra": {"pieza": "sobre", "x": -34, "y": -44, "giro": -10}},
+     {"pieza": "mano-pellizca", "x": 262, "y": -282, "giro": 112, "tamano": 0.5, "largo": 330, "manga_negra": false, "agarra": {"pieza": "bolsa", "x": 62, "y": -26, "tamano": 0.9}},
+     {"pieza": "mano-pellizca", "x": 22, "y": -240, "giro": 92, "tamano": 0.5, "largo": 250, "manga_negra": false, "agarra": {"pieza": "calendario", "x": 0, "y": -172, "tamano": 0.62, "dia": "7", "mes": "DIC"}}
+   ]},
+   {"pieza": "boton", "x": 1290, "apoya": "suelo", "tamano": 1.15},
+   {"pieza": "mano-pulsa", "toca": "boton.arriba", "desde": "arriba", "tamano": 0.95}
+  ]
+ },
+ {
+  "slug": "como-quitar-la-ia",
+  "encuadre": "panel",
+  "rotulo": "¿Qué IA se puede quitar?",
+  "frase": "cada fila dice qué tocar",
+  "alt": "Dibujo: un cuadro de luces con un interruptor para cada IA. Los de Gemini y Copilot están bajados, el de Muse a medias y el de WhatsApp sigue subido, con un candado. Un dedo baja el de Gemini",
+  "recorte": [430, 40, 840],
+  "escena": [
+   {"pieza": "cuadro-de-luces", "x": 830, "y": 440, "tamano": 1.12, "logos": ["gemini", "copilot", "muse", "whatsapp"], "estados": ["si", "si", "medias", "no"]},
+   {"pieza": "mano-pulsa", "x": 664, "y": 372, "desde": "arriba-izquierda", "tamano": 1.0}
+  ]
+ }
+]

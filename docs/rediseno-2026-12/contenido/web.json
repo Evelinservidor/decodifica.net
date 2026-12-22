@@ -1,0 +1,1370 @@
+{
+ "nombre": "Decodifica",
+ "menu": [
+  {
+   "href": "/blog/",
+   "texto": "Guías"
+  },
+  {
+   "href": "/herramientas/",
+   "texto": "Herramientas"
+  },
+  {
+   "href": "/recursos/",
+   "texto": "Recursos"
+  }
+ ],
+ "menu_movil_extra": {
+  "href": "/empieza/",
+  "texto": "Empieza por tu tarea"
+ },
+ "buscar": {
+  "href": "/blog/#buscar",
+  "texto": "Buscar guías",
+  "placeholder": "Busca una herramienta o una tarea…"
+ },
+ "portada": {
+  "h1": "Guías de IA práctica en español",
+  "bajada": "Qué es cada herramienta, cuánto cuesta y cómo se usa. Con fuentes oficiales y sin relleno.",
+  "secciones": [
+   "Empieza aquí",
+   "Lo último",
+   "Más guías",
+   "Lo más leído",
+   "Explora por tema",
+   "Herramientas gratis"
+  ],
+  "pilares": [
+   {
+    "href": "/blog/claude-ia-que-es-gratis/",
+    "grupo": "Claude en español",
+    "titulo": "Claude: guía completa, gratis y planes",
+    "texto": "Qué incluye gratis, cuánto cuestan los planes y cómo pedirle las cosas."
+   },
+   {
+    "href": "/blog/ia-local-sin-internet/",
+    "grupo": "IA en tu ordenador",
+    "titulo": "IA local en tu PC, sin internet",
+    "texto": "Qué programa elegir, qué ordenador hace falta y qué hace sin conexión."
+   },
+   {
+    "href": "/herramientas/generador-prompts/",
+    "grupo": "Prompts",
+    "titulo": "Generador de prompts y cómo escribirlos",
+    "texto": "Crea un prompt claro en un minuto y aprende con 5 ejemplos."
+   },
+   {
+    "href": "/blog/como-quitar-la-ia/",
+    "grupo": "Quitar la IA",
+    "titulo": "Qué IA se puede quitar de verdad",
+    "texto": "WhatsApp, Gmail, Google, Chrome y Android: qué se apaga y qué no."
+   }
+  ],
+  "ultimo": "claude-design-que-es",
+  "ultimos": [
+   "claude-o-gemini",
+   "ia-movil-sin-internet",
+   "ordenador-para-ia-local",
+   "tiktok-entrenar-ia-videos"
+  ],
+  "mas_guias": [
+   "quitar-gemini-movil",
+   "transcribir-audio-sin-internet",
+   "quitar-muse-whatsapp",
+   "muse-meta-que-es"
+  ],
+  "mas_leido": [
+   "quitar-muse-whatsapp",
+   "lm-studio-que-es-como-usar",
+   "gemini-android-auto",
+   "ia-local-sin-internet",
+   "prompts-para-claude"
+  ],
+  "temas": [
+   {
+    "href": "/blog/?tema=chatbots",
+    "nombre": "Chatbots y asistentes",
+    "guias": "15 guías"
+   },
+   {
+    "href": "/blog/?tema=local",
+    "nombre": "IA en tu ordenador",
+    "guias": "12 guías"
+   },
+   {
+    "href": "/blog/?tema=automatizar",
+    "nombre": "Agentes y automatización",
+    "guias": "6 guías"
+   },
+   {
+    "href": "/blog/?tema=oficina",
+    "nombre": "Trabajo y día a día",
+    "guias": "12 guías"
+   },
+   {
+    "href": "/blog/?tema=crear",
+    "nombre": "Imagen, vídeo y webs",
+    "guias": "3 guías"
+   }
+  ],
+  "herramientas": [
+   {
+    "href": "/herramientas/generador-prompts/",
+    "titulo": "Generador de prompts",
+    "texto": "Ordena tu petición: tarea, contexto y resultado."
+   },
+   {
+    "href": "/herramientas/comparador/",
+    "titulo": "Comparador de IA",
+    "texto": "Pon dos o tres herramientas frente a frente."
+   },
+   {
+    "href": "/herramientas/preflight-datos/",
+    "titulo": "¿Puedo subir estos datos?",
+    "texto": "Revisa el riesgo antes de usar una IA."
+   },
+   {
+    "href": "/empieza/",
+    "titulo": "Empieza por tu tarea",
+    "texto": "5 procesos y 32 fichas de herramientas."
+   }
+  ],
+  "otros_enlaces": [
+   {
+    "href": "/blog/",
+    "texto": "Todas las guías →"
+   },
+   {
+    "href": "/herramientas/",
+    "texto": "Ver todas →"
+   }
+  ]
+ },
+ "pie": {
+  "texto": "Guías de IA práctica en español, con fuentes oficiales. Jordi revisa cada artículo antes de publicarlo.",
+  "columnas": [
+   {
+    "titulo": "Web",
+    "enlaces": [
+     {
+      "href": "/blog/",
+      "texto": "Guías"
+     },
+     {
+      "href": "/herramientas/",
+      "texto": "Herramientas IA"
+     },
+     {
+      "href": "/recursos/",
+      "texto": "Recursos IA"
+     },
+     {
+      "href": "/empieza/",
+      "texto": "Empieza por tu tarea"
+     },
+     {
+      "href": "/sobre/",
+      "texto": "Quiénes somos"
+     },
+     {
+      "href": "/contacto/",
+      "texto": "Contacto"
+     }
+    ]
+   },
+   {
+    "titulo": "Seguir",
+    "enlaces": [
+     {
+      "href": "https://www.facebook.com/Decodificaia",
+      "texto": "Facebook"
+     },
+     {
+      "href": "https://www.tiktok.com/@decodificalaia",
+      "texto": "TikTok"
+     },
+     {
+      "href": "https://bsky.app/profile/jc-ia.bsky.social",
+      "texto": "Bluesky"
+     },
+     {
+      "href": "/rss.xml",
+      "texto": "RSS"
+     },
+     {
+      "href": "mailto:hola@decodifica.net",
+      "texto": "hola@decodifica.net"
+     }
+    ]
+   }
+  ],
+  "legal": [
+   {
+    "href": "/aviso-legal/",
+    "texto": "Aviso legal"
+   },
+   {
+    "href": "/privacidad/",
+    "texto": "Privacidad"
+   },
+   {
+    "href": "/cookies/",
+    "texto": "Cookies"
+   }
+  ],
+  "copyright": "© 2026 Decodifica. IA práctica, sin ruido."
+ },
+ "guias": [
+  {
+   "slug": "claude-design-que-es",
+   "href": "/blog/claude-design-que-es/",
+   "titulo": "Claude Design: qué es, si es gratis y cómo se usa",
+   "descripcion": "Claude Design está en el plan gratis de Claude. Dónde se abre ahora, cómo pedirle un cartel o una invitación, cómo descargarlo y qué no te deja hacer sin pagar.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 dic 2026",
+   "minutos": "7 min",
+   "buscar": "claude design: que es, si es gratis y como se usa claude design esta en el plan gratis de claude. donde se abre ahora, como pedirle un cartel o una invitacion, como descargarlo y que no te deja hacer sin pagar. claude design claude design es gratis claude design como usar claude design como acceder claude design precio carteles con ia anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: Claude Design es la parte de Claude que hace diseños (un cartel, una invitación, un folleto de una página, la maqueta de una web) a partir de lo que le escribes, y es gratis: está en el plan Free . No hay que instalar nada ni entrar en otra web: se lo pides a Claude en cualquier chat. Sin pagar puedes crear el diseño, retocarlo y descargarlo en PDF, pero gasta del mismo límite de uso que tus chats y, según la ayuda oficial, el plan gratis no permite compartir un diseño con un enlace .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Tu cartel, *sin saber diseñar*",
+    "etiqueta": "En el plan gratis",
+    "fondo": "naranja",
+    "alt": "Logo de Claude sobre fondo naranja: guía de Claude Design, qué es, qué incluye gratis y cómo hacer un cartel paso a paso"
+   }
+  },
+  {
+   "slug": "claude-o-gemini",
+   "href": "/blog/claude-o-gemini/",
+   "titulo": "Claude o Gemini: cuál elegir según para qué",
+   "descripcion": "Claude o Gemini por tareas: correos, PDF, estudiar, hojas de cálculo y móvil. Qué da gratis cada uno, precios en España y Latinoamérica y privacidad.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 dic 2026",
+   "minutos": "11 min",
+   "buscar": "claude o gemini: cual elegir segun para que claude o gemini por tareas: correos, pdf, estudiar, hojas de calculo y movil. que da gratis cada uno, precios en espana y latinoamerica y privacidad. claude o gemini claude vs gemini claude o gemini para estudiar claude o gemini gratis claude gratis gemini gratis comparativa ia chatbots y asistentes",
+   "en_resumen": "En resumen: con el plan gratis, elige Claude si trabajas con documentos largos o quieres que conteste tus correos de Gmail desde el chat; elige Gemini si quieres estudiar con cuestionarios, investigar con informes, crear imágenes o manejar un móvil Android con la voz. Para un correo suelto o una hoja de cálculo sencilla sirven los dos. Los dos tienen límites en el plan gratis y ninguno publica cuántos mensajes da. Si vas a pagar, el plan más barato es el de Google (4,99 € al mes en España).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude",
+     "gemini"
+    ],
+    "gancho": "Cuál abrir *para cada tarea*",
+    "etiqueta": "Comparativa",
+    "fondo": "verde",
+    "alt": "Logos de Claude y Gemini, los dos asistentes de IA que compara la guía por tareas, precio y privacidad"
+   }
+  },
+  {
+   "slug": "ia-movil-sin-internet",
+   "href": "/blog/ia-movil-sin-internet/",
+   "titulo": "IA sin internet en el móvil: qué app usar y qué necesitas",
+   "descripcion": "Qué aplicaciones de IA funcionan sin internet en Android y iPhone, cuánta memoria pide cada modelo, cuánto ocupa y qué no hace bien. Sin APK de terceros.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 dic 2026",
+   "minutos": "8 min",
+   "buscar": "ia sin internet en el movil: que app usar y que necesitas que aplicaciones de ia funcionan sin internet en android y iphone, cuanta memoria pide cada modelo, cuanto ocupa y que no hace bien. sin apk de terceros. ia sin internet ia local android ia local iphone google ai edge gallery anythingllm mobile locally ai pocketpal ai gemma 4 ia en tu ordenador",
+   "en_resumen": "En resumen: sí, puedes usar una IA sin internet en el móvil, gratis y desde la tienda oficial. En Android, lo más sencillo es AnythingLLM : está en español y te dice qué modelo le va bien a tu teléfono. En iPhone, Locally AI , también en español. Cuenta con 6 GB de memoria RAM o más , que es lo que pide PocketPal, otra de estas aplicaciones, y con entre 1 y 5 GB libres. Sirve para redactar, resumir o traducir; no para consultar datos ni noticias.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "ai-edge-gallery",
+     "anythingllm",
+     "locally-ai"
+    ],
+    "gancho": "IA en *modo avión*",
+    "etiqueta": "Android y iPhone",
+    "fondo": "verde",
+    "alt": "Logos de Google AI Edge Gallery, AnythingLLM y Locally AI, tres aplicaciones para usar IA en el móvil sin conexión"
+   }
+  },
+  {
+   "slug": "ordenador-para-ia-local",
+   "href": "/blog/ordenador-para-ia-local/",
+   "titulo": "Qué ordenador necesitas para usar IA local sin internet",
+   "descripcion": "Portátil de 8 o 16 GB, PC con tarjeta gráfica o Mac: qué modelos de IA te caben, con las cifras oficiales de Google, OpenAI, LM Studio y Ollama.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 dic 2026",
+   "minutos": "9 min",
+   "buscar": "que ordenador necesitas para usar ia local sin internet portatil de 8 o 16 gb, pc con tarjeta grafica o mac: que modelos de ia te caben, con las cifras oficiales de google, openai, lm studio y ollama. que ordenador necesito para ia local requisitos ia local ram para ia local tarjeta grafica ia npu copilot+ pc mac ia local laptop ia local ia en tu ordenador",
+   "en_resumen": "En resumen: para usar IA sin internet basta un ordenador normal con 16 GB de memoria RAM , que es lo que recomienda LM Studio. Con 8 GB también se puede, pero solo con modelos pequeños. La tarjeta gráfica no es obligatoria: sirve para que vaya más rápido, y lo que cuenta es su memoria. En un Mac con chip M, la memoria es una sola y hace las dos funciones. Si aún no sabes qué programa usar, empieza por la guía de IA local sin internet .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "casillas": [
+     "8 GB: modelos pequeños",
+     "16 GB: para empezar bien",
+     "32 GB: modelos medianos"
+    ],
+    "gancho": "¿Tu PC *puede* con la IA?",
+    "etiqueta": "Sin internet",
+    "fondo": "verde",
+    "alt": "Tarjeta con tres casillas: 8 GB, modelos pequeños; 16 GB, para empezar bien; 32 GB, modelos medianos"
+   }
+  },
+  {
+   "slug": "tiktok-entrenar-ia-videos",
+   "href": "/blog/tiktok-entrenar-ia-videos/",
+   "titulo": "TikTok podrá entrenar su IA con tus vídeos: qué hacer",
+   "descripcion": "Es verdad: los términos nuevos de TikTok entran en vigor el 14 de enero de 2027. No hay botón para apagarlo, pero en España puedes oponerte. Los pasos.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-12-22",
+   "fecha_texto": "22 dic 2026",
+   "minutos": "7 min",
+   "buscar": "tiktok podra entrenar su ia con tus videos: que hacer es verdad: los terminos nuevos de tiktok entran en vigor el 14 de enero de 2027. no hay boton para apagarlo, pero en espana puedes oponerte. los pasos. tiktok entrenar ia tiktok 14 de enero de 2027 evitar que tiktok use mis videos nuevos terminos de tiktok tiktok politica de privacidad quitar ia tiktok trabajo y dia a dia",
+   "en_resumen": "En resumen: es verdad. Los términos de TikTok que entran en vigor el 14 de enero de 2027 le permiten usar lo que publicas para entrenar su inteligencia artificial, también en España . No hemos encontrado ningún botón para apagarlo. Lo que sí puedes hacer depende de dónde vivas: en España tienes derecho a presentar una objeción con un formulario oficial; en Latinoamérica depende del país: Brasil tiene ese derecho reconocido por escrito y, en la versión para México, TikTok solo dice que «puede» que lo tengas. Los vídeos siguen siendo tuyos (documentos oficiales consultados el 22 de diciembre de 2026).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "tiktok"
+    ],
+    "gancho": "¿Puedes decir *que no*?",
+    "etiqueta": "España y Latam",
+    "fondo": "noche",
+    "alt": "Logo de TikTok sobre fondo oscuro: guía sobre los términos del 14 de enero de 2027 y el uso de tus vídeos para entrenar su IA"
+   }
+  },
+  {
+   "slug": "quitar-gemini-movil",
+   "href": "/blog/quitar-gemini-movil/",
+   "titulo": "Cómo quitar Gemini del móvil Android, paso a paso",
+   "descripcion": "Desactivar Gemini como asistente, sacarlo del botón de encendido, apagar «Hey Google» y borrar la app, con lo que cambia en Samsung, Xiaomi y Motorola.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-12-21",
+   "fecha_texto": "21 dic 2026",
+   "minutos": "8 min",
+   "buscar": "como quitar gemini del movil android, paso a paso desactivar gemini como asistente, sacarlo del boton de encendido, apagar «hey google» y borrar la app, con lo que cambia en samsung, xiaomi y motorola. quitar gemini del movil desactivar gemini como desactivar gemini desinstalar gemini desactivar gemini xiaomi quitar gemini samsung quitar gemini del boton de apagado trabajo y dia a dia",
+   "en_resumen": "En resumen: para quitar Gemini de un móvil Android, entra en Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de asistente digital y elige Ninguna u otro asistente. Borrar la app no basta: según la ayuda de Google, Gemini sigue siendo el asistente aunque la elimines. Si solo te molesta que salte al mantener pulsado el botón de encendido o al decir «Hey Google», cada cosa tiene su propio ajuste. Y tenlo en cuenta antes de empezar: ya no se puede volver al Asistente de Google en teléfonos y tablets (ayuda oficial consultada el 21 de diciembre de 2026).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "gemini"
+    ],
+    "gancho": "Borrar la app *no basta*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "azul",
+    "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+   }
+  },
+  {
+   "slug": "transcribir-audio-sin-internet",
+   "href": "/blog/transcribir-audio-sin-internet/",
+   "titulo": "Transcribir audio a texto sin internet, gratis y en tu PC",
+   "descripcion": "Cómo pasar un audio a texto sin subirlo a ninguna web: Vibe y noScribe, gratis para Windows, Mac y Linux, y lo que ya traen el iPhone, el Mac y WhatsApp.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-12-21",
+   "fecha_texto": "21 dic 2026",
+   "minutos": "8 min",
+   "buscar": "transcribir audio a texto sin internet, gratis y en tu pc como pasar un audio a texto sin subirlo a ninguna web: vibe y noscribe, gratis para windows, mac y linux, y lo que ya traen el iphone, el mac y whatsapp. transcribir audio a texto transcribir sin internet vibe noscribe whisper ia local notas de voz ia en tu ordenador",
+   "en_resumen": "En resumen: para pasar un archivo de audio a texto en tu ordenador, sin internet y gratis, la opción más sencilla es Vibe (Windows, Mac y Linux, con la app en español): arrastras el archivo y te da el texto. Si es una entrevista delicada y quieres que el programa lo traiga todo dentro desde el principio, noScribe . Y si solo quieres leer una nota de voz de WhatsApp o una grabación del iPhone, no instales nada: ya lo hacen ellos. Es una de las tareas que puedes hacer con IA local, en tu PC y sin internet .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "vibe"
+    ],
+    "gancho": "Audio a texto *sin internet*",
+    "etiqueta": "Gratis",
+    "fondo": "azul",
+    "alt": "Logo de Vibe, un programa gratuito para pasar un audio a texto en tu ordenador, sin internet"
+   }
+  },
+  {
+   "slug": "quitar-muse-whatsapp",
+   "href": "/blog/quitar-muse-whatsapp/",
+   "titulo": "Cómo quitar Muse de WhatsApp y qué hacer con Meta AI",
+   "descripcion": "El icono de Muse sale en WhatsApp, pero el agente solo existe si te registraste: cómo desconectarlo, borrar su chat y lo que sabe, y qué hacer con Meta AI.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-12-14",
+   "fecha_texto": "14 dic 2026",
+   "minutos": "7 min",
+   "buscar": "como quitar muse de whatsapp y que hacer con meta ai el icono de muse sale en whatsapp, pero el agente solo existe si te registraste: como desconectarlo, borrar su chat y lo que sabe, y que hacer con meta ai. quitar muse de whatsapp como quitar muse de whatsapp desactivar muse whatsapp eliminar muse whatsapp que es muse en whatsapp quitar meta ai whatsapp muse meta trabajo y dia a dia",
+   "en_resumen": "En resumen: El icono de Muse aparece en la pestaña Chats, pero tu agente de Muse y su chat solo existen si te registraste (desde ese icono, desde «Probar Muse» o desde la app de Muse). Para quitarlo, abre ese chat, toca la foto del agente, elige Desconectar de (nombre del agente) › Desconectar y después borra el chat. Eso no borra lo que Muse sabe de ti: para eso está Restablecer Muse en Configuración › Controles de datos. El icono de Muse en la pestaña Chats y Meta AI no tienen ningún ajuste oficial para quitarlos (ayuda de WhatsApp y de Meta consultada el 14 de diciembre de 2026). El resto de la IA que se puede apagar, aplicación por aplicación, está en cómo quitar la IA de WhatsApp, Google y Gmail .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "muse",
+     "whatsapp"
+    ],
+    "gancho": "Quítalo y borra *lo que sabe*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "verde",
+    "alt": "Logos de Muse y de WhatsApp sobre fondo verde: guía para quitar Muse de WhatsApp, borrar sus datos y qué hacer con Meta AI"
+   }
+  },
+  {
+   "slug": "muse-meta-que-es",
+   "href": "/blog/muse-meta-que-es/",
+   "titulo": "Muse de Meta: qué es, cuánto cuesta y cómo usarlo",
+   "descripcion": "Muse, el agente de IA de Meta, llegó a España y la UE el 7-12-2026 y a México en noviembre: qué hace, en qué se diferencia de Meta AI, precio y privacidad.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-12-10",
+   "fecha_texto": "10 dic 2026",
+   "minutos": "8 min",
+   "buscar": "muse de meta: que es, cuanto cuesta y como usarlo muse, el agente de ia de meta, llego a espana y la ue el 7-12-2026 y a mexico en noviembre: que hace, en que se diferencia de meta ai, precio y privacidad. muse muse meta muse ia agente de ia meta ai muse espana muse mexico muse spark agentes y automatizacion",
+   "en_resumen": "En resumen: Muse es el agente personal de IA de Meta : no solo responde, sino que hace tareas por ti (ordenar el correo, reservar, comprar, llevar el calendario) desde un ordenador propio en la nube, y te pide permiso antes de enviar un correo o pagar. Llegó a España y al resto de la Unión Europea el 7 de diciembre de 2026 y a México el 5 de noviembre , en español. Es gratis para la mayoría de usos , con planes de pago cuyo precio Meta no publica en euros ni en pesos. Solo para mayores de 18 años , en la app para iPhone y Android, en muse.ai y en WhatsApp.",
+   "portada_actual": {
+    "plantilla": "novedad",
+    "logos": [
+     "muse"
+    ],
+    "gancho": "Muse de Meta, *ya en España*",
+    "etiqueta": "Gratis y de pago",
+    "fondo": "azul",
+    "alt": "Logo de Muse, el agente personal de IA de Meta, con la etiqueta NUEVO: guía de qué es, precio y privacidad"
+   }
+  },
+  {
+   "slug": "anythingllm-chatear-con-pdf",
+   "href": "/blog/anythingllm-chatear-con-pdf/",
+   "titulo": "AnythingLLM: chatea con tus PDF sin subirlos a internet",
+   "descripcion": "Cómo preguntar a tus PDF y documentos con AnythingLLM, una IA gratis que funciona en tu ordenador y no pide cuenta: pasos, qué equipo hace falta y límites.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-12-09",
+   "fecha_texto": "9 dic 2026",
+   "minutos": "9 min",
+   "buscar": "anythingllm: chatea con tus pdf sin subirlos a internet como preguntar a tus pdf y documentos con anythingllm, una ia gratis que funciona en tu ordenador y no pide cuenta: pasos, que equipo hace falta y limites. anythingllm chatear con pdf preguntar a documentos ia local rag pdf ollama lm studio ia en tu ordenador",
+   "en_resumen": "En resumen: AnythingLLM es un programa gratuito y de código abierto para Mac, Windows y Linux que te deja hacer preguntas a tus PDF y otros documentos con una IA que funciona en tu propio ordenador . No pide cuenta y, según su política de privacidad, tus mensajes y documentos no salen de tu equipo, salvo que conectes tú un servicio en la nube (OpenAI, Gemini…). Recomienda 16 GB de memoria RAM . Lo básico: lo instalas, eliges un modelo, arrastras el PDF al chat y preguntas.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "anythingllm"
+    ],
+    "gancho": "Pregunta a tus PDF *sin subirlos*",
+    "etiqueta": "Gratis",
+    "fondo": "verde",
+    "alt": "Logo de AnythingLLM: guía para preguntar a tus PDF y documentos con una IA que funciona en tu ordenador"
+   }
+  },
+  {
+   "slug": "qwen-4-en-tu-ordenador",
+   "href": "/blog/qwen-4-en-tu-ordenador/",
+   "titulo": "Qwen 4 en tu ordenador: qué es y qué equipo pide",
+   "descripcion": "Qwen 4 (35B-A3B), el modelo abierto de Alibaba del 3-12-2026: gratis en Ollama y LM Studio, cuánta memoria pide en cada uno y qué se sabe del español.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-12-08",
+   "fecha_texto": "8 dic 2026",
+   "minutos": "6 min",
+   "buscar": "qwen 4 en tu ordenador: que es y que equipo pide qwen 4 (35b-a3b), el modelo abierto de alibaba del 3-12-2026: gratis en ollama y lm studio, cuanta memoria pide en cada uno y que se sabe del espanol. qwen 4 qwen4 qwen4-35b-a3b ia local ollama lm studio modelos abiertos alibaba ia en tu ordenador",
+   "en_resumen": "En resumen: el 3 de diciembre de 2026 Alibaba publicó Qwen4-35B-A3B , el primer modelo abierto de su nueva serie Qwen 4. Se descarga gratis (licencia Apache 2.0) y ya está en Ollama y en LM Studio. Lee texto e imágenes y trabaja con textos muy largos. No es para cualquier portátil: en LM Studio pide al menos 22 GB de memoria y en Ollama la versión normal ocupa 36-37 GB . Ninguna fuente oficial dice todavía qué tal se maneja en español.",
+   "portada_actual": {
+    "plantilla": "novedad",
+    "logos": [
+     "qwen"
+    ],
+    "gancho": "¿Qwen 4 cabe *en tu PC*?",
+    "etiqueta": "Gratis y abierto",
+    "fondo": "naranja",
+    "alt": "Logo de Qwen con la etiqueta NUEVO: guía de Qwen 4, el modelo abierto de Alibaba para usar en tu ordenador"
+   }
+  },
+  {
+   "slug": "claude-cowork-que-es",
+   "href": "/blog/claude-cowork-que-es/",
+   "titulo": "Claude Cowork: qué es, cuánto cuesta y para qué sirve",
+   "descripcion": "Claude Cowork en español: qué hace, qué planes lo incluyen (el gratis no), cuánto cuesta y cómo programar tareas que siguen con el portátil cerrado.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-12-07",
+   "fecha_texto": "7 dic 2026",
+   "minutos": "10 min",
+   "buscar": "claude cowork: que es, cuanto cuesta y para que sirve claude cowork en espanol: que hace, que planes lo incluyen (el gratis no), cuanto cuesta y como programar tareas que siguen con el portatil cerrado. claude cowork claude cowork es gratis claude cowork precio claude cowork para que sirve tareas programadas claude claude cowork vs claude code anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: Claude Cowork es la parte de Claude que hace tareas enteras por ti en lugar de contestar una pregunta: le describes el resultado (un informe, una hoja de Excel con fórmulas, una presentación, una carpeta ordenada) y trabaja paso a paso hasta entregártelo. No está en el plan gratis: empieza en Pro, que cuesta 17 $ al mes pagando el año o 20 $ mes a mes, y gasta del mismo límite de uso que el chat. Desde octubre de 2026 trabaja en la nube : sigue aunque cierres el portátil, y sus tareas programadas se ejecutan con el ordenador en reposo o la app cerrada, mientras no necesiten nada de tu ordenador (una carpeta, su navegador o tus conectores locales).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Sigue trabajando *con el portátil cerrado*",
+    "etiqueta": "Tareas programadas",
+    "fondo": "rosa",
+    "alt": "Logo de Claude sobre fondo rosa: guía de Claude Cowork, qué es, cuánto cuesta y cómo programar tareas que siguen en la nube"
+   }
+  },
+  {
+   "slug": "gemini-android-auto",
+   "href": "/blog/gemini-android-auto/",
+   "titulo": "Gemini en Android Auto: cómo activarlo y si se puede quitar",
+   "descripcion": "Qué hace Gemini en Android Auto, qué móvil necesitas, si funciona en España y México, cómo se activa y qué opciones hay para quitarlo, según la ayuda de Google.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-11-30",
+   "fecha_texto": "30 nov 2026",
+   "minutos": "7 min",
+   "buscar": "gemini en android auto: como activarlo y si se puede quitar que hace gemini en android auto, que movil necesitas, si funciona en espana y mexico, como se activa y que opciones hay para quitarlo, segun la ayuda de google. gemini en android auto gemini android auto espana activar gemini android auto desactivar gemini android auto gemini android auto google maps gemini en el coche chatbots y asistentes",
+   "en_resumen": "En resumen: Gemini es el asistente de voz de Android Auto cuando lo tienes como asistente en el móvil: llama, manda mensajes, busca sitios en la ruta, pone música y conversa. Pide un Android 11 o posterior con al menos 2 GB de RAM, y España, México y casi toda Latinoamérica están en las listas oficiales de Android Auto y de la app Gemini. En el móvil puedes quitarle «Hey Google» o elegir otro asistente; volver al Asistente de Google, según la página de Google para gestionar Gemini, ya no se puede , aunque otra página de su ayuda todavía explica cómo (ayuda consultada el 30-11-2026).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "gemini",
+     "google-maps"
+    ],
+    "gancho": "Gemini al volante: *qué cambia*",
+    "etiqueta": "Android Auto",
+    "fondo": "noche",
+    "alt": "Logos de Gemini y Google Maps: guía de Gemini en Android Auto, cómo se activa y si se puede quitar"
+   }
+  },
+  {
+   "slug": "claude-instalar-artefacto-como-app",
+   "href": "/blog/claude-instalar-artefacto-como-app/",
+   "titulo": "Crear apps con Claude para Mac y Windows, también gratis",
+   "descripcion": "Desde el 24-11-2026, Claude instala como app de Mac o Windows lo que crea en el chat, también en el plan gratis (beta): pasos, permisos y límites.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-11-27",
+   "fecha_texto": "27 nov 2026",
+   "minutos": "6 min",
+   "buscar": "crear apps con claude para mac y windows, tambien gratis desde el 24-11-2026, claude instala como app de mac o windows lo que crea en el chat, tambien en el plan gratis (beta): pasos, permisos y limites. claude crear apps con claude artefactos de claude instalar como aplicacion claude desktop claude gratis anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: desde el 24 de noviembre de 2026 , la aplicación de escritorio de Claude puede instalar como una app de verdad (con su ventana, su icono y su sitio en el menú Inicio o en Aplicaciones) lo que Claude te crea en un chat: un temporizador, un recordatorio, un renombrador de fotos. Está en beta en todos los planes, también el gratis , en Mac, Windows y ahora también Linux (no en el navegador ni en el móvil). Se hace con la opción «Instalar como aplicación» del artefacto, y cada app te pide permiso antes de tocar nada de tu ordenador.",
+   "portada_actual": {
+    "plantilla": "novedad",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Tu app, *pidiéndola en el chat*",
+    "etiqueta": "Beta gratis",
+    "fondo": "azul",
+    "alt": "Logo de Claude con la etiqueta NUEVO: guía para instalar como app de Mac o Windows lo que Claude crea en el chat"
+   }
+  },
+  {
+   "slug": "como-quitar-la-ia",
+   "href": "/blog/como-quitar-la-ia/",
+   "titulo": "Cómo quitar la IA de WhatsApp, Google y Gmail",
+   "descripcion": "Busca tu aplicación y mira si su IA se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre España y Latinoamérica.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-11-23",
+   "fecha_texto": "23 nov 2026",
+   "minutos": "16 min",
+   "buscar": "como quitar la ia de whatsapp, google y gmail busca tu aplicacion y mira si su ia se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre espana y latinoamerica. quitar la ia como quitar la ia de whatsapp desactivar meta ai whatsapp quitar muse de whatsapp desactivar ia de google quitar gemini de gmail quitar gemini de chrome quitar ia de las aplicaciones desactivar apple intelligence desactivar galaxy ai desactivar copilot trabajo y dia a dia",
+   "en_resumen": "En resumen: depende de la aplicación. Se puede apagar Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; solo una parte en el iPhone, en los Samsung, en Word y Excel o en Chrome; y no hay ajuste oficial para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. Muse , si lo activaste, se desconecta de WhatsApp, pero su icono se queda. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "whatsapp",
+     "gemini"
+    ],
+    "gancho": "Qué IA se *apaga* de verdad",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "noche",
+    "alt": "Logos de WhatsApp y Gemini sobre fondo oscuro: guía de qué IA se puede quitar en WhatsApp, Gmail, Google y Chrome"
+   }
+  },
+  {
+   "slug": "claude-code-sin-saber-programar",
+   "href": "/blog/claude-code-sin-saber-programar/",
+   "titulo": "Claude Code para principiantes: cómo usarlo sin programar",
+   "descripcion": "Claude Code se usa sin terminal desde la app de Claude, pero no es gratis: pide Pro, desde 17 $ al mes. Tu primer proyecto paso a paso y cuándo te conviene Cowork.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-11-16",
+   "fecha_texto": "16 nov 2026",
+   "minutos": "10 min",
+   "buscar": "claude code para principiantes: como usarlo sin programar claude code se usa sin terminal desde la app de claude, pero no es gratis: pide pro, desde 17 $ al mes. tu primer proyecto paso a paso y cuando te conviene cowork. claude code claude code sin saber programar claude code para principiantes claude cowork claude code es gratis anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: sí se puede usar Claude Code sin saber programar: la aplicación de escritorio de Claude (Mac, Windows y Linux en beta) lo trae en la pestaña Code , sin terminal y sin instalar nada más. Le pides en español lo que quieres, trabaja en una carpeta de tu ordenador y, en modo Manual , te enseña cada cambio antes de hacerlo. No está en el plan gratis: hace falta Pro (17 $ al mes con pago anual o 20 $ mes a mes) o superior. Si lo que quieres son documentos, hojas de cálculo o presentaciones, y no un programa, Anthropic tiene para eso Cowork .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Claude Code, *sin terminal*",
+    "etiqueta": "Primeros pasos",
+    "fondo": "azul",
+    "alt": "Logo de Claude, la IA de Anthropic, en una ficha sobre fondo azul"
+   }
+  },
+  {
+   "slug": "ollama-o-lm-studio",
+   "href": "/blog/ollama-o-lm-studio/",
+   "titulo": "Ollama vs LM Studio: cuál es mejor según tu ordenador",
+   "descripcion": "LM Studio, si quieres una ventana en español y cero terminal; Ollama, si tienes un Mac con Intel o vas a conectarlo con otros programas. Los dos, punto por punto.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-11-09",
+   "fecha_texto": "9 nov 2026",
+   "minutos": "8 min",
+   "buscar": "ollama vs lm studio: cual es mejor segun tu ordenador lm studio, si quieres una ventana en espanol y cero terminal; ollama, si tienes un mac con intel o vas a conectarlo con otros programas. los dos, punto por punto. ollama o lm studio ollama vs lm studio lm studio ollama ia local lm studio bionic ia en tu ordenador",
+   "en_resumen": "En resumen: los dos son gratis para usar modelos de IA en tu ordenador y los dos funcionan sin internet una vez descargado el modelo. Elige LM Studio si prefieres una ventana en español con buscador de modelos y chat con tus documentos. Elige Ollama si tienes un Mac con Intel (LM Studio no los admite), quieres un programa de código abierto (licencia MIT) o vas a conectarlo con otras aplicaciones desde la terminal. Si dudas, instala los dos: usan puertos distintos y pueden convivir.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "lmstudio",
+     "ollama"
+    ],
+    "gancho": "Cuál te conviene *según tu PC*",
+    "etiqueta": "Comparativa",
+    "fondo": "naranja",
+    "alt": "Logos de LM Studio y Ollama, los dos programas gratuitos para usar IA en tu ordenador que compara el artículo"
+   }
+  },
+  {
+   "slug": "prompts-para-claude",
+   "href": "/blog/prompts-para-claude/",
+   "titulo": "Prompts para Claude en español: 6 ejemplos para copiar",
+   "descripcion": "Seis prompts para Claude listos para copiar: mejorar tu CV, ensayar una entrevista, estudiar, resumir, correos y redes. Y dónde guardar tus instrucciones.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-11-02",
+   "fecha_texto": "2 nov 2026",
+   "minutos": "9 min",
+   "buscar": "prompts para claude en espanol: 6 ejemplos para copiar seis prompts para claude listos para copiar: mejorar tu cv, ensayar una entrevista, estudiar, resumir, correos y redes. y donde guardar tus instrucciones. prompts para claude instrucciones para claude proyectos de claude claude skills prompts en espanol anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: un buen prompt para Claude dice qué quieres, para qué es y en qué formato, lleva un ejemplo de lo que te gusta y, si hay un documento largo, lo pone arriba y deja la pregunta para el final, como recomienda la guía oficial de Anthropic. Lo que repites cada día no hace falta escribirlo siempre: se guarda en las «Instrucciones» de tu cuenta, en las de un Proyecto (el plan gratis permite 5) o en una Skill. Más abajo tienes seis prompts listos para copiar.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Prompts e instrucciones *para copiar*",
+    "etiqueta": "Con ejemplos",
+    "fondo": "verde",
+    "alt": "Logo de Claude, la IA de Anthropic, en una ficha sobre fondo verde"
+   }
+  },
+  {
+   "slug": "ia-local-sin-internet",
+   "href": "/blog/ia-local-sin-internet/",
+   "titulo": "IA local y offline: cómo usar IA en tu PC sin internet",
+   "descripcion": "Qué es la IA local, qué programa elegir (LM Studio, Ollama, Jan), cuánta memoria pide tu ordenador, qué hace sin internet y cómo empezar paso a paso.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-10-26",
+   "fecha_texto": "26 oct 2026",
+   "minutos": "11 min",
+   "buscar": "ia local y offline: como usar ia en tu pc sin internet que es la ia local, que programa elegir (lm studio, ollama, jan), cuanta memoria pide tu ordenador, que hace sin internet y como empezar paso a paso. ia local ia sin internet lm studio ollama jan gemma 4 qwen 3.5 privacidad ia en tu ordenador",
+   "en_resumen": "En resumen: La IA local es un modelo de IA abierto, como Gemma 4 de Google o Qwen 3.5 de Alibaba, que descargas una vez y funciona en tu ordenador o en tu móvil sin conexión, sin que lo que escribes salga de tu equipo. Se usa con un programa gratuito: LM Studio (con la ventana en español), Ollama (para conectarlo con otras aplicaciones), Jan (de código abierto) o, en el móvil, Google AI Edge Gallery. LM Studio recomienda 16 GB de memoria; con 8 GB, solo modelos pequeños.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "lmstudio",
+     "ollama",
+     "anythingllm"
+    ],
+    "gancho": "Elige tu IA *sin internet*",
+    "etiqueta": "Guía completa",
+    "fondo": "azul",
+    "alt": "Logos de LM Studio, Ollama y AnythingLLM, tres programas para usar IA en tu ordenador sin conexión"
+   }
+  },
+  {
+   "slug": "claude-ia-que-es-gratis",
+   "href": "/blog/claude-ia-que-es-gratis/",
+   "titulo": "Claude gratis en español: guía completa y planes",
+   "descripcion": "Cómo usar Claude en español: qué incluye gratis, cuánto cuestan Pro y Max, Proyectos, memoria, cómo pedirle las cosas y qué hace con tus datos.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-10-12",
+   "fecha_texto": "12 oct 2026",
+   "minutos": "13 min",
+   "buscar": "claude gratis en espanol: guia completa y planes como usar claude en espanol: que incluye gratis, cuanto cuestan pro y max, proyectos, memoria, como pedirle las cosas y que hace con tus datos. claude en espanol claude gratis claude ia claude precios claude duet claude finanzas personales claude fable 5.2 claude opus 5.6 claude sonnet 5.6 claude sheets claude whiteboards claude apple watch claude design anthropic chatbots y asistentes",
+   "en_resumen": "En resumen: Claude es el asistente de IA de Anthropic y se puede usar gratis en español desde claude.ai, el ordenador o el móvil. El plan gratuito incluye los modelos Sonnet (desde el 21 de diciembre de 2026, el nuevo Sonnet 5.6) y Haiku, hasta 5 Proyectos, memoria, conectores y Skills, con un límite de uso que se renueva cada cinco horas. Pro cuesta 20 dólares al mes (17 pagando el año) y añade más uso, los modelos Opus y Claude Code; Max cuesta 100 y Ultra, 200.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Claude en español, *paso a paso*",
+    "etiqueta": "Guía completa",
+    "fondo": "noche",
+    "alt": "Logo de Claude, la IA de Anthropic, en una ficha sobre fondo oscuro"
+   }
+  },
+  {
+   "slug": "ollama-que-es-como-usar",
+   "href": "/blog/ollama-que-es-como-usar/",
+   "titulo": "Ollama: qué es, para qué sirve y cómo usarlo en tu PC",
+   "descripcion": "Ollama es gratis y de código abierto: descarga modelos como Gemma 4 o Qwen 4 y los usa en tu PC sin internet. Qué ordenador pide, órdenes, Claude Code y su nube.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-10-12",
+   "fecha_texto": "12 oct 2026",
+   "minutos": "10 min",
+   "buscar": "ollama: que es, para que sirve y como usarlo en tu pc ollama es gratis y de codigo abierto: descarga modelos como gemma 4 o qwen 4 y los usa en tu pc sin internet. que ordenador pide, ordenes, claude code y su nube. ollama que es ollama ollama cloud ollama claude code ia local modelos abiertos lm studio gemma 4 ollama voz phonon texto a voz ia en tu ordenador",
+   "en_resumen": "En resumen: Ollama es un programa gratuito y de código abierto (licencia MIT) para Mac, Windows y Linux que descarga modelos de IA abiertos, como Gemma, Qwen o DeepSeek, y los ejecuta en tu ordenador. Se maneja con órdenes cortas como ollama run gemma4 , se conecta con otras aplicaciones y agentes de programación y, si tu equipo no da para más, ofrece también modelos en su propia nube. También puede leer textos en voz alta en español: con Phonon, solo en los Mac con chip Apple; con el modelo lfm3-audio , también en Windows y Linux.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "ollama.webp",
+    "logos": [
+     "ollama"
+    ],
+    "gancho": "Modelos de IA *en tu PC*",
+    "etiqueta": "Gratis",
+    "fondo": "verde",
+    "alt": "Captura de la web oficial de Ollama con su logo de la llama"
+   }
+  },
+  {
+   "slug": "lm-studio-que-es-como-usar",
+   "href": "/blog/lm-studio-que-es-como-usar/",
+   "titulo": "LM Studio en español: qué es, descarga gratis y cómo usarlo",
+   "descripcion": "LM Studio es una aplicación gratis para Mac, Windows y Linux que ejecuta IA en tu ordenador, también sin internet. Dónde descargarla, ponerla en español y usarla.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-10-07",
+   "fecha_texto": "7 oct 2026",
+   "minutos": "9 min",
+   "buscar": "lm studio en espanol: que es, descarga gratis y como usarlo lm studio es una aplicacion gratis para mac, windows y linux que ejecuta ia en tu ordenador, tambien sin internet. donde descargarla, ponerla en espanol y usarla. lm studio ia local modelos abiertos lm studio bionic ollama ia en tu ordenador",
+   "en_resumen": "En resumen: LM Studio es una aplicación de escritorio gratuita para Mac, Windows y Linux que descarga modelos de IA abiertos (Qwen, Gemma, Mistral, gpt-oss, DeepSeek y otros) y los ejecuta en tu propio ordenador. Una vez descargado el modelo, puedes chatear con él y con tus documentos sin conexión a internet: según su documentación, lo que escribes no sale de tu equipo.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "lmstudio.webp",
+    "logos": [
+     "lmstudio"
+    ],
+    "gancho": "IA *sin internet* en tu PC",
+    "etiqueta": "Gratis",
+    "fondo": "indigo",
+    "alt": "Captura de la web oficial de LM Studio con su logo"
+   }
+  },
+  {
+   "slug": "n8n-que-es-gratis",
+   "href": "/blog/n8n-que-es-gratis/",
+   "titulo": "¿n8n es gratis o de pago? Qué es y cuánto cuesta",
+   "descripcion": "n8n es gratis si lo instalas tú (edición Community). En la nube se paga: prueba de 14 días sin tarjeta y planes desde 20 € al mes. Qué es y cómo empezar.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-10-07",
+   "fecha_texto": "7 oct 2026",
+   "minutos": "8 min",
+   "buscar": "¿n8n es gratis o de pago? que es y cuanto cuesta n8n es gratis si lo instalas tu (edicion community). en la nube se paga: prueba de 14 dias sin tarjeta y planes desde 20 € al mes. que es y como empezar. n8n automatizacion agentes de ia workflows n8n gratis agentes y automatizacion",
+   "en_resumen": "En resumen: n8n es una herramienta para automatizar tareas conectando aplicaciones entre sí (correo, hojas de cálculo, CRM, modelos de IA) mediante flujos que se dibujan como cajas unidas por flechas. Es gratis si lo instalas tú en tu ordenador o servidor (edición Community); si prefieres que lo aloje n8n, hay una prueba gratuita de 14 días y después los planes empiezan en 20 euros al mes pagando el año.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "n8n.webp",
+    "logos": [
+     "n8n"
+    ],
+    "gancho": "¿n8n es *gratis*?",
+    "etiqueta": "Precios 2026",
+    "fondo": "rosa",
+    "alt": "Captura de la web oficial de n8n con su logo"
+   }
+  },
+  {
+   "slug": "2026-08-01-qwen3-asr-transcribe-espanol",
+   "href": "/blog/2026-08-01-qwen3-asr-transcribe-espanol/",
+   "titulo": "Qwen3-ASR: transcribir audio en español con marcas de tiempo",
+   "descripcion": "Qwen3-ASR pasa audio a texto en español y marca cuándo suena cada palabra: sus modelos, la demo oficial, cómo instalarlo y cómo comprobar si te sirve.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-07-30",
+   "fecha_texto": "30 jul 2026",
+   "minutos": "5 min",
+   "buscar": "qwen3-asr: transcribir audio en espanol con marcas de tiempo qwen3-asr pasa audio a texto en espanol y marca cuando suena cada palabra: sus modelos, la demo oficial, como instalarlo y como comprobar si te sirve. qwen3-asr transcribir audio en espanol pasar audio a texto subtitulos con ia ia local ia en tu ordenador",
+   "en_resumen": "En resumen: Qwen3-ASR es una familia de modelos abiertos de Qwen (licencia Apache 2.0) que pasa audio a texto en 30 idiomas, entre ellos el español, y 22 dialectos del chino. Su compañero Qwen3-ForcedAligner-0.6B añade la marca de tiempo de cada palabra en audios de hasta 5 minutos, útil para subtítulos y edición. Se puede probar en la demo oficial de Hugging Face (tu audio se sube a un servidor) o instalar en tu ordenador con el paquete de Python qwen-asr , que pide algo de soltura técnica.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "qwen"
+    ],
+    "gancho": "Transcribe audio *en español*",
+    "etiqueta": "Qwen3-ASR",
+    "fondo": "indigo",
+    "alt": "Logo de Qwen, la familia de modelos de Alibaba a la que pertenece Qwen3-ASR"
+   }
+  },
+  {
+   "slug": "2026-07-31-google-maps-gemini-paradas-ruta",
+   "href": "/blog/2026-07-31-google-maps-gemini-paradas-ruta/",
+   "titulo": "Gemini en Google Maps: cómo usarlo en Android e iPhone",
+   "descripcion": "Cómo activar Gemini en Google Maps en Android e iPhone, en coche, andando o en moto: qué pedirle, cómo añadir paradas y por qué en CarPlay todavía no está.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-07-29",
+   "fecha_texto": "29 jul 2026",
+   "minutos": "4 min",
+   "buscar": "gemini en google maps: como usarlo en android e iphone como activar gemini en google maps en android e iphone, en coche, andando o en moto: que pedirle, como anadir paradas y por que en carplay todavia no esta. google maps gemini gemini en google maps gemini google maps iphone gemini carplay activar gemini en google maps anadir parada paradas en ruta navegacion con ia google maps gemini rutas google maps trabajo y dia a dia",
+   "en_resumen": "En resumen: durante la navegación de Google Maps, di «Hey Google» o toca el icono de Gemini y pídele lo que necesites: «Añadir parada», «Evitar peajes» o «Búscame una cafetería cerca de mi destino». Funciona en Android y en iPhone allí donde está disponible Gemini, y sirve en coche, andando o en moto. En CarPlay, de momento, no está. Antes de aceptar la parada, mira cuánto tiempo añade y si el sitio está abierto. Sin Gemini, también puedes añadir paradas a mano: hasta nueve, contando el destino final.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "google-maps",
+     "gemini"
+    ],
+    "gancho": "Paradas en ruta *con Gemini*",
+    "etiqueta": "Google Maps",
+    "fondo": "azul",
+    "alt": "Logos de Google Maps y de Gemini, el asistente que añade paradas durante la ruta"
+   }
+  },
+  {
+   "slug": "2026-07-28-higgsfield-davinci-plugin-ia",
+   "href": "/blog/2026-07-28-higgsfield-davinci-plugin-ia/",
+   "titulo": "Higgsfield en DaVinci Resolve: IA sin exportar clips",
+   "descripcion": "Qué ofrece el plugin de Higgsfield para DaVinci Resolve, cómo medir si ahorra exportaciones y qué revisar sobre créditos, calidad y uso comercial.",
+   "tema": "crear",
+   "tema_nombre": "Imagen, vídeo y webs",
+   "fecha": "2026-07-28",
+   "fecha_texto": "28 jul 2026",
+   "minutos": "5 min",
+   "buscar": "higgsfield en davinci resolve: ia sin exportar clips que ofrece el plugin de higgsfield para davinci resolve, como medir si ahorra exportaciones y que revisar sobre creditos, calidad y uso comercial. decodifica higgsfield higgsfield davinci higgsfield ai davinci resolve ia davinci resolve plugin plugin ia davinci resolve ia para video imagen, video y webs",
+   "en_resumen": "· En dos líneas Qué ofrece: siete herramientas de IA dentro de DaVinci Resolve, desde reencuadre y fondos hasta generación y edición. Para qué mirarlo: reducir exportaciones, cambios de aplicación y archivos intermedios durante la edición. Límite: integrado no significa gratis ni perfecto; cuentan los créditos, reintentos y correcciones. Decisión: probar una tarea repetida y medir el tiempo total hasta una salida usable.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "higgsfield.webp",
+    "logos": [
+     "higgsfield"
+    ],
+    "gancho": "IA *dentro* de DaVinci Resolve",
+    "etiqueta": "Plugin",
+    "fondo": "noche",
+    "alt": "Captura de la web oficial de Higgsfield con su logo"
+   }
+  },
+  {
+   "slug": "2026-07-27-tencent-hy3-modelo-abierto-agentes",
+   "href": "/blog/2026-07-27-tencent-hy3-modelo-abierto-agentes/",
+   "titulo": "Tencent Hy3: cómo probar este modelo abierto por API",
+   "descripcion": "Tencent Hy3 tiene 295.000 millones de parámetros, 256K de contexto y licencia Apache 2.0. Qué requiere desplegarlo y cómo evaluarlo por API antes de invertir.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-27",
+   "fecha_texto": "27 jul 2026",
+   "minutos": "5 min",
+   "buscar": "tencent hy3: como probar este modelo abierto por api tencent hy3 tiene 295.000 millones de parametros, 256k de contexto y licencia apache 2.0. que requiere desplegarlo y como evaluarlo por api antes de invertir. decodifica hy3 tencent hy3 tencent hunyuan hunyuan hy3 ia abierta modelo abierto open source ai chatbots y asistentes",
+   "en_resumen": "· En dos líneas Qué ofrece: 295B parámetros totales, 21B activos, hasta 256K de contexto y licencia Apache 2.0. Para qué mirarlo: agentes que trabajan con repositorios, documentos largos y reglas extensas. Límite: la ficha oficial plantea el despliegue en ocho GPUs H20-3e u otras con más memoria. Dónde por API: en TokenHub, el servicio de Tencent Cloud. En OpenRouter ya no está (consultado el 22-12-2026). Decisión: probar primero por API con una tarea verificable; estudiar despliegue solo si aporta valor repetible.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "tencent-hunyuan"
+    ],
+    "gancho": "El modelo *abierto* de Tencent",
+    "etiqueta": "Apache 2.0",
+    "fondo": "azul",
+    "alt": "Logo de Tencent Hunyuan, la familia de modelos de Tencent a la que pertenece Hy3, sobre fondo azul"
+   }
+  },
+  {
+   "slug": "2026-07-26-arena-ai-modelos-gratis",
+   "href": "/blog/2026-07-26-arena-ai-modelos-gratis/",
+   "titulo": "¿Arena AI es gratis? Qué es y cómo comparar modelos",
+   "descripcion": "Arena (antes LMArena) es gratis: envía tu pregunta a dos IA anónimas y vota la mejor. Cómo funciona su ranking, sus créditos diarios y qué datos no subir.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-25",
+   "fecha_texto": "25 jul 2026",
+   "minutos": "4 min",
+   "buscar": "¿arena ai es gratis? que es y como comparar modelos arena (antes lmarena) es gratis: envia tu pregunta a dos ia anonimas y vota la mejor. como funciona su ranking, sus creditos diarios y que datos no subir. arena ai lmarena arena ai gratis ranking de ia battle mode comparar modelos ia modelos ia gratis elegir modelo ia privacidad ia chatgpt claude chatbots y asistentes",
+   "en_resumen": "En resumen: Arena (arena.ai, antes LMArena) es una web gratuita para comparar modelos de IA: escribes una pregunta, dos modelos anónimos responden y votas la mejor antes de saber cuáles eran. Hay un saldo diario de uso gratis, pero el modo Battle de texto y de código no lo gasta. Úsalo con tareas pequeñas y sin datos sensibles: lo que escribes puede compartirse con las empresas de los modelos. Si buscas un asistente gratis para el día a día, mira qué da gratis cada asistente .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "arena.webp",
+    "logos": [
+     "arena"
+    ],
+    "gancho": "Compara IAs *a ciegas*",
+    "etiqueta": "Gratis",
+    "fondo": "indigo",
+    "alt": "Captura de la web de Arena, donde se comparan modelos de IA a ciegas, con su logo"
+   }
+  },
+  {
+   "slug": "2026-07-25-ia-local-oculta-datos",
+   "href": "/blog/2026-07-25-ia-local-oculta-datos/",
+   "titulo": "Oculta datos personales antes de usar ChatGPT con Presidio",
+   "descripcion": "Presidio, gratis y de código abierto, cambia nombres, correos, IBAN o NIF por etiquetas en tu ordenador. Cómo ponerlo en español, qué se le escapa y sus límites.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-07-24",
+   "fecha_texto": "24 jul 2026",
+   "minutos": "6 min",
+   "buscar": "oculta datos personales antes de usar chatgpt con presidio presidio, gratis y de codigo abierto, cambia nombres, correos, iban o nif por etiquetas en tu ordenador. como ponerlo en espanol, que se le escapa y sus limites. ocultar datos personales anonimizar documentos presidio ia local privacidad datos personales chatgpt ia en tu ordenador",
+   "en_resumen": "En resumen: Presidio es un programa gratuito y de código abierto (licencia MIT) que busca datos personales en un texto y los cambia por etiquetas, como <PERSON> o <IBAN_CODE> , en tu ordenador , antes de que pegues ese texto en ChatGPT, Claude o Gemini. Tiene dos pegas: se usa con Python, no con una ventana, y viene preparado para inglés , así que para textos en español hay que decírselo. Y no lo encuentra todo: su documentación avisa de que no hay garantía de que detecte toda la información sensible. Revisa siempre el resultado.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "presidio.webp",
+    "logos": [
+     "presidio"
+    ],
+    "gancho": "Oculta tus *datos* antes de ChatGPT",
+    "etiqueta": "Privacidad",
+    "fondo": "verde",
+    "alt": "Captura de la web oficial de Presidio, la herramienta de código abierto para ocultar datos personales, con su logo"
+   }
+  },
+  {
+   "slug": "5-atajos-ia-gratis",
+   "href": "/blog/5-atajos-ia-gratis/",
+   "titulo": "5 atajos de IA para correos, traducciones y tareas",
+   "descripcion": "Cinco prompts listos para copiar: resumir correos, crear plantillas de respuesta, buscar con fuentes, traducir con contexto y dividir un proyecto en tareas.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-07-22",
+   "fecha_texto": "22 jul 2026",
+   "minutos": "4 min",
+   "buscar": "5 atajos de ia para correos, traducciones y tareas cinco prompts listos para copiar: resumir correos, crear plantillas de respuesta, buscar con fuentes, traducir con contexto y dividir un proyecto en tareas. atajos ia prompts para copiar productividad con ia resumir correos con ia traducir con ia prompts chatgpt claude trabajo y dia a dia",
+   "en_resumen": "En resumen: cinco prompts para copiar y adaptar a tareas que se repiten: sacar la acción de un correo largo, una plantilla de respuesta, buscar con fuentes, traducir sin perder el tono y convertir un proyecto en tareas. Están escritos con los consejos generales de las guías oficiales de OpenAI y de Anthropic: decir con claridad qué quieres, dar contexto, pedir un formato concreto y revisar la respuesta. Si quieres montar los tuyos, el generador de prompts te guía paso a paso.",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "atajos",
+    "logos": [
+     "openai",
+     "claude"
+    ],
+    "gancho": "Prompts *listos* para copiar",
+    "etiqueta": "Gratis",
+    "fondo": "verde",
+    "alt": "Un 5 grande con la palabra «atajos» y los logos de OpenAI y Claude: cinco prompts para copiar en cualquier chat de IA"
+   }
+  },
+  {
+   "slug": "2026-07-22-nano-banana-1000-prompts",
+   "href": "/blog/2026-07-22-nano-banana-1000-prompts/",
+   "titulo": "Prompts para Nano Banana: cómo usar una biblioteca gratuita",
+   "descripcion": "Más de 10.000 prompts gratis para Nano Banana Pro en la biblioteca de YouMind (con README en español) y cómo escribir los tuyos según la guía de Google.",
+   "tema": "crear",
+   "tema_nombre": "Imagen, vídeo y webs",
+   "fecha": "2026-07-21",
+   "fecha_texto": "21 jul 2026",
+   "minutos": "6 min",
+   "buscar": "prompts para nano banana: como usar una biblioteca gratuita mas de 10.000 prompts gratis para nano banana pro en la biblioteca de youmind (con readme en espanol) y como escribir los tuyos segun la guia de google. nano banana prompts ia gemini generacion de imagenes qwen image imagen, video y webs",
+   "en_resumen": "En resumen: Nano Banana es el nombre de los modelos de imagen de Gemini (los actuales son Nano Banana 3, Nano Banana 2.1 y Nano Banana 2 Lite) y se usa en la app de Gemini, Google Pics, Google AI Studio y la API. La biblioteca gratuita de YouMind reúne más de 10.000 prompts para Nano Banana Pro con su imagen de muestra y tiene el README en español. Para escribir los tuyos, la guía oficial de Google pide describir estilo, sujeto, escenario, acción y composición, y poner entre comillas el texto exacto que debe salir en la imagen.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "gemini"
+    ],
+    "gancho": "Prompts *gratis* para Nano Banana",
+    "etiqueta": "Biblioteca",
+    "fondo": "azul",
+    "alt": "Logo de Gemini, la IA de Google que incluye Nano Banana, en una ficha blanca sobre fondo azul"
+   }
+  },
+  {
+   "slug": "2026-07-17-hermes-agent-chino",
+   "href": "/blog/2026-07-17-hermes-agent-chino/",
+   "titulo": "Hermes Agent: qué es y cómo probar este agente open source",
+   "descripcion": "Hermes Agent, de Nous Research, es un agente open source con licencia MIT, memoria persistente y Skills. Qué hace, cómo instalarlo y probarlo con seguridad.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-07-14",
+   "fecha_texto": "14 jul 2026",
+   "minutos": "6 min",
+   "buscar": "hermes agent: que es y como probar este agente open source hermes agent, de nous research, es un agente open source con licencia mit, memoria persistente y skills. que hace, como instalarlo y probarlo con seguridad. hermes agent nous research agente de ia ollama ia local codigo abierto agentes y automatizacion",
+   "en_resumen": "En resumen: Hermes Agent es un agente de IA gratuito y de código abierto (licencia MIT) creado por Nous Research, una empresa de Estados Unidos. Lo instalas en tu ordenador o en un servidor, le encargas tareas (investigar, ordenar archivos, programar avisos) y guarda memoria y Skills entre sesiones. Tiene aplicación de escritorio para Mac con chip Apple y Windows, y con Ollama se usa con modelos en tu propio equipo. El programa no cuesta nada; el modelo que conectes puede costar.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "hermes.webp",
+    "logos": [
+     "nous"
+    ],
+    "gancho": "Un agente *open source* con memoria",
+    "etiqueta": "Guía",
+    "fondo": "noche",
+    "alt": "Captura del repositorio oficial de Hermes Agent en GitHub con el logo de Nous Research"
+   }
+  },
+  {
+   "slug": "2026-07-16-prompts-secretos-web",
+   "href": "/blog/2026-07-16-prompts-secretos-web/",
+   "titulo": "5 prompts para copiar y crear tu web con IA sin código",
+   "descripcion": "Cinco prompts para generar una landing con IA por secciones: hero, características, testimonios, precios y footer, con una lista de revisión antes de publicar.",
+   "tema": "crear",
+   "tema_nombre": "Imagen, vídeo y webs",
+   "fecha": "2026-07-13",
+   "fecha_texto": "13 jul 2026",
+   "minutos": "5 min",
+   "buscar": "5 prompts para copiar y crear tu web con ia sin codigo cinco prompts para generar una landing con ia por secciones: hero, caracteristicas, testimonios, precios y footer, con una lista de revision antes de publicar. prompts para crear una web crear web con ia landing con ia bolt prompts sin codigo imagen, video y webs",
+   "en_resumen": "En resumen: para crear una web con IA sin programar, pide la página por secciones (cabecera, características, testimonios, precios y pie), de una en una, y di en cada prompt qué debe cambiar y qué debe quedar igual. Es lo que recomienda la documentación oficial de Bolt. Abajo tienes un prompt para copiar por sección y una lista de revisión antes de publicar. Si quieres aprender a escribir tus propios prompts, empieza por la guía del generador de prompts de Decodifica .",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "prompts",
+    "gancho": "Tu web con IA, *sin código*",
+    "etiqueta": "Copiar y pegar",
+    "fondo": "naranja",
+    "alt": "Un 5 enorme con la palabra «prompts» sobre fondo naranja: cinco prompts para crear una web con IA"
+   }
+  },
+  {
+   "slug": "chatgpt-work-archivos-a-entregables",
+   "href": "/blog/chatgpt-work-archivos-a-entregables/",
+   "titulo": "ChatGPT Work ya no es una pestaña: cómo usarlo ahora",
+   "descripcion": "ChatGPT empezó a quitar las pestañas Chat y Work el 14-12-2026. Cómo pedir hoy un informe o una presentación, qué gasta tu límite de uso y cómo revisar el resultado.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-13",
+   "fecha_texto": "13 jul 2026",
+   "minutos": "5 min",
+   "buscar": "chatgpt work ya no es una pestana: como usarlo ahora chatgpt empezo a quitar las pestanas chat y work el 14-12-2026. como pedir hoy un informe o una presentacion, que gasta tu limite de uso y como revisar el resultado. ia herramientas ia chatgpt work chatgpt sin pestana work entregables con chatgpt chatbots y asistentes",
+   "en_resumen": "En resumen: desde el 14 de diciembre de 2026 ChatGPT está quitando las pestañas Chat y Work separadas: todo se hace en la misma conversación. Para pedir un informe, una presentación o una web, pulsa el nombre del modelo y sube el razonamiento a medio o más (o deja que ChatGPT lo suba solo). Llega a Pro y Business; a Plus, poco a poco. Antes de fiarte del resultado, comprueba que indica qué archivos ha usado, que tres cifras coinciden con el original y que se puede editar sin romperlo.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "openai"
+    ],
+    "gancho": "Del chat a un *entregable*",
+    "etiqueta": "ChatGPT",
+    "fondo": "verde",
+    "alt": "Logo de OpenAI, la empresa de ChatGPT, en una ficha sobre fondo verde"
+   }
+  },
+  {
+   "slug": "gpt-live-voz-chatgpt",
+   "href": "/blog/gpt-live-voz-chatgpt/",
+   "titulo": "GPT-Live en ChatGPT: voces en español y límites por plan",
+   "descripcion": "Live 1.2 llega a la voz de ChatGPT (18-12-2026) con voces de español de España en camino. Qué cambia, qué modelo y cuánto uso tiene cada plan y cómo elegir voz.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-11",
+   "fecha_texto": "11 jul 2026",
+   "minutos": "7 min",
+   "buscar": "gpt-live en chatgpt: voces en espanol y limites por plan live 1.2 llega a la voz de chatgpt (18-12-2026) con voces de espanol de espana en camino. que cambia, que modelo y cuanto uso tiene cada plan y como elegir voz. decodifica gpt-live gpt live chatgpt voz de chatgpt chatgpt voice nueva voz chatgpt modo voz chatgpt gpt-live-1.1 live 1.2 voz de chatgpt en espanol chatbots y asistentes",
+   "en_resumen": "En resumen: GPT-Live es el modelo de la voz de ChatGPT, el que escucha y habla a la vez. El 18 de diciembre de 2026 OpenAI empezó a desplegar Live 1.2 , con 15 voces más, algunas en español de España ; ya había dos en español de México (Tinta y Arrullo). El plan gratuito usa la versión pequeña, Live 1.2 Quip, con acceso limitado, y Go la tiene 3 horas al día. En Pro la voz gasta del límite de uso general, y Plus está pasando a lo mismo; los dos pueden, además, enseñarle la cámara o la pantalla desde el móvil.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "openai"
+    ],
+    "gancho": "Voces nuevas *en español*",
+    "etiqueta": "Modo de voz",
+    "fondo": "rosa",
+    "alt": "Logo de OpenAI, la empresa de ChatGPT, sobre fondo rosa: guía de GPT-Live, las voces en español de ChatGPT y sus límites por plan"
+   }
+  },
+  {
+   "slug": "ia-resumir-reuniones-tareas-revisables",
+   "href": "/blog/ia-resumir-reuniones-tareas-revisables/",
+   "titulo": "Cómo convertir una reunión en tareas revisables con IA",
+   "descripcion": "Un método de cinco pasos para pasar una transcripción a decisiones, tareas y dudas con IA, y cómo revisar que la IA no invente acuerdos ni compromisos.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-07-11",
+   "fecha_texto": "11 jul 2026",
+   "minutos": "7 min",
+   "buscar": "como convertir una reunion en tareas revisables con ia un metodo de cinco pasos para pasar una transcripcion a decisiones, tareas y dudas con ia, y como revisar que la ia no invente acuerdos ni compromisos. actas con ia resumir reuniones tareas revisables workflow ia productividad con ia trabajo y dia a dia",
+   "en_resumen": null,
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "pasos",
+    "gancho": "De la reunión a *tareas*",
+    "etiqueta": "Workflow",
+    "fondo": "indigo",
+    "alt": "Un 5 enorme con la palabra «pasos»: el método para pasar de una reunión a tareas"
+   }
+  },
+  {
+   "slug": "claude-skills-1000-gratis",
+   "href": "/blog/claude-skills-1000-gratis/",
+   "titulo": "Claude Skills gratis: qué son, cómo descargarlas y crearlas",
+   "descripcion": "Dónde descargar Skills de Claude gratis (repositorio oficial y directorio), qué son, en qué planes funcionan, cómo instalarlas y cómo crear la tuya.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-07-09",
+   "fecha_texto": "9 jul 2026",
+   "minutos": "10 min",
+   "buscar": "claude skills gratis: que son, como descargarlas y crearlas donde descargar skills de claude gratis (repositorio oficial y directorio), que son, en que planes funcionan, como instalarlas y como crear la tuya. claude skills agent skills descargar skills claude claude code anthropic skill.md agentic ai foundation agentes y automatizacion",
+   "en_resumen": "En resumen: una Skill es una carpeta con un archivo SKILL.md (y, si hace falta, scripts y documentos de apoyo) que Claude carga solo cuando tu petición encaja con su descripción. Anthropic incluye cuatro Skills propias (Word, Excel, PowerPoint y PDF), publica más de forma gratuita en el repositorio anthropics/skills de GitHub y en un directorio dentro de Claude, y te deja subir las tuyas en Claude.ai, Claude Code y la API. El formato es un estándar abierto que desde el 22 de octubre de 2026 gestiona la Agentic AI Foundation. Como una Skill puede ejecutar código, las de terceros hay que revisarlas antes de activarlas, igual que cualquier programa que instalas.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Skills de Claude *gratis*",
+    "etiqueta": "Guía paso a paso",
+    "fondo": "indigo",
+    "alt": "Logo de Claude, la IA de Anthropic, en una ficha sobre fondo morado"
+   }
+  },
+  {
+   "slug": "alternativas-fable-5",
+   "href": "/blog/alternativas-fable-5/",
+   "titulo": "Alternativas a Claude Fable 5 gratis y en tu ordenador",
+   "descripcion": "Gemma 4 se descarga gratis y funciona en tu ordenador con Ollama o LM Studio, desde 4,6 GB; Qwen pide más memoria. Cómo preparar un plan B a Claude Fable 5.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-07",
+   "fecha_texto": "7 jul 2026",
+   "minutos": "4 min",
+   "buscar": "alternativas a claude fable 5 gratis y en tu ordenador gemma 4 se descarga gratis y funciona en tu ordenador con ollama o lm studio, desde 4,6 gb; qwen pide mas memoria. como preparar un plan b a claude fable 5. alternativas a claude claude fable 5 modelos abiertos ia local ollama lm studio chatbots y asistentes",
+   "en_resumen": null,
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "qwen",
+     "deepseek",
+     "ollama"
+    ],
+    "gancho": "El *plan B* a Fable 5",
+    "etiqueta": "Alternativas",
+    "fondo": "noche",
+    "alt": "Logos de Qwen, DeepSeek y Ollama, alternativas abiertas y locales a Claude Fable 5"
+   }
+  },
+  {
+   "slug": "deepseek-app-oficial-espanol",
+   "href": "/blog/deepseek-app-oficial-espanol/",
+   "titulo": "DeepSeek en español: cómo usarlo gratis en la web o la app",
+   "descripcion": "Sí: DeepSeek se usa gratis en chat.deepseek.com y en su app, con español entre sus idiomas. Cómo instalar la oficial y no una copia, y qué hace con tus datos.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-07-07",
+   "fecha_texto": "7 jul 2026",
+   "minutos": "10 min",
+   "buscar": "deepseek en espanol: como usarlo gratis en la web o la app si: deepseek se usa gratis en chat.deepseek.com y en su app, con espanol entre sus idiomas. como instalar la oficial y no una copia, y que hace con tus datos. deepseek en espanol deepseek app ia china gratis qwen kimi glm privacidad ia chatbots y asistentes",
+   "en_resumen": "En resumen: DeepSeek, Qwen y Kimi se pueden usar sin pagar desde el navegador o desde su app oficial; la app de DeepSeek tiene el español entre sus idiomas en el App Store y las fichas de Google Play de DeepSeek y Kimi están en español. La diferencia importante está en otro sitio: DeepSeek dice en su política de privacidad que guarda tus datos en China; Qwen, en Singapur; y Kimi, para quien vive fuera de China, que pueden salir de tu país, sin decir adónde. Esta guía reúne lo que dicen las webs, tiendas y políticas oficiales (las de DeepSeek y Kimi, comprobadas de nuevo el 12 de noviembre de 2026), cómo instalar la app correcta, tres prompts para probarlos y los casos en los que es mejor no usarlos.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "deepseek",
+     "qwen",
+     "kimi"
+    ],
+    "gancho": "IA china *gratis* en español",
+    "etiqueta": "Guía",
+    "fondo": "azul",
+    "alt": "Logos de DeepSeek, Qwen y Kimi, tres asistentes de IA chinos que se pueden usar gratis"
+   }
+  },
+  {
+   "slug": "como-elegir-herramienta-ia",
+   "href": "/blog/como-elegir-herramienta-ia/",
+   "titulo": "Cómo elegir una herramienta de IA sin perder tiempo",
+   "descripcion": "Un método práctico para decidir qué IA probar, cuál descartar y cómo medir si una herramienta merece entrar en tu flujo de trabajo.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-07-06",
+   "fecha_texto": "6 jul 2026",
+   "minutos": "8 min",
+   "buscar": "como elegir una herramienta de ia sin perder tiempo un metodo practico para decidir que ia probar, cual descartar y como medir si una herramienta merece entrar en tu flujo de trabajo. herramientas ia productividad con ia prompts workflow ia decodifica trabajo y dia a dia",
+   "en_resumen": "· Decisión rápida No empieces preguntando cual es la mejor IA. Empieza con una tarea concreta, una prueba de 20 minutos y un criterio de salida: si no mejora tiempo, calidad o claridad, no entra en tu sistema.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "casillas": [
+     "Funciona con tu material",
+     "Te ahorra pasos",
+     "Puedes repetirlo"
+    ],
+    "gancho": "Elige tu IA *sin perder tiempo*",
+    "etiqueta": "Método",
+    "fondo": "rosa",
+    "alt": "Tarjeta con tres casillas marcadas: «Funciona con tu material», «Te ahorra pasos» y «Puedes repetirlo»"
+   }
+  },
+  {
+   "slug": "crear-app-web-ias-chinas-open-source",
+   "href": "/blog/crear-app-web-ias-chinas-open-source/",
+   "titulo": "Emergent IA: qué es, precios y cómo crear una app",
+   "descripcion": "Qué es Emergent (emergent.sh), qué apps crea, planes y créditos en diciembre de 2026, plan gratis, exportación a GitHub, riesgos y alternativas.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-07-06",
+   "fecha_texto": "6 jul 2026",
+   "minutos": "9 min",
+   "buscar": "emergent ia: que es, precios y como crear una app que es emergent (emergent.sh), que apps crea, planes y creditos en diciembre de 2026, plan gratis, exportacion a github, riesgos y alternativas. emergent emergent ia crear apps con ia agentes de codigo herramientas ia agentes y automatizacion",
+   "en_resumen": "En resumen: Emergent ( emergent.sh ) es una plataforma en la que describes una aplicación en lenguaje natural y unos agentes de IA la diseñan, la programan y la publican. Tiene plan gratuito con 10 créditos, un plan Standard de 20 dólares al mes con 100 créditos y un plan Pro de 200 dólares con 750 créditos (precios consultados el 22 de diciembre de 2026). El código es tuyo y se puede llevar a GitHub desde el plan Standard. Lo que más conviene vigilar es el gasto de créditos: según su documentación, tener una app web publicada cuesta entre 50 y 1.100 créditos al mes.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "emergent.webp",
+    "gancho": "Crea una app *describiéndola*",
+    "etiqueta": "Emergent",
+    "fondo": "noche",
+    "alt": "Captura de la web oficial de Emergent con el cuadro «Describe tu idea» para crear apps"
+   }
+  },
+  {
+   "slug": "ia-organiza-pendientes",
+   "href": "/blog/ia-organiza-pendientes/",
+   "titulo": "Mejor IA para organizar tareas y correos: 5 comparadas",
+   "descripcion": "Gemini, Copilot, ChatGPT, Claude y Manus comparadas para organizar correos, reuniones y tareas. Qué conecta cada una, qué permisos dar y cómo empezar.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-06-26",
+   "fecha_texto": "26 jun 2026",
+   "minutos": "11 min",
+   "buscar": "mejor ia para organizar tareas y correos: 5 comparadas gemini, copilot, chatgpt, claude y manus comparadas para organizar correos, reuniones y tareas. que conecta cada una, que permisos dar y como empezar. ia organiza pendientes ia para gestion de tareas conectores ia manus ai chatgpt apps claude mcp gemini workspace microsoft copilot trabajo y dia a dia",
+   "en_resumen": "· En resumen Manus : un agente con conectores oficiales a Gmail, Calendar y Notion. Le puedes pedir algo como \"revisa mis últimos doce correos, detecta reuniones, créalas en el calendario y deja el resumen en Notion\"; revisa lo que haga antes de darlo por bueno. Plan gratis con créditos diarios; de pago desde 20 $ al mes. ChatGPT apps : si ya pagas ChatGPT Plus, conecta con Gmail, Google Calendar, Google Drive, Notion, GitHub y más desde Configuración → Plugins. Leer está claro; crear eventos o páginas depende del plan y de la app (ver el ejemplo de flujo). Claude : conectores oficiales de Gmail, Google Calendar y Google Drive en todos los planes, también el gratis, y además MCP, el estándar abierto de Anthropic para conectar cualquier otra herramienta. Gemini en Google Workspace : si vives en Gmail, Calendar, Drive y Docs, Gemini ya está ahí. Sin dar acceso a servicios externos. Microsoft 365 Copilot : si tu empresa paga Microsoft 365, Copilot vive en Outlook, Teams, Word, Excel y PowerPoint. Copilot Chat viene sin coste extra; el Copilot completo cuesta desde 21 $ por usuario al mes en pymes.",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "IAs",
+    "logos": [
+     "manus",
+     "openai",
+     "claude",
+     "gemini",
+     "copilot"
+    ],
+    "gancho": "Correo y agenda, *en orden*",
+    "etiqueta": "Comparativa",
+    "fondo": "azul",
+    "alt": "Un 5 grande con «IAs» y los logos de Manus, OpenAI, Claude, Gemini y Microsoft"
+   }
+  },
+  {
+   "slug": "ia-crea-presentaciones-completas",
+   "href": "/blog/ia-crea-presentaciones-completas/",
+   "titulo": "IA para presentaciones: cuáles son gratis y cuál elegir",
+   "descripcion": "Gamma, Canva, SlidesAI, Plus AI y Beautiful.ai: cuáles tienen plan gratis, cuáles trabajan dentro de PowerPoint o Google Slides y cuál usar si partes de un PDF.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-06-24",
+   "fecha_texto": "24 jun 2026",
+   "minutos": "11 min",
+   "buscar": "ia para presentaciones: cuales son gratis y cual elegir gamma, canva, slidesai, plus ai y beautiful.ai: cuales tienen plan gratis, cuales trabajan dentro de powerpoint o google slides y cual usar si partes de un pdf. ia para presentaciones ia para presentaciones gratis ia para presentaciones powerpoint gamma app slidesai plus ai crear presentaciones con ia trabajo y dia a dia",
+   "en_resumen": "· En resumen Gamma : la opción más completa para crear desde cero. Plan gratis con 400 créditos de inicio (no se recargan): escribes el tema y genera esquema, texto y diseño, y exporta a PowerPoint o PDF (en el plan gratis, con la marca «Made by Gamma»). Beautiful.ai : su punto fuerte es el diseño automático: recoloca cada diapositiva según reglas de diseño mientras editas. También genera contenido con IA en sus planes de pago. Sin plan gratis: prueba de 14 días con tarjeta, o 50 diapositivas gratis y sin tarjeta si creas la cuenta desde ChatGPT o Claude. SlidesAI : crea diapositivas desde un tema o tus notas en su propio editor, dentro de Google Slides o dentro de PowerPoint. Plan gratis con 200 créditos al mes y presentaciones de hasta 10 diapositivas. Plus AI : add-on que vive dentro de Google Slides y PowerPoint. Genera diapositivas sueltas o presentaciones enteras y las rehace con IA, pero sin plan gratis permanente: prueba de 7 días con tarjeta. Canva Magic Design : si ya tienes cuenta de Canva, su Magic Design genera presentaciones desde un prompt. Gratis, hasta 10 usos; con más IA, Pro a 18 dólares al mes.",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "IAs",
+    "logos": [
+     "gamma",
+     "beautifulai",
+     "plusai",
+     "canva"
+    ],
+    "gancho": "Presentaciones *con IA*",
+    "etiqueta": "Comparativa",
+    "fondo": "naranja",
+    "alt": "Un 5 grande con «IAs» y los logos de Gamma, Beautiful.ai, Plus AI y Canva"
+   }
+  },
+  {
+   "slug": "ia-mejora-excel",
+   "href": "/blog/ia-mejora-excel/",
+   "titulo": "IA para Excel gratis: qué opciones hay y cuál elegir",
+   "descripcion": "ChatGPT para Excel y Quadratic tienen plan gratis; Copilot, Gemini en Sheets y Claude piden pago. Cuál te encaja, sus precios y tu primera fórmula con IA.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-06-23",
+   "fecha_texto": "23 jun 2026",
+   "minutos": "11 min",
+   "buscar": "ia para excel gratis: que opciones hay y cual elegir chatgpt para excel y quadratic tienen plan gratis; copilot, gemini en sheets y claude piden pago. cual te encaja, sus precios y tu primera formula con ia. ia para excel ia para excel gratis claude para excel copilot en excel excel ia chatgpt para excel gemini en sheets quadratic trabajo y dia a dia",
+   "en_resumen": "En resumen: si ya tienes Microsoft 365, la IA más directa es Copilot en Excel, que hoy se usa desde su panel (el icono de Copilot, abajo a la derecha): le pides en español una columna de fórmulas, un gráfico o una tabla dinámica y la crea. La función =COPILOT() ya no existe: Microsoft la retiró el 14 de septiembre de 2026. Gratis, de las cinco opciones, solo hay ChatGPT para Excel (uso limitado en el plan Free de ChatGPT) y Quadratic (plan Personal); Copilot y Gemini en Sheets necesitan un plan de pago que los incluya.",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "IAs",
+    "logos": [
+     "copilot",
+     "gemini",
+     "openai",
+     "quadratic"
+    ],
+    "gancho": "IA para tus *fórmulas* de Excel",
+    "etiqueta": "Comparativa",
+    "fondo": "verde",
+    "alt": "Un 5 grande con «IAs» y los logos de Microsoft, Gemini, OpenAI y Quadratic"
+   }
+  },
+  {
+   "slug": "claude-emails-sonar-humanos",
+   "href": "/blog/claude-emails-sonar-humanos/",
+   "titulo": "Claude para emails: escribe con tu tono y responde en Gmail",
+   "descripcion": "Cómo escribir emails con Claude que suenen a ti: el prompt con tu tono y tu destinatario, 3 plantillas para copiar y cómo contestar desde Gmail, también gratis.",
+   "tema": "oficina",
+   "tema_nombre": "Trabajo y día a día",
+   "fecha": "2026-06-19",
+   "fecha_texto": "19 jun 2026",
+   "minutos": "9 min",
+   "buscar": "claude para emails: escribe con tu tono y responde en gmail como escribir emails con claude que suenen a ti: el prompt con tu tono y tu destinatario, 3 plantillas para copiar y como contestar desde gmail, tambien gratis. emails con ia claude prompts claude gmail escribir correos con claude productividad email trabajo y dia a dia",
+   "en_resumen": "En resumen: un email suena a plantilla cuando la petición no lleva contexto, porque Claude no sabe cómo escribes tú ni a quién. La guía de prompts de Anthropic pide instrucciones claras, el motivo de cada petición y ejemplos, que según Anthropic son «una de las formas más fiables» de guiar el tono. Aplicado a un correo: cómo escribes tú, qué relación tienes con quien lo va a leer, qué quieres conseguir y, si puedes, un correo tuyo anterior como ejemplo. Si usas Gmail, el conector oficial deja que Claude lea el hilo y te prepare la respuesta sin copiar y pegar, y por defecto te pide permiso antes de enviar nada. Este método sirve también para otros textos en los que importa el tono; para prompts de otras tareas, mira Prompts para Claude en español .",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "logos": [
+     "claude"
+    ],
+    "gancho": "Emails que *no suenan* a robot",
+    "etiqueta": "Plantillas",
+    "fondo": "naranja",
+    "alt": "Logo de Claude, la IA de Anthropic, en una ficha sobre fondo naranja"
+   }
+  },
+  {
+   "slug": "crear-agente-voz-ia-sin-programar",
+   "href": "/blog/crear-agente-voz-ia-sin-programar/",
+   "titulo": "Cómo crear un agente de voz con IA sin programar",
+   "descripcion": "Cinco plataformas para crear un agente de voz con IA: planes gratis, precio por minuto y tutorial con ElevenLabs. Con Retell, Vapi, OpenAI Realtime y vocode.",
+   "tema": "automatizar",
+   "tema_nombre": "Agentes y automatización",
+   "fecha": "2026-06-18",
+   "fecha_texto": "18 jun 2026",
+   "minutos": "11 min",
+   "buscar": "como crear un agente de voz con ia sin programar cinco plataformas para crear un agente de voz con ia: planes gratis, precio por minuto y tutorial con elevenlabs. con retell, vapi, openai realtime y vocode. herramientas ia gratis agentes ia voz apps web gratis ias para productividad agentes y automatizacion",
+   "en_resumen": "En resumen: para probar un agente de voz sin programar, una buena forma de empezar es el plan gratuito de ElevenLabs, que incluye 15 minutos de llamadas al mes. Para atender llamadas reales con más volumen están Retell y Vapi, que cobran por minuto. OpenAI Realtime y vocode son para equipos que programan.",
+   "portada_actual": {
+    "plantilla": "lista",
+    "numero": "5",
+    "rotulo": "plataformas",
+    "logos": [
+     "elevenlabs",
+     "retell",
+     "vapi",
+     "openai"
+    ],
+    "gancho": "Agente de voz *sin programar*",
+    "etiqueta": "Planes gratis",
+    "fondo": "rosa",
+    "alt": "Un 5 grande con «plataformas» y los logos de ElevenLabs, Retell, Vapi y OpenAI"
+   }
+  },
+  {
+   "slug": "notebooklm-guia-2026",
+   "href": "/blog/notebooklm-guia-2026/",
+   "titulo": "NotebookLM (Gemini Notebook): qué es y cómo usarlo",
+   "descripcion": "Qué es NotebookLM, ahora Gemini Notebook: cómo crear un cuaderno, qué fuentes admite, qué genera, límites del plan gratuito y cuándo elegir otra IA.",
+   "tema": "chatbots",
+   "tema_nombre": "Chatbots y asistentes",
+   "fecha": "2026-06-17",
+   "fecha_texto": "17 jun 2026",
+   "minutos": "10 min",
+   "buscar": "notebooklm (gemini notebook): que es y como usarlo que es notebooklm, ahora gemini notebook: como crear un cuaderno, que fuentes admite, que genera, limites del plan gratuito y cuando elegir otra ia. notebooklm gemini notebook google ia herramientas ia gratis productividad ia chatbots y asistentes",
+   "en_resumen": "· Lo esencial sobre NotebookLM Nuevo nombre: Google renombró NotebookLM como Gemini Notebook el 16 de julio de 2026. Es el mismo producto; la antigua dirección notebooklm.google redirige a notebook.google . Gratis con una cuenta de Google: el plan estándar permite 100 cuadernos y 50 fuentes por cuaderno; cada fuente admite hasta 500.000 palabras o 200 MB. El uso no se cuenta por audios ni preguntas: depende de lo que pidas. La cuota se recarga cada 5 horas hasta un límite semanal; Google AI Plus la duplica y Google AI Pro la multiplica por cuatro. En español: las respuestas del chat, los informes y los resúmenes de audio salen en español de España, de Latinoamérica o de México, entre más de 80 idiomas. Para qué sirve: preguntar a tus documentos y recibir respuestas con citas, y convertirlos en resúmenes de audio y vídeo, mapas mentales, informes, tarjetas didácticas (flashcards), cuestionarios, presentaciones e infografías.",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "notebooklm.webp",
+    "logos": [
+     "notebooklm"
+    ],
+    "gancho": "Pregunta a *tus documentos*",
+    "etiqueta": "Gemini Notebook",
+    "fondo": "azul",
+    "alt": "Captura de la web de Gemini Notebook (antes NotebookLM) con su logo"
+   }
+  },
+  {
+   "slug": "odysseus-pewdiepie-ia-gratis",
+   "href": "/blog/odysseus-pewdiepie-ia-gratis/",
+   "titulo": "Odysseus de PewDiePie: qué es y cómo se instala hoy",
+   "descripcion": "Odysseus, el espacio de trabajo de IA autoalojado que presentó PewDiePie: qué hace, si es gratis, cómo instalarlo con Docker o en Windows y qué revisar antes.",
+   "tema": "local",
+   "tema_nombre": "IA en tu ordenador",
+   "fecha": "2026-06-15",
+   "fecha_texto": "15 jun 2026",
+   "minutos": "7 min",
+   "buscar": "odysseus de pewdiepie: que es y como se instala hoy odysseus, el espacio de trabajo de ia autoalojado que presento pewdiepie: que hace, si es gratis, como instalarlo con docker o en windows y que revisar antes. odysseus odysseus pewdiepie ia autoalojada modelos locales agentes de ia ia en tu ordenador",
+   "en_resumen": "En resumen: Odysseus no es un modelo de IA, sino un programa gratuito y de código abierto (licencia AGPL-3.0) que instalas en tu ordenador o servidor y que reúne chat con agentes, investigación, documentos, correo, notas, tareas y calendario. Usa los modelos que tú le conectes: locales (con Ollama o llama.cpp) o de pago por API. La guía oficial recomienda instalarlo con Docker; en Windows hay un lanzador de un solo comando que pide Python 3.11 o posterior (repositorio consultado el 22 de diciembre de 2026).",
+   "portada_actual": {
+    "plantilla": "herramienta",
+    "captura": "odysseus.webp",
+    "logos": [
+     "github"
+    ],
+    "gancho": "La IA *autoalojada* de PewDiePie",
+    "etiqueta": "Instalación",
+    "fondo": "noche",
+    "alt": "Captura del repositorio oficial de Odysseus en GitHub"
+   }
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "_como_se_usa": "En el orden de la web, de la guía más nueva a la más vieja. Lee NOTAS.md. python3 portadas.py --revisar comprueba los datos sin dibujar.",
+ "portadas": [
+  {
+   "slug": "claude-design-que-es",
+   "tipo": "si-no",
+   "campo": "cielo",
+   "domina": "cielo",
+   "frase": "Esto es lo que cambia entre no pagar y pagar",
+   "dato": {
+    "piezas": [
+     {"si": true, "frase": "Crear y retocar diseños Sí"},
+     {"si": true, "frase": "Descargar en PDF, PowerPoint, HTML o .zip Sí"},
+     {"si": false, "frase": "Compartir el diseño con un enlace No"},
+     {"si": false, "frase": "Invitar a alguien por correo No"},
+     {"si": false, "frase": "Guardar los colores y letras de tu marca (sistema de diseño) No"},
+     {"si": false, "frase": "Seguir trabajando al llegar al límite No"}
+    ]
+   },
+   "alt": "2 de 6: dos carteles enteros y cuatro aspas. De las seis cosas que compara la guía, el plan gratis de Claude Design incluye crear y descargar; compartir con un enlace, invitar, guardar tu marca y seguir tras el límite, no"
+  },
+  {
+   "slug": "claude-o-gemini",
+   "tipo": "reparto",
+   "campo": "papel",
+   "domina": "papel",
+   "frase": "La columna «Empieza por» es nuestra lectura de lo que da gratis cada uno, no una nota de calidad.",
+   "dato": {
+    "lados": ["Claude", "Gemini"],
+    "logos": ["claude", "gemini"],
+    "piezas": [
+     {"lado": "los dos", "frase": "Escribir un correo Cualquiera"},
+     {"lado": "Claude", "frase": "Resumir un PDF largo Claude"},
+     {"lado": "Gemini", "frase": "Estudiar Gemini"},
+     {"lado": "Gemini", "frase": "Investigar un tema Gemini"},
+     {"lado": "los dos", "frase": "Hojas de cálculo El que ya uses"},
+     {"lado": "Gemini", "frase": "Crear imágenes Gemini"},
+     {"lado": "Gemini", "frase": "Usarlo en el móvil Gemini, en Android"}
+    ]
+   },
+   "alt": "Siete tareas repartidas entre Claude y Gemini con sus planes gratis: una cae del lado de Claude, cuatro del de Gemini y dos valen para los dos"
+  },
+  {
+   "slug": "ia-movil-sin-internet",
+   "tipo": "parte",
+   "campo": "rojo",
+   "domina": "rojo",
+   "frase": "Cuenta con 6 GB de memoria RAM o más",
+   "dato": {
+    "total": 6,
+    "unidad": "GB",
+    "ocupa": 2.2,
+    "frase_ocupa": "6 GB Qwen 3.5 2B («Equilibrado») o Gemma 4 E2B, versión comprimida 2,2 GB"
+   },
+   "alt": "Un móvil con la memoria dibujada a escala: seis bloques, uno por GB, y 2,2 de ellos llenos, lo que ocupa el modelo de IA"
+  },
+  {
+   "slug": "ordenador-para-ia-local",
+   "tipo": "tamanos",
+   "campo": "cielo",
+   "domina": "tinta",
+   "frase": "para usar IA sin internet basta un ordenador normal con 16 GB de memoria RAM",
+   "dato": {
+    "valores": [8, 16, 32],
+    "unidad": "GB",
+    "colores": ["papel", "verde", "tinta"],
+    "frases": [
+     "Con 8 GB también se puede, pero solo con modelos pequeños",
+     "basta un ordenador normal con 16 GB de memoria RAM",
+     "16 GB para empezar; 24 o 32 GB si quieres los modelos medianos"
+    ]
+   },
+   "alt": "Tres bloques de memoria a escala, de 8, 16 y 32 GB: cada uno es el doble del anterior"
+  },
+  {
+   "slug": "tiktok-entrenar-ia-videos",
+   "tipo": "calendario",
+   "campo": "papel",
+   "domina": "rojo",
+   "frase": "Los términos de TikTok que entran en vigor el 14 de enero de 2027 le permiten usar lo que publicas para entrenar su inteligencia artificial",
+   "dato": {"fecha": "2027-01-14", "antes": "tinta", "despues": "rojo"},
+   "alt": "El mes de enero de 2027: trece días sueltos y, desde el 14, un solo bloque rojo. Ese día entran en vigor los términos nuevos de TikTok"
+  },
+  {
+   "slug": "quitar-gemini-movil",
+   "tipo": "pasos",
+   "campo": "verde",
+   "domina": "verde",
+   "frase": "Si quieres quitarlo todo, el orden importa",
+   "dato": {
+    "piezas": [
+     {"frase": "borra primero el historial"},
+     {"frase": "apaga «Hey Google»"},
+     {"frase": "después cambia el asistente"},
+     {"frase": "deja la app para el final"}
+    ]
+   },
+   "alt": "Cuatro pisadas, una por paso: borrar el historial, apagar «Hey Google», cambiar el asistente y, la última y de otro color, borrar la app Gemini"
+  },
+  {
+   "slug": "transcribir-audio-sin-internet",
+   "tipo": "de-cada",
+   "campo": "papel",
+   "domina": "papel",
+   "frase": "se equivoca en entre 3 y 5 palabras de cada 100",
+   "dato": {"total": 100, "desde": 3, "hasta": 5},
+   "alt": "Una página de cien palabras dibujadas como bloques: tres rojas enteras y dos rojas a media altura. El programa se equivoca en entre 3 y 5 de cada 100"
+  },
+  {
+   "slug": "quitar-muse-whatsapp",
+   "tipo": "puertas",
+   "campo": "cielo",
+   "domina": "cielo",
+   "frase": "Hay cuatro caminos y basta con uno",
+   "dato": {
+    "abierta": 1,
+    "piezas": [
+     {"frase": "Desde los ajustes del chat (el más directo)"},
+     {"frase": "Escribiéndoselo"},
+     {"frase": "Desde la app de Muse"},
+     {"frase": "Desde el chat de la app de Muse"}
+    ]
+   },
+   "alt": "Cuatro puertas y una abierta: hay cuatro caminos para desconectar Muse de WhatsApp y basta con uno"
+  },
+  {
+   "slug": "muse-meta-que-es",
+   "tipo": "llegadas",
+   "campo": "tinta",
+   "domina": "tinta",
+   "frase": "Llegó a España y al resto de la Unión Europea el 7 de diciembre de 2026 y a México el 5 de noviembre",
+   "dato": {
+    "hasta": "2026-12-22",
+    "frase_hasta": "la del conector Intereses, el 22 de diciembre de 2026",
+    "tinta_cifra": "papel",
+    "piezas": [
+     {"color": "verde", "fecha": "2026-09-08", "frase": "Meta lo presentó en Estados Unidos el 8 de septiembre de 2026"},
+     {"color": "cielo", "fecha": "2026-11-05", "frase": "México: desde el 5 de noviembre de 2026"},
+     {"color": "rojo", "fecha": "2026-12-07", "frase": "España: disponible desde el 7 de diciembre de 2026"}
+    ]
+   },
+   "alt": "Tres bandas a escala de días: Muse llegó a Estados Unidos el 8 de septiembre, a México el 5 de noviembre y a España el 7 de diciembre de 2026"
+  },
+  {
+   "slug": "como-quitar-la-ia",
+   "tipo": "contar",
+   "campo": "cielo",
+   "domina": "cielo",
+   "frase": "17 de 59 De 59 funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo 17 tienen un ajuste oficial para apagarlas o quitarlas",
+   "dato": {"total": 59, "si": 17},
+   "alt": "Cincuenta y nueve piezas, una por función de IA revisada: diecisiete llenas, las que se pueden apagar o quitar con un ajuste oficial, y cuarenta y dos pequeñas"
+  }
+ ]
+}
