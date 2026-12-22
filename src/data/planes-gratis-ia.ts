@@ -244,17 +244,18 @@ export const planes: Plan[] = [
     empresa: 'SpaceXSI (antes xAI)',
     web: 'https://grok.com/pricing',
     resumen:
-      'Chat, crear imágenes y Grok Build (para programar), los tres «limitados». Grok también lee documentos y habla por voz: del plan que hace falta para los documentos no dice nada, y para la voz no queda claro. Sin crear vídeos.',
-    limite: '«Limitado», sin cifra publicada. Es una bolsa de uso para todo Grok que se renueva cada semana.',
+      'Chat, crear imágenes y Grok Build (para programar), los tres «limitados». También la voz, con su propio límite. Grok lee documentos, pero no dice en qué plan. Sin crear vídeos.',
+    limite: '«Limitado», sin cifra publicada. Su página de precios dice que se renueva cada semana; su ayuda, que el gratis tiene límites aparte en el chat y la voz, con su propio calendario.',
     cuenta: 'Sus condiciones hablan de usarlo sin cuenta «donde esté disponible», sin decir en qué países. Desde 13 años; de 13 a 17, con permiso de los padres.',
     entrenamiento:
       'Puede usarlos. Se apaga en Settings > Data > «Improve the model»; los chats privados («Private Chat») no se usan. Sin iniciar sesión, fuera de la UE y el Reino Unido, puede que no te deje apagarlo.',
     pago: 'Plus: 8 $ al mes, sin impuestos, con chat, imágenes y Grok Build incluidos. Los vídeos llegan con Premium, 30 $ al mes.',
-    funciones: { sinCuenta: 'no-consta', archivos: 'no-consta', imagenes: 'si', voz: 'no-consta', investigacion: 'no-consta', noEntrena: 'no' },
+    funciones: { sinCuenta: 'no-consta', archivos: 'no-consta', imagenes: 'si', voz: 'si', investigacion: 'no-consta', noEntrena: 'no' },
     paises: todos('no-consta'),
     notaPaises: 'No publica lista de países: dice que el acceso gratis y los planes dependen de dónde estés, y sus condiciones piden cumplir las leyes de sanciones.',
     fuentes: [
       { nombre: 'Grok: planes y precios', url: 'https://grok.com/pricing' },
+      { nombre: 'Grok: ayuda (límites y voz)', url: 'https://docs.grok.com/grok/faq' },
       { nombre: 'Grok: preguntas frecuentes para particulares', url: 'https://x.ai/legal/faq' },
       { nombre: 'Grok: condiciones para particulares', url: 'https://x.ai/legal/terms-of-service' },
     ],
@@ -346,7 +347,7 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿Qué pasa cuando llego al límite del plan gratis?',
-    a: 'Depende de cada una. Claude y Gemini dicen que su límite se renueva cada 5 horas y que además hay otro semanal. ChatGPT te dice cuándo puedes volver a intentarlo, y los archivos tienen un tope de 3 al día. Copilot dice que puedes pasar a un plan de pago o volver más tarde. En Duck.ai el límite es diario. En Perplexity, los archivos se van liberando una semana después de subirlos. Grok renueva su bolsa de uso cada semana. DeepSeek y Mistral no publican cómo funciona.',
+    a: 'Depende de cada una. Claude y Gemini dicen que su límite se renueva cada 5 horas y que además hay otro semanal. ChatGPT te dice cuándo puedes volver a intentarlo, y los archivos tienen un tope de 3 al día. Copilot dice que puedes pasar a un plan de pago o volver más tarde. En Duck.ai el límite es diario. En Perplexity, los archivos se van liberando una semana después de subirlos. En Grok, su página de precios dice que se renueva cada semana, y su ayuda, que el gratis lleva otro calendario. DeepSeek y Mistral no publican cómo funciona.',
   },
   {
     q: '¿Cuál es la más barata si quiero pagar?',
