@@ -469,5 +469,16 @@
     "etiqueta": "Ayuda oficial",
     "fondo": "azul",
     "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+  },
+  "claude-o-gemini": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude",
+      "gemini"
+    ],
+    "gancho": "Cuál abrir *para cada tarea*",
+    "etiqueta": "Comparativa",
+    "fondo": "verde",
+    "alt": "Logos de Claude y Gemini, los dos asistentes de IA que compara la guía por tareas, precio y privacidad"
   }
 }

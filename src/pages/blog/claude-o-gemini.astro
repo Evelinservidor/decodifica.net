@@ -1,0 +1,254 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Claude o Gemini: cuál elegir según para qué";
+const description = "Claude o Gemini por tareas: correos, PDF, estudiar, hojas de cálculo y móvil. Qué da gratis cada uno, precios en España y Latinoamérica y privacidad.";
+const pubDate = "2026-12-22";
+const modifiedDate = "2026-12-22";
+const readingTime = "11 min";
+const tema = "chatbots";
+const tags = ["claude o gemini", "claude vs gemini", "claude o gemini para estudiar", "claude o gemini gratis", "claude gratis", "gemini gratis", "comparativa ia"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/claude-o-gemini.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://claude.com/es/pricing",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+    "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+    "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+    "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+    "https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides",
+    "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+    "https://support.claude.com/en/articles/11101966-use-voice-mode",
+    "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+    "https://support.claude.com/en/articles/9517075-what-are-projects",
+    "https://support.claude.com/en/articles/8114491-get-started-with-claude",
+    "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+    "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+    "https://www.anthropic.com/legal/supported-regions",
+    "https://support.claude.com/en/articles/8461763-where-can-i-access-claude",
+    "https://gemini.google/es/subscriptions/?hl=es",
+    "https://support.google.com/gemini/answer/16275805?hl=es",
+    "https://support.google.com/gemini/answer/14903178?hl=es",
+    "https://support.google.com/mail/answer/13955415?hl=es",
+    "https://support.google.com/gemini/answer/15229592?hl=es",
+    "https://support.google.com/gemini/answer/14184041?hl=es",
+    "https://support.google.com/docs/answer/14356410?hl=es",
+    "https://support.google.com/gemini/answer/13275745?hl=es",
+    "https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/",
+    "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+    "https://support.google.com/gemini/answer/16275879?hl=es",
+    "https://support.google.com/gemini/answer/15719111?hl=es",
+    "https://support.google.com/gemini/answer/13695044?hl=es",
+    "https://support.google.com/gemini/answer/15274899?hl=es",
+    "https://support.google.com/gemini/answer/14286560?hl=es",
+    "https://support.google.com/gemini/answer/13594961?hl=es",
+    "https://support.google.com/gemini/answer/13278892?hl=es",
+    "https://support.google.com/gemini/answer/13278668?hl=es",
+    "https://support.google.com/gemini/answer/13575153?hl=es",
+    "https://gemini.google/es/students/?hl=es",
+    "https://gemini.google/es/release-notes/?hl=es",
+  ]}
+>
+  <Articulo slug="claude-o-gemini">
+
+    <p><strong>En resumen:</strong> con el plan gratis, elige Claude si trabajas con documentos largos o quieres que conteste tus correos de Gmail desde el chat; elige Gemini si quieres estudiar con cuestionarios, investigar con informes, crear imágenes o manejar un móvil Android con la voz. Para un correo suelto o una hoja de cálculo sencilla sirven los dos. Los dos tienen límites en el plan gratis y ninguno publica cuántos mensajes da. Si vas a pagar, el plan más barato es el de Google (4,99 € al mes en España).</p>
+
+    <p>Los datos salen de las páginas oficiales de Anthropic y de Google, y los precios de Claude por país, de la App Store de Apple. Todo consultado el 22 de diciembre de 2026. Qué trae cada plan de Claude, con más detalle, está en la <a href="/blog/claude-ia-que-es-gratis/">guía de Claude en español</a>.</p>
+
+    <h2>Claude o Gemini, tarea por tarea</h2>
+    <p>La columna «Empieza por» es nuestra lectura de lo que da gratis cada uno, no una nota de calidad.</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Tarea</th><th>Empieza por</th><th>Claude gratis</th><th>Gemini gratis</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Escribir un correo</td><td>Cualquiera; Claude, si quieres contestar desde el chat</td><td>Se conecta a Gmail, deja borradores y, si se lo apruebas, responde y envía</td><td>Lo escribe en su app y lo pasas a Gmail como borrador</td></tr>
+          <tr><td>Resumir un PDF largo</td><td>Claude</td><td>Lee hasta un millón de tokens a la vez, según el modelo; máximo, 1.000 páginas</td><td>Lee 32.000 tokens a la vez, unas 48 páginas</td></tr>
+          <tr><td>Estudiar</td><td>Gemini</td><td>5 proyectos para juntar apuntes</td><td>Cuestionarios, tarjetas, guías y resúmenes de audio</td></tr>
+          <tr><td>Investigar un tema</td><td>Gemini</td><td>Busca en internet; los informes largos son de pago</td><td>Deep Research incluido</td></tr>
+          <tr><td>Hojas de cálculo</td><td>El que ya uses</td><td>Las crea con fórmulas y las descargas en Excel</td><td>Las crea y las descargas en Excel o las abres en Hojas de cálculo de Google</td></tr>
+          <tr><td>Crear imágenes</td><td>Gemini</td><td>Diagramas y gráficos, no fotos ni ilustraciones</td><td>Sí, con Nano Banana</td></tr>
+          <tr><td>Usarlo en el móvil</td><td>Gemini, en Android</td><td>App y voz en español (beta)</td><td>App, voz, y asistente del móvil en Android</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>¿Cuál escribe mejor o se equivoca menos? Eso no lo resuelve ninguna fuente oficial: cada empresa publica las pruebas de sus propios modelos. Más abajo tienes una forma de comprobarlo con una tarea tuya en diez minutos.</p>
+
+    <h2>Para escribir un correo</h2>
+    <p>Los dos redactan un correo si les cuentas a quién va y qué quieres conseguir. Lo que cambia es cómo llega ese texto a Gmail:</p>
+    <ul>
+      <li><strong>Gemini dentro de Gmail no es gratis en España ni en Latinoamérica.</strong> El botón «Ayúdame a escribir» pide un plan de Google de pago. Con una cuenta personal sin plan solo funciona en Estados Unidos.</li>
+      <li><strong>La app de Gemini sí lo escribe gratis.</strong> Entra en gemini.google.com, pide el correo y pulsa Compartir y exportar › Redactar borrador en Gmail. También puede resumirte los correos si conectas Google Workspace.</li>
+      <li><strong>Claude se conecta a Gmail en todos sus planes</strong>, también en el gratis: busca correos, deja borradores, responde y envía sin salir del chat. Antes de enviar algo te pide permiso, salvo que actives el modo automático. Según su ayuda, en el plan gratis solo se puede conectar una herramienta, así que puede que tengas que elegir entre Gmail y el calendario.</li>
+    </ul>
+    <FiguraArticulo src="/img/blog/claude-o-gemini/ayuda-gmail-solo-eeuu.webp" alt="Captura de la ayuda de Gmail: «Ayúdame a escribir» necesita un plan de Google Workspace o de IA de Google; con una cuenta personal solo está disponible en EE. UU." width={790} height={279} caption="Ayuda de Gmail: con una cuenta personal sin plan, «Ayúdame a escribir» solo está en EE. UU. (captura del 22 de diciembre de 2026)." />
+    <p>Para que el texto suene a ti, mira <a href="/blog/claude-emails-sonar-humanos/">cómo pedirle a Claude correos que no suenen a robot</a>. Los consejos sirven igual para Gemini.</p>
+
+    <h2>Para resumir un PDF</h2>
+    <p>Con documentos largos, el plan gratis de Gemini tiene un tope que se ve poco. Google dice que sin plan de pago lee 32.000 tokens a la vez (los tokens son los trocitos en que la IA divide el texto). También dice que un millón de tokens son unas 1.500 páginas. Por regla de tres, <strong>32.000 son unas 48 páginas</strong>; la cuenta es nuestra y depende de lo llena que esté cada página.</p>
+    <p>Si te pasas, avisa Google, la respuesta puede dejarse fuera parte del contenido. Con un contrato de diez páginas no lo notarás; con un manual de trescientas, sí.</p>
+    <p>La tabla de precios de Claude pone «hasta 1M» en ese mismo dato, también para el plan gratis, y aclara que varía según el modelo. Admite PDF de hasta 1.000 páginas y 500 MB. Hasta las 100 páginas lee el texto y también las imágenes y gráficos; de 101 a 1.000, solo el texto.</p>
+    <p>Que puedas subir mil páginas no asegura que las lea de una vez: Anthropic avisa de que puede haber otros límites según el texto que tenga el archivo, y aconseja dividir los documentos grandes. Además, uno largo gasta antes tu límite de uso.</p>
+    <Caja tipo="consejo">Con cualquiera de los dos, pide «dime en qué página está cada dato» y comprueba dos o tres en el original antes de fiarte del resumen.</Caja>
+    <p>Si prefieres quedarte en Google con documentos largos, su herramienta para eso es otra: <a href="/blog/notebooklm-guia-2026/">NotebookLM, ahora Gemini Notebook</a>.</p>
+
+    <h2>Para estudiar</h2>
+    <p>Gemini trae más herramientas hechas para estudiar, y están en el plan gratis: cuestionarios con pistas, tarjetas didácticas, guías de estudio y resúmenes de audio a partir de tus apuntes. También Deep Research, que prepara un informe con fuentes; pide ser mayor de 18 años y Google avisa de que puede no estar disponible en horas de mucha demanda.</p>
+    <p>En Claude gratis puedes crear hasta cinco proyectos, uno por asignatura, con tus apuntes y tus instrucciones dentro. Si le pides un test, te lo hace en el chat. Su función Investigación, la equivalente a Deep Research, es de pago.</p>
+    <p>Dos cosas que deciden por ti:</p>
+    <ul>
+      <li><strong>La edad.</strong> Claude es solo para mayores de 18 años. Gemini gratis se puede usar desde los 13, o la edad que marque tu país; en España, sus planes de pago piden 18.</li>
+      <li><strong>El plan para universitarios.</strong> Google da un año de AI Plus sin coste a universitarios mayores de 18 años que cumplan sus requisitos, en España y en México entre otros países. Se pide hasta el 31 de diciembre de 2026, hace falta una forma de pago y, si no lo cancelas antes, al acabar el año se cobra: 4,99 € al mes en España y 99 pesos en México.</li>
+    </ul>
+
+    <h2>Para hojas de cálculo</h2>
+    <p>Los dos crean gratis una hoja desde cero. Pide «hazme un presupuesto mensual con ingresos, gastos y lo que queda, en una hoja de cálculo» y elige según dónde la vayas a usar:</p>
+    <ul>
+      <li><strong>Gemini</strong> te la da en Excel (.xlsx), en CSV o en Hojas de cálculo de Google. En la web puedes verla y retocarla dentro del chat. También lee la hoja que subas, la explica y hace gráficos.</li>
+      <li><strong>Claude</strong> la crea con las fórmulas puestas, en Claude Sheets o como archivo de Excel para descargar. Claude Sheets está llegando poco a poco: si aún no lo ves, pide el archivo .xlsx.</li>
+    </ul>
+    <p>Las páginas de Google que hemos consultado no dicen si Gemini deja las fórmulas puestas. Si las necesitas, pídelas y abre una celda de total para ver si hay una fórmula o solo un número.</p>
+    <p>Tener al asistente <em>dentro</em> de la hoja es de pago en los dos casos: Gemini en Hojas de cálculo de Google pide un plan de Google, y Claude dentro de Excel o de Google Sheets, el plan Pro o uno superior. Si es lo que buscas, compara antes con <a href="/blog/ia-mejora-excel/">otras formas de usar IA con Excel</a>.</p>
+
+    <h2>Para usarlo en el móvil</h2>
+    <p>Los dos tienen app para Android y iPhone. En un Android, Gemini llega más lejos porque puede ser el asistente del teléfono: pone alarmas, cambia ajustes, llama y manda mensajes, también por WhatsApp. Todo eso la ayuda de Google lo describe solo para Android: con un iPhone, la diferencia es mucho menor.</p>
+    <p>Para hablar, Gemini Live deja además enseñarle lo que ves con la cámara o compartir la pantalla. Claude tiene modo de voz en todos los planes; en español está en beta.</p>
+    <p>Hay dos novedades de Google del 14 de diciembre que conviene no confundir:</p>
+    <ul>
+      <li><strong>El nuevo Gemini Live</strong>, al que puedes encargar varias tareas mientras hablas, es gratis en Android y iPhone para mayores de 18 años. Google lo anuncia donde ya funcione Gemini Live, menos en el Espacio Económico Europeo, el Reino Unido, Suiza y Nigeria. España se queda fuera; Latinoamérica no está entre las excepciones, aunque la nota no dice en qué idiomas funciona.</li>
+      <li><strong>El nuevo agente de Gemini</strong>, que trabaja por su cuenta, todavía no está en español: ha salido en inglés, francés y coreano, y solo en algunos países.</li>
+    </ul>
+
+    <h2>Qué da gratis cada uno y dónde están los límites</h2>
+    <p>Los dos cuentan parecido: el uso se renueva cada cinco horas y además hay un tope semanal. Ninguno dice cuántos mensajes son, así que no se puede saber cuál da más. Gastan antes los chats largos, los archivos grandes y, en Gemini, las imágenes y Deep Research.</p>
+    <FiguraArticulo src="/img/blog/claude-o-gemini/plan-gratis-claude-gemini.webp" alt="Cuadro del plan gratis: los dos crean hojas de cálculo y borradores en Gmail; Claude además responde y envía en Gmail y tiene proyectos; Gemini incluye Deep Research, imágenes, cuestionarios y asistente en Android" width={1200} height={690} caption="Lo que incluye gratis cada uno, según sus páginas oficiales del 22 de diciembre de 2026." />
+    <ul>
+      <li><strong>Claude Free</strong> usa por defecto Sonnet 5.6, que salió el 21 de diciembre de 2026. Opus 5.6, el modelo grande que salió el mismo día, es de pago. Puedes ver lo que llevas gastado en Configuración › Uso.</li>
+      <li><strong>Gemini sin plan</strong> elige el modelo por ti. Lo gastado está en Ajustes › Límites de uso.</li>
+    </ul>
+    <p>Si quieres ver también ChatGPT, Copilot y los demás, está la <a href="/herramientas/planes-gratis-ia/">herramienta de planes gratis por país</a>.</p>
+
+    <h2>Cuánto cuestan en España y Latinoamérica</h2>
+    <p>Google tiene un escalón barato que Claude no tiene: AI Plus, con el doble de uso que gratis. El siguiente, AI Pro, cuesta casi lo mismo que Claude Pro en España, México y Chile. En Colombia y Perú, Claude Pro sale más caro.</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>País (al mes)</th><th>Google AI Plus</th><th>Google AI Pro</th><th>Claude Pro en la App Store</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>España</td><td>4,99 €</td><td>21,99 €</td><td>22 €</td></tr>
+          <tr><td>México</td><td>99 MXN</td><td>395 MXN</td><td>399 MXN</td></tr>
+          <tr><td>Argentina</td><td>7.460,05 ARS</td><td>29.885,05 ARS</td><td>20 USD</td></tr>
+          <tr><td>Colombia</td><td>19.900 COP</td><td>79.000 COP</td><td>99.900 COP</td></tr>
+          <tr><td>Chile</td><td>4.690 CLP</td><td>21.700 CLP</td><td>22.990 CLP</td></tr>
+          <tr><td>Perú</td><td>17,99 PEN</td><td>73,99 PEN</td><td>89,90 PEN</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>En la web de Claude, Pro cuesta 20 dólares al mes, o 17 al mes si pagas el año entero (200 dólares), <strong>sin impuestos</strong>. Los precios de la tabla son los de la tienda de Apple de cada país; en la web o en Android pueden ser otros.</p>
+    <ul>
+      <li><strong>Google AI Plus</strong> añade 400 GB de almacenamiento, vídeo y Gemini dentro de Gmail. Lee 128.000 tokens a la vez.</li>
+      <li><strong>Google AI Pro</strong> da cuatro veces el uso gratis, 5 TB y Gemini también en Documentos. Lee un millón de tokens.</li>
+      <li><strong>Claude Pro</strong> da al menos cinco veces el uso gratis en cada tramo de cinco horas, el modelo Opus, Investigación, Claude Code para programar y Claude dentro de Microsoft 365 y de los documentos de Google.</li>
+    </ul>
+    <Caja tipo="ojo">«Cuatro veces» y «cinco veces» no se pueden comparar entre sí: cada empresa multiplica su propio plan gratis, y ninguna dice de cuánto parte.</Caja>
+
+    <h2>En qué países funcionan</h2>
+    <p>Los dos están en España y en casi toda Latinoamérica. Las diferencias:</p>
+    <ul>
+      <li><strong>Venezuela:</strong> Gemini sí está en su lista de países; Claude, no.</li>
+      <li><strong>Cuba:</strong> ninguno de los dos.</li>
+      <li><strong>Nicaragua:</strong> Gemini sí. En Claude hay dos listas oficiales que no coinciden: está en la legal y falta en la del centro de ayuda.</li>
+    </ul>
+
+    <h2>Privacidad: qué hacen con lo que escribes</h2>
+    <p>Los dos pueden usar tus chats para entrenar sus modelos, también si pagas un plan personal, y en los dos se apaga. Hazlo antes de subir nada:</p>
+    <ol>
+      <li><strong>En Claude:</strong> Configuración › Privacidad, y apaga «Help improve our AI models» (ayudar a mejorar los modelos).</li>
+      <li><strong>En Gemini:</strong> Ajustes › Historial de Gemini, y desmarca «Contenido de la conversación, incluidos el texto y las subidas». Viene activado si eres mayor de 18 años.</li>
+    </ol>
+    <div>
+      <table>
+        <thead>
+          <tr><th></th><th>Claude</th><th>Gemini</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Si borras un chat</td><td>Desaparece de sus sistemas en 30 días</td><td>Empieza a borrarse en el momento; lo que haya revisado una persona se guarda hasta 3 años</td></tr>
+          <tr><td>Si dejas activado el entrenamiento</td><td>Puede guardar los chats hasta 5 años, desligados de tu identidad</td><td>Los chats que revisa una persona se separan de tu cuenta y se guardan hasta 3 años</td></tr>
+          <tr><td>Borrado automático</td><td>Su página de conservación no da un plazo fijo: los borras tú</td><td>A los 18 meses; puedes elegir 3, 36 o ninguno</td></tr>
+          <tr><td>Chat que no se usa para entrenar</td><td>Chat de incógnito</td><td>Conversación temporal (se guarda unos 2 meses)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Hay excepciones en los dos: los chats marcados por seguridad y las opiniones que envías con el pulgar se guardan más tiempo. Google pide además que no escribas nada confidencial que no quieras que vea un revisor. Con datos de clientes, de salud o de otras personas, lo prudente es <a href="/blog/2026-07-25-ia-local-oculta-datos/">quitar antes los datos personales</a>.</p>
+
+    <h2>Cómo decidir en diez minutos</h2>
+    <ol>
+      <li>Elige una tarea que hagas cada semana: un correo difícil, un resumen, una tabla de gastos.</li>
+      <li>Abre claude.ai y gemini.google.com con el plan gratis y pega en los dos el mismo encargo. Cambia los nombres reales por otros inventados.</li>
+      <li>Busca errores: datos que no estaban, cosas que faltan, un tono que no es el tuyo.</li>
+      <li>Cuenta cuánto tardas en dejar listo cada resultado. Quédate con el que te haga corregir menos.</li>
+      <li>Paga solo si llegas al límite a menudo. Mientras tanto, puedes usar los dos gratis.</li>
+    </ol>
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Es mejor Claude o Gemini?",
+          a: "Depende de la tarea. En el plan gratis, Claude da más margen con documentos largos y puede contestar tus correos de Gmail desde el chat; Gemini incluye cuestionarios para estudiar, informes de Deep Research e imágenes. Sobre cuál responde mejor no hay una fuente oficial neutral: pruébalos con una tarea tuya.",
+        },
+        {
+          q: "¿Claude puede crear imágenes como Gemini?",
+          a: "No fotos ni ilustraciones, según su centro de ayuda. Claude hace diagramas, gráficos y elementos interactivos. Gemini sí crea imágenes, también sin plan de pago.",
+        },
+        {
+          q: "¿Cuál es mejor para programar?",
+          a: "Si no programas y quieres una página o una app pequeña, los dos la crean gratis desde el chat: Claude con Artifacts y Gemini con Canvas. Claude Code, la herramienta para proyectos de verdad, es de pago: lo contamos en <a href=\"/blog/claude-code-sin-saber-programar/\">Claude Code sin saber programar</a>.",
+        },
+        {
+          q: "¿Hace falta cuenta?",
+          a: "En Claude, sí. En Gemini puedes usar algunas funciones de la web sin iniciar sesión, pero para subir archivos o crear imágenes necesitas una cuenta de Google.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 22 de diciembre de 2026. Los planes cambian a menudo: si algo no coincide con lo que ves, manda la web oficial.</p>
+    <ul>
+      <li>Claude, planes y modelos: <a href="https://claude.com/es/pricing" target="_blank" rel="noopener">precios</a> · <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">anuncio de Opus 5.6 y Sonnet 5.6</a></li>
+      <li>Claude, precio en la App Store: <a href="https://apps.apple.com/es/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">España</a> · <a href="https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">México</a> · <a href="https://apps.apple.com/ar/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">Argentina</a> · <a href="https://apps.apple.com/co/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">Colombia</a> · <a href="https://apps.apple.com/cl/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">Chile</a> · <a href="https://apps.apple.com/pe/app/claude-by-anthropic/id6473753684" target="_blank" rel="noopener">Perú</a></li>
+      <li>Claude, centro de ayuda (en inglés): <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">subir archivos</a> · <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" target="_blank" rel="noopener">conectar Gmail, Calendar y Drive</a> · <a href="https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets" target="_blank" rel="noopener">Claude Sheets</a> · <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">crear archivos</a> · <a href="https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides" target="_blank" rel="noopener">Claude en los documentos de Google</a> · <a href="https://support.claude.com/en/articles/11088861-use-research-on-claude" target="_blank" rel="noopener">Investigación</a> · <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">proyectos</a> · <a href="https://support.claude.com/en/articles/11101966-use-voice-mode" target="_blank" rel="noopener">modo de voz</a> · <a href="https://support.claude.com/en/articles/9002504-can-claude-produce-images" target="_blank" rel="noopener">imágenes</a> · <a href="https://support.claude.com/en/articles/8114491-get-started-with-claude" target="_blank" rel="noopener">edad mínima</a></li>
+      <li>Claude, privacidad y países (en inglés): <a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">apagar el entrenamiento</a> · <a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data" target="_blank" rel="noopener">cuánto guarda tus datos</a> · <a href="https://www.anthropic.com/legal/supported-regions" target="_blank" rel="noopener">lista legal de países</a> · <a href="https://support.claude.com/en/articles/8461763-where-can-i-access-claude" target="_blank" rel="noopener">lista del centro de ayuda</a></li>
+      <li>Gemini, planes de Google AI: <a href="https://gemini.google/es/subscriptions/?hl=es" target="_blank" rel="noopener">España</a> · <a href="https://gemini.google/mx/subscriptions/?hl=es-419" target="_blank" rel="noopener">México</a> · <a href="https://gemini.google/ar/subscriptions/?hl=es-419" target="_blank" rel="noopener">Argentina</a> · <a href="https://gemini.google/co/subscriptions/?hl=es-419" target="_blank" rel="noopener">Colombia</a> · <a href="https://gemini.google/cl/subscriptions/?hl=es-419" target="_blank" rel="noopener">Chile</a> · <a href="https://gemini.google/pe/subscriptions/?hl=es-419" target="_blank" rel="noopener">Perú</a> · <a href="https://support.google.com/gemini/answer/16275805?hl=es" target="_blank" rel="noopener">límites de cada plan</a></li>
+      <li>Gemini, plan para estudiantes: <a href="https://gemini.google/es/students/?hl=es" target="_blank" rel="noopener">España</a> · <a href="https://gemini.google/mx/students/?hl=es-419" target="_blank" rel="noopener">México</a></li>
+      <li>Gemini, ayuda de Google: <a href="https://support.google.com/gemini/answer/14903178?hl=es" target="_blank" rel="noopener">subir archivos</a> · <a href="https://support.google.com/mail/answer/13955415?hl=es" target="_blank" rel="noopener">«Ayúdame a escribir» en Gmail</a> · <a href="https://support.google.com/gemini/answer/14184041?hl=es" target="_blank" rel="noopener">exportar respuestas</a> · <a href="https://support.google.com/gemini/answer/15229592?hl=es" target="_blank" rel="noopener">conectar Google Workspace</a> · <a href="https://support.google.com/docs/answer/14356410?hl=es" target="_blank" rel="noopener">Gemini en Hojas de cálculo</a> · <a href="https://support.google.com/gemini/answer/13275745?hl=es" target="_blank" rel="noopener">crear archivos</a> (y los anuncios, en inglés, de <a href="https://blog.google/innovation-and-ai/products/gemini-app/generate-files-in-gemini/" target="_blank" rel="noopener">abril</a> y de <a href="https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html" target="_blank" rel="noopener">octubre</a>) · <a href="https://support.google.com/gemini/answer/16275879?hl=es" target="_blank" rel="noopener">cuestionarios y tarjetas</a> · <a href="https://support.google.com/gemini/answer/15719111?hl=es" target="_blank" rel="noopener">Deep Research</a> · <a href="https://support.google.com/gemini/answer/13695044?hl=es" target="_blank" rel="noopener">aplicaciones conectadas</a> · <a href="https://support.google.com/gemini/answer/15274899?hl=es" target="_blank" rel="noopener">Gemini Live</a> · <a href="https://support.google.com/gemini/answer/14286560?hl=es" target="_blank" rel="noopener">imágenes</a> · <a href="https://gemini.google/es/release-notes/?hl=es" target="_blank" rel="noopener">novedades</a></li>
+      <li>Gemini, privacidad, cuenta y países: <a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Centro de Privacidad</a> · <a href="https://support.google.com/gemini/answer/13278892?hl=es" target="_blank" rel="noopener">historial</a> · <a href="https://support.google.com/gemini/answer/13278668?hl=es" target="_blank" rel="noopener">qué necesitas</a> · <a href="https://support.google.com/gemini/answer/13575153?hl=es" target="_blank" rel="noopener">países de la web de Gemini</a></li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a></li>
+      <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude: cuál elegir</a></li>
+      <li><a href="/blog/prompts-para-claude/">Prompts para Claude: ejemplos y cómo darle instrucciones</a></li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>
