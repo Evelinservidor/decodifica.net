@@ -36,3 +36,5 @@ Iconos descargados de la web oficial de cada herramienta con `scripts/imagenes/l
 - `whatsapp.png`: https://www.whatsapp.com/
 - `muse.png`: https://muse.ai/
 - `vibe.png`: https://thewh1teagle.github.io/vibe/
+- `locally-ai.png`: https://locallyai.app/
+- `ai-edge-gallery.png`: https://apps.apple.com/es/app/google-ai-edge-gallery/id6749645337 (icono de la ficha oficial de Google en la App Store)

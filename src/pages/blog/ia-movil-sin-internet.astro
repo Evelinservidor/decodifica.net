@@ -1,0 +1,270 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "IA sin internet en el móvil: qué app usar y qué necesitas";
+const description = "Qué aplicaciones de IA funcionan sin internet en Android y iPhone, cuánta memoria pide cada modelo, cuánto ocupa y qué no hace bien. Sin APK de terceros.";
+const pubDate = "2026-12-22";
+const modifiedDate = "2026-12-22";
+const readingTime = "8 min";
+const tema = "local";
+const tags = ["ia sin internet", "ia local android", "ia local iphone", "google ai edge gallery", "anythingllm mobile", "locally ai", "pocketpal ai", "gemma 4"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/ia-movil-sin-internet.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://play.google.com/store/apps/details?id=com.anythingllm&hl=es",
+    "https://docs.anythingllm.com/mobile/overview",
+    "https://docs.anythingllm.com/mobile/privacy",
+    "https://github.com/Mintplex-Labs/anythingllm-mobile",
+    "https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=es",
+    "https://apps.apple.com/es/app/google-ai-edge-gallery/id6749645337",
+    "https://github.com/google-ai-edge/gallery",
+    "https://github.com/google-ai-edge/gallery/blob/main/model_allowlists/1_0_25.json",
+    "https://github.com/google-ai-edge/gallery/wiki",
+    "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm",
+    "https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm",
+    "https://gemma.ai/models/gemma-4/model-card/",
+    "https://gemma.ai/models/gemma-3/",
+    "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+    "https://apps.apple.com/es/app/locally-ai-de-lm-studio/id6741426692",
+    "https://locallyai.app/",
+    "https://play.google.com/store/apps/details?id=com.pocketpalai&hl=es",
+    "https://apps.apple.com/es/app/pocketpal-ai/id6502579498",
+    "https://github.com/a-ghorbani/pocketpal-ai",
+    "https://support.google.com/android/answer/9457058?hl=es",
+    "https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/18.0/ios/18.0",
+  ]}
+>
+  <Articulo slug="ia-movil-sin-internet">
+
+    <p><strong>En resumen:</strong> sí, puedes usar una IA sin internet en el móvil, gratis y desde la tienda oficial. En Android, lo más sencillo es <strong>AnythingLLM</strong>: está en español y te dice qué modelo le va bien a tu teléfono. En iPhone, <strong>Locally AI</strong>, también en español. Cuenta con <strong>6 GB de memoria RAM o más</strong>, que es lo que pide PocketPal, otra de estas aplicaciones, y con entre 1 y 5 GB libres. Sirve para redactar, resumir o traducir; no para consultar datos ni noticias.</p>
+
+    <p>Es la versión de bolsillo de la <a href="/blog/ia-local-sin-internet/">IA local, la que funciona en tu propio equipo</a>: instalas una aplicación, descargas dentro de ella un «modelo» (el archivo que contiene la IA) y, desde ese momento, responde aunque no tengas cobertura. Los datos salen de las tiendas, las webs y los repositorios oficiales, consultados el 22 de diciembre de 2026.</p>
+
+    <h2>Qué aplicación elegir</h2>
+    <div>
+    <table>
+      <thead>
+        <tr>
+          <th>Aplicación</th>
+          <th>Dónde</th>
+          <th>Elígela si…</th>
+          <th>Ten en cuenta</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>AnythingLLM</strong></td>
+          <td>Android 7 o posterior. No hay versión para iPhone.</td>
+          <td>Quieres empezar sin líos o preguntar a tus PDF.</td>
+          <td>También ofrece IA en la nube: elige un modelo del teléfono.</td>
+        </tr>
+        <tr>
+          <td><strong>Locally AI</strong></td>
+          <td>iPhone y iPad con iOS 18.1 o posterior.</td>
+          <td>Tienes un iPhone y la quieres en español.</td>
+          <td>Su web habla de modelos «recientes» de iPhone y iPad, sin decir cuáles.</td>
+        </tr>
+        <tr>
+          <td><strong>Google AI Edge Gallery</strong></td>
+          <td>Android 12 o posterior y iPhone con iOS 17 o posterior.</td>
+          <td>Quieres los modelos Gemma de Google, también con fotos.</td>
+          <td>Es experimental y en Android está en inglés.</td>
+        </tr>
+        <tr>
+          <td><strong>PocketPal AI</strong></td>
+          <td>Android 7 o posterior y iPhone con iOS 15.1 o posterior.</td>
+          <td>Te gusta elegir y ajustar el modelo. También está en español.</td>
+          <td>Tiene una compra opcional. El chat es gratis.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Las cuatro son gratuitas y se pueden usar sin crear cuenta (en la de Google, algún modelo sí la pide). Sus fichas están en las tiendas de España, México, Argentina, Colombia, Perú, Chile y Estados Unidos: en esto no hay diferencia entre países. AnythingLLM, la de Google y PocketPal son, además, de código abierto. Locally AI pertenece ahora a <a href="/blog/lm-studio-que-es-como-usar/">LM Studio</a>.</p>
+
+    <h2>Qué móvil hace falta y cuánto ocupa</h2>
+    <p>Lo que manda es la <strong>memoria RAM</strong>, no el espacio de almacenamiento: el modelo tiene que caber en ella mientras responde. Suele aparecer en los ajustes, en un apartado llamado «Información del teléfono» o «Acerca del teléfono», según la marca; si no, mira la página de tu modelo en la web del fabricante.</p>
+    <p>Google y AnythingLLM publican los datos de cada modelo. Juntos quedan así, para Android:</p>
+    <div>
+    <table>
+      <thead>
+        <tr>
+          <th>Memoria RAM</th>
+          <th>Modelo que encaja</th>
+          <th>Descarga</th>
+          <th>En qué aplicación</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>4 GB</td>
+          <td>Qwen 3.5 0.8B («Ligero»)</td>
+          <td>0,8 GB</td>
+          <td>AnythingLLM. Va justo: tareas muy simples.</td>
+        </tr>
+        <tr>
+          <td>6 GB</td>
+          <td>Qwen 3.5 2B («Equilibrado») o Gemma 4 E2B, versión comprimida</td>
+          <td>2,2 GB</td>
+          <td>AnythingLLM</td>
+        </tr>
+        <tr>
+          <td>8 GB</td>
+          <td>Gemma 4 E2B</td>
+          <td>2,6 GB</td>
+          <td>Google AI Edge Gallery</td>
+        </tr>
+        <tr>
+          <td>8 GB</td>
+          <td>Qwen 3.5 4B («Potente»)</td>
+          <td>3,8 GB</td>
+          <td>AnythingLLM</td>
+        </tr>
+        <tr>
+          <td>12 GB o más</td>
+          <td>Gemma 4 E4B</td>
+          <td>3,7 GB</td>
+          <td>Google AI Edge Gallery</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Los mínimos de Gemma son los que fija Google. Los de las filas de 4 y 6 GB son un cálculo nuestro con la regla que lleva AnythingLLM en su código: el modelo debe dejar libres unos 2,5 GB para el teléfono. PocketPal es más tajante: 6 GB o más para los modelos sencillos, 8 GB o más para los avanzados, y dice que los móviles antiguos o económicos no son compatibles.</p>
+
+    <FiguraArticulo
+      src="/img/blog/ia-movil-sin-internet/memoria-y-modelo.webp"
+      alt="Cuadro de qué modelo de IA cabe en un Android según su memoria RAM: con 4 GB, Qwen 3.5 0.8B de 0,8 GB; con 6 GB, Qwen 3.5 2B o Gemma 4 E2B comprimido, de 2,2 GB; con 8 GB, Gemma 4 E2B de 2,6 GB o Qwen 3.5 4B de 3,8 GB; con 12 GB o más, Gemma 4 E4B de 3,7 GB"
+      width={1200}
+      height={590}
+    />
+
+    <p><strong>En iPhone hay menos datos.</strong> Ni Locally AI ni la ficha de Google en la App Store dicen cuánta memoria pide cada modelo. Google solo publicó los mínimos de la primera versión de su app, con modelos anteriores: 4 GB para Gemma 3 1B, 6 GB para Gemma 3n E2B y 8 GB para Gemma 3n E4B. Empieza por el modelo más pequeño: el creador de Locally AI explica, en una respuesta a una reseña, que algunos gastan mucha memoria y cierran la aplicación. Las aplicaciones en sí ocupan poco, entre 125 y 152 MB en iPhone.</p>
+
+    <Caja tipo="ojo"><strong>Si tu Android tiene 6 GB, mejor AnythingLLM que la app de Google.</strong> Para chatear con esa memoria, la de Google solo propone Gemma 3 1B, que pide una cuenta de Hugging Face y flojea en otros idiomas: en una prueba multilingüe de la propia Google saca 34,2 puntos, frente a los 54,5 de su hermano mayor de 4B. En AnythingLLM cabe Gemma 4 E2B, más moderno y preparado para más de 35 idiomas.</Caja>
+
+    <h2>Cómo empezar en Android, paso a paso</h2>
+    <ol>
+      <li><strong>Instala AnythingLLM</strong> desde <a href="https://play.google.com/store/apps/details?id=com.anythingllm&hl=es" target="_blank" rel="noopener noreferrer">su ficha de Google Play</a>. Comprueba que el desarrollador es Mintplex Labs.</li>
+      <li><strong>Elige el modelo.</strong> Al abrirla ofrece tres: Ligero, Equilibrado y Potente. Marca uno como «Recomendado» según la memoria de tu teléfono, y avisa con «Puede que no quepa en memoria» o «Demasiado grande para este dispositivo».</li>
+      <li><strong>Descárgalo con wifi.</strong> Son entre 0,8 y 3,8 GB.</li>
+      <li><strong>Si vas a usar fotos o documentos, estrénalos todavía con conexión.</strong> Las fotos necesitan otra descarga, de entre 0,2 y 0,7 GB en esos tres modelos, y los documentos, una de 84 MB. Si no las tienes antes de quedarte sin internet, solo funcionará el chat.</li>
+      <li><strong>Pon el modo avión y pregúntale algo.</strong> Si contesta, está funcionando dentro del teléfono. Haz la prueba en casa, antes del viaje, con lo mismo que vayas a usar después.</li>
+      <li><strong>Apaga las estadísticas de uso</strong> en los ajustes si no quieres enviarlas. Su política dice que son anónimas y que nunca incluyen tus chats ni tus documentos.</li>
+    </ol>
+
+    <FiguraArticulo
+      src="/img/blog/ia-movil-sin-internet/pasos-anythingllm.webp"
+      alt="Esquema de cinco pasos para usar IA sin internet en Android con AnythingLLM: instalarla desde Google Play, elegir el modelo recomendado, descargarlo con wifi, estrenar fotos y documentos con conexión, y poner el modo avión y preguntar"
+      width={1200}
+      height={607}
+    />
+
+    <p>Con esas descargas hechas, AnythingLLM puede chatear, mirar fotos y contestar sobre tus PDF, Word o Excel sin conexión. La búsqueda web y los modelos en la nube sí necesitan internet. Si lo que te interesa son los documentos, <a href="/blog/anythingllm-chatear-con-pdf/">la versión de ordenador</a> admite modelos más grandes, y el móvil se puede conectar a ella.</p>
+
+    <h3>Con la app de Google</h3>
+    <p>Merece la pena a partir de 8 GB de RAM. Instala <a href="https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=es" target="_blank" rel="noopener noreferrer">Google AI Edge Gallery</a>, toca <strong>AI Chat</strong>, elige <strong>Gemma-4-E2B-it</strong> y pulsa <strong>Download &amp; Try it</strong>. Los botones están en inglés, pero puedes escribirle en español. Si eliges un modelo que pide más memoria de la que tienes, sale el aviso «Memory Warning»: puedes seguir, pero la aplicación se puede cerrar.</p>
+
+    <FiguraArticulo
+      src="/img/blog/ia-movil-sin-internet/ai-edge-gallery-google-play.webp"
+      alt="Captura de la ficha de Google AI Edge Gallery en Google Play España, publicada por Research at Google, con más de un millón de descargas y el botón Descargar"
+      width={1200}
+      height={374}
+      caption="La app de Google ya está en la tienda: no hace falta buscar su APK (22-12-2026)."
+    />
+
+    <h2>Cómo empezar en iPhone</h2>
+    <ol>
+      <li><strong>Instala <a href="https://apps.apple.com/es/app/locally-ai-de-lm-studio/id6741426692" target="_blank" rel="noopener noreferrer">Locally AI</a></strong> desde la App Store. El desarrollador es Element Labs. Pide iOS 18.1 o posterior.</li>
+      <li><strong>Descarga un modelo</strong> con wifi, empezando por el más pequeño. Tiene Gemma, Qwen y Llama, entre otros.</li>
+      <li><strong>Pon el modo avión y pregúntale algo.</strong> Si la aplicación se cierra sola, prueba con un modelo menor.</li>
+    </ol>
+    <p>No pide iniciar sesión y, según su ficha, no recoge ningún dato. <strong>Si tienes iOS 17, actualiza:</strong> según las listas de Apple, todos los iPhone que admiten iOS 17 (del XR y el XS en adelante) admiten también iOS 18. En uno anterior se puede instalar PocketPal, que pide iOS 15.1, pero no esperes mucho: su propia ficha de Google Play avisa de que los móviles antiguos no sirven para esto.</p>
+    <p>La otra opción es la app de Google, solo para iPhone (no iPad), con iOS 17 o posterior. Su ficha incluye el español entre los idiomas.</p>
+
+    <h2>Qué no hace bien</h2>
+    <ul>
+      <li><strong>Darte datos fiables.</strong> Google avisa de que sus modelos Gemma «no son bases de conocimiento» y pueden decir cosas falsas o anticuadas. Cuanto más pequeño, peor: en una de sus pruebas de datos (SimpleQA), Gemma 3 1B saca un 2,2 sobre 100. No le preguntes por dosis, leyes ni fechas.</li>
+      <li><strong>Saber qué ha pasado hace poco.</strong> Gemma 4 aprendió con datos de hasta enero de 2025 y, sin conexión, no puede buscar en la web.</li>
+      <li><strong>Estar a la altura de ChatGPT.</strong> PocketPal lo dice en su propia ficha: «Esto no es ChatGPT». El teléfono mueve modelos mucho más pequeños.</li>
+      <li><strong>Transcribir grabaciones largas.</strong> La app de Google solo admite audios de hasta 30 segundos. Para una entrevista o una clase, mejor <a href="/blog/transcribir-audio-sin-internet/">transcribir el audio en el ordenador, también sin internet</a>.</li>
+      <li><strong>Ir rápido en cualquier móvil.</strong> Las velocidades que publica Google son de un Galaxy S26 Ultra y un iPhone 17 Pro. Hasta en ese Galaxy, Gemma 4 E4B escribe a menos de la mitad de velocidad que E2B.</li>
+      <li><strong>Aguantar sesiones largas.</strong> AnythingLLM reconoce que hasta los móviles más modernos pueden calentarse o quedarse sin memoria. En las fichas oficiales no hay cifras de batería.</li>
+    </ul>
+    <p>Donde sí ayuda: mejorar un correo, resumir un texto que le pegas, traducir una frase, sacar ideas o entender un documento en un avión. Son tareas en las que tú le das la información y puedes ver si se ha equivocado.</p>
+
+    <h2>¿Y descargar un APK?</h2>
+    <p>Un APK es el archivo con el que se instala una aplicación de Android sin pasar por la tienda. <strong>Aquí no te hace falta:</strong> las tres aplicaciones de Android de esta guía están en Google Play. Si lees que la app de Google solo se consigue con un APK, es información antigua: así empezó, y su manual en GitHub sigue explicándolo.</p>
+    <Caja tipo="ojo"><strong>No bajes estas aplicaciones de webs de APK.</strong> Google advierte de que instalar aplicaciones de fuentes desconocidas puede dañar el teléfono, hacerte perder datos y poner en peligro tu información personal. Con un archivo de una web ajena no tienes forma sencilla de saber si alguien lo ha modificado. Si tu móvil no tiene Google Play, los propios creadores publican un APK: búscalo solo en <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer">el repositorio de Google</a>, en <a href="https://anythingllm.com/mobile" target="_blank" rel="noopener noreferrer">anythingllm.com</a> o en <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer">el repositorio de PocketPal</a>.</Caja>
+
+    <h2>¿Es de verdad privado?</h2>
+    <p>Lo que escribes se procesa en el teléfono, siempre que uses un modelo descargado. Eso no quiere decir que la aplicación no envíe nada:</p>
+    <ul>
+      <li><strong>Google AI Edge Gallery</strong> recoge datos de uso agregados: errores, acciones dentro de la app, versión del sistema y ubicación aproximada según tu conexión. En Android se apaga en los ajustes, en «Firebase Analytics».</li>
+      <li><strong>AnythingLLM</strong> envía estadísticas anónimas que puedes apagar. Si la conectas a una IA en la nube, tus mensajes van a esa empresa.</li>
+      <li><strong>PocketPal</strong> dice que tus chats solo salen si activas algo que use internet, como la búsqueda web o un servidor remoto. En Google Play declara que puede recoger información personal y financiera, y compartir la personal con terceros.</li>
+      <li><strong>Locally AI</strong> declara que no recoge datos.</li>
+    </ul>
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Hay alguna IA sin internet gratis para el celular?",
+          a: "Sí. AnythingLLM (Android), Locally AI (iPhone), Google AI Edge Gallery y PocketPal AI (Android y iPhone) son gratuitas y funcionan sin conexión después de descargar un modelo. PocketPal tiene una compra opcional para funciones extra, como hablar sin manos.",
+        },
+        {
+          q: "¿Funciona desde el primer momento sin internet?",
+          a: "No. Hace falta conexión para instalar la aplicación y descargar el modelo, que ocupa entre 0,8 y 3,8 GB en los de esta guía. En AnythingLLM, las fotos y los documentos piden además otra descarga la primera vez. Hazlo con wifi. Después ya puedes usar el chat en modo avión.",
+        },
+        {
+          q: "¿Qué hago si la aplicación se cierra sola?",
+          a: "Lo más probable es que el modelo sea demasiado grande para la memoria de tu teléfono. Cierra otras aplicaciones y, si sigue pasando, borra ese modelo y descarga uno más pequeño.",
+        },
+        {
+          q: "¿Entiende el español?",
+          a: "Depende del modelo. Gemma 4 funciona en más de 35 idiomas, según Google, y Qwen 3.5 en 201 idiomas y dialectos, según Alibaba. Si te contesta en inglés, pídele al empezar que responda siempre en español.",
+        },
+        {
+          q: "¿Puedo borrar el modelo para recuperar espacio?",
+          a: "Sí, desde la lista de modelos de la aplicación. En la de Google hay un icono de borrar junto a cada modelo descargado. Si lo quieres de nuevo, tendrás que volver a descargarlo.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 22 de diciembre de 2026.</p>
+    <ul>
+      <li>AnythingLLM: <a href="https://play.google.com/store/apps/details?id=com.anythingllm&hl=es" target="_blank" rel="noopener noreferrer">ficha en Google Play</a>, <a href="https://docs.anythingllm.com/mobile/overview" target="_blank" rel="noopener noreferrer">documentación</a> (qué funciona sin conexión, iPhone, límites), <a href="https://docs.anythingllm.com/mobile/privacy" target="_blank" rel="noopener noreferrer">política de privacidad</a> y <a href="https://github.com/Mintplex-Labs/anythingllm-mobile" target="_blank" rel="noopener noreferrer">repositorio</a> (<a href="https://github.com/Mintplex-Labs/anythingllm-mobile/blob/main/src/utils/models/defaults.ts" target="_blank" rel="noopener noreferrer">los tres modelos</a>, <a href="https://github.com/Mintplex-Labs/anythingllm-mobile/blob/main/src/utils/models/index.ts" target="_blank" rel="noopener noreferrer">el tamaño de cada descarga</a>, <a href="https://github.com/Mintplex-Labs/anythingllm-mobile/blob/main/src/utils/models/memoryFit.ts" target="_blank" rel="noopener noreferrer">la regla de la memoria</a> y <a href="https://github.com/Mintplex-Labs/anythingllm-mobile/blob/main/src/locales/es/common.json" target="_blank" rel="noopener noreferrer">los textos en español</a>).</li>
+      <li>Google AI Edge Gallery: <a href="https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery&hl=es" target="_blank" rel="noopener noreferrer">ficha en Google Play</a>, <a href="https://apps.apple.com/es/app/google-ai-edge-gallery/id6749645337" target="_blank" rel="noopener noreferrer">ficha en la App Store</a>, <a href="https://github.com/google-ai-edge/gallery" target="_blank" rel="noopener noreferrer">repositorio</a> (requisitos), <a href="https://github.com/google-ai-edge/gallery/blob/main/model_allowlists/1_0_25.json" target="_blank" rel="noopener noreferrer">lista de modelos de la versión 1.0.25</a> (tamaño y memoria mínima), <a href="https://github.com/google-ai-edge/gallery/blob/main/model_allowlists/ios_1_0_0.json" target="_blank" rel="noopener noreferrer">la de la primera versión para iPhone</a>, <a href="https://github.com/google-ai-edge/gallery/blob/main/Android/src/app/src/main/res/values/strings.xml" target="_blank" rel="noopener noreferrer">textos de la app</a> (avisos, límite de audio y datos que recoge) y <a href="https://github.com/google-ai-edge/gallery/wiki" target="_blank" rel="noopener noreferrer">manual</a>.</li>
+      <li>Modelos: <a href="https://gemma.ai/models/gemma-4/model-card/" target="_blank" rel="noopener noreferrer">ficha de Gemma 4</a> (idiomas, fecha de los datos y límites), <a href="https://gemma.ai/models/gemma-3/" target="_blank" rel="noopener noreferrer">ficha de Gemma 3</a> (pruebas por tamaño), <a href="https://huggingface.co/Qwen/Qwen3.5-0.8B" target="_blank" rel="noopener noreferrer">ficha de Qwen 3.5</a> (idiomas) y velocidades medidas por Google en <a href="https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm" target="_blank" rel="noopener noreferrer">Gemma 4 E2B</a> y <a href="https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm" target="_blank" rel="noopener noreferrer">E4B</a>.</li>
+      <li>Locally AI: <a href="https://apps.apple.com/es/app/locally-ai-de-lm-studio/id6741426692" target="_blank" rel="noopener noreferrer">ficha en la App Store</a> y <a href="https://locallyai.app/" target="_blank" rel="noopener noreferrer">web oficial</a>.</li>
+      <li>PocketPal AI: <a href="https://play.google.com/store/apps/details?id=com.pocketpalai&hl=es" target="_blank" rel="noopener noreferrer">ficha en Google Play</a> (memoria necesaria), <a href="https://apps.apple.com/es/app/pocketpal-ai/id6502579498" target="_blank" rel="noopener noreferrer">ficha en la App Store</a> y <a href="https://github.com/a-ghorbani/pocketpal-ai" target="_blank" rel="noopener noreferrer">repositorio</a> (privacidad y compra opcional).</li>
+      <li>Apple: iPhone compatibles con <a href="https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/17.0/ios/17.0" target="_blank" rel="noopener noreferrer">iOS 17</a> y con <a href="https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/18.0/ios/18.0" target="_blank" rel="noopener noreferrer">iOS 18</a>.</li>
+      <li><a href="https://huggingface.co/litert-community/Gemma3-1B-IT" target="_blank" rel="noopener noreferrer">Página de Gemma 3 1B en Hugging Face</a>: pide cuenta.</li>
+      <li>Ayuda de Android: <a href="https://support.google.com/android/answer/9457058?hl=es" target="_blank" rel="noopener noreferrer">descargar aplicaciones de otras fuentes</a>.</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-local-sin-internet/">IA local en español</a>: la guía completa para hacer lo mismo en tu ordenador, con modelos más capaces.</li>
+      <li><a href="/blog/transcribir-audio-sin-internet/">Transcribir audio a texto sin internet</a>: para notas de voz y grabaciones largas.</li>
+      <li><a href="/blog/anythingllm-chatear-con-pdf/">Chatear con tus PDF sin subirlos</a>: AnythingLLM en el ordenador, paso a paso.</li>
+    </ul>
+
+  </Articulo>
+
+</BaseLayout>

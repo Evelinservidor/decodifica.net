@@ -469,5 +469,13 @@
     "etiqueta": "Ayuda oficial",
     "fondo": "azul",
     "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+  },
+  "ia-movil-sin-internet": {
+    "plantilla": "herramienta",
+    "logos": ["ai-edge-gallery", "anythingllm", "locally-ai"],
+    "gancho": "IA en *modo avión*",
+    "etiqueta": "Android y iPhone",
+    "fondo": "verde",
+    "alt": "Logos de Google AI Edge Gallery, AnythingLLM y Locally AI, tres aplicaciones para usar IA en el móvil sin conexión"
   }
 }
