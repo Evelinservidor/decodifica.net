@@ -40,7 +40,7 @@ export interface Celda {
 export interface PlanPago {
   id: string;
   nombre: string;
-  /** Precio al mes en la web oficial (o en la App Store si la web no lo da). */
+  /** Precio al mes en la web oficial (o en la App Store si la web no lo da). En euros, el de España. */
   mes: number;
   moneda: 'US$' | '€';
   nota?: string;
@@ -64,7 +64,7 @@ export const ias: Ia[] = [
     id: 'chatgpt',
     nombre: 'ChatGPT',
     planes: [
-      { id: 'go', nombre: 'ChatGPT Go', mes: 8, moneda: 'US$', nota: 'puede llevar anuncios', appEs: '7,99 €', appMx: '129 MXN' },
+      { id: 'go', nombre: 'ChatGPT Go', mes: 8, moneda: 'US$', nota: 'puede llevar anuncios, como el gratis', appEs: '7,99 €', appMx: '129 MXN' },
       { id: 'plus', nombre: 'ChatGPT Plus', mes: 20, moneda: 'US$', nota: 'sin anuncios', appEs: '22,99 €', appMx: '399 MXN' },
     ],
     limite: 'Texto «ilimitado» con medidas contra abusos; 3 archivos al día; imágenes, voz e investigación limitadas, sin cifra.',
@@ -83,16 +83,16 @@ export const ias: Ia[] = [
     id: 'claude',
     nombre: 'Claude',
     planes: [
-      { id: 'pro', nombre: 'Claude Pro', mes: 20, moneda: 'US$', nota: 'sin impuestos', anual: '200 US$ (17 US$ al mes)', appEs: '22,00 €', appMx: '399 MXN' },
-      { id: 'max', nombre: 'Claude Max', mes: 100, moneda: 'US$', nota: 'sin impuestos', appEs: '149,99 €', appMx: '2.499 MXN' },
+      { id: 'pro', nombre: 'Claude Pro', mes: 20, moneda: 'US$', nota: 'precio de Estados Unidos, sin impuestos', anual: '200 US$ (17 US$ al mes)', appEs: '22,00 €', appMx: '399 MXN' },
+      { id: 'max', nombre: 'Claude Max', mes: 100, moneda: 'US$', nota: 'precio de Estados Unidos, sin impuestos', appEs: '149,99 €', appMx: '2.499 MXN' },
     ],
     limite: 'Un límite cada 5 horas y otro semanal, sin cifra: depende del modelo, de la conversación y de los archivos.',
     tareas: {
-      texto: { gratis: 'limite', dato: 'Límite cada 5 horas y otro semanal, sin cifra publicada.', plan: 'pro', pago: 'más uso que el gratis; no dice cuánto más' },
-      archivos: { gratis: 'limite', dato: 'Hasta 20 archivos por chat, dentro de tu límite de uso: cuanto más grandes, antes llegas.', plan: 'pro', pago: 'más uso que el gratis; no dice cuánto más' },
+      texto: { gratis: 'limite', dato: 'Límite cada 5 horas y otro semanal, sin cifra publicada.', plan: 'pro', pago: 'al menos 5 veces más uso que el gratis en cada sesión de 5 horas' },
+      archivos: { gratis: 'limite', dato: 'Hasta 20 archivos por chat, dentro de tu límite de uso: cuanto más grandes, antes llegas.', plan: 'pro', pago: 'al menos 5 veces más uso que el gratis en cada sesión de 5 horas' },
       imagenes: { gratis: 'no', dato: 'No crea fotos ni ilustraciones (sí diagramas y gráficos).' },
       video: { gratis: 'no-consta', dato: 'Su página de precios no dice que cree vídeos.' },
-      voz: { gratis: 'limite', dato: 'En todos los planes; cuenta para tu límite de uso.', plan: 'pro', pago: 'más uso que el gratis; no dice cuánto más' },
+      voz: { gratis: 'limite', dato: 'En todos los planes; cuenta para tu límite de uso.', plan: 'pro', pago: 'al menos 5 veces más uso que el gratis en cada sesión de 5 horas' },
       investigacion: { gratis: 'no', dato: 'Investigación no entra en el gratis.', plan: 'pro', pago: 'Investigación incluida' },
       programar: { gratis: 'no', dato: 'Claude Code no entra en el gratis.', plan: 'pro', pago: 'Claude Code incluido' },
       office: { gratis: 'no', dato: 'Claude para Microsoft 365 no entra en el gratis.', plan: 'pro', pago: 'Claude para Microsoft 365 incluido' },
@@ -102,8 +102,8 @@ export const ias: Ia[] = [
     id: 'copilot',
     nombre: 'Copilot',
     planes: [
-      { id: 'personal', nombre: 'Microsoft 365 Personal', mes: 10, moneda: '€', nota: 'precio de España', anual: '99 €', appEs: '10,00 €' },
-      { id: 'premium', nombre: 'Microsoft 365 Premium', mes: 22, moneda: '€', nota: 'precio de España', anual: '219 €', appEs: '22,00 €' },
+      { id: 'personal', nombre: 'Microsoft 365 Personal', mes: 10, moneda: '€', anual: '99 €', appEs: '10,00 €', appMx: '184 MXN' },
+      { id: 'premium', nombre: 'Microsoft 365 Premium', mes: 22, moneda: '€', anual: '219 €', appEs: '22,00 €', appMx: '375 MXN' },
     ],
     limite: '«Sujeta a la capacidad disponible y a ciertos límites», sin cifra.',
     tareas: {
@@ -111,7 +111,7 @@ export const ias: Ia[] = [
       archivos: { gratis: 'limite', dato: 'Con límites, sin cifra publicada.', plan: 'personal', pago: 'límites más altos que el gratis; no dice cuánto' },
       imagenes: { gratis: 'limite', dato: 'Con límites, sin cifra publicada.', plan: 'personal', pago: 'más imágenes que el gratis; no dice cuántas' },
       video: { gratis: 'no-consta', dato: 'Su página de planes no dice que cree vídeos.' },
-      voz: { gratis: 'limite', dato: 'Con límites, sin cifra publicada.', plan: 'personal', pago: 'límites más altos que el gratis; no dice cuánto' },
+      voz: { gratis: 'limite', dato: 'Con límites, sin cifra publicada (en Personal, uso «estándar»).', plan: 'premium', pago: 'más uso de voz que Personal; no dice cuánto' },
       investigacion: { gratis: 'no', dato: 'Deep Research se retiró de la app gratis el 18-08-2026.', plan: 'premium', pago: 'el agente Researcher (en Personal no está)' },
       programar: { gratis: 'no', dato: 'Su función «Code» sale como «próximamente», y solo para Premium y Pro. GitHub Copilot es otro producto y no lo hemos mirado.' },
       office: { gratis: 'no', dato: 'Copilot dentro de Word, Excel y PowerPoint es para suscriptores.', plan: 'personal', pago: 'Copilot en Word, Excel, PowerPoint y Outlook' },
@@ -155,15 +155,15 @@ export const ias: Ia[] = [
     id: 'gemini',
     nombre: 'Gemini',
     planes: [
-      { id: 'plus', nombre: 'Google AI Plus', mes: 4.99, moneda: '€', nota: 'precio de España', appEs: '4,99 €', appMx: '99 MXN' },
-      { id: 'pro', nombre: 'Google AI Pro', mes: 21.99, moneda: '€', nota: 'precio de España', appEs: '21,99 €', appMx: '395 MXN' },
+      { id: 'plus', nombre: 'Google AI Plus', mes: 4.99, moneda: '€', appEs: '4,99 €', appMx: '99 MXN' },
+      { id: 'pro', nombre: 'Google AI Pro', mes: 21.99, moneda: '€', appEs: '21,99 €', appMx: '395 MXN' },
     ],
     limite: '«Límites estándar» cada 5 horas y por semana, sin cifra; gasta más cuanto más complicada es la petición.',
     tareas: {
       texto: { gratis: 'limite', dato: '«Límites estándar» cada 5 horas y por semana, sin cifra.', plan: 'plus', pago: 'el doble de uso que el gratis' },
       archivos: { gratis: 'limite', dato: 'Hasta 10 por petición, dentro de tu límite de uso.', plan: 'plus', pago: 'el doble de uso que el gratis' },
       imagenes: { gratis: 'limite', dato: 'Con Nano Banana 3, dentro de tu límite de uso.', plan: 'plus', pago: 'el doble de uso que el gratis' },
-      video: { gratis: 'no', dato: 'Crear vídeos no entra en el gratis.', plan: 'plus', pago: 'creación de vídeo incluida' },
+      video: { gratis: 'no', dato: 'En la app de Gemini no entra en el gratis. Google Flow, su estudio para escenas, tiene acceso gratis, pero no aclara si ahí creas vídeos sin pagar.', plan: 'plus', pago: 'creación de vídeo incluida' },
       voz: { gratis: 'limite', dato: 'Gemini Live incluido, sin cifra publicada.', plan: 'plus', pago: 'el doble de uso que el gratis' },
       investigacion: { gratis: 'limite', dato: 'Deep Research incluido; gasta mucho límite y puede no estar en horas de mucha demanda.', plan: 'plus', pago: 'el doble de uso que el gratis' },
       programar: { gratis: 'no-consta', dato: 'Su página de planes nombra Google Antigravity desde AI Pro; del gratis no dice nada.', plan: 'pro', pago: 'Google Antigravity con límites «de nivel inicial»' },
@@ -177,13 +177,13 @@ export const ias: Ia[] = [
       { id: 'plus', nombre: 'Grok Plus', mes: 8, moneda: 'US$', nota: 'sin impuestos' },
       { id: 'premium', nombre: 'Grok Premium', mes: 30, moneda: 'US$', nota: 'sin impuestos' },
     ],
-    limite: '«Limitado», sin cifra.',
+    limite: '«Limitado», sin cifra; una bolsa de uso para todo Grok que se renueva cada semana.',
     tareas: {
       texto: { gratis: 'limite', dato: '«Limitado», sin cifra publicada.', plan: 'plus', pago: 'chat incluido, con uso «básico»' },
       archivos: { gratis: 'no-consta', dato: 'Dice que lee documentos, pero no en qué plan.' },
       imagenes: { gratis: 'limite', dato: '«Limitado», sin cifra publicada.', plan: 'plus', pago: 'crear imágenes incluido' },
       video: { gratis: 'no', dato: 'No entra en el gratis ni en Plus.', plan: 'premium', pago: 'crear vídeos incluido' },
-      voz: { gratis: 'no-consta', dato: 'Dice que habla por voz, pero no en qué plan.' },
+      voz: { gratis: 'no-consta', dato: 'No queda claro: la voz sale en la bolsa de uso «de todos los niveles», pero también sale el vídeo, que no entra en el gratis.' },
       investigacion: { gratis: 'no-consta', dato: 'Su página de planes no habla de informes de investigación.' },
       programar: { gratis: 'limite', dato: 'Grok Build «limitado», sin cifra publicada.', plan: 'plus', pago: 'Grok Build incluido, con uso «básico»' },
       office: { gratis: 'no-consta', dato: 'No dice nada.' },
@@ -193,7 +193,7 @@ export const ias: Ia[] = [
     id: 'mistral',
     nombre: 'Mistral Vibe',
     planes: [
-      { id: 'pro', nombre: 'Mistral Vibe Pro', mes: 18.14, moneda: '€', nota: 'precio de España, con impuestos', appEs: '17,99 €', appMx: '299 MXN' },
+      { id: 'pro', nombre: 'Mistral Vibe Pro', mes: 18.14, moneda: '€', nota: 'con impuestos', appEs: '17,99 €', appMx: '299 MXN' },
     ],
     limite: 'Mensajes, búsquedas y documentos «limitados», sin cifra; para programar, 2 sesiones al día en la web.',
     tareas: {
@@ -202,8 +202,8 @@ export const ias: Ia[] = [
       imagenes: { gratis: 'limite', dato: 'Creación de imágenes «básica», sin cifra.', plan: 'pro', pago: 'hasta 40 veces más imágenes' },
       video: { gratis: 'no-consta', dato: 'Su página de precios no dice que cree vídeos.' },
       voz: { gratis: 'limite', dato: 'En todos los planes; no publica si hay límite.' },
-      investigacion: { gratis: 'no-consta', dato: 'Su página de precios no habla de informes de investigación.' },
-      programar: { gratis: 'cifra', dato: 'Hasta 2 sesiones al día en la web.', plan: 'pro', pago: 'hasta 100 sesiones al día' },
+      investigacion: { gratis: 'no-consta', dato: 'Su página de precios dice que Pro da «más» informes de investigación; no aclara cuántos da el gratis, ni si los da.', plan: 'pro', pago: 'más informes, sin cifra' },
+      programar: { gratis: 'cifra', dato: 'Hasta 2 sesiones al día en la web, «donde el acceso esté activado».', plan: 'pro', pago: 'hasta 100 sesiones al día' },
       office: { gratis: 'no-consta', dato: 'No dice que funcione dentro de Word o Documentos. Crear hojas de cálculo y presentaciones es de Pro.' },
     },
   },
@@ -211,7 +211,7 @@ export const ias: Ia[] = [
     id: 'perplexity',
     nombre: 'Perplexity',
     planes: [
-      { id: 'pro', nombre: 'Perplexity Pro', mes: 22, moneda: '€', nota: 'precio de la App Store de España; el de su web no lo hemos podido leer', appEs: '22,00 €', appMx: '399 MXN' },
+      { id: 'pro', nombre: 'Perplexity Pro', mes: 22, moneda: '€', nota: 'en la App Store; el de su web no lo hemos podido leer', appEs: '22,00 €', appMx: '399 MXN' },
     ],
     limite: 'Búsquedas básicas «prácticamente ilimitadas»; 3 búsquedas Pro al día; archivos con cupo semanal, sin cifra.',
     tareas: {
@@ -276,7 +276,9 @@ export function evaluar(ia: Ia, marcadas: Marcadas): Resultado {
 }
 
 const numero = (n: number) => n.toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 });
-export const precio = (p: PlanPago) => `${numero(p.mes)}\u00a0${p.moneda} al mes`;
+/** Los precios en euros son los de España; en otros países pueden ser otros. */
+export const cifra = (p: PlanPago) => `${numero(p.mes)}\u00a0${p.moneda}`;
+export const precio = (p: PlanPago) => `${cifra(p)} al mes${p.moneda === '€' ? ' en España' : ''}`;
 export const alAnio = (p: PlanPago) => `${numero(p.mes * 12)}\u00a0${p.moneda}`;
 export const lista = (n: string[], y = 'y') => (n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} ${y} ${n[n.length - 1]}`);
 
@@ -435,6 +437,7 @@ export const fuentes: { nombre: string; url: string }[] = [
   { nombre: 'Ayuda de Gemini: subir archivos', url: 'https://support.google.com/gemini/answer/14903178?hl=es' },
   { nombre: 'Grok: planes y precios', url: 'https://grok.com/pricing' },
   { nombre: 'Grok: preguntas frecuentes para particulares', url: 'https://x.ai/legal/faq' },
+  { nombre: 'App Store de España: Grok', url: 'https://apps.apple.com/es/app/grok/id6670324846' },
   { nombre: 'Mistral: precios', url: 'https://mistral.ai/pricing/' },
   { nombre: 'Mistral: límites de Vibe para programar', url: 'https://docs.mistral.ai/vibe/code/web/limits-and-lifecycle' },
   { nombre: 'Perplexity: qué plan elegir', url: 'https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you' },
@@ -451,6 +454,7 @@ export const fuentes: { nombre: string; url: string }[] = [
   { nombre: 'App Store de España: Perplexity', url: 'https://apps.apple.com/es/app/perplexity-b%C3%BAsqueda-con-ia/id1668000334' },
   { nombre: 'App Store de México: ChatGPT', url: 'https://apps.apple.com/mx/app/chatgpt/id6448311069' },
   { nombre: 'App Store de México: Claude', url: 'https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684' },
+  { nombre: 'App Store de México: Microsoft Copilot', url: 'https://apps.apple.com/mx/app/microsoft-copilot/id541164041' },
   { nombre: 'App Store de México: Google Gemini', url: 'https://apps.apple.com/mx/app/google-gemini/id6477489729' },
   { nombre: 'App Store de México: Vibe, de Mistral', url: 'https://apps.apple.com/mx/app/vibe-by-mistral-ex-le-chat/id6740410176' },
   { nombre: 'App Store de México: Perplexity', url: 'https://apps.apple.com/mx/app/perplexity-b%C3%BAsqueda-con-ia/id1668000334' },
@@ -459,19 +463,19 @@ export const fuentes: { nombre: string; url: string }[] = [
 export const faq: { q: string; a: string }[] = [
   {
     q: '¿Merece la pena pagar ChatGPT Plus?',
-    a: 'Para escribir y preguntar, no hace falta: OpenAI dice que los mensajes de texto son ilimitados en todos los planes, con medidas contra abusos. Plus (20 US$ al mes) añade modelos de razonamiento avanzado, más archivos, más investigación avanzada, más Codex y ningún anuncio. Si usas eso a menudo, tiene sentido; si no, el gratis te da lo mismo para el texto del día a día.',
+    a: 'Para escribir y preguntar, no hace falta: OpenAI dice que los mensajes de texto son ilimitados en todos los planes, con medidas contra abusos. Plus (20 US$ al mes) añade modelos de razonamiento avanzado, más archivos, más investigación avanzada, más Codex y ningún anuncio (el gratis y Go pueden llevarlos). También admite mensajes más largos: unas 40 páginas, frente a unas 12 en el gratis. Si nada de eso te falta, no pagues.',
   },
   {
     q: '¿ChatGPT Go o ChatGPT Plus?',
-    a: 'Go (8 US$ al mes) amplía lo del gratis: hasta 80 archivos cada 3 horas en vez de 3 al día, 3 horas de voz al día y más imágenes. Pero sigue con la investigación avanzada y Codex «limitados», no trae los modelos avanzados y puede llevar anuncios. Eso es lo que cambia Plus (20 US$ al mes).',
+    a: 'Go (8 US$ al mes) amplía lo del gratis: hasta 80 archivos cada 3 horas en vez de 3 al día, 3 horas de voz al día y más imágenes. Pero sigue con la investigación avanzada y Codex «limitados», no trae los modelos avanzados y puede llevar anuncios, igual que el gratis. Eso es lo que cambia Plus (20 US$ al mes).',
   },
   {
     q: '¿Compensa pagar Claude Pro?',
-    a: 'Si necesitas Claude Code, Investigación o usar Claude dentro de Microsoft 365, sí: no entran en el gratis. Si solo quieres más mensajes, no se puede calcular: Anthropic dice que Pro da más uso que el gratis, pero no publica cuánto. Usa el gratis y mira cada cuánto te corta el límite. Pro cuesta 20 US$ al mes, sin impuestos.',
+    a: 'Si necesitas Claude Code, Investigación o usar Claude dentro de Microsoft 365, sí: no entran en el gratis. Si solo quieres más mensajes, Anthropic dice que Pro da al menos 5 veces más uso que el gratis en cada sesión de 5 horas, pero no publica cuántos mensajes son. Mira cada cuánto te corta el gratis. Pro cuesta 20 US$ al mes en Estados Unidos, sin impuestos.',
   },
   {
     q: '¿Cuál es el plan de pago de IA más barato?',
-    a: 'En España, de las nueve IA de esta página, Google AI Plus: 4,99 € al mes. Después van ChatGPT Go (8 US$ en su web, 7,99 € en la App Store) y Grok Plus (8 US$ sin impuestos). Que sea barato no quiere decir que te haga falta.',
+    a: 'En España, de las nueve IA de esta página, Google AI Plus: 4,99 € al mes. Después van ChatGPT Go (8 US$ en su web, 7,99 € en la App Store) y Grok Plus (8 US$ sin impuestos).',
   },
   {
     q: '¿Sale mejor pagar en la web o en la app?',
@@ -479,7 +483,7 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿Puedo pagar solo un mes?',
-    a: 'Sí, en las que cobran al mes, pero se renuevan solas: cancela si no vas a seguir. ChatGPT solo se paga mes a mes y se puede cancelar en cualquier momento. Google dice «cancela cuando quieras», sin devolver el dinero de un mes a medias. Grok pide cancelar al menos 24 horas antes de la renovación. Microsoft 365 se renueva salvo que lo canceles en tu cuenta.',
+    a: 'Sí, en las que cobran al mes, pero se renuevan solas: cancela si no vas a seguir. La ayuda de ChatGPT dice que no hay pago anual y que se puede cancelar en cualquier momento. Google dice «cancela cuando quieras», sin devolver el dinero de un mes a medias. Grok pide cancelar al menos 24 horas antes de la renovación. Microsoft 365 se renueva salvo que lo canceles en tu cuenta.',
   },
   {
     q: '¿Por qué a veces dice «no consta»?',

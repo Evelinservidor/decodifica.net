@@ -45,7 +45,7 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
       <h2>Lo que te dan gratis</h2>
       <p id="res-resumen"></p>
       <div id="res-lista" class="lista"></div>
-      <p class="pequeno">«No consta» quiere decir que la web oficial no lo dice, no que no exista. Los planes gratis cambian a menudo: antes de decidir, mira el enlace oficial de cada uno. El orden (primero los que cumplen todo lo que marcaste y no excluyen tu país) es un criterio nuestro, no una recomendación de ninguna empresa.</p>
+      <p class="pequeno">«No consta» quiere decir que la web oficial no lo dice, no que no exista. Los planes gratis cambian a menudo: antes de decidir, mira el enlace oficial de cada uno. El orden (primero los que cumplen todo lo que marcaste y no excluyen tu país; después, los que publican su lista de países, y luego los que más cosas cumplen) es un criterio nuestro, no una recomendación de ninguna empresa.</p>
     </section>
 
     <script type="application/json" id="datos-planes" set:html={JSON.stringify({ planes, funciones, paises })}></script>
@@ -53,9 +53,9 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
     <article class="prosa guia">
       <h2>Cómo leer el resultado</h2>
       <ul>
-        <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Duck.ai hace lo contrario: publica los países donde no funciona. De Copilot, DeepSeek, Grok, Mistral y Perplexity no hemos encontrado lista: por eso salen como «no consta» y no los quitamos del resultado.</li>
-        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; el de Duck.ai es diario.</li>
-        <li><strong>Sin cuenta:</strong> Duck.ai no la pide. ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo: Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué funciones da sin cuenta. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
+        <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Duck.ai hace lo contrario: publica los países donde no funciona. De Copilot, DeepSeek, Grok, Mistral y Perplexity no hemos encontrado lista: por eso salen como «no consta» y no los quitamos del resultado (salvo Mistral en Cuba, que sus condiciones dejan fuera).</li>
+        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; el de Duck.ai es diario, y el de Grok, semanal.</li>
+        <li><strong>Sin cuenta:</strong> Duck.ai no la pide. ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo: Gemini pide iniciar sesión para subir archivos, y ChatGPT solo deja una conversación a la vez, sin guardarla. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
         <li><strong>Tus chats:</strong> si la empresa usa lo que escribes para entrenar sus modelos en el plan gratis y dónde se apaga, cuando lo publica.</li>
         <li><strong>Si pagas:</strong> el primer plan de pago y el precio que publica su web: en euros si hay precio oficial para España y, si no, en dólares. Decimos si lleva impuestos solo cuando la web lo dice. A veces ponemos también el de la App Store de España, que puede ser distinto. En tu país el precio puede ser otro, o el plan puede no existir.</li>
       </ul>
@@ -88,7 +88,7 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
         <li><strong>Investigar un tema con fuentes:</strong> Gemini (Deep Research está en el plan gratis, aunque puede no estar en horas de mucha demanda) o ChatGPT (investigación avanzada, limitada). Para búsquedas rápidas con enlaces, Perplexity. En Claude y en Copilot los informes a fondo no están gratis.</li>
         <li><strong>Escribir y revisar documentos:</strong> Claude, con Artifacts, proyectos, memoria y archivos que crea y edita; o cualquiera de los otros si ya lo usas.</li>
         <li><strong>Crear imágenes:</strong> Gemini (con Nano Banana 3), ChatGPT, Copilot, Duck.ai y Grok las crean gratis con límites; Mistral Vibe, «básicas». Claude no crea fotos ni ilustraciones, y en Perplexity es de pago.</li>
-        <li><strong>Que no entrenen con lo que escribes:</strong> Duck.ai dice que no lo hace, y Copilot, que no lo hace en su app nueva. En los demás, apágalo antes de empezar (más abajo, en las preguntas).</li>
+        <li><strong>Que no entrenen con lo que escribes:</strong> Duck.ai dice que no lo hace, y Copilot, que no lo hace en su app nueva. En los demás, apágalo antes de empezar (en la tabla «Todos los planes gratis», columna «Tus chats», está dónde).</li>
       </ul>
       <p>¿Dudas si pasarte a uno de pago? Marca lo que haces en <a href="/herramientas/me-compensa-pagar/">¿Me compensa pagar por la IA?</a> y mira si te basta el gratis.</p>
 
@@ -215,7 +215,7 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
         if (dudosos.length) texto += ` Ojo: de ${nombres(dudosos)} no hemos encontrado lista de países (mira su nota).`;
         resumen.textContent = texto;
       } else {
-        resumen.textContent = `Ningún plan gratis cumple todo lo que marcaste en ${nombrePais}. Abajo van primero los que más se acercan.`;
+        resumen.textContent = `De ningún plan gratis consta todo lo que marcaste en ${nombrePais}. Abajo van primero los que más se acercan.`;
       }
       if (sinCuenta && marcadas.length > 1) resumen.textContent += ' Sin cuenta no tienes todas las funciones: Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué da ChatGPT sin cuenta.';
     }

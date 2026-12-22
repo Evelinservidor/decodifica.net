@@ -4,7 +4,7 @@
 // (se lee sin JavaScript) y en el navegador al cambiar una respuesta. No se envía ni se guarda nada.
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
-import { ias, tareas, fuentes, faq, consultado, porDefecto, consejo, detalle, precio, alAnio, lista } from '~/data/me-compensa-pagar';
+import { ias, tareas, fuentes, faq, consultado, porDefecto, consejo, detalle, precio, cifra, alAnio, lista } from '~/data/me-compensa-pagar';
 
 const title = '¿Me compensa pagar por la IA? Gratis o de pago, según tu uso';
 const description = 'Marca qué haces con la IA y cuánto, y mira si te basta un plan gratis o qué plan de pago conviene, según los límites que publican ChatGPT, Claude, Gemini y otras.';
@@ -31,7 +31,7 @@ const planes = ias.flatMap((ia) => ia.planes);
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
       <h1>¿Me compensa pagar por la IA?</h1>
-      <p class="resumen-rapido"><strong>En resumen:</strong> para preguntar y escribir, normalmente no. ChatGPT da mensajes de texto «ilimitados» gratis y Perplexity, búsquedas básicas «prácticamente ilimitadas». Pagar tiene sentido en dos casos: si necesitas algo que el gratis no trae (vídeos, Claude Code, Copilot dentro de Word…) o si un límite te corta a menudo, como los 3 archivos al día de ChatGPT. El primer plan de pago cuesta entre 5 y 22 al mes, en euros o dólares según la empresa.</p>
+      <p class="resumen-rapido"><strong>En resumen:</strong> para preguntar y escribir, normalmente no. ChatGPT da mensajes de texto «ilimitados» gratis y Perplexity, búsquedas básicas «prácticamente ilimitadas». Pagar tiene sentido en dos casos: si necesitas algo que el gratis no trae (vídeos, Claude Code, Copilot dentro de Word…) o si un límite te corta a menudo, como los 3 archivos al día de ChatGPT. El primer plan de pago va de 4,99 € al mes (Google AI Plus, en España) a 22 € (Perplexity Pro, en la App Store de España).</p>
       <p class="entradilla">Marca qué haces con la IA y cuánto. Te decimos si te basta un plan gratis o qué plan de pago conviene y por qué, en {ias.length} asistentes: {lista(ias.map((ia) => ia.nombre))}. Los límites y los precios salen de sus webs oficiales, consultadas el {fecha}. Si una empresa no publica una cifra, te lo decimos: no la calculamos nosotros.</p>
     </header>
 
@@ -101,7 +101,7 @@ const planes = ias.flatMap((ia) => ia.planes);
           {planes.map((p) => (
             <tr>
               <td><strong>{p.nombre}</strong></td>
-              <td>{p.id === 'pro' && p.nombre.startsWith('Perplexity') ? 'No lo hemos podido leer' : <>{precio(p).replace(' al mes', '')}{p.nota && <small> · {p.nota}</small>}</>}</td>
+              <td>{p.id === 'pro' && p.nombre.startsWith('Perplexity') ? 'No lo hemos podido leer' : <>{cifra(p)}{(p.moneda === '€' || p.nota) && <small> · {[p.moneda === '€' && 'España', p.nota].filter(Boolean).join(', ')}</small>}</>}</td>
               <td>{p.id === 'pro' && p.nombre.startsWith('Perplexity') ? '—' : alAnio(p)}</td>
               <td>{p.anual ?? '—'}</td>
               <td>{p.appEs ?? '—'}</td>
@@ -110,14 +110,14 @@ const planes = ias.flatMap((ia) => ia.planes);
           ))}
         </tbody>
       </table></div>
-      <p class="pequeno">Consultado el {fecha}. Las columnas de la App Store son lo que sale en «Compras dentro de la app»; Apple no siempre pone si es al mes o al año, y hemos cogido el importe que corresponde al mes. En Grok, los planes de la App Store tienen otros nombres y no los hemos podido emparejar. «—» quiere decir que no lo hemos encontrado. En otros países el precio puede ser otro.</p>
+      <p class="pequeno">Consultado el {fecha}. Las columnas de la App Store son lo que sale en «Compras dentro de la app»; Apple no siempre pone si es al mes o al año: hemos cogido el importe que corresponde al mes. En ChatGPT, Mistral Vibe y Perplexity hay otro más alto, sin explicar, que no hemos puesto. En Grok, los planes de la App Store tienen otros nombres y no los hemos podido emparejar. «—» quiere decir que no lo hemos encontrado. En otros países el precio puede ser otro.</p>
 
       <h2>Si trabajas con documentos muy largos</h2>
       <p>Aquí el plan sí se nota: cambia cuánto texto puede tener la IA delante a la vez.</p>
       <ul>
         <li><strong>ChatGPT:</strong> con el modelo rápido, unas 12 páginas por mensaje en el gratis y unas 40 en Go y Plus. Con los modelos de razonamiento, unas 320 páginas en Go y Plus; en el gratis es «variable».</li>
         <li><strong>Gemini:</strong> 32.000 tokens en el gratis, 128.000 en AI Plus y 1 millón en AI Pro, que Google traduce en hasta 1.500 páginas.</li>
-        <li><strong>Claude:</strong> su tabla de precios pone lo mismo en todos los planes: hasta 1 millón de tokens, según el modelo. Admite PDF de hasta 1.000 páginas; a partir de 100, lee el texto pero no las imágenes.</li>
+        <li><strong>Claude:</strong> su tabla de precios pone lo mismo en todos los planes: hasta 1 millón de tokens, según el modelo. Admite PDF de hasta 1.000 páginas; si pasa de 100, lee el texto pero no las imágenes.</li>
       </ul>
       <p>De las demás no hemos encontrado una cifra por plan. Un token es un trozo de palabra.</p>
 
@@ -130,12 +130,14 @@ const planes = ias.flatMap((ia) => ia.planes);
         <li><strong>No queda claro:</strong> la empresa no lo dice, o dos páginas suyas no coinciden.</li>
         <li><strong>No lo cubre:</strong> no lo hace en ninguno de los planes que hemos mirado.</li>
       </ul>
+      <p>Los cortes de «3 archivos al día», «2 sesiones al día» y «un informe al mes» salen de los límites que publican ChatGPT, Mistral y Perplexity. Usamos los mismos para todas. Y si hay que pagar por una tarea, contamos lo que ese plan trae también para las que no quedaban claras en el gratis.</p>
       <p>No medimos si una IA responde mejor que otra, ni recomendamos ninguna por su marca. Tampoco hay enlaces de afiliado: no ganamos nada si pagas. Hemos mirado los planes para una persona, hasta unos 30 al mes (y Claude Max); los más caros, los de empresa y los de estudiantes quedan fuera.</p>
 
-      <h2>Antes de pagar, cinco comprobaciones</h2>
+      <h2>Antes de pagar</h2>
       <ol>
-        <li><strong>Apunta cuántas veces te corta el límite.</strong> Si en dos semanas te ha pasado una o dos veces, seguramente te basta esperar a que se renueve.</li>
+        <li><strong>Apunta cuántas veces te corta el límite.</strong> Si en dos semanas te ha pasado una o dos veces, quizá te basta esperar a que se renueve (es una orientación nuestra).</li>
         <li><strong>Mira si otra lo da gratis.</strong> Por ejemplo, Claude no crea imágenes, pero ChatGPT, Copilot, Duck.ai, Gemini, Grok y Mistral Vibe sí, sin pagar.</li>
+        <li><strong>Mira si hay prueba gratis.</strong> Hoy Microsoft ofrece en España un mes de prueba de Microsoft 365, y DuckDuckGo, 7 días. Se renuevan solas si no las cancelas.</li>
         <li><strong>Paga un mes, no un año.</strong> El pago anual sale más barato al mes, pero solo si de verdad lo usas todo el año.</li>
         <li><strong>Compara la web y la app.</strong> El mismo plan puede costar distinto (tabla de arriba).</li>
         <li><strong>Busca si ya lo tienes.</strong> Si pagas Microsoft 365 Personal o Familia, Copilot ya viene incluido para el titular.</li>

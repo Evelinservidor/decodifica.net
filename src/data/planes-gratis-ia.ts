@@ -74,10 +74,10 @@ export const planes: Plan[] = [
     empresa: 'OpenAI',
     web: 'https://chatgpt.com/es-ES/pricing/',
     resumen:
-      'Chats de texto con GPT-6 sin tope fijo, búsqueda en internet, crear imágenes, voz, subir archivos, investigación avanzada y Codex (para programar) en la app de escritorio; todo con límites, menos el texto. Puede mostrar anuncios en algunos países.',
+      'Chats de texto sin tope fijo (con GPT-6 según su página de precios; su ayuda todavía dice GPT-5.6 Luna), búsqueda en internet, crear imágenes, voz, subir archivos, investigación avanzada y Codex (para programar) en la app de escritorio; todo con límites, menos el texto. Puede mostrar anuncios en algunos países.',
     limite:
       'Mensajes de texto «ilimitados», con medidas contra abusos. Hasta 3 archivos al día. Imágenes, voz e investigación: «limitadas», sin cifra publicada; al llegar al límite te dice cuándo volver.',
-    cuenta: 'Se puede probar sin cuenta en los países admitidos (sus fuentes no dicen qué funciones da sin cuenta). Desde 13 años o la edad mínima de tu país; los menores de 18, con permiso de sus padres.',
+    cuenta: 'Se puede probar sin cuenta en los países admitidos: una sola conversación a la vez, que no se guarda, y a veces pide iniciar sesión. De archivos, imágenes o voz sin cuenta no dice nada. Desde 13 años o la edad mínima de tu país; los menores de 18, con permiso de sus padres.',
     entrenamiento:
       'Sí, viene activado. Se apaga en Configuración > Controles de datos > «Mejorar el modelo para todos»; el modo de voz tiene su propio ajuste aparte. Los chats temporales no se usan.',
     pago: 'Go: 8 US$ al mes en su web, que no da el precio en euros; en la App Store de España, 7,99 €. Más mensajes con herramientas, más archivos, imágenes, voz y memoria; puede llevar anuncios. Después, Plus: 20 US$ (22,99 € en la App Store de España), sin anuncios.',
@@ -94,6 +94,7 @@ export const planes: Plan[] = [
       { nombre: 'OpenAI: Codex con tu plan de ChatGPT', url: 'https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan' },
       { nombre: 'OpenAI: anuncios en ChatGPT', url: 'https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt' },
       { nombre: 'OpenAI: What is ChatGPT? (FAQ)', url: 'https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq' },
+      { nombre: 'OpenAI: usar ChatGPT sin cuenta', url: 'https://help.openai.com/en/articles/9125172-the-chatgpt-home-page' },
       { nombre: 'OpenAI: controles de datos de ChatGPT', url: 'https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt' },
       { nombre: 'OpenAI: países y territorios admitidos', url: 'https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories' },
       { nombre: 'OpenAI: condiciones de uso (en español)', url: 'https://openai.com/es-ES/policies/terms-of-use/' },
@@ -111,7 +112,7 @@ export const planes: Plan[] = [
     cuenta: 'Hace falta cuenta con un correo electrónico. Desde 18 años.',
     entrenamiento:
       'Sí, salvo que te excluyas: Configuración > Privacidad > «Help improve our AI models». Los chats de incógnito no se usan aunque lo tengas activado.',
-    pago: 'Pro: 20 $ al mes, o 17 $ al mes pagando el año (200 $ de una vez), sin impuestos; en la App Store de España, 22 € al mes. Más uso, Claude Code, Investigación, tareas programadas y más modelos.',
+    pago: 'Pro: 20 $ al mes, o 17 $ al mes pagando el año (200 $ de una vez), sin impuestos. Es el precio de Estados Unidos: su ayuda dice que cambia según la región. En la App Store de España, 22 € al mes. Al menos 5 veces más uso en cada sesión de 5 horas, Claude Code, Investigación, tareas programadas y más modelos.',
     funciones: { sinCuenta: 'no', archivos: 'si', imagenes: 'no', voz: 'si', investigacion: 'no', noEntrena: 'no' },
     paises: todos('si', { cu: 'no', ve: 'no', ni: 'no-consta' }),
     notaPaises:
@@ -196,6 +197,7 @@ export const planes: Plan[] = [
     paises: todos('si', { cu: 'no', ve: 'no' }),
     notaPaises: 'DuckDuckGo publica la lista de países donde Duck.ai no funciona: Cuba y Venezuela están en ella.',
     fuentes: [
+      { nombre: 'Duck.ai: la web, que se abre sin cuenta', url: 'https://duck.ai/' },
       { nombre: 'Duck.ai: modelos disponibles', url: 'https://duckduckgo.com/duckduckgo-help-pages/duckai/chat-models' },
       { nombre: 'Duck.ai: límites de uso', url: 'https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits' },
       { nombre: 'Duck.ai: privacidad', url: 'https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy' },
@@ -204,6 +206,7 @@ export const planes: Plan[] = [
       { nombre: 'Duck.ai: países donde no funciona', url: 'https://duckduckgo.com/duckduckgo-help-pages/duckai/duckai-unsupported-regions' },
       { nombre: 'Duck.ai: condiciones de uso', url: 'https://duckduckgo.com/duckai/privacy-terms' },
       { nombre: 'DuckDuckGo: suscripción', url: 'https://duckduckgo.com/pro' },
+      { nombre: 'App Store de España: DuckDuckGo (compras dentro de la app)', url: 'https://apps.apple.com/es/app/duckduckgo-optional-duck-ai/id663592361' },
     ],
   },
   {
@@ -212,7 +215,7 @@ export const planes: Plan[] = [
     empresa: 'Google',
     web: 'https://gemini.google/es/subscriptions/?hl=es',
     resumen:
-      'Modelo automático, crear y editar imágenes (Nano Banana 3), Deep Research, Gemini Live para hablar, Canvas, música, subir hasta 10 archivos por petición y 15 GB de almacenamiento de tu cuenta de Google. No crea vídeos gratis.',
+      'Modelo automático, crear y editar imágenes (Nano Banana 3), Deep Research, Gemini Live para hablar, Canvas, música, subir hasta 10 archivos por petición y 15 GB de almacenamiento de tu cuenta de Google. La app no crea vídeos gratis.',
     limite:
       '«Límites estándar» que se renuevan cada 5 horas hasta llegar a un límite semanal, sin cifra publicada. Cada petición gasta según lo complicada que sea. En horas de mucha demanda, Deep Research puede no estar disponible en el plan gratis.',
     cuenta: 'Algunas funciones sin iniciar sesión, en la web gemini.google.com (subir archivos, no); para el resto, cuenta de Google. Desde 13 años o la edad que fije tu país.',
@@ -241,12 +244,12 @@ export const planes: Plan[] = [
     empresa: 'SpaceXSI (antes xAI)',
     web: 'https://grok.com/pricing',
     resumen:
-      'Chat, crear imágenes y Grok Build (para programar), los tres «limitados». Grok también habla por voz y lee documentos, pero su página de planes no dice si eso entra en el gratis. Sin crear vídeos.',
-    limite: '«Limitado», sin cifra publicada.',
+      'Chat, crear imágenes y Grok Build (para programar), los tres «limitados». Grok también lee documentos y habla por voz: del plan que hace falta para los documentos no dice nada, y para la voz no queda claro. Sin crear vídeos.',
+    limite: '«Limitado», sin cifra publicada. Es una bolsa de uso para todo Grok que se renueva cada semana.',
     cuenta: 'Sus condiciones hablan de usarlo sin cuenta «donde esté disponible», sin decir en qué países. Desde 13 años; de 13 a 17, con permiso de los padres.',
     entrenamiento:
       'Puede usarlos. Se apaga en Settings > Data > «Improve the model»; los chats privados («Private Chat») no se usan. Sin iniciar sesión, fuera de la UE y el Reino Unido, puede que no te deje apagarlo.',
-    pago: 'Plus: 8 $ al mes, sin impuestos, con chat, imágenes y Grok Build incluidos. Los vídeos llegan con Premium, 30 $ al mes. En la App Store los planes tienen otros nombres.',
+    pago: 'Plus: 8 $ al mes, sin impuestos, con chat, imágenes y Grok Build incluidos. Los vídeos llegan con Premium, 30 $ al mes.',
     funciones: { sinCuenta: 'no-consta', archivos: 'no-consta', imagenes: 'si', voz: 'no-consta', investigacion: 'no-consta', noEntrena: 'no' },
     paises: todos('no-consta'),
     notaPaises: 'No publica lista de países: dice que el acceso gratis y los planes dependen de dónde estés, y sus condiciones piden cumplir las leyes de sanciones.',
@@ -262,15 +265,15 @@ export const planes: Plan[] = [
     empresa: 'Mistral AI',
     web: 'https://mistral.ai/pricing/',
     resumen:
-      'Antes se llamaba Le Chat (cambió de nombre el 12-08-2026). Mensajes y búsquedas limitados, modo de voz (también en español), imágenes básicas, más de 100 conectores, hasta 5 tareas programadas, 2 carpetas de proyecto y subida de documentos limitada.',
-    limite: 'Mensajes y búsquedas «limitados», sin cifra (Pro da hasta 6 veces más mensajes). Para programar, 2 sesiones al día en la web.',
+      'Antes se llamaba Le Chat. Mensajes y búsquedas limitados, modo de voz (también en español), imágenes básicas, más de 100 conectores, hasta 5 tareas programadas, 2 carpetas de proyecto y subida de documentos limitada.',
+    limite: 'Mensajes y búsquedas «limitados», sin cifra (Pro da hasta 6 veces más mensajes). Para programar, 2 sesiones al día en la web, «donde el acceso esté activado».',
     cuenta: 'No consta si se puede usar sin cuenta. Desde 13 años (los menores, con permiso de sus padres donde haga falta), en sus condiciones de la UE y en las del resto del mundo.',
     entrenamiento:
       'Sí, viene activado. En la web: Admin panel > Vibe > Privacy; en el móvil: Settings > Data & Account Controls.',
-    pago: 'Pro: 18,14 € al mes con impuestos en España (14,99 $ sin impuestos en la vista en dólares); en la App Store de España, 17,99 €. Más mensajes y búsquedas, respuestas más rápidas, hojas de cálculo y presentaciones.',
+    pago: 'Pro: 18,14 € al mes con impuestos en España (14,99 $ sin impuestos en la vista en dólares); en la App Store de España, 17,99 €. Más mensajes, búsquedas e informes de investigación, respuestas más rápidas, hojas de cálculo y presentaciones.',
     funciones: { sinCuenta: 'no-consta', archivos: 'si', imagenes: 'si', voz: 'si', investigacion: 'no-consta', noEntrena: 'no' },
-    paises: todos('no-consta'),
-    notaPaises: 'Mistral no publica lista de países para Vibe: sus condiciones solo piden cumplir las leyes de sanciones.',
+    paises: todos('no-consta', { cu: 'no' }),
+    notaPaises: 'Mistral no publica lista de países para Vibe, pero sus condiciones dejan fuera los que tienen sanciones o embargo y nombran a Cuba.',
     fuentes: [
       { nombre: 'Mistral: precios', url: 'https://mistral.ai/pricing/' },
       { nombre: 'Mistral: Le Chat ahora es Vibe', url: 'https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe' },
@@ -334,15 +337,15 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿Hay algún mes gratis de los planes de pago?',
-    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días. Google da un año de AI Plus a universitarios que cumplan los requisitos en más de 140 países (AI Pro en Estados Unidos) si lo piden antes del 31 de diciembre de 2026. Las tres se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis.',
+    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días en los países donde vende su suscripción (ninguno de Latinoamérica, según su lista). Google da un año de AI Plus a universitarios que cumplan los requisitos en más de 140 países (AI Pro en Estados Unidos); esa oferta se puede pedir hasta el 31 de diciembre de 2026. Las tres se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis.',
   },
   {
     q: '¿Funcionan en Venezuela o Cuba?',
-    a: 'En Cuba, ninguna de las cuatro que publican lista de países (ChatGPT, Claude, Duck.ai y Gemini) está disponible. En Venezuela, solo Gemini. Copilot, DeepSeek, Grok, Mistral y Perplexity no publican lista, o no la hemos encontrado: las condiciones de las cuatro primeras hablan de sanciones o embargo, sin nombrar países.',
+    a: 'En Cuba, ninguna de las cuatro que publican lista de países (ChatGPT, Claude, Duck.ai y Gemini) está disponible, y Mistral la deja fuera por su nombre en sus condiciones. En Venezuela, de esas cuatro, solo Gemini. De Copilot, DeepSeek, Grok y Perplexity no hemos encontrado lista: Microsoft deja fuera los «mercados con embargo», y las condiciones de DeepSeek y Grok hablan de sanciones, sin nombrar países.',
   },
   {
     q: '¿Qué pasa cuando llego al límite del plan gratis?',
-    a: 'Depende de cada una. Claude y Gemini dicen que su límite se renueva cada 5 horas y que además hay otro semanal. ChatGPT te dice cuándo puedes volver a intentarlo, y los archivos tienen un tope de 3 al día. Copilot dice que puedes pasar a un plan de pago o volver más tarde. En Duck.ai el límite es diario. En Perplexity, los archivos se van liberando una semana después de subirlos. DeepSeek, Grok y Mistral no publican cómo funciona.',
+    a: 'Depende de cada una. Claude y Gemini dicen que su límite se renueva cada 5 horas y que además hay otro semanal. ChatGPT te dice cuándo puedes volver a intentarlo, y los archivos tienen un tope de 3 al día. Copilot dice que puedes pasar a un plan de pago o volver más tarde. En Duck.ai el límite es diario. En Perplexity, los archivos se van liberando una semana después de subirlos. Grok renueva su bolsa de uso cada semana. DeepSeek y Mistral no publican cómo funciona.',
   },
   {
     q: '¿Cuál es la más barata si quiero pagar?',
