@@ -110,6 +110,8 @@ piezas 4 y 5, que se hacen al final, el **08-02** (del 09-01 al 05-02). Siempre 
      avisa de que está en pruebas y «solo está disponible en ciertos países»; nuestra guía confirma España, la UE y México.
   3. Pregunta «¿Muse es seguro?»: qué puede ver y qué no, según esa ayuda. Sin decir que es peligroso ni que no lo es.
   4. Un enlace claro a «Cómo quitar Muse de WhatsApp» para quien quiera quitarlo.
+  5. **Conector «Intereses» (Meta, 18-12):** ya está en «Publicidad» desde el 22-12 (https://muse.ai/blog/muse-interests-connector).
+     Conservarlo y tenerlo en cuenta en «¿Muse es seguro?». Meta no nombra países: no decir que ya funciona en España ni en México.
 - **Cuidado:** esta página se queda con «qué es, para qué sirve, precio». **«Quitar», «muñequito» y «desconectar» son de la otra guía.**
 - **Título:** no (es del 10-12; libre desde el 31-12).
 - **Funciona si:** pasa del 1 % de clics. Si las apariciones caen a menos de 100 por semana, la moda ha pasado: no se le dedica más tiempo.
