@@ -43,7 +43,7 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   const cuantos = (n: number) => (todos.length === 1 ? 'el modelo elegido' : `${n} de los ${todos.length} tamaños`);
   const van = (n: number, uno: string, varios: string) => (n === 1 || todos.length === 1 ? uno : varios);
   let resumen: string;
-  if (!caben.length) resumen = `Con ${equipo} no cabe ${todos.length === 1 ? 'el modelo elegido' : 'ninguno de los que has elegido'}. Abajo tienes por qué y qué memoria haría falta.`;
+  if (!caben.length) resumen = `Con ${equipo} ${fueraDe.some(({ v }) => v.estado === 'dudoso') ? 'no contaríamos con' : 'no cabe'} ${todos.length === 1 ? 'el modelo elegido' : 'ninguno de los que has elegido'}. Abajo tienes por qué y qué memoria haría falta.`;
   else if (caben.every(({ v }) => v.estado === 'solo-lm')) resumen = `Con ${equipo}, solo cabe si usas LM Studio.`;
   else if (conGrafica && !enteros) resumen = `Con ${equipo}, ${cuantos(lentos)} ${van(lentos, 'funciona repartido', 'funcionan repartidos')} entre la gráfica y la RAM, más lento${van(lentos, '', 's')}. Entero en la gráfica no cabe ninguno.`;
   else if (conGrafica) resumen = `Con ${equipo}, ${cuantos(enteros)} ${van(enteros, 'cabe entero', 'caben enteros')} en la gráfica, que es como van rápido.${lentos ? ` ${lentos === 1 ? 'Otro funciona repartido con la RAM, más lento' : `Otros ${lentos} funcionan repartidos con la RAM, más lentos`}.` : ''}`;
@@ -69,10 +69,11 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   if (mas) {
     const nombres = mas.nuevos.slice(0, 5).map(nombre);
     const resto = mas.nuevos.length - nombres.length;
-    partes.push(`<p class="mas-memoria"><strong>¿Y con más memoria?</strong> Con ${conGrafica ? `una gráfica de ${mas.memoria} GB entrarían enteros` : `${mas.memoria} GB entrarían`} también ${resto ? `${nombres.join(', ')} y ${resto} más` : lista(nombres)}.</p>`);
+    const entrarian = mas.nuevos.length === 1 ? (conGrafica ? 'entraría entero' : 'entraría') : conGrafica ? 'entrarían enteros' : 'entrarían';
+    partes.push(`<p class="mas-memoria"><strong>¿Y con más memoria?</strong> Con ${conGrafica ? 'una gráfica de ' : ''}${mas.memoria} GB ${entrarian}${caben.length ? ' también' : ''} ${resto ? `${nombres.join(', ')} y ${resto} más` : lista(nombres)}.</p>`);
   }
   if (fueraDe.length) {
-    partes.push(`<details><summary>Lo que no cabe, y por qué (${fueraDe.length})</summary>${tabla('Modelos que no caben en tu equipo', fueraDe.map(({ m, v }) => fila(m, v, false)))}</details>`);
+    partes.push(`<details><summary>Lo que no cabe o es dudoso, y por qué (${fueraDe.length})</summary>${tabla('Modelos que no caben en tu equipo', fueraDe.map(({ m, v }) => fila(m, v, false)))}</details>`);
   }
 
   const avisos: string[] = [];
@@ -104,7 +105,7 @@ export function pintarMovil(sistema: 'android' | 'iphone', ram: number): Resulta
     titulo: 'Lo que cabe en tu Android',
     resumen: `Con ${ram} GB de RAM${ram === 12 ? ' o más' : ''}, lo que mejor encaja es ${lista(mejor.map((m) => m.modelo), 'o')}.`,
     html: `<div class="tabla"><table><caption class="solo-lector">Modelos que caben en tu Android</caption><thead><tr><th scope="col">Modelo</th><th scope="col">Descarga</th></tr></thead><tbody>${
-      [...caben].reverse().map((m) => `<tr><th scope="row">${m.modelo} <small>Con la aplicación ${m.app}. ${m.nota}</small></th><td>${gb(m.descarga)} GB</td></tr>`).join('')}</tbody></table></div>`
+      [...caben].reverse().map((m) => `<tr><th scope="row">${m.modelo} <small>Con la aplicación ${m.app}. ${m.nota}</small></th><td>${m.descarga === 1 ? 'cerca de' : 'unos'} ${m.descarga} GB</td></tr>`).join('')}</tbody></table></div>`
       + (siguiente ? `<p class="mas-memoria"><strong>¿Y con más memoria?</strong> Con ${siguiente.ram} GB entraría también ${siguiente.modelo}.</p>` : '')
       + `<p>Cómo instalarlo paso a paso, qué no hace bien y por qué no hace falta ningún APK: ${GUIA_MOVIL}.</p>`,
   };
@@ -116,12 +117,12 @@ export function pintarModelo(m: ModeloLocal): string {
   const gr = (n?: number) => (n ? `${n} GB` : 'más de 32 GB');
   const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
   const lmRam = e.lmRam ? ` Con LM Studio, ${e.lmRam} GB.` : '';
-  const enGrafica = e.lmGrafica ? `Con LM Studio, ${e.lmGrafica} GB.` : !e.grafica ? 'Repartido con la RAM funciona, más lento.'
+  const enGrafica = e.lmGrafica ? `Con LM Studio, ${e.lmGrafica} GB y ${e.lmGraficaRam} GB de RAM.` : !e.grafica ? 'Repartido con la RAM funciona, más lento.'
     : e.graficaJusta ? 'Va rápido, pero justo de memoria.' : 'Entero en la gráfica: va rápido.';
   const datos: [string, string, string][] = [
     ['PC con tarjeta gráfica', `${gr(e.grafica)} de gráfica`, enGrafica],
-    ['PC sin tarjeta gráfica', `${ram(e.pc)} de RAM`, `Funciona, pero lento.${lmRam}`],
-    ['Mac con chip Apple', `${ram(e.mac)} de memoria`, lmRam.trim() || 'La memoria es la misma para todo.'],
+    ['PC sin tarjeta gráfica', `${ram(e.pc)} de RAM`, `Funciona, pero lento${e.pcJusto ? ' y justo de memoria' : ''}.${lmRam}`],
+    ['Mac con chip Apple', `${ram(e.mac)} de memoria`, lmRam.trim() || (e.macJusto ? 'Cabe, pero justo de memoria.' : 'La memoria es la misma para todo.')],
     ['Espacio en disco', `${gb(m.ollama)} GB`, m.ollamaMac && m.ollamaMac !== m.ollama ? `En Mac, ${gb(m.ollamaMac)} GB (descarga de Ollama).` : 'La descarga de Ollama.'],
   ];
   const cifras = [`Ollama, ${gb(m.ollama)} GB${m.ollamaMac && m.ollamaMac !== m.ollama ? ` (${gb(m.ollamaMac)} en su versión para Mac)` : ''}`,

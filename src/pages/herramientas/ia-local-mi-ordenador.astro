@@ -6,7 +6,7 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
 import { modelos, modelosMovil, familias, fuentes, consultado, margenSistemaGb, margenGraficaGb, type ModeloLocal } from '~/data/ia-local-modelos';
-import { equipoMinimo, escalonesGrafica, escalonesRam, evaluar, gb, mayorPorFamilia, nombre, ordenados, type Datos } from '~/lib/ia-local-calculadora';
+import { entra, equipoMinimo, escalonesGrafica, escalonesRam, evaluar, gb, mayorPorFamilia, nombre, ordenados, type Datos } from '~/lib/ia-local-calculadora';
 import { pintarModelo, pintarOrdenador } from '~/lib/ia-local-pintar';
 import { amazonActivo, amazonBusqueda, avisoAmazon } from '~/data/afiliados';
 
@@ -26,7 +26,12 @@ const paraProgramar = (m: ModeloLocal) => !!m.programar;
 const conRam = (ram: number): Datos => ({ equipo: 'pc-sin', ram, vram: 0 });
 const conGrafica = (vram: number): Datos => ({ equipo: 'pc-grafica', ram: 16, vram });
 const celda = (d: Datos, elegir: (m: ModeloLocal) => boolean) =>
-  mayorPorFamilia(d, elegir).map((m) => `${nombre(m)}${evaluar(m, d).justo ? ' (justo)' : ''}`).join(', ') || 'ninguno';
+  mayorPorFamilia(d, elegir).map((m) => {
+    // La tabla de RAM vale para PC y Mac: se avisa de lo que va justo en cualquiera de los dos o solo entra en el PC.
+    const mac = d.equipo === 'pc-sin' ? evaluar(m, { ...d, equipo: 'mac' }) : undefined;
+    const avisos = [mac && !entra(mac) ? 'solo en PC' : '', evaluar(m, d).justo || mac?.justo ? 'justo' : ''].filter(Boolean);
+    return `${nombre(m)}${avisos.length ? ` (${avisos.join(' y ')})` : ''}`;
+  }).join(', ') || 'ninguno';
 const filasMemoria = escalonesRam.filter((r) => r <= 64).map((r) => ({ gb: r, general: celda(conRam(r), general), programar: celda(conRam(r), paraProgramar) }));
 const filasGrafica = escalonesGrafica.map((v) => ({ gb: v, general: celda(conGrafica(v), general), programar: celda(conGrafica(v), paraProgramar) }));
 const o = (d: Datos, elegir: (m: ModeloLocal) => boolean) => mayorPorFamilia(d, elegir).map(nombre).join(', ').replace(/, ([^,]*)$/, ' o $1');
@@ -61,14 +66,14 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       </fieldset>
 
       <label class="campo" id="campo-vram" hidden>
-        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida).</small></span>
+        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida). Si no sale la tuya, elige la inmediatamente menor.</small></span>
         <select id="vram">
           {escalonesGrafica.map((v) => <option value={v} selected={v === partida.vram}>{v} GB{v === 32 ? ' o más' : ''}</option>)}
         </select>
       </label>
 
       <label class="campo" id="campo-ram">
-        <span>2. Memoria RAM <small>En Windows: Configuración → Sistema → «Acerca de» o «Información». En Mac: menú de la manzana → Acerca de este Mac.</small></span>
+        <span>2. Memoria RAM <small>En Windows: Configuración → Sistema → «Acerca de» o «Información». En Mac: menú de la manzana → Acerca de este Mac. Si no sale la tuya, elige la inmediatamente menor.</small></span>
         <select id="ram">
           {escalonesRam.map((r) => <option value={r} selected={r === partida.ram}>{r} GB{r === 96 ? ' o más' : ''}</option>)}
         </select>
@@ -142,7 +147,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
           {filasGrafica.map((f) => (<tr><th scope="row">{f.gb} GB</th><td>{f.general}</td><td>{f.programar}</td></tr>))}
         </tbody>
       </table></div>
-      <p>En un PC con gráfica, lo que no cabe en ella pero sí en la RAM también funciona, repartido y más despacio. <strong>Qwen 4 35b</strong> es un caso aparte: en Ollama pide 48 GB de RAM, y con LM Studio le bastan 32 GB o una gráfica de 24 GB.</p>
+      <p>En un PC con gráfica, lo que no cabe en ella pero sí en la RAM también funciona, repartido y más despacio. <strong>Qwen 4 35b</strong> es un caso aparte. En Ollama ocupa 37 GB: con nuestra cuenta, hacen falta 48 GB de RAM. LM Studio le pone un mínimo de 22 GB: con la misma cuenta, 32 GB de RAM, o una gráfica de 24 GB y otros 24 GB de RAM para el resto del archivo.</p>
 
       <h2>Cómo se calcula</h2>
       <p>Para la IA local, lo que más manda es la <strong>memoria</strong>: la RAM del ordenador y, si tienes tarjeta gráfica, la de la gráfica. Cada modelo viene en varios tamaños (los «b» son miles de millones de parámetros, no GB) y hay dos cifras oficiales que miden cosas distintas:</p>
@@ -150,14 +155,15 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
         <li><strong>La de Ollama es lo que ocupa la descarga.</strong> Coincide con la suma de los archivos de cada modelo en su registro. Para usarlo hay que cargarlo en memoria, así que sirve como suelo. A veces da un rango, por ejemplo de 4,6 a 7,5 GB en Gemma 4 e2b, porque la misma etiqueta trae dos versiones: la normal (llama.cpp) y la de MLX, el motor que Ollama usa en los Mac con chip Apple.</li>
         <li><strong>La de LM Studio es la memoria mínima</strong> que, aproximadamente, hace falta para usarlo. Está en la ficha de cada modelo, como «Minimum system memory»: {conLm.length} de los {modelos.length} tamaños de esta página la tienen.</li>
       </ul>
-      <p><strong>Nuestra regla:</strong> nos quedamos con la mayor de las dos. En un PC contamos la versión normal de Ollama; en un Mac con chip Apple, la más alta de las dos, porque Ollama no dice con una frase cuál descarga en cada equipo. Después dejamos libres {margenSistemaGb} GB de RAM para el sistema y los programas abiertos, o {margenGraficaGb} GB en la gráfica para el contexto. <strong>Esos márgenes son nuestros, no una cifra oficial:</strong> ninguna fuente da uno exacto. Cuando un modelo llega al mínimo de LM Studio pero no a la cifra de Ollama, sale como «dudoso».</p>
+      <p><strong>Nuestra regla:</strong> nos quedamos con la mayor de las dos. En un PC contamos la versión normal de Ollama; en un Mac con chip Apple, la más alta de las dos, porque Ollama no dice con una frase cuál descarga en cada equipo. Después dejamos libres {margenSistemaGb} GB de RAM para el sistema y los programas abiertos, o {margenGraficaGb} GB en la gráfica para el contexto. <strong>Esos márgenes son nuestros, no una cifra oficial:</strong> ninguna fuente da uno exacto. También es decisión nuestra usar la cifra de LM Studio para la gráfica: su ficha habla de la memoria del sistema.</p>
+      <p>Sale «dudoso» lo que llega al mínimo de LM Studio pero no a la cifra de Ollama, y lo que cabría con nuestra cuenta pero su ficha propone para un equipo con más memoria: Muse Glimmer 1.5 y Devstral Small 2.</p>
       <ul>
         <li><strong>Mac con chip Apple:</strong> la memoria es la misma para el procesador y la gráfica, por eso solo te preguntamos una.</li>
         <li><strong>Con tarjeta gráfica:</strong> va rápido si el modelo cabe entero en ella. Si no, Ollama reparte el trabajo con el procesador y va más lento. Para ese reparto contamos solo la RAM, aunque la gráfica también ayude: preferimos quedarnos cortos.</li>
         <li><strong>Sin tarjeta gráfica, o en un Mac con Intel:</strong> todo lo hace el procesador. Ollama avisa de que los modelos grandes van lentos sin una gráfica potente.</li>
       </ul>
       <p>La sugerencia «para empezar» también es un criterio nuestro: el primer tamaño de Gemma 4 o Qwen 3.5 que te cabe y pide 3,5 GB o más (o el mayor que quepa, si ninguno llega). Si eliges programar o una familia, sale de lo que elijas.</p>
-      <p><strong>Qué gráficas usa Ollama:</strong> las NVIDIA con «compute capability» 5.0 o superior (desde la GTX 750) y controlador 550 o posterior, 570 en las más antiguas, y las AMD Radeon de su lista oficial. En Windows y Linux puede usar otras, de Intel o AMD, a través de Vulkan, que viene activado: en Windows, la mayoría de los controladores ya lo traen; en la mayoría de las distribuciones de Linux hay que instalar componentes adicionales. Si la tuya no sirve con ninguna de las dos vías, elige «sin tarjeta gráfica aparte».</p>
+      <p><strong>Qué gráficas usa Ollama:</strong> las NVIDIA con «compute capability» 5.0 o superior (desde la GTX 750) y controlador 550 o posterior (551.61 en Windows), 570 en las más antiguas, y las AMD Radeon de su lista oficial. En Windows y Linux puede usar otras, de Intel o AMD, a través de Vulkan, que viene activado: en Windows, la mayoría de los controladores ya lo traen; en la mayoría de las distribuciones de Linux hay que instalar componentes adicionales. Si la tuya no sirve con ninguna de las dos vías, elige «sin tarjeta gráfica aparte».</p>
 
       {amazonActivo && (
         <aside class="afiliado-amazon">
@@ -172,7 +178,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       )}
 
       <h2 id="tabla-equipo">Qué ordenador pide cada modelo</h2>
-      <p>La memoria mínima, entre las que se venden, para que quepa cada uno con nuestra regla. De menor a mayor.</p>
+      <p>La memoria mínima, entre las más habituales, para que quepa cada uno con nuestra regla. De menor a mayor. «Justo» quiere decir que sobra 1 GB o menos.</p>
       <div class="tabla larga" tabindex="0" role="region" aria-label="Qué ordenador pide cada modelo"><table>
         <caption><span>Datos de Ollama y LM Studio del {fecha}; márgenes de Decodifica</span></caption>
         <thead><tr><th scope="col">Modelo</th><th scope="col">Gráfica (va rápido)</th><th scope="col">PC sin gráfica: RAM (lento)</th><th scope="col">Mac con chip Apple</th><th scope="col">Disco (Ollama)</th></tr></thead>
@@ -180,21 +186,22 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
           {necesita.map(({ m, e }) => (
             <tr>
               <th scope="row">{nombre(m)}{m.programar && <small>para programar</small>}</th>
-              <td>{e.grafica ? `${e.grafica} GB${e.graficaJusta ? ' (justo)' : ''}` : 'más de 32 GB'}{e.lmGrafica && <small>{e.lmGrafica} GB con LM Studio</small>}</td>
-              <td>{ram(e.pc)}{e.lmRam && <small>{e.lmRam} GB con LM Studio</small>}</td>
-              <td>{ram(e.mac)}{e.lmRam && <small>{e.lmRam} GB con LM Studio</small>}</td>
+              <td>{e.grafica ? `${e.grafica} GB${e.graficaJusta ? ' (justo)' : ''}` : 'más de 32 GB'}{e.lmGrafica && <small>{e.lmGrafica} GB con LM Studio, y {e.lmGraficaRam} GB de RAM</small>}</td>
+              <td>{ram(e.pc)}{e.pcJusto && ' (justo)'}{e.lmRam && <small>{e.lmRam} GB con LM Studio</small>}</td>
+              <td>{ram(e.mac)}{e.macJusto && ' (justo)'}{e.lmRam && <small>{e.lmRam} GB con LM Studio</small>}</td>
               <td>{gb(m.ollama)} GB{m.ollamaMac && m.ollamaMac !== m.ollama && <small>{gb(m.ollamaMac)} GB en su versión para Mac</small>}</td>
             </tr>
           ))}
         </tbody>
       </table></div>
+      <p><strong>gpt-oss 20b:</strong> Ollama y LM Studio dicen que funciona con 16 GB de memoria. Aquí sale más porque ocupa 14 GB y dejamos 4 libres. En <strong>Muse Glimmer 1.5</strong> y <strong>Devstral Small 2</strong> ponemos la gráfica de 24 GB y el Mac de 32 GB que nombran sus fichas, aunque con nuestra cuenta bastaría algo menos.</p>
       <p>Si vas a citar esta tabla: «¿Qué IA local puede mover tu ordenador?», Decodifica, datos del {fecha}, decodifica.net/herramientas/ia-local-mi-ordenador/.</p>
 
       <h2>Todos los tamaños, con sus cifras oficiales</h2>
       <p>Aquí no hay ninguna regla nuestra: es lo que publica cada programa. La cifra de LM Studio enlaza a su ficha, que la enseña redondeada («7 GB»); la exacta sale en el archivo de configuración de la misma página. Los tamaños de 1.5b a 70b de DeepSeek-R1 no son el modelo original de 671b: según sus etiquetas en Ollama, son versiones «destiladas» sobre Qwen (1.5b, 7b, 14b y 32b), Qwen 3 (8b) y Llama (70b).</p>
       <div class="tabla larga" tabindex="0" role="region" aria-label="Cifras oficiales de cada tamaño"><table>
         <caption><span>Ollama y LM Studio, {fecha}</span></caption>
-        <thead><tr><th scope="col">Modelo</th><th scope="col">Ollama</th><th scope="col">Ollama, versión para Mac (MLX)</th><th scope="col">Memoria mínima en LM Studio</th><th scope="col">Contexto máximo</th><th scope="col">Lee imágenes</th><th scope="col">Versión por defecto</th></tr></thead>
+        <thead><tr><th scope="col">Modelo</th><th scope="col">Ollama</th><th scope="col">Ollama, versión para Mac (MLX)</th><th scope="col">Memoria mínima en LM Studio</th><th scope="col">Contexto máximo</th><th scope="col">Lee imágenes</th><th scope="col">Versión (cuantización)</th></tr></thead>
         <tbody>
           {ordenados.map((m) => (
             <tr>
@@ -202,12 +209,12 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
               <td>{gb(m.ollama)} GB</td>
               <td>{m.ollamaMac ? `${gb(m.ollamaMac)} GB` : 'la misma'}</td>
               <td>{m.lm ? <a href={`https://lmstudio.ai/models/${m.lmFicha}`} target="_blank" rel="noopener noreferrer">{gb(m.lm)} GB</a> : 'sin ficha'}</td>
-              <td>{m.contexto}</td><td>{m.imagen ? 'Sí' : 'No'}</td><td>{m.cuant ?? 'no consta'}</td>
+              <td>{m.contexto}</td><td>{m.imagen ? 'Sí' : 'No'}</td><td>{m.cuant}</td>
             </tr>
           ))}
         </tbody>
       </table></div>
-      <p><strong>Dos rarezas.</strong> Qwen 4 pesa unos 36 GB también en LM Studio, pero su ficha pide 22 GB de memoria: explica que una de sus tablas puede quedarse fuera de ella. Y Mistral 5 Nano, que es una vista previa, lee imágenes según LM Studio, mientras que la tabla de Ollama solo pone texto.</p>
+      <p><strong>Tres aclaraciones.</strong> Qwen 4 pesa unos 36 GB también en LM Studio, pero su ficha pide 22 GB de memoria: explica que una de sus tablas puede quedarse fuera de ella. Mistral 5 Nano es una vista previa. Y en Devstral Small 2, LM Studio pone 256K de contexto máximo, no 384K.</p>
 
       <h2>Cuánto disco ocupa</h2>
       <p>Cada modelo que descargas se queda en el disco: la cifra de Ollama es lo que ocupa. Si pruebas Qwen 3.5 4b, Gemma 4 12b y gpt-oss 20b, son {gb(buscar('Qwen 3.5 4b').ollama + buscar('Gemma 4 12b').ollama + buscar('gpt-oss 20b').ollama)} GB. Aparte va el programa: Ollama pide al menos 4 GB libres en Windows. Para ver lo que tienes descargado, escribe <code>ollama ls</code>, y para borrar uno, <code>ollama rm</code> y su nombre. Si el disco principal se te queda pequeño, en Windows puedes guardar los modelos en otro con la variable <code>OLLAMA_MODELS</code>.</p>
@@ -217,7 +224,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       <div class="tabla"><table>
         <thead><tr><th scope="col">RAM del móvil</th><th scope="col">Modelo</th><th scope="col">Descarga</th><th scope="col">Aplicación</th></tr></thead>
         <tbody>
-          {modelosMovil.map((m) => <tr><th scope="row">{m.ram} GB{m.ram === 12 ? ' o más' : ''}</th><td>{m.modelo}</td><td>{gb(m.descarga)} GB</td><td>{m.app}</td></tr>)}
+          {modelosMovil.map((m) => <tr><th scope="row">{m.ram} GB{m.ram === 12 ? ' o más' : ''}</th><td>{m.modelo}</td><td>{m.descarga === 1 ? 'cerca de' : 'unos'} {m.descarga} GB</td><td>{m.app}</td></tr>)}
         </tbody>
       </table></div>
       <p>Los mínimos de Gemma los fija Google; las filas de 4 y 6 GB son un cálculo nuestro con la regla que usa AnythingLLM. En iPhone no hay cifras oficiales de memoria para los modelos actuales: empieza por el más pequeño. Todo, con sus fuentes y paso a paso, en la <a href="/blog/ia-movil-sin-internet/">guía de IA sin internet en el móvil</a>.</p>
@@ -244,16 +251,15 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       <ul>
         <li><strong>Qwen2.5-Coder</strong> (Alibaba): de 0.5b ({gb(buscar('Qwen2.5-Coder 0.5b').ollama)} GB) a 32b ({gb(buscar('Qwen2.5-Coder 32b').ollama)} GB), así que hay uno para casi cualquier equipo. Su contexto máximo es de 32K: no llega a los 64.000 tokens que Ollama recomienda para herramientas de programación.</li>
         <li><strong>Qwen3-Coder 30b</strong> (Alibaba): {gb(buscar('Qwen3-Coder 30b').ollama)} GB y 256K de contexto. Según su ficha, tiene 30.000 millones de parámetros pero solo usa 3.300 millones a la vez, y está pensado para agentes de programación. Su hermano de 480b ocupa 290 GB según Ollama (por eso no está en la calculadora).</li>
-        <li><strong>Devstral Small 2 24b</strong> (Mistral AI): {gb(buscar('Devstral Small 2 24b').ollama)} GB en Ollama, y LM Studio pide un mínimo de {gb(buscar('Devstral Small 2 24b').lm!)} GB, así que en una gráfica de 16 GB no lo damos por bueno. Tiene 384K de contexto y también lee imágenes. Su ficha dice que está hecho para agentes que exploran el código y cambian varios archivos, y que pide Ollama 0.13.3 o posterior.</li>
+        <li><strong>Devstral Small 2 24b</strong> (Mistral AI): {gb(buscar('Devstral Small 2 24b').ollama)} GB en Ollama, y LM Studio pide un mínimo de {gb(buscar('Devstral Small 2 24b').lm!)} GB, y lo propone para una gráfica RTX 4090 (24 GB) o un Mac de 32 GB. Tiene 384K de contexto en Ollama (LM Studio pone 256K) y también lee imágenes. Su ficha dice que está hecho para agentes que exploran el código y cambian varios archivos, y que pide Ollama 0.13.3 o posterior.</li>
         <li><strong>Qwen3-Coder-Next</strong> (Alibaba): {gb(buscar('Qwen3-Coder-Next 80b').ollama)} GB y 256K de contexto. Tiene 80.000 millones de parámetros, 3.000 millones activos a la vez, y su ficha nombra Claude Code, Qwen Code, Cline y OpenCode como agentes con los que funciona.</li>
         <li><strong>Muse Glimmer 1.5 30b</strong> (Meta): {gb(buscar('Muse Glimmer 1.5 30b').ollama)} GB y 1M de contexto; también lee imágenes. Su ficha lo presenta como modelo para programar y para agentes, y lo recomienda para una gráfica de 24 GB o un Mac de 32 GB.</li>
       </ul>
-      <p>Si vas a usar un agente de programación, tienes que sumar la memoria del contexto: elige un tamaño que te quepa con holgura.</p>
 
       <h2>Qué versión elegir: qué significa Q4_K_M</h2>
       <p>Cada tamaño de un modelo se publica en varias versiones con nombres como <code>Q4_K_M</code>, <code>Q8_0</code> o <code>bf16</code>. La documentación de LM Studio lo explica así: son copias del mismo modelo con distinta fidelidad; la «Q» es la <strong>cuantización</strong>, una forma de comprimir el archivo a cambio de perder algo de calidad. Su consejo: elegir una versión de <strong>4 bits o más</strong> si tu equipo puede con ella.</p>
-      <p>Se nota mucho en la memoria. En la biblioteca de Ollama, Qwen 3.5 9b pesa 6,6 GB en <code>q4_K_M</code>, 10 GB en <code>q8_0</code> y 19 GB en <code>bf16</code>. Por eso la calculadora usa la versión que Ollama descarga por defecto: en Llama, DeepSeek-R1, Ministral 3, Mistral Small 3.2, Phi, Granite, casi todos los de programación y Qwen 3.5 122b es <code>Q4_K_M</code> (en Llama 3.2 1b, <code>Q8_0</code>; lo dice la etiqueta con el mismo identificador). En los demás, ninguna etiqueta de Ollama tiene el mismo identificador, así que en la tabla ponemos «no consta».</p>
-      <p>Si te sobra memoria, puedes bajar una versión con más bits (más calidad, más memoria). Si vas justo, mejor un tamaño más pequeño en Q4 que uno grande en menos de 4 bits.</p>
+      <p>Se nota mucho en la memoria. En la biblioteca de Ollama, Qwen 3.5 9b pesa 6,6 GB en <code>q4_K_M</code>, 10 GB en <code>q8_0</code> y 19 GB en <code>bf16</code>. Por eso la calculadora usa la versión que Ollama descarga por defecto, que sale en «Details» al abrir cada tamaño. En casi todos es <code>Q4_K_M</code>. Las excepciones: <code>Q8_0</code> en los más pequeños (Qwen 3.5 0.8b y 2b, y Llama 3.2 1b), <code>MXFP4</code> en gpt-oss y <code>Q4_K_S</code> en Muse Glimmer 1.5.</p>
+      <p>Si te sobra memoria, puedes bajar una versión con más bits (más calidad, más memoria). Si vas justo, nuestro consejo es un tamaño más pequeño en Q4 antes que uno grande en menos de 4 bits.</p>
 
       <h2>Con LM Studio: cómo saber si cabe</h2>
       <p>LM Studio publica la memoria mínima de cada modelo en su ficha («Minimum system memory»), y aquí la usamos junto a la de Ollama. Es aproximada y no garantiza que quepa el contexto completo. Para afinar con tu equipo, su documentación explica esto:</p>
@@ -270,7 +276,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
         items={[
           {
             q: '¿Cuánta RAM necesito para usar IA en mi ordenador?',
-            a: `LM Studio recomienda 16 GB. Con 8 GB se puede, con modelos pequeños y poco contexto: dejando 4 GB libres para el sistema (regla nuestra), caben los que piden 4 GB o menos, como Qwen 3.5 4b, Ministral 3 3b, Phi-4 mini o Llama 3.2 3b. Con 16 GB ya entran ${o(conRam(16), general)}.`,
+            a: `LM Studio recomienda 16 GB; de 8 GB solo habla en los Mac, con modelos pequeños y poco contexto. Con 8 GB, dejando 4 libres para el sistema (regla nuestra), caben los que piden 4 GB o menos, como Qwen 3.5 4b, Ministral 3 3b, Phi-4 mini o Llama 3.2 3b. Con 16 GB ya entran ${o(conRam(16), general)}.`,
           },
           {
             q: '¿Funciona sin tarjeta gráfica?',
@@ -285,24 +291,16 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
             a: `Enteros en la gráfica entran ${o(conGrafica(8), general).replace(' o ', ' y ')}, los dos muy justos. Si vas a tener conversaciones largas, elige Qwen 3.5 4b, que deja más sitio. Los de 12b a 14b funcionan repartidos con la RAM, más lentos.`,
           },
           {
-            q: '¿Por qué Gemma 4 pide más memoria en un Mac?',
-            a: 'Porque Ollama publica dos versiones con el mismo nombre. En Gemma 4 e2b, la normal ocupa 4,6 GB y la de MLX, para los Mac con chip Apple, 7,5 GB; en la e4b son 6,6 y 9,5 GB. En la 12b pasa al revés (8 y 7,7 GB). En un Mac contamos siempre la más alta.',
+            q: '¿Por qué Gemma 4 ocupa distinto en un Mac?',
+            a: 'Porque Ollama publica dos versiones con el mismo nombre. En Gemma 4 e2b, la normal ocupa 4,6 GB y la de MLX, para los Mac con chip Apple, 7,5 GB; en la e4b son 6,6 y 9,5 GB. En las tres grandes pasa al revés: la 12b ocupa 8 GB y, en su versión para Mac, 7,7. En un Mac contamos siempre la más alta.',
           },
           {
             q: '¿Cuánta memoria necesita gpt-oss?',
-            a: 'gpt-oss 20b ocupa 14 GB en Ollama y LM Studio pide un mínimo de 12 GB. Con los márgenes de esta calculadora, cabe entero en una gráfica de 16 GB, o en un Mac o un PC con 24 GB de memoria (en el PC sin gráfica, lento). Con 16 GB de RAM es dudoso: no cuentes con él. El de 120b pide 65 GB en los dos programas, así que hacen falta 96 GB.',
-          },
-          {
-            q: '¿Qué significa Q4_K_M y qué versión elijo?',
-            a: 'Es la cuantización: cuánto se ha comprimido el modelo. LM Studio explica que son copias del mismo modelo con distinta fidelidad y aconseja una de 4 bits o más si tu equipo puede. En Ollama, Llama (salvo Llama 3.2 1b, que baja en <code>Q8_0</code>), DeepSeek-R1, Ministral 3, Phi y Granite se descargan como <code>Q4_K_M</code> por defecto.',
+            a: 'gpt-oss 20b ocupa 14 GB en Ollama y LM Studio pide un mínimo de 12 GB. Con los márgenes de esta calculadora, cabe entero en una gráfica de 16 GB, o en un Mac o un PC con 24 GB de memoria (en el PC sin gráfica, lento). Ollama y LM Studio dicen que funciona con 16 GB de memoria; aquí sale como dudoso, porque solo quedarían 2 GB para el sistema y todo lo demás. El de 120b pide 65 GB en los dos programas, así que hacen falta 96 GB.',
           },
           {
             q: '¿Qué modelo uso para programar en mi ordenador?',
-            a: `Depende de tu memoria (Mac con chip Apple o RAM del PC). Con 16 GB cabe ${o(conRam(16), paraProgramar)}; con 32 GB, ${o(conRam(32), paraProgramar)}. Para agentes de programación, Ollama recomienda al menos 64.000 tokens de contexto: Qwen2.5-Coder se queda en 32K y los demás llegan. Ese contexto pide más memoria, que aquí no se cuenta.`,
-          },
-          {
-            q: '¿Qué es el contexto y cuánto pone Ollama?',
-            a: 'Es el texto que el modelo tiene en memoria a la vez. Si no lo cambias, Ollama pone 4K con menos de 24 GiB de memoria de gráfica, 32K de 24 a 48 GiB y 256K con 48 GiB o más. Para agentes, búsquedas en internet o programar recomienda al menos 64.000 tokens, y avisa de que más contexto pide más memoria.',
+            a: `Depende de tu memoria (Mac con chip Apple o RAM del PC). Con 16 GB cabe ${o(conRam(16), paraProgramar)}; con 32 GB, ${o(conRam(32), paraProgramar)}. Si vas a usar un agente de programación, Qwen2.5-Coder se queda corto de contexto y necesitarás más memoria de la que sale aquí: lo explicamos arriba, en «El contexto».`,
           },
           {
             q: '¿Sirve un Mac con procesador Intel?',

@@ -66,6 +66,14 @@ espera('Gemma 4 12b', pc(8), 'lento'); // la versión de PC son 8 GB, no los 7,7
 espera('Gemma 4 e4b', mac(8), 'no');
 espera('Gemma 4 e4b', mac(12), 'dudoso'); // en Mac sigue contando 9,5 GB
 espera('Devstral Small 2 24b', pc(16), 'no'); // LM Studio pide 16,3 GB aunque en Ollama sean 15
+// Sus fichas hablan de una gráfica de 24 GB y un Mac de 32 GB: con menos no se dan por buenos.
+for (const n of ['Devstral Small 2 24b', 'Muse Glimmer 1.5 30b']) {
+  espera(n, pc(20), 'dudoso'); espera(n, pc(20, 24), 'lento'); espera(n, pc(24), 'si');
+  espera(n, mac(24), 'dudoso'); espera(n, mac(32), 'si');
+}
+// Qwen 4 en LM Studio con gráfica: el archivo entero (37 GB) tiene que caber entre la gráfica y la RAM.
+espera('Qwen 4 35b-a3b', pc(24, 16), 'dudoso');
+espera('Qwen 4 35b-a3b', pc(24, 24), 'solo-lm');
 
 // --- 2. Nunca prometer de más ---
 for (const x of modelos) {
@@ -100,7 +108,7 @@ for (const [d, si, no] of GUIA) for (const caso of d.equipo === 'pc-sin' ? [d, {
   for (const n of si) ok(vale(n), `la guía dice que ${n} cabe en ${JSON.stringify(caso)}`);
   for (const n of no) ok(!vale(n), `la guía dice que ${n} no cabe en ${JSON.stringify(caso)}`);
 }
-for (const d of [sin(32), mac(32), pc(24, 16)]) espera('Qwen 4 35b-a3b', d, 'solo-lm');
+for (const d of [sin(32), mac(32), pc(24, 24)]) espera('Qwen 4 35b-a3b', d, 'solo-lm');
 espera('gpt-oss 20b', sin(16), 'dudoso');
 espera('gpt-oss 20b', mac(16), 'dudoso');
 
@@ -113,8 +121,9 @@ for (const x of modelos) {
   }
   for (const vram of escalonesGrafica) ok((evaluar(x, pc(vram)).estado === 'si') === (e.grafica !== undefined && vram >= e.grafica), `${nombre(x)}: gráfica, ${vram} GB`);
 }
-// La tabla «Qué cabe según tu memoria» de la página vale a la vez para un PC sin gráfica y para un Mac.
-const lista = (d) => mayorPorFamilia(d, (x) => x.paraEmpezar || x.familia === 'gpt-oss' || x.programar).map(nombre).sort().join();
+// La tabla «Qué cabe según tu memoria» de la página vale a la vez para un PC sin gráfica y para un Mac, salvo los
+// modelos cuya ficha nombra un Mac mayor, que la página marca «solo en PC».
+const lista = (d) => mayorPorFamilia(d, (x) => x.paraEmpezar || x.familia === 'gpt-oss' || x.programar).filter((x) => entra(evaluar(x, { ...d, equipo: 'mac' }))).map(nombre).sort().join();
 for (const ram of escalonesRam) ok(lista(sin(ram)) === lista(mac(ram)), `con ${ram} GB, la tabla de memoria no vale igual para PC y Mac`);
 for (const uso of ['todas', 'uso:general', 'uso:imagen', 'uso:programar']) for (const { d } of CASOS) {
   const x = paraEmpezar(d, uso);

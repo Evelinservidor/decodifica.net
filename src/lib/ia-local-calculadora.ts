@@ -4,7 +4,8 @@
  *
  * REGLA (la misma que explica /blog/ordenador-para-ia-local/): se toma la mayor entre la cifra de Ollama y el mínimo de LM
  * Studio, y se dejan libres 4 GB de RAM para el sistema o 1 GB en la gráfica. De Ollama, en un PC cuenta su versión normal
- * y en un Mac con chip Apple, la más alta de las dos que publica. Los márgenes son de Decodifica, no de ninguna fuente.
+ * y en un Mac con chip Apple, la más alta de las dos que publica. Si la ficha del modelo nombra un equipo mayor, manda la
+ * ficha. Los márgenes, y usar la cifra de LM Studio también para la gráfica, son de Decodifica, no de ninguna fuente.
  */
 import { margenGraficaGb, margenSistemaGb, modelos, type ModeloLocal } from '../data/ia-local-modelos.ts';
 
@@ -14,10 +15,10 @@ export type Estado = 'si' | 'lento' | 'solo-lm' | 'dudoso' | 'no';
 export interface Datos { equipo: Equipo; ram: number; vram: number }
 export interface Veredicto { estado: Estado; justo: boolean; pide: number; hay: number; texto: string; porque: string }
 
-/** Memorias que se venden: los escalones del formulario y de «qué equipo necesito». */
+/** Memorias habituales: los escalones del formulario y de «qué equipo necesito». */
 export const escalonesRam = [8, 12, 16, 24, 32, 48, 64, 96];
 export const escalonesMac = escalonesRam.filter((r) => r !== 12); // Apple no vende Mac con 12 GB
-export const escalonesGrafica = [4, 6, 8, 10, 12, 16, 24, 32];
+export const escalonesGrafica = [4, 6, 8, 10, 12, 16, 20, 24, 32];
 
 export const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
 export const nombre = (m: ModeloLocal) => `${m.familia} ${m.tamano}`;
@@ -44,6 +45,13 @@ export function evaluar(m: ModeloLocal, d: Datos): Veredicto {
   const hay = conGrafica ? enGrafica : enRam;
   const v = (estado: Estado, texto: string, porque = '', justo = false): Veredicto => ({ estado, justo, pide: p, hay, texto, porque });
 
+  // La ficha del modelo nombra un equipo con más memoria que este: no se da por bueno.
+  const nombra = d.equipo === 'mac' && d.ram < (m.oficial?.mac ?? 0) ? `un Mac de ${m.oficial!.mac} GB`
+    : conGrafica && d.vram < (m.oficial?.grafica ?? 0) ? `una gráfica de ${m.oficial!.grafica} GB` : '';
+  if (cabe(p, hay) && nombra) {
+    if (conGrafica && cabe(p, enRam)) return v('lento', 'Sí, pero más lento', `No lo damos por entero en la gráfica: ${m.oficial!.quien} habla de ${nombra}.`, vaJusto(p, enRam));
+    return v('dudoso', 'Dudoso', `Con nuestra cuenta entraría, pero ${m.oficial!.quien} habla de ${nombra}.`);
+  }
   if (cabe(p, hay)) {
     const justo = vaJusto(p, hay);
     if (conGrafica) return v('si', justo ? 'Sí, en la gráfica, pero justo' : 'Sí, en la gráfica', '', justo);
@@ -51,7 +59,9 @@ export function evaluar(m: ModeloLocal, d: Datos): Veredicto {
     return v('lento', justo ? 'Sí, lento y justo' : 'Sí, pero lento', '', justo);
   }
   const lmEntra = lm !== undefined && cabe(lm, hay);
-  if (lmEntra && m.soloLm) {
+  // Lo que LM Studio saca de la memoria de la gráfica tiene que caber en la RAM: el archivo entero, entre las dos.
+  const archivoEntero = !conGrafica || cabe(p, enGrafica + enRam);
+  if (lmEntra && m.soloLm && archivoEntero) {
     const conOllama = conGrafica && cabe(p, enRam);
     const justo = vaJusto(Math.ceil(lm), hay); // hacia arriba, como la enseña su ficha (22 GB): aquí manda una sola cifra
     return v('solo-lm', conOllama ? `Con LM Studio, sí${justo ? ', pero justo' : ''}; con Ollama, más lento` : justo ? 'Solo con LM Studio, y justo' : 'Solo con LM Studio',
@@ -63,8 +73,11 @@ export function evaluar(m: ModeloLocal, d: Datos): Veredicto {
   if (conGrafica && m.soloLm && lm !== undefined && cabe(lm, enRam)) {
     return v('solo-lm', 'Solo con LM Studio, y más lento', `LM Studio pide ${gb(lm)} GB de memoria; Ollama, ${gb(cifraOllama(m, d.equipo))}.`);
   }
+  if (lmEntra && !archivoEntero) {
+    return v('dudoso', 'Dudoso', `LM Studio pide ${gb(lm)} GB, pero el archivo ocupa ${gb(p)} GB y entre la gráfica y la RAM quedan ${gb(enGrafica + enRam)}.`);
+  }
   if (lmEntra || (conGrafica && lm !== undefined && cabe(lm, enRam))) {
-    return v('dudoso', 'Dudoso', `Llega al mínimo de LM Studio (${gb(lm!)} GB), pero en Ollama ocupa ${gb(cifraOllama(m, d.equipo))} GB: no cuentes con él.`);
+    return v('dudoso', 'Dudoso', `Llega al mínimo de LM Studio (${gb(lm!)} GB), pero en Ollama ocupa ${gb(cifraOllama(m, d.equipo))} GB: mejor no contar con él.`);
   }
   const donde = conGrafica && enGrafica >= enRam ? 'la gráfica' : 'la RAM';
   const maximo = conGrafica ? Math.max(enGrafica, enRam) : enRam;
@@ -73,16 +86,23 @@ export function evaluar(m: ModeloLocal, d: Datos): Veredicto {
 
 /** Lo mínimo que hace falta para mover un modelo, en memorias que se venden. `undefined`: más de lo que ofrece la lista. */
 export function equipoMinimo(m: ModeloLocal) {
-  const ram = (e: Equipo) => (e === 'mac' ? escalonesMac : escalonesRam).find((r) => cabe(pide(m, e), libreRam(r)));
-  const grafica = escalonesGrafica.find((v) => cabe(pide(m, 'pc-grafica'), libreGrafica(v)));
+  const ram = (e: Equipo) => (e === 'mac' ? escalonesMac : escalonesRam)
+    .find((r) => cabe(pide(m, e), libreRam(r)) && (e !== 'mac' || r >= (m.oficial?.mac ?? 0)));
+  const grafica = escalonesGrafica.find((v) => cabe(pide(m, 'pc-grafica'), libreGrafica(v)) && v >= (m.oficial?.grafica ?? 0));
+  const pc = ram('pc-sin');
+  const mac = ram('mac');
+  const lmGrafica = m.soloLm && m.lm ? escalonesGrafica.find((v) => cabe(m.lm!, libreGrafica(v))) : undefined;
   return {
     grafica,
-    pc: ram('pc-sin'),
-    mac: ram('mac'),
+    pc,
+    mac,
     macIntel: ram('mac-intel'),
     graficaJusta: grafica !== undefined && vaJusto(pide(m, 'pc-grafica'), libreGrafica(grafica)),
-    // Solo para los que LM Studio mueve con menos memoria (Qwen 4).
-    lmGrafica: m.soloLm && m.lm ? escalonesGrafica.find((v) => cabe(m.lm!, libreGrafica(v))) : undefined,
+    pcJusto: pc !== undefined && vaJusto(pide(m, 'pc-sin'), libreRam(pc)),
+    macJusto: mac !== undefined && vaJusto(pide(m, 'mac'), libreRam(mac)),
+    // Solo para los que LM Studio mueve con menos memoria (Qwen 4). Con gráfica hace falta, además, RAM para el resto.
+    lmGrafica,
+    lmGraficaRam: lmGrafica && escalonesRam.find((r) => cabe(pide(m, 'pc-grafica'), libreGrafica(lmGrafica) + libreRam(r))),
     lmRam: m.soloLm && m.lm ? escalonesRam.find((r) => cabe(m.lm!, libreRam(r))) : undefined,
   };
 }
