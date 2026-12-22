@@ -66,7 +66,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       </fieldset>
 
       <label class="campo" id="campo-vram" hidden>
-        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida). Si no sale la tuya, elige la inmediatamente menor.</small></span>
+        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida). Si no sale la tuya, elige la inmediatamente menor; si tiene menos de 4 GB, marca arriba «sin tarjeta gráfica aparte».</small></span>
         <select id="vram">
           {escalonesGrafica.map((v) => <option value={v} selected={v === partida.vram}>{v} GB{v === 32 ? ' o más' : ''}</option>)}
         </select>
@@ -133,14 +133,14 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
     <article class="prosa guia">
       <h2>Qué cabe según tu memoria</h2>
       <p>El tamaño más grande de cada familia que cabe, con las mismas reglas que la calculadora. Es el máximo, no una recomendación: uno más pequeño va más rápido y deja sitio para conversaciones largas. «Justo» quiere decir que sobra 1 GB o menos.</p>
-      <div class="tabla"><table>
+      <div class="tabla" tabindex="0" role="region" aria-label="Qué cabe según la memoria RAM"><table>
         <caption>Mac, o PC sin tarjeta gráfica (en el PC van más lentos)</caption>
         <thead><tr><th scope="col">Memoria RAM</th><th scope="col">Uso general (Gemma 4, Qwen 3.5 y gpt-oss)</th><th scope="col">Para programar</th></tr></thead>
         <tbody>
           {filasMemoria.map((f) => (<tr><th scope="row">{f.gb} GB</th><td>{f.general}</td><td>{f.programar}</td></tr>))}
         </tbody>
       </table></div>
-      <div class="tabla"><table>
+      <div class="tabla" tabindex="0" role="region" aria-label="Qué cabe según la memoria de la gráfica"><table>
         <caption>PC con tarjeta gráfica: lo que cabe entero en ella y va rápido</caption>
         <thead><tr><th scope="col">Memoria de la gráfica</th><th scope="col">Uso general (Gemma 4, Qwen 3.5 y gpt-oss)</th><th scope="col">Para programar</th></tr></thead>
         <tbody>
@@ -221,7 +221,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
 
       <h2>¿Y en el móvil?</h2>
       <p>También se puede, con modelos más pequeños y aplicaciones gratuitas de la tienda oficial. En Android, según la memoria RAM:</p>
-      <div class="tabla"><table>
+      <div class="tabla" tabindex="0" role="region" aria-label="Qué cabe en un móvil Android"><table>
         <thead><tr><th scope="col">RAM del móvil</th><th scope="col">Modelo</th><th scope="col">Descarga</th><th scope="col">Aplicación</th></tr></thead>
         <tbody>
           {modelosMovil.map((m) => <tr><th scope="row">{m.ram} GB{m.ram === 12 ? ' o más' : ''}</th><td>{m.modelo}</td><td>{m.descarga === 1 ? 'cerca de' : 'unos'} {m.descarga} GB</td><td>{m.app}</td></tr>)}

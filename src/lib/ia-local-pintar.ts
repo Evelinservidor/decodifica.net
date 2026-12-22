@@ -117,7 +117,7 @@ export function pintarModelo(m: ModeloLocal): string {
   const gr = (n?: number) => (n ? `${n} GB` : 'más de 32 GB');
   const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
   const lmRam = e.lmRam ? ` Con LM Studio, ${e.lmRam} GB.` : '';
-  const enGrafica = e.lmGrafica ? `Con LM Studio, ${e.lmGrafica} GB y ${e.lmGraficaRam} GB de RAM.` : !e.grafica ? 'Repartido con la RAM funciona, más lento.'
+  const enGrafica = e.lmGrafica ? `Con LM Studio, ${e.lmGrafica} GB y ${e.lmGraficaRam} GB de RAM.` : !e.grafica ? `Repartido con la RAM funciona, más lento, si tienes ${ram(e.pc)} de RAM.`
     : e.graficaJusta ? 'Va rápido, pero justo de memoria.' : 'Entero en la gráfica: va rápido.';
   const datos: [string, string, string][] = [
     ['PC con tarjeta gráfica', `${gr(e.grafica)} de gráfica`, enGrafica],
