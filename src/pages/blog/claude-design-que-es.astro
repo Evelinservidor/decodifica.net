@@ -1,0 +1,193 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Claude Design: qué es, si es gratis y cómo se usa";
+const description = "Claude Design está en el plan gratis de Claude. Dónde se abre ahora, cómo pedirle un cartel o una invitación, cómo descargarlo y qué no te deja hacer sin pagar.";
+const pubDate = "2026-12-22";
+const modifiedDate = "2026-12-22";
+const readingTime = "7 min";
+const tema = "chatbots";
+const tags = ["claude design", "claude design es gratis", "claude design cómo usar", "claude design cómo acceder", "claude design precio", "carteles con ia", "anthropic"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/claude-design-que-es.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://support.claude.com/es/articles/14604416-comienza-con-claude-design",
+    "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+    "https://support.claude.com/es/articles/17153992-que-son-los-artefactos-y-como-los-uso",
+    "https://support.claude.com/es/articles/9547008-compartir-artefactos",
+    "https://claude.com/es/pricing",
+    "https://support.claude.com/es/articles/8325606",
+    "https://claude.com/changelog/claude-design-built-into-claude",
+    "https://claude.com/changelog/docs-slides-design-out-of-beta",
+    "https://support.claude.com/es/articles/9002504-puede-claude-producir-imagenes",
+    "https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design",
+    "https://support.claude.com/es/articles/18694317",
+    "https://support.claude.com/es/articles/17440474-migrar-de-claude-design-independiente-a-claude",
+    "https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks",
+    "https://support.claude.com/es/articles/10769299-como-usar-claude-en-tu-idioma-preferido",
+    "https://www.anthropic.com/legal/supported-regions",
+  ]}
+>
+  <Articulo slug="claude-design-que-es">
+
+    <p><strong>En resumen:</strong> Claude Design es la parte de Claude que hace diseños (un cartel, una invitación, un folleto de una página, la maqueta de una web) a partir de lo que le escribes, y <strong>es gratis: está en el plan Free</strong>. No hay que instalar nada ni entrar en otra web: se lo pides a Claude en cualquier chat. Sin pagar puedes crear el diseño, retocarlo y descargarlo en PDF, pero gasta del mismo límite de uso que tus chats y, según la ayuda oficial, el plan gratis <strong>no permite compartir un diseño con un enlace</strong>.</p>
+
+    <p>Esta guía forma parte de <a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>, donde están los demás planes y funciones. Los datos salen del centro de ayuda de Claude, de sus notas de versión y de su página de precios, consultados el 22 de diciembre de 2026.</p>
+
+    <h2>Qué es Claude Design y qué puedes hacer con él</h2>
+    <p>Le describes lo que quieres y Claude prepara una primera versión en un <strong>lienzo</strong>, un panel que se abre junto a la conversación. Desde ahí la corriges hablando con él o moviendo tú las cosas. Sirve para piezas con texto, formas y colores: carteles, invitaciones, hojas informativas, páginas web de muestra o pantallas de una aplicación.</p>
+    <p><strong>No es un generador de imágenes.</strong> La ayuda de Claude dice que no genera fotos ni ilustraciones como lo hacen esas herramientas. Si tu cartel necesita una foto o un logo, adjúntalos tú.</p>
+    <p>Si lo que quieres es una presentación o un documento largo, Claude tiene otras plantillas para eso, Slides y Docs, también en el plan gratis.</p>
+
+    <h2>¿Claude Design es gratis?</h2>
+    <p>Sí. La página de precios lo incluye en el plan Free, de 0 dólares, y no se vende por separado. Si has leído que es solo de pago, esa información es antigua: llegó al plan gratis cuando salió de la fase beta, en octubre de 2026. Esto es lo que cambia entre no pagar y pagar:</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Qué</th><th>Plan gratis (Free)</th><th>Desde Pro</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Crear y retocar diseños</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Descargar en PDF, PowerPoint, HTML o .zip</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Compartir el diseño con un enlace</td><td>No: solo documentos, presentaciones y hojas de cálculo</td><td>Sí</td></tr>
+          <tr><td>Invitar a alguien por correo</td><td>No</td><td>Sí, en beta</td></tr>
+          <tr><td>Guardar los colores y letras de tu marca (sistema de diseño)</td><td>No</td><td>Sí, en beta</td></tr>
+          <tr><td>Seguir trabajando al llegar al límite</td><td>No: hay que esperar</td><td>Sí, pagando créditos de uso</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Cuánto puedes hacer gratis</strong> no tiene una cifra oficial. La página de precios habla de «uso limitado cada 5 horas y cada semana», y Claude Design no tiene un cupo aparte: gasta del mismo que tus conversaciones. Cuantas más vueltas le des a un diseño, más gastas. Lo que llevas consumido sale en Configuración › Uso.</p>
+    <p><strong>El precio de los planes de pago</strong> se publica en dólares y sin impuestos: Pro cuesta 20 $ al mes, o 17 $ al mes si pagas el año entero (200 $ de una vez). La ayuda avisa de que son los precios de Estados Unidos y de que <strong>varían según la región</strong>: puede salirte en tu moneda y, en algunos sitios, con los impuestos ya incluidos. El que vale para ti, en España o en Latinoamérica, es el que sale en <a href="https://claude.ai/upgrade" target="_blank" rel="noopener noreferrer">claude.ai/upgrade</a> con tu cuenta abierta. Para un cartel suelto no hace falta; tiene sentido si vas a diseñar a menudo con tu marca o necesitas mandar enlaces.</p>
+
+    <FiguraArticulo
+      src="/img/blog/claude-design-que-es/gratis-o-de-pago.webp"
+      alt="Comparativa de Claude Design en el plan gratis, que permite crear, retocar y descargar en PDF pero no compartir el diseño con un enlace ni guardar tu marca, y desde el plan Pro, de 20 dólares al mes en Estados Unidos (varía según la región), que sí lo permite"
+      width={1200}
+      height={634}
+    />
+
+    <h2>Cómo acceder a Claude Design</h2>
+    <p>Desde el 14 de diciembre de 2026 solo existe <strong>dentro de Claude</strong>: la web aparte que tenía cerró ese día. Entra en Claude con tu cuenta y usa cualquiera de estos caminos:</p>
+    <ul>
+      <li><strong>Desde un chat:</strong> pide el diseño con tus palabras. Es lo más sencillo. También puedes pulsar <strong>Output › Design</strong> en el cuadro donde escribes (la ayuda en español lo llama a veces «Salida»).</li>
+      <li><strong>Desde tu biblioteca:</strong> es la página donde Claude guarda lo que crea; en algunos sitios sale como «Artifacts» o «Artefactos». Elige una plantilla de diseño o pulsa <strong>Nuevo</strong> (New), arriba a la derecha.</li>
+      <li><strong>Desde el botón «Crear»,</strong> debajo de «Nuevo chat», si tu cuenta ya tiene el aspecto nuevo de Claude en el ordenador. Está en beta y se activa poco a poco.</li>
+      <li><strong>En el móvil:</strong> pídelo en cualquier conversación de la app para iPhone o Android y ábrelo después a pantalla completa en Artefactos. También se puede editar ahí.</li>
+    </ul>
+
+    <FiguraArticulo
+      src="/img/blog/claude-design-que-es/ayuda-claude-design.webp"
+      alt="Página «Comienza con Claude Design» del centro de ayuda de Claude en español, con el aviso de que está disponible en los planes Free, Pro, Max, Ultra, Team y Enterprise y de que la versión independiente cerró el 14 de diciembre de 2026"
+      width={1100}
+      height={804}
+      caption="Ayuda oficial de Claude Design, en español (captura del 22 de diciembre de 2026)."
+    />
+
+    <Caja tipo="consejo"><strong>Si Claude contesta con texto y no crea el diseño,</strong> mira un ajuste: Configuración › Capacidades. Para crear diseños en el chat tiene que estar encendida la opción de ejecución de código y creación de archivos, que en la versión nueva se llama «Crear y editar archivos».</Caja>
+
+    <p><strong>¿Funciona en tu país?</strong> España, México, Colombia, Argentina, Chile, Perú y casi todo el resto de Latinoamérica están en la lista oficial de Anthropic. Venezuela y Cuba no aparecen.</p>
+
+    <h2>Cómo usar Claude Design paso a paso</h2>
+    <p>El ejemplo es el cartel de una cena de vecinos, pero los pasos valen para cualquier pieza.</p>
+    <ol>
+      <li><strong>Reúne los datos antes de escribir.</strong> Título, fecha, hora, lugar, precio y contacto. Si tienes un logo, una foto o un cartel que te guste como referencia, adjúntalo en el mensaje.</li>
+      <li><strong>Pide el diseño con cuatro cosas.</strong> La ayuda recomienda decir qué quieres, cómo se coloca, qué información lleva y quién lo va a ver.</li>
+      <li><strong>Pide dos o tres versiones.</strong> Es un consejo de la propia ayuda: comparar es más rápido que acertar a la primera.</li>
+      <li><strong>Corrige.</strong> Los cambios grandes, por el chat («más sobrio y con menos colores»). Los pequeños, con un comentario encima del elemento («esta fecha, más grande») o a mano: puedes arrastrar, cambiar el tamaño y alinear.</li>
+      <li><strong>Lee todo el texto y descarga.</strong> Repasa fecha, hora y teléfono, y pulsa <strong>Exportar</strong> (Export), arriba a la derecha.</li>
+    </ol>
+
+    <p>Un mensaje para copiar y cambiar a tu gusto:</p>
+    <blockquote>
+      <p>Diseña un cartel vertical para imprimir en tamaño A4. Es para la cena de vecinos del edificio y lo van a leer personas de todas las edades en el portal. Arriba, muy grande: «Cena de vecinos». Debajo: sábado 16 de enero, 20:30, patio del edificio. Al final: «Apúntate en el 2.º B antes del día 10». Letra grande, fondo claro y dos colores como mucho. No añadas datos que no te haya dado. Enséñame tres versiones distintas.</p>
+    </blockquote>
+    <p>Si vas a imprimir en México, Colombia u otro país donde se usa el papel carta, cambia «A4» por «carta».</p>
+
+    <FiguraArticulo
+      src="/img/blog/claude-design-que-es/pasos-claude-design.webp"
+      alt="Esquema con los cinco pasos para hacer un cartel con Claude Design: reunir los datos, pedir el diseño en el chat, comparar dos o tres versiones, corregir en el chat o en el lienzo y exportar a PDF"
+      width={1200}
+      height={717}
+    />
+
+    <Caja tipo="ojo"><strong>Guarda copia antes de un cambio grande.</strong> Claude Design todavía no tiene historial de versiones. La ayuda propone escribirle: «Guarda lo que tenemos e intenta un enfoque completamente diferente».</Caja>
+
+    <h2>Cómo descargar el diseño y enviarlo por WhatsApp</h2>
+    <p>Con «Exportar» eliges el formato según lo que vayas a hacer:</p>
+    <ul>
+      <li><strong>PDF:</strong> para imprimir o mandar por WhatsApp o correo. Es la salida más sencilla en el plan gratis, donde no puedes pasar un enlace.</li>
+      <li><strong>PowerPoint (PPTX) o Google Slides:</strong> si quieres llevártelo a esos programas. La ayuda no aclara cuánto se podrá editar allí.</li>
+      <li><strong>HTML:</strong> un archivo que se abre en el navegador, útil para una página web de muestra.</li>
+      <li><strong>Enviar a otra herramienta:</strong> en la lista están Canva, Adobe, Gamma, Wix y otras.</li>
+    </ul>
+    <p><strong>¿Y una imagen normal, en JPG o PNG?</strong> No está en la lista de formatos de Claude Design. Quien sí descarga en PNG es <strong>Claude Slides</strong>, la plantilla de presentaciones, que también está en el plan gratis: guarda como imagen la diapositiva que tengas abierta. Si necesitas una imagen, puedes pedir tu cartel como una presentación de una sola diapositiva. La ayuda no dice si admite formato vertical, así que pregúntaselo a Claude antes de empezar. Las presentaciones, además, se pueden compartir con un enlace sin pagar si tu cuenta tiene al menos 30 días.</p>
+    <p>En los planes de pago, el botón «Compartir» deja decidir quién ve el diseño, quién comenta y quién edita. Todo empieza siendo privado. Esos permisos se cambian en la web o en la aplicación de ordenador, no en la del móvil.</p>
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      questionClass="font-display text-xl font-bold mt-6 mb-3"
+      items={[
+        {
+          q: "¿Hay que descargar Claude Design?",
+          a: "No. No es un programa aparte: funciona dentro de Claude, en la web, en la aplicación de ordenador y en las apps para iPhone y Android.",
+        },
+        {
+          q: "¿Qué pasa si llego al límite a mitad de un diseño?",
+          a: "Claude Design deja de estar disponible hasta que se reinicie tu límite de uso. En los planes de pago puedes seguir si has activado los créditos de uso, que se cobran aparte; en el plan gratis no existe esa opción.",
+        },
+        {
+          q: "¿Puedo pedirle los diseños en español?",
+          a: "Sí. Claude contesta en el idioma en que le escribes y, en la web y en la aplicación de ordenador, la interfaz se puede poner en español de España o de Latinoamérica. La propia ayuda en español deja algunos nombres en inglés, como «Output» o «Artifacts»: por eso aquí los damos en los dos idiomas.",
+        },
+        {
+          q: "¿Quién puede ver mis diseños?",
+          a: "Solo tú, mientras no los compartas: la ayuda de Claude dice que todos los diseños empiezan siendo privados.",
+        },
+        {
+          q: "Tenía proyectos en la web antigua, ¿dónde están?",
+          a: "Se mueven o se descargan desde tu biblioteca de Claude, y conviene hacerlo pronto porque no será posible para siempre. Los pasos están en <a href=\"https://support.claude.com/es/articles/17440474-migrar-de-claude-design-independiente-a-claude\" target=\"_blank\" rel=\"noopener noreferrer\">la ayuda oficial</a>.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 22 de diciembre de 2026.</p>
+    <ul>
+      <li><a href="https://support.claude.com/es/articles/14604416-comienza-con-claude-design" target="_blank" rel="noopener noreferrer">Comienza con Claude Design (centro de ayuda, en español)</a> y <a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design" target="_blank" rel="noopener noreferrer">su versión en inglés</a>: planes, dónde se abre, cómo pedir y corregir, formatos, límites y lo que aún no hace.</li>
+      <li><a href="https://claude.com/es/pricing" target="_blank" rel="noopener noreferrer">Precios de Claude</a>: qué incluye el plan Free, precios en dólares sin impuestos y créditos de uso.</li>
+      <li><a href="https://support.claude.com/es/articles/8325606" target="_blank" rel="noopener noreferrer">El plan Pro (centro de ayuda, en español)</a>: los precios varían según la región.</li>
+      <li><a href="https://support.claude.com/es/articles/9547008-compartir-artefactos" target="_blank" rel="noopener noreferrer">Compartir artefactos (centro de ayuda, en español)</a>: qué se puede compartir con un enlace en cada plan y el requisito de los 30 días.</li>
+      <li><a href="https://support.claude.com/es/articles/17153992-que-son-los-artefactos-y-como-los-uso" target="_blank" rel="noopener noreferrer">¿Qué son los artefactos y cómo los uso? (centro de ayuda, en español)</a>: plantillas por plan, el ajuste «Crear y editar archivos» y la página «Tu biblioteca».</li>
+      <li><a href="https://support.claude.com/es/articles/18694317" target="_blank" rel="noopener noreferrer">El nuevo diseño de Claude (centro de ayuda, en español)</a>: el botón «Crear» y cómo saber si lo tienes.</li>
+      <li><a href="https://claude.com/changelog/claude-design-built-into-claude" target="_blank" rel="noopener noreferrer">Claude Design is now built into Claude (notas de versión, 14-12-2026)</a> y <a href="https://claude.com/changelog/docs-slides-design-out-of-beta" target="_blank" rel="noopener noreferrer">Claude Docs, Slides, and Design (notas de versión, octubre de 2026)</a>: el cierre de la web aparte y la llegada al plan gratis.</li>
+      <li><a href="https://support.claude.com/es/articles/9002504-puede-claude-producir-imagenes" target="_blank" rel="noopener noreferrer">¿Puede Claude producir imágenes? (centro de ayuda, en español)</a>: no genera fotos ni ilustraciones.</li>
+      <li><a href="https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design" target="_blank" rel="noopener noreferrer">Set up your design system in Claude Design (centro de ayuda)</a>: los sistemas de diseño, en beta y desde Pro.</li>
+      <li><a href="https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks" target="_blank" rel="noopener noreferrer">Making slides and presentations with Claude (Claude Academy)</a>: Slides en todos los planes y la descarga en PNG.</li>
+      <li><a href="https://support.claude.com/es/articles/10769299-como-usar-claude-en-tu-idioma-preferido" target="_blank" rel="noopener noreferrer">Cómo usar Claude en tu idioma preferido (centro de ayuda, en español)</a> y <a href="https://www.anthropic.com/legal/supported-regions" target="_blank" rel="noopener noreferrer">Supported Regions Policy (Anthropic)</a>: idiomas y países.</li>
+      <li><a href="https://support.claude.com/es/articles/17440474-migrar-de-claude-design-independiente-a-claude" target="_blank" rel="noopener noreferrer">Migrar de Claude Design independiente a Claude (centro de ayuda, en español)</a>: los proyectos de la web antigua.</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a>: qué da cada plan y cómo estirar el gratuito.</li>
+      <li><a href="/blog/prompts-para-claude/">Prompts para Claude</a>: ejemplos para copiar y cómo darle instrucciones que se entiendan.</li>
+      <li><a href="/blog/claude-instalar-artefacto-como-app/">Crear apps con Claude para Mac y Windows</a>: si en vez de un cartel quieres una pequeña herramienta que se use.</li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>

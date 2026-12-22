@@ -401,6 +401,16 @@
     "fondo": "noche",
     "alt": "Logos de Gemini y Google Maps: guía de Gemini en Android Auto, cómo se activa y si se puede quitar"
   },
+  "claude-design-que-es": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude"
+    ],
+    "gancho": "Tu cartel, *sin saber diseñar*",
+    "etiqueta": "En el plan gratis",
+    "fondo": "naranja",
+    "alt": "Logo de Claude sobre fondo naranja: guía de Claude Design, qué es, qué incluye gratis y cómo hacer un cartel paso a paso"
+  },
   "claude-cowork-que-es": {
     "plantilla": "herramienta",
     "logos": [
