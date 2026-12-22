@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "TikTok podrá entrenar su IA con tus vídeos: qué hacer";
+const description = "Es verdad: los términos nuevos de TikTok entran en vigor el 14 de enero de 2027. No hay botón para apagarlo, pero en España puedes oponerte. Los pasos.";
+const pubDate = "2026-12-22";
+const modifiedDate = "2026-12-22";
+const readingTime = "7 min";
+const tema = "oficina";
+const tags = ["tiktok entrenar ia", "tiktok 14 de enero de 2027", "evitar que tiktok use mis vídeos", "nuevos términos de tiktok", "tiktok política de privacidad", "quitar ia tiktok"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/tiktok-entrenar-ia-videos.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://www.tiktok.com/legal/page/eea/terms-of-service/es",
+    "https://www.tiktok.com/legal/page/row/terms-of-service/es?region=MX",
+    "https://www.tiktok.com/legal/page/row/privacy-policy/es?region=ES",
+    "https://www.tiktok.com/legal/page/row/privacy-policy/es?region=MX",
+    "https://www.tiktok.com/legal/page/global/right-to-object/es",
+    "https://www.tiktok.com/legal/page/global/terms-of-service-eea-archive/es",
+    "https://www.tiktok.com/legal/page/global/terms-of-service-row-archive/en",
+    "https://www.tiktok.com/legal/page/global/privacy-policy-eea-archive/es",
+    "https://www.tiktok.com/legal/page/global/privacy-policy-row-archive/es",
+    "https://www.tiktok.com/legal/page/us/terms-of-service/en",
+    "https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/making-your-account-public-or-private",
+    "https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/video-visibility",
+    "https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/manage-topics",
+    "https://support.tiktok.com/es/using-tiktok/creating-videos/editing-posting-and-deleting",
+    "https://support.tiktok.com/es/account-and-privacy/deleting-an-account/deleting-an-account",
+    "https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150",
+  ]}
+>
+  <Articulo slug="tiktok-entrenar-ia-videos">
+
+    <p><strong>En resumen:</strong> es verdad. Los términos de TikTok que entran en vigor el <strong>14 de enero de 2027</strong> le permiten usar lo que publicas para entrenar su inteligencia artificial, <strong>también en España</strong>. No hemos encontrado ningún botón para apagarlo. Lo que sí puedes hacer depende de dónde vivas: en España tienes derecho a <strong>presentar una objeción</strong> con un formulario oficial; en Latinoamérica, TikTok solo dice que «puede» que lo tengas, según tu país. Los vídeos siguen siendo tuyos (documentos oficiales consultados el 22 de diciembre de 2026).</p>
+    <p>Esta guía va solo de TikTok. Para las demás aplicaciones, mira <a href="/blog/como-quitar-la-ia/">cómo quitar la IA de WhatsApp, Google y Gmail</a>.</p>
+
+    <h2>Qué cambia el 14 de enero</h2>
+    <p>TikTok publicó los términos nuevos el 15 de diciembre. El apartado que ha levantado el revuelo es el de la licencia, es decir, el permiso que le das sobre tu contenido al publicarlo. La versión para España dice que sirve para operar, desarrollar y ofrecer la plataforma, «incluido el entrenamiento, las pruebas y la mejora de nuestros productos de IA, modelos de aprendizaje automático y algoritmos». La de Latinoamérica usa casi las mismas palabras.</p>
+    <p>La novedad es que ahora lo pone en el contrato. La política de privacidad que sigue vigente hasta ese día ya decía que TikTok usa tu información para mejorar sus «modelos y algoritmos de aprendizaje automático», en España y en Latinoamérica. Así que no es algo que empiece de cero en enero.</p>
+    <p>Tres cosas que <strong>no</strong> dicen los documentos:</p>
+    <ul>
+      <li><strong>Que TikTok se quede con tus vídeos.</strong> Dice lo contrario: «Nosotros no tenemos la propiedad de su contenido».</li>
+      <li><strong>Que la app cierre.</strong> Cambia el contrato, no el servicio.</li>
+      <li><strong>Que puedas aceptar solo una parte.</strong> Si sigues usando TikTok, aceptas los términos nuevos enteros.</li>
+    </ul>
+
+    <h2>¿España queda fuera? No</h2>
+    <p>Estos días se ha publicado que la cláusula no afecta a España ni al resto de Europa. La confusión viene de que TikTok tiene <strong>documentos distintos por región</strong>. El internacional excluye al Espacio Económico Europeo, pero Europa tiene el suyo, con la misma fecha y con la misma mención al entrenamiento de IA (apartado 4.9). Lo que cambia es lo que pasa después:</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th></th><th>España</th><th>Latinoamérica</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>¿Permite entrenar IA con lo que publicas?</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Para qué más vale el permiso</td><td>Operar, desarrollar y ofrecer TikTok</td><td>Eso y «desarrollar nuevas tecnologías» y servicios</td></tr>
+          <tr><td>Si borras el vídeo o la cuenta</td><td>El permiso termina, con dos excepciones</td><td>El permiso es «irrevocable» y sigue vigente aunque cierres la cuenta</td></tr>
+          <tr><td>¿Puedes oponerte?</td><td>Sí, con un procedimiento oficial. TikTok puede aceptarlo o no</td><td>«Puede» que tengas ese derecho, según tu país</td></tr>
+          <tr><td>Con quién es el contrato</td><td>TikTok Technology Limited (Irlanda)</td><td>TikTok Pte. Ltd. (Singapur)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Las dos excepciones de España: que hayas dejado que otras personas reutilicen tu vídeo (Dúo, Pegar, descargas o funciones de IA), o que la ley obligue a TikTok a guardarlo. En Latinoamérica, lo de «irrevocable» no es nuevo: los términos actuales ya lo decían.</p>
+    <p>Si vives en Estados Unidos, tienes otros términos, del 15 de julio de 2026, que ya incluyen entrenar modelos de aprendizaje automático con tu contenido.</p>
+
+    <FiguraArticulo src="/img/blog/tiktok-entrenar-ia-videos/espana-latinoamerica.webp" alt="Cuadro que compara España y Latinoamérica: en las dos TikTok puede entrenar su IA con lo que publicas y no hay botón para apagarlo; en España puedes presentar una objeción y el permiso termina al borrar, con excepciones; en Latinoamérica es irrevocable" width={1200} height={653} caption="Resumen de los términos y las políticas de TikTok que entran en vigor el 14 de enero de 2027, consultados el 22 de diciembre de 2026." />
+
+    <h2>¿Se puede desactivar?</h2>
+    <p>No con un ajuste. Ni los términos, ni la política de privacidad, ni las páginas de ayuda que hemos consultado nombran un interruptor para el entrenamiento. Hay tres ajustes que se confunden con eso y sirven para otra cosa:</p>
+    <ul>
+      <li><strong>Cuenta privada.</strong> Decide qué personas ven tus vídeos. TikTok no dice que los vídeos de una cuenta privada queden fuera del entrenamiento.</li>
+      <li><strong>Reutilización de contenido.</strong> Limita quién puede usar tus publicaciones en su Story, en un Dúo, con Pegar o como sticker. Frena a otros usuarios, no a TikTok.</li>
+      <li><strong>Gestionar temas.</strong> TikTok dice que ahí puedes ajustar cuánto contenido hecho con IA te sale en «Para ti». No cambia nada de lo que hace con tus vídeos.</li>
+    </ul>
+    <Caja tipo="nota">Guardar un vídeo sin publicarlo tampoco lo deja al margen de TikTok: la política dice que recopila el contenido al crearlo, importarlo o cargarlo, decidas o no guardarlo.</Caja>
+
+    <h2>En España: cómo presentar una objeción</h2>
+    <p>La política de privacidad para España justifica el entrenamiento de sus modelos en el «interés legítimo» de TikTok. Es un detalle legal que te da una salida: cuando una empresa se apoya en eso, puedes oponerte. TikTok tiene <a href="https://www.tiktok.com/legal/page/global/right-to-object/es" target="_blank" rel="noopener">una página en español que lo explica</a>, y vale para quien vive en el Espacio Económico Europeo, el Reino Unido o Suiza. No hay plazo: puedes hacerlo «en cualquier momento».</p>
+    <ol>
+      <li>Abre el <a href="https://www.tiktok.com/legal/report/privacy" target="_blank" rel="noopener">formulario de privacidad de TikTok</a>.</li>
+      <li>Elige <strong>«Presentar una objeción al tratamiento de mis datos»</strong>.</li>
+      <li>En <strong>«Proporcione datos»</strong>, explica a qué uso te opones, por qué y cómo te afecta.</li>
+      <li>Envíalo y espera la respuesta. Puede que antes te pidan verificar tu identidad.</li>
+    </ol>
+    <FiguraArticulo src="/img/blog/tiktok-entrenar-ia-videos/pagina-oposicion.webp" alt="Captura de la página de TikTok «Ejercicio del derecho a oponerse al tratamiento de sus datos personales», para usuarios del Espacio Económico Europeo, el Reino Unido o Suiza" width={1200} height={791} caption="La página oficial de TikTok sobre el derecho a oponerse (captura del 22 de diciembre de 2026)." />
+    <p>El tercer paso es el importante. TikTok avisa de que puede rechazar la objeción si no nombras un uso concreto o no das motivos propios. Puedes partir de este texto, que es nuestro y no es un modelo oficial, y cambiar lo que va entre corchetes:</p>
+    <blockquote>
+      <p>Me opongo a que TikTok use mis datos personales para desarrollar, probar, entrenar y mejorar sus modelos y algoritmos de aprendizaje automático, un uso que su Política de privacidad basa en el interés legítimo. Mi usuario es [@usuario]. Me opongo porque [tu motivo; por ejemplo, en mis vídeos salen mi cara, mi voz y las de mis hijos]. Me afecta porque [cómo te afecta; por ejemplo, los publiqué para mis seguidores y no quiero que sirvan para entrenar una IA].</p>
+    </blockquote>
+    <p>Si la aceptan, TikTok dejará de usar tu información para eso. Si la rechazan, tienen que decirte por qué, y puedes reclamar ante la autoridad de protección de datos de Irlanda, que es la que supervisa a TikTok, o ante la de tu país: en España, la <a href="https://www.aepd.es/" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+
+    <h2>En Latinoamérica: qué puedes hacer</h2>
+    <p>Aquí hay menos margen. La política nueva dice que «puede» que tengas derecho a oponerte o a restringir el uso de tu información «de acuerdo con su lugar de residencia», pero no detalla en qué países ni cómo se aplica al entrenamiento de IA. La página con los pasos para la objeción es solo para Europa.</p>
+    <ul>
+      <li><strong>Pídelo igualmente.</strong> El <a href="https://www.tiktok.com/legal/report/privacy" target="_blank" rel="noopener">formulario de privacidad</a> es el canal que TikTok indica para ejercer tus derechos. Las opciones que muestra dependen del país, y no podemos asegurarte que acepten la petición.</li>
+      <li><strong>Decide qué subes desde ahora.</strong> Es lo único que controlas del todo: caras, voces, menores, tu casa.</li>
+      <li><strong>Borra lo que no quieras tener ahí,</strong> sabiendo que en tu caso el permiso no se retira al borrar.</li>
+    </ul>
+
+    <h2>Borrar vídeos o la cuenta</h2>
+    <p>Para borrar un vídeo, ábrelo y toca <strong>Más opciones (…) › Eliminar</strong>. Se queda hasta 30 días en el sistema de TikTok, por si quieres recuperarlo, y después se elimina de forma permanente.</p>
+    <p>Para borrar la cuenta: <strong>Perfil › Menú ☰ › Ajustes y privacidad › Cuenta › Desactivar o eliminar la cuenta</strong>. En esa misma pantalla puedes desactivarla, que es una pausa y no un borrado.</p>
+    <p>Ten en cuenta dos límites. Los vídeos que otras personas hayan hecho con el tuyo pueden seguir en TikTok. Y no hemos encontrado ningún documento que diga si lo que ya se haya usado para entrenar se puede sacar de la IA.</p>
+
+    <h2>Tus mensajes y lo que le escribes a la IA</h2>
+    <p>La política nueva también añade una categoría que no se nombraba: la «información sobre la interacción con la IA». Son las indicaciones, preguntas y archivos que envías a las funciones de IA de TikTok, y lo que te responden. Y dice que TikTok puede escanear, analizar y revisar tus publicaciones, tus <strong>mensajes</strong> y esas interacciones «cuando lo permita la ley». No aclara en qué países lo permite. Si algo es privado, no lo mandes por ahí.</p>
+
+    <FaqSection
+      items={[
+        {
+          q: "¿Es verdad que TikTok usará mis vídeos para entrenar su IA?",
+          a: "Sí, sus términos se lo permiten. Los que entran en vigor el 14 de enero de 2027 mencionan el entrenamiento de sus productos de IA entre los usos de lo que publicas, tanto en la versión para España como en la de Latinoamérica.",
+        },
+        {
+          q: "¿Hay un botón para que TikTok no use mis vídeos?",
+          a: "No hemos encontrado ninguno en los términos, en la política de privacidad ni en la ayuda consultada el 22-12-2026. En España puedes presentar una objeción con el formulario de privacidad, y TikTok la estudia caso por caso.",
+        },
+        {
+          q: "¿Sirve poner la cuenta en privado?",
+          a: "Sirve para que solo te vean las personas que apruebes y para que nadie haga Dúos ni descargue tus vídeos. TikTok no dice que los vídeos de una cuenta privada queden fuera del entrenamiento.",
+        },
+        {
+          q: "¿Sirve publicar un vídeo diciendo «no autorizo a TikTok»?",
+          a: "Los términos no contemplan esa vía: aceptas las condiciones al usar la app. El canal que TikTok indica para ejercer tus derechos es el formulario de privacidad.",
+        },
+        {
+          q: "¿TikTok pasa a ser dueño de mis vídeos?",
+          a: "No. Los términos dicen que la propiedad sigue siendo tuya. Lo que das es un permiso gratuito y mundial para usarlos. En España termina al borrar el vídeo, con excepciones; en Latinoamérica es irrevocable.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 22 de diciembre de 2026. TikTok muestra textos distintos según el país; los enlaces llevan a la versión de cada región. Esta guía resume lo que dicen, no es asesoramiento legal.</p>
+    <ul>
+      <li><a href="https://www.tiktok.com/legal/page/eea/terms-of-service/es" target="_blank" rel="noopener">TikTok: términos del servicio para el EEE, el Reino Unido y Suiza</a> (desde el 14-1-2027) y <a href="https://www.tiktok.com/legal/page/global/terms-of-service-eea-archive/es" target="_blank" rel="noopener">la versión anterior</a></li>
+      <li><a href="https://www.tiktok.com/legal/page/row/terms-of-service/es?region=MX" target="_blank" rel="noopener">TikTok: términos de servicio internacionales, texto para México</a> (desde el 14-1-2027) y <a href="https://www.tiktok.com/legal/page/global/terms-of-service-row-archive/en" target="_blank" rel="noopener">la versión anterior, en inglés</a></li>
+      <li><a href="https://www.tiktok.com/legal/page/row/privacy-policy/es?region=ES" target="_blank" rel="noopener">TikTok: política de privacidad, texto para España</a> (desde el 14-1-2027) y <a href="https://www.tiktok.com/legal/page/global/privacy-policy-eea-archive/es" target="_blank" rel="noopener">la versión anterior</a></li>
+      <li><a href="https://www.tiktok.com/legal/page/row/privacy-policy/es?region=MX" target="_blank" rel="noopener">TikTok: política de privacidad, texto para México</a> (desde el 14-1-2027) y <a href="https://www.tiktok.com/legal/page/global/privacy-policy-row-archive/es" target="_blank" rel="noopener">la versión anterior</a></li>
+      <li><a href="https://www.tiktok.com/legal/page/global/right-to-object/es" target="_blank" rel="noopener">TikTok: ejercicio del derecho a oponerse al tratamiento de sus datos personales</a></li>
+      <li><a href="https://www.tiktok.com/legal/page/us/terms-of-service/en" target="_blank" rel="noopener">TikTok: términos para Estados Unidos (en inglés)</a></li>
+      <li>Centro de ayuda de TikTok: <a href="https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/making-your-account-public-or-private" target="_blank" rel="noopener">cuenta privada o pública</a>, <a href="https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/video-visibility" target="_blank" rel="noopener">privacidad de las publicaciones</a>, <a href="https://support.tiktok.com/es/account-and-privacy/account-privacy-settings/manage-topics" target="_blank" rel="noopener">gestionar temas</a>, <a href="https://support.tiktok.com/es/using-tiktok/creating-videos/editing-posting-and-deleting" target="_blank" rel="noopener">eliminar una publicación</a> y <a href="https://support.tiktok.com/es/account-and-privacy/deleting-an-account/deleting-an-account" target="_blank" rel="noopener">eliminar una cuenta</a></li>
+      <li><a href="https://newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150" target="_blank" rel="noopener">Sala de prensa de TikTok: controles sobre el contenido hecho con IA (en inglés, 4-12-2026)</a></li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/como-quitar-la-ia/">Cómo quitar la IA de WhatsApp, Google y Gmail</a>: qué se apaga y qué no en cada aplicación</li>
+      <li><a href="/blog/quitar-muse-whatsapp/">Cómo quitar Muse de WhatsApp y qué hacer con Meta AI</a></li>
+      <li><a href="/blog/quitar-gemini-movil/">Cómo quitar Gemini del móvil Android, paso a paso</a></li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>
