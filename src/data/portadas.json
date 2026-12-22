@@ -484,7 +484,9 @@
   },
   "quitar-gemini-movil": {
     "plantilla": "herramienta",
-    "logos": ["gemini"],
+    "logos": [
+      "gemini"
+    ],
     "gancho": "Borrar la app *no basta*",
     "etiqueta": "Ayuda oficial",
     "fondo": "azul",
@@ -501,5 +503,17 @@
     "etiqueta": "Sin internet",
     "fondo": "verde",
     "alt": "Tarjeta con tres casillas: 8 GB, modelos pequeños; 16 GB, para empezar bien; 32 GB, modelos medianos"
+  },
+  "ia-movil-sin-internet": {
+    "plantilla": "herramienta",
+    "logos": [
+      "ai-edge-gallery",
+      "anythingllm",
+      "locally-ai"
+    ],
+    "gancho": "IA en *modo avión*",
+    "etiqueta": "Android y iPhone",
+    "fondo": "verde",
+    "alt": "Logos de Google AI Edge Gallery, AnythingLLM y Locally AI, tres aplicaciones para usar IA en el móvil sin conexión"
   }
 }
