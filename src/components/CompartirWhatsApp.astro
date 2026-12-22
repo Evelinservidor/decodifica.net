@@ -1,0 +1,35 @@
+---
+// Botón «Compartir por WhatsApp». Lo pinta sola la plantilla <Articulo> (tras la respuesta rápida y antes de «Fuentes»)
+// y solo en las guías de esta lista: para ponerlo o quitarlo de una guía, se añade o se borra su slug aquí.
+// Es un enlace normal a wa.me: sin JavaScript, sin código de Meta, sin contadores y sin cookies.
+import { siteConfig } from '~/lib/site-config';
+
+export interface Props {
+  slug: string;
+  title: string;
+}
+
+const guiasConBoton = ['quitar-muse-whatsapp', 'quitar-gemini-movil', 'como-quitar-la-ia', 'tiktok-entrenar-ia-videos'];
+
+const { slug, title } = Astro.props;
+const direccion = new URL(`/blog/${slug}/?utm_source=whatsapp&utm_medium=compartir`, siteConfig.url).toString();
+const enlace = `https://wa.me/?text=${encodeURIComponent(`${title}\n${direccion}`)}`;
+---
+
+{guiasConBoton.includes(slug) && (
+  <p class="compartir">
+    <a class="btn-compartir" href={enlace} target="_blank" rel="nofollow noopener noreferrer">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5Z" />
+      </svg>
+      Compartir por WhatsApp
+    </a>
+  </p>
+)}
+
+<style>
+  .compartir { margin: 22px 0; }
+  .btn-compartir { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 18px; border: 1px solid var(--ok); border-radius: 12px; background: var(--ok-suave); color: var(--ok); font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .btn-compartir:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .btn-compartir svg { flex: none; }
+</style>
