@@ -306,7 +306,7 @@ const duchas = [
   .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
   .herramienta :global(th) { text-transform: none; letter-spacing: 0; font-size: 14px; } /* «mL» y «Wh» no van en mayúsculas */
   .guia .corta :global(table) { min-width: 0; } /* dos columnas: caben en el móvil sin deslizar */
-  .guia .corta :global(:is(th, td)) { white-space: normal; }
+  .prosa.guia .corta:has(> table)::before { content: none; }
   .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
   .guia { margin-top: 36px; }
   .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
