@@ -63,7 +63,9 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [ ] Conectores de Claude explicados sin jerga
   - [ ] Crear tu primera skill paso a paso (solo si no pisa a Claude Skills; si lo pisa, va como sección dentro)
   - [ ] Idea (19-10-2026): Memoria de Claude y chats de incógnito: qué recuerda y cómo borrarlo (el centro de ayuda lo explica con detalle; hoy es solo un apartado del pilar)
-  - [ ] Idea (02-11-2026): Claude Design, Slides y Docs: qué son y qué se puede hacer gratis (la página de precios los
+  - [x] ✔ (22-12-2026, aprobada por Jordi) Claude o Gemini → `/blog/claude-o-gemini/`. **Caduca el 31-12-2026** el plan gratis para universitarios de
+    Google: quitar entonces ese punto de «Para estudiar».
+  - [x] ✔ (22-12-2026, aprobada por Jordi) Claude Design → `/blog/claude-design-que-es/` (NO repetirla el lunes 28-12). Idea original (02-11-2026): Claude Design, Slides y Docs: qué son y qué se puede hacer gratis (la página de precios los
     incluye en el plan Free; el autocompletado de España y México sugiere «prompts para claude design»). Antes, comprobar
     que hay ayuda oficial con pasos. (13-11-2026: Sheets y Whiteboards ya tienen ayuda oficial con pasos, pero no están
     en Free.)
@@ -102,7 +104,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   - [x] ✔ (09-11-2026) Ollama o LM Studio: cuál elegir → `/blog/ollama-o-lm-studio/` («Ollama o LM Studio: cuál es mejor
     según tu ordenador»; por casos, tabla punto por punto, requisitos, Claude Code, privacidad, Bionic, los dos a la vez).
     Mejora de la semana: la guía de LM Studio (0.4.28, Bionic, API de Anthropic, preguntas frecuentes).
-  - [ ] Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
+  - [x] ✔ (22-12-2026, aprobada por Jordi) → `/blog/ordenador-para-ia-local/`. Qué ordenador hace falta para la IA local (memoria y tarjeta gráfica, con las cifras oficiales de cada modelo)
   - [x] ✔ 09-12-2026 (agente de los miércoles) Chatear con tus PDF sin subirlos a internet: `/blog/anythingllm-chatear-con-pdf/`.
     La ficha `/herramientas/anythingllm/` enlaza a la guía; la redirección de la ficha a la guía queda propuesta (decide Jordi).
   - [x] ✔ (21-12-2026) Pasar audio a texto en tu ordenador → `/blog/transcribir-audio-sin-internet/` («Transcribir audio a
@@ -110,7 +112,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     el texto). Comprobado: Ollama ya transcribe archivos WAV, pero con `gemma4:e2b` y desde la terminal (no nombra
     `lfm3-audio`); la voz de LM Studio Bionic es solo dictado, que se sepa. Mejora de la semana: Ollama vs LM Studio.
   - [ ] Modelos que funcionan bien en español en local (con datos publicados; nunca «lo hemos probado» sin prueba de Jordi)
-  - [ ] Idea (26-10-2026): IA sin internet en el móvil (Google AI Edge Gallery, AnythingLLM Mobile). El autocompletado de
+  - [x] ✔ (22-12-2026, aprobada por Jordi) → `/blog/ia-movil-sin-internet/`. Idea (26-10-2026): IA sin internet en el móvil (Google AI Edge Gallery, AnythingLLM Mobile). El autocompletado de
     Google en España y México sugiere «ia local android», «ia sin internet apk» e «ia sin internet para celular»; hoy es
     solo una fila de la tabla del pilar.
   - [ ] Idea (26-10-2026): crear imágenes en tu ordenador. «ia local para generar imagenes» sale en el autocompletado,
@@ -180,6 +182,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
     móvil → `/blog/quitar-gemini-movil/` («Cómo quitar Gemini del móvil Android, paso a paso»; asistente, botón de encendido
     en Samsung, Xiaomi y Motorola, «Hey Google», la app, Mensajes, qué se pierde, historial). Se queda con «desactivar /
     desinstalar / quitar gemini» en el móvil; el coche sigue en `/blog/gemini-android-auto/`. Sin páginas por marca.
+  - [x] ✔ (22-12-2026, aprobada por Jordi) Apoyo: TikTok y tus vídeos para entrenar su IA → `/blog/tiktok-entrenar-ia-videos/` (términos del
+    14-01-2027: repasarla ese día).
   - [ ] Apoyo: Google sin IA: buscar sin resúmenes ni modo IA en el móvil y en el ordenador. Nota (14-12-2026): el pilar
     ya sale por «como deshacer el modo ia» (32 apariciones en 28 días, posición 9,5) y «como desactivar la ia de google»
     (22, posición 7,8-8,1) sin clics.

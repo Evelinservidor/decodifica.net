@@ -401,16 +401,6 @@
     "fondo": "noche",
     "alt": "Logos de Gemini y Google Maps: guía de Gemini en Android Auto, cómo se activa y si se puede quitar"
   },
-  "claude-design-que-es": {
-    "plantilla": "herramienta",
-    "logos": [
-      "claude"
-    ],
-    "gancho": "Tu cartel, *sin saber diseñar*",
-    "etiqueta": "En el plan gratis",
-    "fondo": "naranja",
-    "alt": "Logo de Claude sobre fondo naranja: guía de Claude Design, qué es, qué incluye gratis y cómo hacer un cartel paso a paso"
-  },
   "claude-cowork-que-es": {
     "plantilla": "herramienta",
     "logos": [
@@ -472,6 +462,24 @@
     "fondo": "azul",
     "alt": "Logo de Vibe, un programa gratuito para pasar un audio a texto en tu ordenador, sin internet"
   },
+  "quitar-gemini-movil": {
+    "plantilla": "herramienta",
+    "logos": ["gemini"],
+    "gancho": "Borrar la app *no basta*",
+    "etiqueta": "Ayuda oficial",
+    "fondo": "azul",
+    "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+  },
+  "claude-design-que-es": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude"
+    ],
+    "gancho": "Tu cartel, *sin saber diseñar*",
+    "etiqueta": "En el plan gratis",
+    "fondo": "naranja",
+    "alt": "Logo de Claude sobre fondo naranja: guía de Claude Design, qué es, qué incluye gratis y cómo hacer un cartel paso a paso"
+  },
   "tiktok-entrenar-ia-videos": {
     "plantilla": "herramienta",
     "logos": [
@@ -481,16 +489,6 @@
     "etiqueta": "España y Latam",
     "fondo": "noche",
     "alt": "Logo de TikTok sobre fondo oscuro: guía sobre los términos del 14 de enero de 2027 y el uso de tus vídeos para entrenar su IA"
-  },
-  "quitar-gemini-movil": {
-    "plantilla": "herramienta",
-    "logos": [
-      "gemini"
-    ],
-    "gancho": "Borrar la app *no basta*",
-    "etiqueta": "Ayuda oficial",
-    "fondo": "azul",
-    "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
   },
   "ordenador-para-ia-local": {
     "plantilla": "herramienta",
