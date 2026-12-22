@@ -142,7 +142,7 @@ const duchas = [
 
       <h2>Cuántas preguntas gastan lo mismo que una ducha</h2>
       <p>Hemos dividido los 50 litros de una ducha de cinco minutos entre el agua de una pregunta, según cada fuente:</p>
-      <div class="tabla"><table>
+      <div class="tabla corta"><table>
         <thead><tr><th>Con las cifras de…</th><th>Preguntas</th></tr></thead>
         <tbody>{duchas.map((d) => <tr><td>{d.que}</td><td>{d.n}</td></tr>)}</tbody>
       </table></div>
@@ -305,6 +305,8 @@ const duchas = [
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
   .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
   .herramienta :global(th) { text-transform: none; letter-spacing: 0; font-size: 14px; } /* «mL» y «Wh» no van en mayúsculas */
+  .guia .corta :global(table) { min-width: 0; } /* dos columnas: caben en el móvil sin deslizar */
+  .guia .corta :global(:is(th, td)) { white-space: normal; }
   .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
   .guia { margin-top: 36px; }
   .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
