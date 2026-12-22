@@ -72,7 +72,7 @@ export const ias: Ia[] = [
     limite: 'Texto «ilimitado» con medidas contra abusos; 3 archivos al día; imágenes, voz e investigación limitadas, sin cifra.',
     tareas: {
       texto: { gratis: 'si', dato: 'Mensajes de texto «ilimitados», con medidas contra abusos.' },
-      archivos: { gratis: 'cifra', dato: 'Hasta 3 archivos al día.', plan: 'go', pago: 'hasta 80 archivos cada 3 horas' },
+      archivos: { gratis: 'cifra', dato: 'Hasta 3 archivos al día.', plan: 'go', pago: 'sin el tope de 3 al día; el general de ChatGPT es de 80 archivos cada 3 horas' },
       imagenes: { gratis: 'limite', dato: 'Limitadas, sin cifra publicada.', plan: 'go', pago: 'más imágenes, también sin cifra' },
       video: { gratis: 'no-consta', dato: 'Su página de precios no dice que cree vídeos.' },
       voz: { gratis: 'limite', dato: 'Limitada, sin cifra publicada.', plan: 'go', pago: '3 horas de voz cada 24 horas' },
@@ -471,7 +471,7 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿ChatGPT Go o ChatGPT Plus?',
-    a: 'Go (8 US$ al mes) amplía lo del gratis: hasta 80 archivos cada 3 horas en vez de 3 al día, 3 horas de voz al día y más imágenes. Pero sigue con la investigación avanzada y Codex «limitados», no trae los modelos avanzados y puede llevar anuncios, igual que el gratis. Eso es lo que cambia Plus (20 US$ al mes).',
+    a: 'Go (8 US$ al mes) amplía lo del gratis: quita el tope de 3 archivos al día (el general de ChatGPT es de 80 cada 3 horas), da 3 horas de voz cada 24 horas y más imágenes. Pero sigue con la investigación avanzada y Codex «limitados», no trae los modelos avanzados y puede llevar anuncios, igual que el gratis. Eso es lo que cambia Plus (20 US$ al mes).',
   },
   {
     q: '¿Compensa pagar Claude Pro?',
