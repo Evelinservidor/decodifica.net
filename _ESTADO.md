@@ -534,3 +534,8 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     `claude-instalar-artefacto-como-app`; decidir hacia el 28-12 el grupo «IA al volante» (umbral superado); 3 piezas por
     semana, sigue pendiente (recomendación: enero). Informe: `docs/informes/2026-12-21.md`.
   - **Semana que viene (28-12):** grupo A, «Claude Design: qué es, si es gratis y cómo se usa» (n.º 2 del vigía).
+- **22-12-2026 (novedades):** rama `agente/novedad-2026-12-22` (espera a Jordi). Guía de Claude: apartado nuevo de Opus 5.6 y
+  Sonnet 5.6 (21-12). **Quitar el 04-01-2027** la caja del doble de uso de Navidad, el
+  párrafo del reinicio que va debajo y su fuente. Susto: ninguno confirmado en España o Latinoamérica. **Para la pieza de Muse (23-12):** desde el
+  18-12 Meta anuncia el conector «Intereses» (resumen de lo que hablas con Muse, para anuncios no antes del 31-03; no dice
+  países); la frase «Publicidad» de `muse-meta-que-es` se queda corta. Datos y fuente en `docs/novedades/2026-12-22.md`.
