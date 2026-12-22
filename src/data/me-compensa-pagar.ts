@@ -467,7 +467,7 @@ export const fuentes: { nombre: string; url: string }[] = [
 export const faq: { q: string; a: string }[] = [
   {
     q: '¿Merece la pena pagar ChatGPT Plus?',
-    a: 'Para escribir y preguntar, no hace falta: OpenAI dice que los mensajes de texto son ilimitados en todos los planes, con medidas contra abusos. Plus (20 US$ al mes) añade modelos de razonamiento avanzado, más archivos, más investigación avanzada, más Codex y ningún anuncio (el gratis y Go pueden llevarlos). También admite mensajes más largos: unas 40 páginas, frente a unas 12 en el gratis. Si nada de eso te falta, no pagues.',
+    a: 'Para escribir y preguntar, no hace falta: OpenAI dice que los mensajes de texto son ilimitados en todos los planes, con medidas contra abusos. Plus (20 US$ al mes) añade modelos de razonamiento avanzado, más archivos, más investigación avanzada, más Codex y ningún anuncio (el gratis y Go pueden llevarlos). También admite mensajes más largos: con el modelo rápido (Instant), unas 40 páginas, frente a unas 12 en el gratis. Si nada de eso te falta, no pagues.',
   },
   {
     q: '¿ChatGPT Go o ChatGPT Plus?',
