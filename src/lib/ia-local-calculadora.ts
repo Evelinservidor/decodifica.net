@@ -56,10 +56,11 @@ export function evaluar(m: ModeloLocal, d: Datos): Veredicto {
     const justo = vaJusto(p, hay);
     if (conGrafica) return v('si', justo ? 'Sí, en la gráfica, pero justo' : 'Sí, en la gráfica', '', justo);
     if (d.equipo === 'mac') return v('si', justo ? 'Sí, pero justo' : 'Sí', '', justo);
-    return v('lento', justo ? 'Sí, lento y justo' : 'Sí, pero lento', '', justo);
+    return v('lento', justo ? 'Sí, más lento y justo' : 'Sí, pero más lento', '', justo);
   }
   const lmEntra = lm !== undefined && cabe(lm, hay);
-  // Lo que LM Studio saca de la memoria de la gráfica tiene que caber en la RAM: el archivo entero, entre las dos.
+  // La ficha de LM Studio habla de memoria del sistema: en la RAM su cifra vale tal cual. En la gráfica es extensión
+  // nuestra, y se pide además que el archivo entero quepa entre la gráfica y la RAM.
   const archivoEntero = !conGrafica || cabe(p, enGrafica + enRam);
   if (lmEntra && m.soloLm && archivoEntero) {
     const conOllama = conGrafica && cabe(p, enRam);

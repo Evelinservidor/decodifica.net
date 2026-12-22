@@ -48,7 +48,7 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   else if (conGrafica && !enteros) resumen = `Con ${equipo}, ${cuantos(lentos)} ${van(lentos, 'funciona repartido', 'funcionan repartidos')} entre la gráfica y la RAM, más lento${van(lentos, '', 's')}. Entero en la gráfica no cabe ninguno.`;
   else if (conGrafica) resumen = `Con ${equipo}, ${cuantos(enteros)} ${van(enteros, 'cabe entero', 'caben enteros')} en la gráfica, que es como van rápido.${lentos ? ` ${lentos === 1 ? 'Otro funciona repartido con la RAM, más lento' : `Otros ${lentos} funcionan repartidos con la RAM, más lentos`}.` : ''}`;
   else if (d.equipo === 'mac') resumen = `En ${equipo} ${van(caben.length, 'cabe', 'caben')} ${cuantos(caben.length)}.`;
-  else resumen = `Con ${equipo} ${van(caben.length, 'cabe', 'caben')} ${cuantos(caben.length)}, pero ${van(caben.length, 'va lento', 'van lentos')}: todo lo hace el procesador. Empieza por uno pequeño.`;
+  else resumen = `Con ${equipo} ${van(caben.length, 'cabe', 'caben')} ${cuantos(caben.length)}, ${van(caben.length, 'más lento', 'más lentos')} que con una gráfica: todo lo hace el procesador. Empieza por uno pequeño.`;
 
   const partes: string[] = [];
   const inicio = paraEmpezar(d, uso);
@@ -83,7 +83,7 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   else if (d.ram < 16) avisos.push(d.equipo === 'mac' ? 'LM Studio recomienda 16 GB; con 8 GB aconseja modelos pequeños y poco contexto.' : 'LM Studio recomienda al menos 16 GB de RAM en Windows.');
   if (conGrafica) avisos.push('Mira más abajo si Ollama puede usar tu gráfica. Si no, elige «sin tarjeta gráfica aparte».');
   if (conGrafica || d.equipo === 'pc-sin') avisos.push('En Windows (x64), LM Studio pide un procesador con instrucciones AVX2.');
-  if (uso === 'uso:programar') avisos.push('Para agentes de programación, Ollama recomienda al menos 64.000 tokens de contexto, que piden más memoria: elige uno que te quepa con holgura. Qwen2.5-Coder admite como máximo 32K.');
+  if (uso === 'uso:programar') avisos.push('Para agentes de programación, Ollama recomienda al menos 64.000 tokens de contexto, que piden más memoria: elige uno que te quepa con holgura. En Ollama, Qwen2.5-Coder admite como máximo 32K.');
   partes.push(`<ul class="avisos">${avisos.map((a) => `<li>${a}</li>`).join('')}</ul>`);
   return { titulo: 'Lo que cabe en tu equipo', resumen, html: partes.join('') };
 }
@@ -121,7 +121,7 @@ export function pintarModelo(m: ModeloLocal): string {
     : e.graficaJusta ? 'Va rápido, pero justo de memoria.' : 'Entero en la gráfica: va rápido.';
   const datos: [string, string, string][] = [
     ['PC con tarjeta gráfica', `${gr(e.grafica)} de gráfica`, enGrafica],
-    ['PC sin tarjeta gráfica', `${ram(e.pc)} de RAM`, `Funciona, pero lento${e.pcJusto ? ' y justo de memoria' : ''}.${lmRam}`],
+    ['PC sin tarjeta gráfica', `${ram(e.pc)} de RAM`, `Funciona, más lento${e.pcJusto ? ' y justo de memoria' : ''}.${lmRam}`],
     ['Mac con chip Apple', `${ram(e.mac)} de memoria`, lmRam.trim() || (e.macJusto ? 'Cabe, pero justo de memoria.' : 'La memoria es la misma para todo.')],
     ['Espacio en disco', `${gb(m.ollama)} GB`, m.ollamaMac && m.ollamaMac !== m.ollama ? `En Mac, ${gb(m.ollamaMac)} GB (descarga de Ollama).` : 'La descarga de Ollama.'],
   ];

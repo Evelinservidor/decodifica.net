@@ -105,9 +105,9 @@ const lista: ModeloLocal[] = [
   { familia: 'Granite 4.1', autor: 'IBM', tamano: '30b', orden: 'ollama run granite4.1:30b', ollama: 17, lm: 17.5, lmFicha: 'ibm/granite-4.1-30b', cuant: q4, contexto: '128K', imagen: false },
   { familia: 'LFM3', autor: 'Liquid AI', tamano: '1.7b', orden: 'ollama run lfm3:1.7b', ollama: 1.1, ollamaMac: 1.7, cuant: q4, contexto: '256K', imagen: false },
   // Vista previa del 17-12-2026. La tabla de Ollama pone solo «Text», pero su texto dice «It reads text and images».
-  { familia: 'Mistral 5 Nano', autor: 'Mistral AI', tamano: '95b-a7b', orden: 'ollama run mistral-5-nano:95b-a7b', ollama: 53, ollamaMac: 54, lm: 55.2, lmFicha: 'mistralai/mistral-5-nano-preview', cuant: q4, contexto: '1M', imagen: true, nota: 'Es una vista previa.' },
+  { familia: 'Mistral 5 Nano', autor: 'Mistral AI', tamano: '95b-a7b', orden: 'ollama run mistral-5-nano:95b-a7b', ollama: 53, ollamaMac: 54, lm: 55.2, lmFicha: 'mistralai/mistral-5-nano-preview', cuant: q4, contexto: '1M', imagen: true, nota: 'Es una vista previa. La tabla de Ollama pone solo texto, pero su descripción dice que lee imágenes.' },
   // Su ficha: «Meta’s new open model for coding and agents»; «Runs on a 24 GB GPU (RTX 4090 […]) or a 32 GB Mac».
-  { familia: 'Muse Glimmer 1.5', autor: 'Meta', tamano: '30b', orden: 'ollama run muse-glimmer-1.5:30b', ollama: 19, lm: 17.4, lmFicha: 'meta/muse-glimmer-1.5', oficial: { quien: 'Ollama', grafica: 24, mac: 32 }, cuant: 'Q4_K_S', contexto: '1M', imagen: true, programar: true, nota: 'Ollama lo recomienda para una gráfica de 24 GB o un Mac de 32 GB.' },
+  { familia: 'Muse Glimmer 1.5', autor: 'Meta', tamano: '30b', orden: 'ollama run muse-glimmer-1.5:30b', ollama: 19, lm: 17.4, lmFicha: 'meta/muse-glimmer-1.5', oficial: { quien: 'Ollama', grafica: 24, mac: 32 }, cuant: 'Q4_K_S', contexto: '1M', imagen: true, programar: true, nota: 'Ollama dice que funciona en una gráfica de 24 GB o en un Mac de 32 GB.' },
 ];
 
 export const modelos: ModeloLocal[] = lista;
@@ -126,7 +126,7 @@ export const familias = [...new Set([
 export const margenSistemaGb = 4;
 
 /**
- * Margen que se deja libre en la memoria de la gráfica para el contexto (Ollama: más contexto pide más memoria).
+ * Margen que se deja libre en la memoria de la gráfica, de colchón. No cubre un contexto largo (Ollama: pide más memoria).
  * Tampoco es oficial: regla prudente de Decodifica, dicha así en la página (juez de fuentes, 02-11-2026).
  */
 export const margenGraficaGb = 1;
@@ -149,7 +149,7 @@ export const fuentes = [
   { nombre: 'Biblioteca de Ollama: gemma4 (tamaños y cifra en GB)', url: 'https://ollama.com/library/gemma4/tags' },
   { nombre: 'Biblioteca de Ollama: qwen3.5 (tamaños y cifra en GB)', url: 'https://ollama.com/library/qwen3.5/tags' },
   { nombre: 'Biblioteca de Ollama: qwen4 (tamaño y cifra en GB)', url: 'https://ollama.com/library/qwen4/tags' },
-  { nombre: 'Biblioteca de Ollama: gpt-oss (tamaños y cifra en GB)', url: 'https://ollama.com/library/gpt-oss/tags' },
+  { nombre: 'Biblioteca de Ollama: gpt-oss (tamaños, cifra en GB y memoria en la que funciona)', url: 'https://ollama.com/library/gpt-oss' },
   { nombre: 'Biblioteca de Ollama: llama3.2 (tamaños, cifra y cuantización)', url: 'https://ollama.com/library/llama3.2/tags' },
   { nombre: 'Biblioteca de Ollama: llama3.1 (tamaños, cifra y cuantización)', url: 'https://ollama.com/library/llama3.1/tags' },
   { nombre: 'Biblioteca de Ollama: deepseek-r1 (tamaños, cifra, cuantización y modelo de base)', url: 'https://ollama.com/library/deepseek-r1/tags' },
@@ -158,11 +158,11 @@ export const fuentes = [
   { nombre: 'Biblioteca de Ollama: phi4-mini (cifra y cuantización)', url: 'https://ollama.com/library/phi4-mini/tags' },
   { nombre: 'Biblioteca de Ollama: phi4 (cifra y cuantización)', url: 'https://ollama.com/library/phi4/tags' },
   { nombre: 'Biblioteca de Ollama: qwen2.5-coder (tamaños, cifra, contexto y cuantización)', url: 'https://ollama.com/library/qwen2.5-coder/tags' },
-  { nombre: 'Biblioteca de Ollama: qwen3-coder (cifra, contexto y cuantización)', url: 'https://ollama.com/library/qwen3-coder/tags' },
+  { nombre: 'Biblioteca de Ollama: qwen3-coder (cifra, contexto y parámetros)', url: 'https://ollama.com/library/qwen3-coder' },
   { nombre: 'Biblioteca de Ollama: qwen3-coder-next (cifra, contexto, cuantización y 80.000 millones de parámetros)', url: 'https://ollama.com/library/qwen3-coder-next' },
-  { nombre: 'Biblioteca de Ollama: devstral-small-2 (cifra, contexto, cuantización y lectura de imágenes)', url: 'https://ollama.com/library/devstral-small-2/tags' },
+  { nombre: 'Biblioteca de Ollama: devstral-small-2 (cifra, contexto, lectura de imágenes y versión de Ollama que pide)', url: 'https://ollama.com/library/devstral-small-2' },
   { nombre: 'Biblioteca de Ollama: qwen3.8 (cifra y contexto)', url: 'https://ollama.com/library/qwen3.8/tags' },
-  { nombre: 'Biblioteca de Ollama: muse-glimmer-1.5 (cifra, contexto y equipo que recomienda)', url: 'https://ollama.com/library/muse-glimmer-1.5' },
+  { nombre: 'Biblioteca de Ollama: muse-glimmer-1.5 (cifra, contexto y equipo que nombra)', url: 'https://ollama.com/library/muse-glimmer-1.5' },
   { nombre: 'Biblioteca de Ollama: mistral-5-nano (cifra, contexto y vista previa)', url: 'https://ollama.com/library/mistral-5-nano' },
   { nombre: 'Biblioteca de Ollama: granite4.1 (tamaños, cifra, cuantización e idiomas)', url: 'https://ollama.com/library/granite4.1' },
   { nombre: 'Biblioteca de Ollama: lfm3 (cifra, contexto e idiomas)', url: 'https://ollama.com/library/lfm3' },
