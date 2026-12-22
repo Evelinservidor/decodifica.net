@@ -5,7 +5,7 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 
 const title = "Tencent Hy3: cómo probar este modelo abierto por API";
 const description = "Tencent Hy3 tiene 295.000 millones de parámetros, 256K de contexto y licencia Apache 2.0. Qué requiere desplegarlo y cómo evaluarlo por API antes de invertir.";
-const modifiedDate = "2026-10-06";
+const modifiedDate = "2026-12-22";
 const pubDate = "2026-07-27";
 const readingTime = "5 min";
 const tema = "chatbots";
@@ -27,7 +27,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration/",
     "https://huggingface.co/tencent/Hy3",
     "https://github.com/Tencent-Hunyuan/Hy3",
-    "https://openrouter.ai/tencent/hy3%3Afree",
+    "https://www.tencentcloud.com/document/product/1300/78934",
+    "https://www.tencentcloud.com/document/product/1300/78937",
+    "https://www.tencentcloud.com/document/product/1300/80423",
+    "https://openrouter.ai/tencent",
+    "https://openrouter.ai/tencent/hy4",
+    "https://huggingface.co/tencent/Hy4",
   ]}
 >
   <Articulo slug="2026-07-27-tencent-hy3-modelo-abierto-agentes">
@@ -39,6 +44,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         <li><strong>Qué ofrece:</strong> 295B parámetros totales, 21B activos, hasta 256K de contexto y licencia Apache 2.0.</li>
         <li><strong>Para qué mirarlo:</strong> agentes que trabajan con repositorios, documentos largos y reglas extensas.</li>
         <li><strong>Límite:</strong> la ficha oficial plantea el despliegue en ocho GPUs H20-3e u otras con más memoria.</li>
+        <li><strong>Dónde por API:</strong> en TokenHub, el servicio de Tencent Cloud. En OpenRouter ya no está (consultado el 22-12-2026).</li>
         <li><strong>Decisión:</strong> probar primero por API con una tarea verificable; estudiar despliegue solo si aporta valor repetible.</li>
       </ul>
     </section>
@@ -57,16 +63,16 @@ const pillarLabel = "Pilar 2: Tips productividad";
       </div>
       <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
         <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Vigila</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Ocho GPUs y límites del plan gratis</h3>
+        <h3 class="mt-2 font-display text-xl font-bold text-white">Ocho GPUs y una prueba gratis con condiciones</h3>
         <p class="mt-2 text-sm text-dark-200">La apertura de pesos no convierte Hy3 en un modelo doméstico ni garantiza una API gratis estable.</p>
       </div>
     </div>
 
-    <p>Tencent publicó Hy3 el 6 de julio de 2026, tras una versión preliminar en abril: 295.000 millones de parámetros totales, 21.000 millones activos por paso, hasta 256.000 tokens de contexto y licencia Apache 2.0. Sobre el papel encaja con agentes que deben leer repositorios, documentos largos y reglas extensas. En la práctica, el dato que decide cómo probarlo es otro: su propia ficha recomienda ocho GPUs de mucha memoria para servir el modelo completo.</p>
+    <p>Tencent publicó Hy3 el 6 de julio de 2026, tras una versión preliminar en abril: 295.000 millones de parámetros totales, 21.000 millones activos por paso, hasta 256.000 tokens de contexto y licencia Apache 2.0. Sobre el papel encaja con agentes que deben leer repositorios, documentos largos y reglas extensas. En la práctica, el dato que decide cómo probarlo es otro: los ejemplos de su propia ficha usan ocho GPUs de mucha memoria para servir el modelo completo.</p>
     <p>Eso no lo hace inútil fuera de un centro de datos, pero «modelo abierto» y «modelo fácil de instalar en casa» son cosas distintas. Para la mayoría, la primera evaluación razonable pasa por una API, una plataforma compatible o una integración, no por descargar los pesos a ciegas.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué ha publicado Tencent</h2>
     <p>Hy3 es un modelo de mezcla de expertos. Aunque suma 295B parámetros, activa 21B en cada paso. Tencent lo presenta para tareas de productividad como desarrollo de software, ofimática, modelos financieros, diseño frontend y producción de videojuegos, y su ficha destaca la fiabilidad como agente, el código y la comprensión de contexto largo. La licencia Apache 2.0 permite estudiar, modificar y desplegar el modelo con mucha más libertad que una API cerrada.</p>
-    <p>Eso no convierte automáticamente las cifras oficiales en una victoria frente a otros modelos. Los resultados que publica, como una evaluación ciega con 270 expertos o la bajada de la tasa de alucinaciones del 12,5 % al 5,4 % tras el postentrenamiento, son datos de Tencent, no evaluaciones independientes. Sirven para decidir qué probar, no para dar por resuelta la comparación.</p>
+    <p>Eso no convierte automáticamente las cifras oficiales en una victoria frente a otros modelos. Los resultados que publica, como una evaluación ciega con 270 expertos o la bajada de la tasa de alucinaciones del 12,5 % al 5,4 %, son datos de Tencent, no evaluaciones independientes. Sirven para decidir qué probar, no para dar por resuelta la comparación.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-27-tencent-hy3-modelo-abierto-agentes/ficha-hy3-parametros-contexto.webp"
@@ -79,7 +85,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Un contexto de hasta 256.000 tokens puede ser útil cuando el agente necesita mantener a la vez documentación, varios archivos de código, instrucciones y el historial de una tarea larga. El beneficio no es «recordarlo todo», sino reducir cortes artificiales entre piezas que deben analizarse juntas.</p>
     <p>Para comprobarlo, usa un caso que obligue a aprovechar ese contexto: un repositorio pequeño con documentación desactualizada, cinco documentos que se contradigan o un conjunto de reglas con excepciones. La salida debe incluir citas a archivos o fragmentos concretos. Si no puedes volver a la evidencia, el contexto grande solo hace más difícil detectar una respuesta convincente pero incorrecta.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">La trampa de las ocho GPUs</h2>
-    <p>La ficha oficial en Hugging Face incluye recetas de despliegue con vLLM y SGLang para servir el modelo en ocho GPUs H20-3e u otras con más memoria. Esa referencia deja claro que el modelo completo no está pensado para el ordenador normal de casa. Cuantizar, repartir el modelo o reducir el contexto puede cambiar el requisito, pero también cambia la prueba y puede afectar velocidad o calidad.</p>
+    <p>La ficha oficial en Hugging Face incluye recetas de despliegue con vLLM y SGLang para servir el modelo en ocho GPUs H20-3e u otras con más memoria. Esa referencia deja claro que el modelo completo no está pensado para el ordenador normal de casa. Cuantizar (Tencent publica una versión FP8), repartir el modelo o reducir el contexto puede cambiar el requisito, pero también cambia la prueba y puede afectar velocidad o calidad.</p>
     <p>Por eso conviene no empezar comprando hardware ni montando una instalación compleja. Primero comprueba si Hy3 aporta algo en la tarea que te importa. Si no supera a una opción más accesible, la apertura de los pesos no compensa la infraestructura.</p>
 
     <FiguraArticulo
@@ -105,7 +111,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
       width={1200}
       height={659}
     />
-    <p>OpenRouter lista una variante gratuita de Hy3 (precio cero por token, consultado en octubre de 2026), con límites de uso como el resto de sus endpoints gratuitos. Revisa el estado y el precio antes de construir un flujo: una opción gratuita sirve para evaluar, pero no debería convertirse sin querer en una dependencia de producción.</p>
+    <p><strong>Dónde está por API:</strong> en <a href="https://www.tencentcloud.com/document/product/1300/78934" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">TokenHub</a>, de Tencent Cloud, con el nombre <code>hy3</code>. Cuesta 0,132 $ por millón de tokens de entrada y 0,528 $ de salida, y admite hasta 192.000 tokens de entrada por petición. Hay una <a href="https://www.tencentcloud.com/document/product/1300/80423" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">prueba gratis</a> de un millón de tokens por cuenta y modelo, hasta el 31 de diciembre de 2026, pero bloquea 30 $ de tu saldo mientras la tienes activa. Los precios de Hy3 salen para Singapur y Cantón (Guangzhou), así que cuenta con que tus datos se procesen en Asia. No hemos podido confirmar desde qué países se puede abrir cuenta.</p>
+    <p>La variante gratuita de Hy3 que había en OpenRouter ya no existe, y en Hugging Face ningún proveedor lo tiene desplegado (consultado el 22 de diciembre de 2026). El enlace de OpenRouter lleva ahora a <strong>Hy4</strong>, que salió allí el 4 de noviembre de 2026: tiene 770.000 millones de parámetros, es de pago y ya no usa la licencia Apache 2.0, sino una propia de Tencent. Es un buen ejemplo de por qué una opción gratuita sirve para evaluar, pero no debería convertirse en una dependencia de producción.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Tres pruebas que sí dicen algo</h2>
     <p>Para código, pide localizar una causa en varios archivos y proponer un parche pequeño citando cada ruta afectada. Para documentos largos, introduce una contradicción conocida y exige una tabla con afirmación, fuente y discrepancia. Para un agente, define una secuencia con una herramienta simulada y comprueba si respeta cuándo usarla y cuándo detenerse.</p>
     <p>Una pregunta general o un texto creativo sin criterio no sirven como prueba: no revelan si el modelo mantiene reglas, encuentra evidencia o evita inventar pasos.</p>
@@ -120,7 +127,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration/</a></li>
       <li><a href="https://huggingface.co/tencent/Hy3" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://huggingface.co/tencent/Hy3</a></li>
       <li><a href="https://github.com/Tencent-Hunyuan/Hy3" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://github.com/Tencent-Hunyuan/Hy3</a></li>
-      <li><a href="https://openrouter.ai/tencent/hy3%3Afree" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://openrouter.ai/tencent/hy3%3Afree</a></li>
+      <li><a href="https://www.tencentcloud.com/document/product/1300/78934" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Tencent Cloud TokenHub: modelos disponibles</a></li>
+      <li><a href="https://www.tencentcloud.com/document/product/1300/78937" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Tencent Cloud TokenHub: precios</a></li>
+      <li><a href="https://www.tencentcloud.com/document/product/1300/80423" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Tencent Cloud TokenHub: prueba gratis</a></li>
+      <li><a href="https://openrouter.ai/tencent" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://openrouter.ai/tencent</a></li>
+      <li><a href="https://openrouter.ai/tencent/hy4" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://openrouter.ai/tencent/hy4</a></li>
+      <li><a href="https://huggingface.co/tencent/Hy4" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">https://huggingface.co/tencent/Hy4</a></li>
     </ul>
 
 

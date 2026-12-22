@@ -33,7 +33,7 @@ const latest = maps[0];
         </p>
         <div class="mt-7 flex flex-wrap gap-3">
           <a href="#mapas" class="inline-flex rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">Ver el mapa seleccionado</a>
-          <a href="/empieza?utm_source=mapas_ia_hub&utm_medium=web&utm_campaign=mapa_ia_04_crear-contenido" class="inline-flex rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300 transition hover:bg-dark-800">Elegir mi tarea</a>
+          <a href="/empieza/?utm_source=mapas_ia_hub&utm_medium=web&utm_campaign=mapa_ia_04_crear-contenido" class="inline-flex rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300 transition hover:bg-dark-800">Elegir mi tarea</a>
         </div>
       </div>
 
@@ -58,7 +58,7 @@ const latest = maps[0];
 
       <div class="mt-7 grid gap-7 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
         <figure class="overflow-hidden rounded-xl border border-dark-600 bg-white">
-          <img src={latest.image} alt={latest.title} class="aspect-square w-full object-cover" width="1080" height="1080" />
+          <img src={latest.imageWeb} alt={latest.title} class="aspect-square w-full object-cover" width="1080" height="1080" loading="lazy" decoding="async" />
           <figcaption class="border-t border-dark-600 bg-dark-800 px-5 py-4 text-sm text-dark-200">
             Mapa IA #{String(latest.issue).padStart(2, '0')} · {latest.toolCount} herramientas · revisado el {latest.reviewedAt.split('-').reverse().join('/')}
           </figcaption>

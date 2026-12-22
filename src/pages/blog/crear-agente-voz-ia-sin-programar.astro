@@ -8,7 +8,7 @@ import { afiliadoDe } from '../../data/afiliados';
 const title = "Cómo crear un agente de voz con IA sin programar";
 const description = "Cinco plataformas para crear un agente de voz con IA: planes gratis, precio por minuto y tutorial con ElevenLabs. Con Retell, Vapi, OpenAI Realtime y vocode.";
 const pubDate = "2026-06-18";
-const modifiedDate = "2026-10-12";
+const modifiedDate = "2026-12-22";
 const tags = ["herramientas ia gratis", "agentes ia voz", "apps web gratis", "ias para productividad"];
 const readingTime = "11 min";
 const tema = "automatizar";
@@ -28,10 +28,18 @@ const pillarLabel = "Pilar 1: Apps web";
   citations={[
     "https://elevenlabs.io/pricing/agents",
     "https://elevenlabs.io/docs/eleven-agents/overview",
+    "https://elevenlabs.io/docs/eleven-agents/quickstart",
+    "https://elevenlabs.io/docs/eleven-agents/legal/disclosure-requirement",
+    "https://elevenlabs.io/docs/eleven-agents/customization/privacy/retention",
     "https://www.retellai.com/pricing",
+    "https://docs.retellai.com/deploy/purchase-number",
+    "https://docs.vapi.ai/free-telephony",
+    "https://www.twilio.com/en-us/voice/pricing/es",
+    "https://www.twilio.com/en-us/voice/pricing/mx",
     "https://vapi.ai/pricing",
     "https://docs.vapi.ai/quickstart/introduction",
     "https://developers.openai.com/api/docs/guides/realtime",
+    "https://developers.openai.com/api/docs/pricing",
     "https://docs.vocode.dev/welcome",
     "https://raw.githubusercontent.com/vocodedev/vocode-core/main/LICENSE",
   ]}
@@ -39,8 +47,8 @@ const pillarLabel = "Pilar 1: Apps web";
   <Articulo slug="crear-agente-voz-ia-sin-programar">
 
 
-    <p><strong>En resumen:</strong> para probar un agente de voz sin programar, el camino más corto es el plan gratuito de ElevenLabs, que incluye 15 minutos de llamadas al mes. Para atender llamadas reales con más volumen están Retell y Vapi, que cobran por minuto. OpenAI Realtime y vocode son para equipos que programan.</p>
-    <p>Todos los precios y límites de esta guía salen de las páginas oficiales de cada plataforma, consultadas el 12 de octubre de 2026. Están en dólares y sin impuestos.</p>
+    <p><strong>En resumen:</strong> para probar un agente de voz sin programar, una buena forma de empezar es el plan gratuito de ElevenLabs, que incluye 15 minutos de llamadas al mes. Para atender llamadas reales con más volumen están Retell y Vapi, que cobran por minuto. OpenAI Realtime y vocode son para equipos que programan.</p>
+    <p>Todos los precios y límites de esta guía salen de las páginas oficiales de cada plataforma, consultadas el 22 de diciembre de 2026. Están en dólares y sin impuestos.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es un agente de voz con IA</h2>
     <p>Es un programa que habla por teléfono o en la web como una persona: escucha, entiende lo que le dices, responde con voz y, si lo configuras, hace acciones (reservar una cita, consultar un pedido, pasar la llamada a alguien). No es un menú de "pulse 1 para ventas": es una conversación.</p>
@@ -59,8 +67,8 @@ const pillarLabel = "Pilar 1: Apps web";
         </thead>
         <tbody>
           <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">ElevenLabs</td><td class="py-3 pr-4">15 min de llamadas al mes</td><td class="py-3 pr-4">Planes desde 6 $/mes (75 min)</td><td class="py-3 pr-4">No</td></tr>
-          <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">Retell AI</td><td class="py-3 pr-4">10 $ de crédito</td><td class="py-3 pr-4">0,07-0,31 $/min</td><td class="py-3 pr-4">Tiene plantillas; la API es opcional</td></tr>
-          <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">Vapi</td><td class="py-3 pr-4">5 $ de crédito</td><td class="py-3 pr-4">0,05 $/min + proveedores</td><td class="py-3 pr-4">Pensada para desarrolladores</td></tr>
+          <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">Retell AI</td><td class="py-3 pr-4">10 $ de crédito</td><td class="py-3 pr-4">0,07-0,44 $/min</td><td class="py-3 pr-4">Tiene plantillas; la API es opcional</td></tr>
+          <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">Vapi</td><td class="py-3 pr-4">5 $ de crédito</td><td class="py-3 pr-4">0,05 $/min + proveedores</td><td class="py-3 pr-4">Se puede empezar desde el panel; pensada para desarrolladores</td></tr>
           <tr class="border-b border-dark-700"><td class="py-3 pr-4 font-semibold text-white">OpenAI Realtime</td><td class="py-3 pr-4">No consta</td><td class="py-3 pr-4">Pago por uso de la API</td><td class="py-3 pr-4">Sí</td></tr>
           <tr><td class="py-3 pr-4 font-semibold text-white">vocode</td><td class="py-3 pr-4">Código abierto (MIT)</td><td class="py-3 pr-4">Pagas los proveedores que conectes</td><td class="py-3 pr-4">Sí (Python)</td></tr>
         </tbody>
@@ -70,31 +78,32 @@ const pillarLabel = "Pilar 1: Apps web";
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Las cinco plataformas, una por una</h2>
 
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">1. ElevenLabs (ElevenAgents): la más fácil para empezar</h3>
-    <p>ElevenLabs, conocida por sus voces sintéticas, tiene una plataforma de agentes llamada <strong>ElevenAgents</strong>. Según su documentación, se configura desde un panel o con un constructor visual de flujos, ofrece más de 5.000 voces en 31 idiomas, permite subir documentos para que el agente responda con tu información (base de conocimiento) y se puede poner en tu web con un widget o conectar al teléfono mediante Twilio o SIP.</p>
-    <p>Planes de agentes (consultados en octubre de 2026):</p>
+    <h3 class="font-display text-xl font-bold mt-6 mb-3">1. ElevenLabs (ElevenAgents): plan gratis cada mes</h3>
+    <p>ElevenLabs, conocida por sus voces sintéticas, tiene una plataforma de agentes llamada <strong>ElevenAgents</strong>. Según su documentación, se configura desde un panel o con un constructor visual de flujos, ofrece más de 10.000 voces en 31 idiomas, permite subir documentos para que el agente responda con tu información (base de conocimiento) y se puede poner en tu web con un widget o conectar al teléfono mediante Twilio o SIP.</p>
+    <p>Planes de agentes (consultados en diciembre de 2026):</p>
     <ul class="space-y-2">
       <li><strong>Free (0 $):</strong> 15 minutos de llamadas al mes, 4 llamadas a la vez, constructor de flujos, base de conocimiento, varios idiomas y widget.</li>
       <li><strong>Starter (6 $/mes):</strong> 75 minutos, 6 llamadas a la vez, mensajes de texto y licencia comercial. Si el agente es para tu negocio, este es el mínimo para tener licencia comercial.</li>
-      <li><strong>Creator (22 $/mes):</strong> 275 minutos y minutos adicionales de pago.</li>
+      <li><strong>Creator (22 $/mes):</strong> 275 minutos; cada minuto adicional cuesta 0,08 $.</li>
       <li><strong>Pro (99 $/mes), Scale (299 $/mes) y Business (990 $/mes):</strong> de 1.238 a 12.375 minutos al mes.</li>
     </ul>
+    <p>El modelo de lenguaje se paga aparte: su coste varía según el que elijas y se descuenta de tus créditos.</p>
 
     <h3 class="font-display text-xl font-bold mt-6 mb-3">2. Retell AI: pago por minuto con pruebas simuladas</h3>
-    <p>Retell funciona con pago por uso: al registrarte recibes 10 $ de crédito gratis y después pagas entre 0,07 y 0,31 $ por minuto de agente de voz, según los modelos y voces que elijas. Su página de precios incluye plantillas de agentes ya hechas, analíticas y transcripciones de llamadas, pruebas con llamadas simuladas, webhooks y API, y 20 llamadas simultáneas gratis.</p>
+    <p>Retell funciona con pago por uso: al registrarte recibes 10 $ de crédito gratis y después pagas entre 0,07 y 0,44 $ por minuto de agente de voz, según los modelos y voces que elijas. Su página de precios incluye plantillas de agentes ya hechas, analíticas y transcripciones de llamadas, pruebas con llamadas simuladas, webhooks y API, y 20 llamadas simultáneas gratis.</p>
     <p>Las llamadas simuladas son lo más útil para un negocio pequeño: puedes ver cómo responde el agente a distintos clientes antes de dejarle atender a uno de verdad.</p>
 
     <FiguraArticulo
       src="/img/blog/crear-agente-voz-ia-sin-programar/precios-retell.webp"
-      alt="Página de precios de Retell AI: pago por uso con 10 $ de crédito gratis, de 0,07 a 0,31 $ por minuto de agente de voz, plantillas, pruebas simuladas y 20 llamadas simultáneas gratis"
-      width={1160}
-      height={664}
-      caption="Página de precios de retellai.com (captura de octubre de 2026)."
+      alt="Página de precios de Retell AI: pago por uso de 0,07 a 0,44 $ por minuto de agente de voz, con plantillas, pruebas simuladas y 20 llamadas simultáneas gratis"
+      width={1060}
+      height={684}
+      caption="Página de precios de retellai.com (captura de diciembre de 2026)."
     />
 
     <h3 class="font-display text-xl font-bold mt-6 mb-3">3. Vapi: control de cada pieza</h3>
     <p>Vapi se presenta como una plataforma para desarrolladores, aunque tiene panel y configuraciones predefinidas que montan un agente "en un clic". Su punto fuerte es que eliges cada pieza (reconocimiento de voz, modelo y voz) entre decenas de proveedores como OpenAI, Anthropic, Google, Deepgram o ElevenLabs.</p>
-    <p>Cómo cobra (consultado en octubre de 2026): 0,05 $ por minuto de "hosting" de Vapi, más el coste de cada proveedor a su precio de lista y sin recargo, más la telefonía (por ejemplo, Twilio cobra 0,008 $/min por llamada entrante). Para empezar da 5 $ de crédito, un número de teléfono, 4 llamadas a la vez y guarda los datos de las llamadas 14 días. El paquete Core (29 $/mes) amplía a 10 llamadas a la vez, guarda 30 días e incluye la opción de no retener datos (<em>Zero Data Retention</em>).</p>
+    <p>Cómo cobra (consultado en diciembre de 2026): 0,05 $ por minuto de "hosting" de Vapi, más el coste de cada proveedor a su precio de lista y sin recargo, más la telefonía (en España y México, Twilio cobra 0,01 $/min por llamada entrante). Para empezar da 5 $ de crédito, un número de teléfono de EE. UU. que solo recibe llamadas, 4 llamadas a la vez y guarda los datos de las llamadas 14 días. El paquete Core (29 $/mes) amplía a 10 llamadas a la vez, guarda 30 días e incluye la opción de no retener datos (<em>Zero Data Retention</em>).</p>
 
     <FiguraArticulo
       src="/img/blog/crear-agente-voz-ia-sin-programar/precios-vapi.webp"
@@ -106,14 +115,14 @@ const pillarLabel = "Pilar 1: Apps web";
 
     <h3 class="font-display text-xl font-bold mt-6 mb-3">4. OpenAI Realtime API: para equipos técnicos</h3>
     <p>La Realtime API de OpenAI usa un modelo que trabaja directamente con audio (de voz a voz), mantiene el hilo de la conversación y puede usar herramientas. Se conecta por WebRTC desde el navegador o por WebSocket desde un servidor, así que hace falta programar. La guía oficial usa como ejemplo el modelo <code>gpt-realtime-2.1</code>.</p>
-    <p>No hemos podido comprobar su precio: la página de precios de OpenAI no se pudo abrir el día de la consulta. Consulta el precio actual en la web de OpenAI antes de calcular costes.</p>
+    <p>Cobra por tokens, no por minuto: con <code>gpt-realtime-2.1</code>, 32 $ por millón de tokens de audio de entrada y 64 $ por millón de salida (consultado en diciembre de 2026). La versión <code>mini</code> cuesta 10 y 20 $.</p>
 
     <h3 class="font-display text-xl font-bold mt-6 mb-3">5. vocode: código abierto</h3>
-    <p>vocode es una librería de código abierto con licencia MIT para crear aplicaciones de voz con modelos de lenguaje: llamadas de teléfono, reuniones de Zoom o asistentes personales. La librería es gratis; pagas los servicios de voz y de modelo que conectes. También tiene un servicio alojado de pago.</p>
+    <p>vocode es una librería de código abierto con licencia MIT para crear aplicaciones de voz con modelos de lenguaje: llamadas de teléfono, reuniones de Zoom o asistentes personales. La librería es gratis; pagas los servicios de voz y de modelo que conectes. También tiene un servicio alojado.</p>
     <p>Dos avisos: requiere programar en Python, y su propio README dice que están buscando personas de la comunidad para mantener el proyecto. Antes de construir algo importante encima, mira cuándo fue su última actualización.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Tutorial: tu primer agente con ElevenLabs</h2>
-    <p>Usamos ElevenLabs porque es la única de la lista con plan gratuito sin crédito que se agote: los 15 minutos se renuevan cada mes. Los nombres de los menús pueden cambiar; los pasos son los que describe su documentación.</p>
+    <p>Usamos ElevenLabs porque es la única de la lista con un plan gratuito que se renueva cada mes (15 minutos). Los nombres de los menús pueden cambiar; los pasos siguen su <a href="https://elevenlabs.io/docs/eleven-agents/quickstart" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">guía de inicio</a>.</p>
     <ol class="space-y-2">
       <li><strong>Crea una cuenta</strong> en <a href={afiliadoDe('elevenlabs', 'agentes')?.url ?? 'https://elevenlabs.io'} class="text-brand-400 hover:text-brand-300" target="_blank" rel="sponsored noopener" data-track="affiliate_tool_click" data-track-label="elevenlabs" data-track-component="tutorial_agente_voz">elevenlabs.io</a> (enlace de afiliado: si te das de alta por aquí, Decodifica puede recibir una comisión; a ti no te cuesta más y no cambia lo que contamos. <a href="/aviso-legal/#afiliados" class="text-brand-400 hover:text-brand-300">Más información</a>) y entra en la sección de agentes (ElevenAgents).</li>
       <li><strong>Crea un agente nuevo</strong> y elige el idioma principal.</li>
@@ -124,7 +133,9 @@ Atiendes a clientes que quieren reservar cita, cambiarla
 o preguntar precios.
 
 Reglas:
-- Saluda con "Hola, gracias por llamar a Peluquería María".
+- Saluda con "Hola, soy la asistente de Peluquería María.
+  Soy una IA y esta llamada se graba y se comparte con
+  nuestros proveedores".
 - Pregunta qué servicio quieren (corte, color, peinado).
 - Pregunta el día y la hora que prefieren.
 - Al final, repite día, hora y servicio para confirmarlo.
@@ -135,7 +146,7 @@ Reglas:
       <li><strong>Sube tu información a la base de conocimiento:</strong> lista de servicios y precios, horario, dirección, política de cancelación. Cuanta más información real tenga, menos se inventará.</li>
       <li><strong>Elige la voz</strong> filtrando por idioma y escuchando varias antes de decidir.</li>
       <li><strong>Pruébalo en el navegador</strong> hablando como si fueras un cliente. Si se atasca o responde cosas raras, vuelve al paso 3 y ajusta las instrucciones.</li>
-      <li><strong>Publícalo:</strong> en tu web con el widget, o en un número de teléfono conectando Twilio o una centralita SIP. La telefonía la cobra el proveedor de teléfono aparte.</li>
+      <li><strong>Publícalo:</strong> en tu web con el widget, o en un número de teléfono conectando Twilio o una centralita SIP. La telefonía la cobra el proveedor de teléfono aparte. Para un número de tu país, conéctalo desde fuera: Retell, por ejemplo, solo vende números de EE. UU. y Canadá.</li>
     </ol>
 
     <FiguraArticulo
@@ -148,21 +159,21 @@ Reglas:
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Antes de ponerlo a atender clientes</h2>
     <ul class="space-y-2">
-      <li><strong>Consentimiento:</strong> avisa al principio de que habla una IA y de si la llamada se graba.</li>
+      <li><strong>Consentimiento:</strong> avisa al principio de que habla una IA y de que la llamada se graba y se comparte con proveedores. En ElevenLabs no es un consejo: <a href="https://elevenlabs.io/docs/eleven-agents/legal/disclosure-requirement" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">es obligatorio</a>.</li>
       <li><strong>Paso a una persona:</strong> define cuándo debe transferir o tomar recado: quejas, urgencias, pagos o datos delicados.</li>
       <li><strong>Datos prohibidos:</strong> dile expresamente que no pida contraseñas, números de tarjeta completos ni datos médicos.</li>
       <li><strong>Revisión:</strong> lee las transcripciones de las primeras conversaciones antes de dejarlo solo. Un agente puede inventarse horarios o precios si no los tiene en su base de conocimiento.</li>
-      <li><strong>Datos guardados:</strong> comprueba cuánto tiempo guarda la plataforma las grabaciones y transcripciones. En Vapi, por ejemplo, son 14 días sin paquete y 30 con el paquete Core.</li>
+      <li><strong>Datos guardados:</strong> comprueba cuánto tiempo guarda la plataforma las grabaciones y transcripciones. ElevenLabs los guarda sin límite de tiempo si no lo cambias en <strong>Advanced &gt; Data Retention</strong>; Vapi, 14 días sin paquete y 30 con el paquete Core.</li>
     </ul>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuánto puede costar con volumen</h2>
     <p>Haz la cuenta con tus números antes de elegir. Un ejemplo con los precios oficiales: si el agente atiende 40 llamadas al día de 4 minutos, son 160 minutos diarios, unos 4.800 al mes.</p>
     <ul class="space-y-2">
-      <li>En Retell, a entre 0,07 y 0,31 $ por minuto, serían entre unos 336 y 1.488 $ al mes, según los modelos y voces que elijas.</li>
+      <li>En Retell, a entre 0,07 y 0,44 $ por minuto, serían entre unos 336 y 2.112 $ al mes, según los modelos y voces que elijas.</li>
       <li>En Vapi, solo su tarifa de 0,05 $/min serían 240 $ al mes, a los que hay que sumar los proveedores de voz, modelo y telefonía.</li>
-      <li>En ElevenLabs, 4.800 minutos superan el plan Scale (3.738 minutos) y entran en el plan Business (12.375 minutos, 990 $/mes), o en minutos adicionales.</li>
+      <li>En ElevenLabs, 4.800 minutos superan el plan Scale (3.738 minutos) en 1.062, que a 0,08 $ son unos 85 $ más: unos 384 $ al mes en total, sin contar el modelo de lenguaje ni la telefonía.</li>
     </ul>
-    <p>Con pocas llamadas, en cambio, el plan gratuito o el Starter de ElevenLabs pueden bastar para un autónomo.</p>
+    <p>Con pocas llamadas, en cambio, el plan Starter de ElevenLabs (75 minutos y licencia comercial) puede bastar para un autónomo.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
     <FaqSection
@@ -174,7 +185,7 @@ Reglas:
   },
   {
     "q": "¿Funciona en español?",
-    "a": "Sí. ElevenAgents anuncia 31 idiomas, y Vapi y Retell permiten elegir proveedores de voz con voces en español. Escucha varias voces antes de decidir: no todas suenan igual de naturales ni con el mismo acento."
+    "a": "Sí. ElevenAgents anuncia 31 idiomas, y Vapi y Retell permiten elegir entre varios proveedores de voz: comprueba el español en el que uses. Escucha varias voces antes de decidir: no todas suenan igual de naturales ni con el mismo acento."
   },
   {
     "q": "¿Puedo usar el plan gratuito para mi negocio?",
@@ -184,14 +195,15 @@ Reglas:
     />
 
     <h2 id="fuentes" class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <p>Consultadas el 12 de octubre de 2026.</p>
+    <p>Consultadas el 22 de diciembre de 2026.</p>
     <ul class="space-y-2">
       <li><a href="https://elevenlabs.io/pricing/agents" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ElevenLabs: precios de ElevenAgents</a>: minutos, llamadas simultáneas y licencia comercial por plan.</li>
-      <li><a href="https://elevenlabs.io/docs/eleven-agents/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ElevenLabs: ElevenAgents overview</a>: voces, idiomas, base de conocimiento, widget, Twilio y SIP.</li>
-      <li><a href="https://www.retellai.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Retell AI: Pricing</a>: crédito inicial, precio por minuto y funciones incluidas.</li>
+      <li><a href="https://elevenlabs.io/docs/eleven-agents/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">ElevenLabs: ElevenAgents overview</a>: voces, idiomas, base de conocimiento, widget, Twilio y SIP. También <a href="https://elevenlabs.io/docs/eleven-agents/quickstart" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Quickstart</a>, <a href="https://elevenlabs.io/docs/eleven-agents/legal/disclosure-requirement" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Disclosure requirements</a> y <a href="https://elevenlabs.io/docs/eleven-agents/customization/privacy/retention" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Retention</a>: pasos, avisos obligatorios y datos guardados.</li>
+      <li><a href="https://www.retellai.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Retell AI: Pricing</a>: crédito inicial, precio por minuto y funciones incluidas. <a href="https://docs.retellai.com/deploy/purchase-number" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Retell Docs: Purchase number</a>: países de los números.</li>
       <li><a href="https://vapi.ai/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Vapi: Pricing</a>: tarifa por minuto, proveedores, telefonía, paquetes y retención de datos.</li>
-      <li><a href="https://docs.vapi.ai/quickstart/introduction" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Vapi Docs: Introduction</a>: piezas de un agente de voz y proveedores disponibles.</li>
-      <li><a href="https://developers.openai.com/api/docs/guides/realtime" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">OpenAI: Realtime API guide</a>: funcionamiento, conexión por WebRTC o WebSocket y modelo de ejemplo.</li>
+      <li><a href="https://docs.vapi.ai/quickstart/introduction" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Vapi Docs: Introduction</a>: piezas de un agente de voz y proveedores disponibles. <a href="https://docs.vapi.ai/free-telephony" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Free telephony</a>: número gratis.</li>
+      <li>Twilio: precios de voz en <a href="https://www.twilio.com/en-us/voice/pricing/es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">España</a> y <a href="https://www.twilio.com/en-us/voice/pricing/mx" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">México</a>.</li>
+      <li><a href="https://developers.openai.com/api/docs/guides/realtime" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">OpenAI: Realtime API guide</a>: funcionamiento, conexión por WebRTC o WebSocket y modelo de ejemplo. <a href="https://developers.openai.com/api/docs/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">OpenAI: Pricing</a>: precio de los modelos Realtime.</li>
       <li><a href="https://docs.vocode.dev/welcome" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">vocode Docs</a> y su <a href="https://raw.githubusercontent.com/vocodedev/vocode-core/main/LICENSE" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">licencia MIT</a>.</li>
     </ul>
 
