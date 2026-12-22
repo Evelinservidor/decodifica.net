@@ -32,16 +32,16 @@ const duchas = [
   { que: 'Google, pregunta normal: agua del centro de datos', n: preguntasPorDucha(gemini.normal.centro!) },
   { que: 'Microsoft, pregunta normal: agua del centro de datos', n: preguntasPorDucha(copilot.normal.centro!) },
   { que: 'Mistral: agua de todo el ciclo, con parte de la fabricación', n: preguntasPorDucha(mistral.normal.ciclo!) },
-  { que: 'El estudio de la botella: GPT-3, media de EE. UU.', n: preguntasPorDucha([16.9, 16.9]) },
+  { que: 'El estudio de la botella (GPT-3, EE. UU.): las dos aguas sumadas, como las da el estudio', n: preguntasPorDucha([16.9, 16.9]) },
 ];
 ---
 
 <BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
   <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <header>
-      <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
+      <p class="etiqueta">Herramienta gratis · sin registro · lo que pones no sale de tu navegador</p>
       <h1>Cuánta agua y luz gasta la IA</h1>
-      <p class="entradilla">Una pregunta normal a ChatGPT gasta 0,33 vatios hora (Wh) de electricidad, como tener la tele encendida unos 15 segundos. En agua, gasta 0,002 mililitros en el centro de datos y, con datos de Estados Unidos, entre 0,55 y 0,91 en las centrales que producen esa electricidad. Las tareas largas gastan mucho más. Lo calcula la propia OpenAI. Aquí puedes hacer tu cuenta y ver qué dicen las demás empresas.</p>
+      <p class="entradilla">Una pregunta normal a ChatGPT o a Codex, su IA para programar, gasta 0,33 vatios hora (Wh) de electricidad: como una tele media de Estados Unidos encendida 15 segundos. En agua, gasta 0,002 mililitros en el centro de datos y, con datos de Estados Unidos, entre 0,55 y 0,91 en las centrales que producen esa electricidad. Las tareas largas gastan mucho más. Lo calcula la propia OpenAI. Aquí puedes hacer tu cuenta y ver qué dicen las demás empresas.</p>
     </header>
 
     <form id="cuenta" class="tarjeta" novalidate>
@@ -98,7 +98,7 @@ const duchas = [
           })}
         </tbody>
       </table></div>
-      <p class="pequeno">No es una clasificación: cada empresa cuenta cosas distintas, con datos de fechas distintas. Una cifra más alta puede querer decir solo que cuenta más cosas. El agua de las centrales es un dato de Estados Unidos.</p>
+      <p class="pequeno">No es una clasificación: cada empresa cuenta cosas distintas, con datos de fechas distintas. Una cifra más alta puede querer decir solo que cuenta más cosas. Todos los resultados van redondeados a dos cifras.</p>
     </section>
 
     <article class="prosa guia">
@@ -106,9 +106,9 @@ const duchas = [
       <ul>
         <li><strong>Las dos aguas no se suman.</strong> Una es la que se evapora al enfriar los servidores. La otra es la que gastan las centrales que producen la electricidad, y puede salir de otro río u otro acuífero. OpenAI pide no mezclarlas, y aquí van separadas.</li>
         <li><strong>Por qué hay dos números en las centrales.</strong> El bajo no cuenta el agua que se evapora en los embalses de las hidroeléctricas y el alto la cuenta entera. OpenAI cree que el valor real está en medio.</li>
-        <li><strong>Pregunta normal.</strong> En OpenAI y Google es la mediana: la mitad de las consultas gasta menos y la otra mitad, más. Microsoft da un mínimo y un máximo para una consulta típica, y Mistral, una respuesta de unas 300 palabras.</li>
+        <li><strong>Pregunta normal.</strong> En OpenAI, Google y Microsoft es la mediana: la mitad de las consultas gasta menos y la otra mitad, más. En Mistral es una respuesta de 400 tokens, unas 300 palabras según nuestra cuenta.</li>
         <li><strong>Normal o media.</strong> La cuenta supone que todas tus preguntas son normales, porque OpenAI cree que eso representa mejor a la mayoría. Pero la media de todas sus consultas es unas nueve veces más alta en electricidad (2,9 Wh), por quienes la usan para tareas muy largas. Por eso te damos también ese resultado.</li>
-        <li><strong>Tarea larga.</strong> Usamos el punto a partir del cual está el 10 % de consultas de OpenAI que más gastan: 2,7 Wh, unas ocho veces la normal. Una tarea muy larga puede gastar bastante más. Con las demás empresas no se calcula: el estudio de Microsoft da 3,91 Wh para una consulta larga, según cita OpenAI, pero no hemos podido leer su dato de agua, y Google y Mistral no dan ninguno.</li>
+        <li><strong>Tarea larga.</strong> Usamos el punto a partir del cual está el 10 % de consultas de OpenAI que más gastan: 2,7 Wh, unas ocho veces la normal. Una tarea muy larga puede gastar bastante más. Qué es normal y qué es largo lo hemos repartido nosotros: OpenAI solo habla de tareas «más largas y difíciles». Con las demás empresas no se calcula: el <a href={urls.microsoftEstudio} target="_blank" rel="noopener noreferrer">estudio de Microsoft</a> da 3,91 Wh para una consulta larga, pero no hemos encontrado su dato de agua, y en Google y Mistral no hemos encontrado ninguno.</li>
         <li><strong>Las equivalencias son nuestras.</strong> Una ducha de cinco minutos son unos 50 litros, según el <a href={urls.miteco} target="_blank" rel="noopener noreferrer">ministerio español</a> (el <a href={urls.eras} target="_blank" rel="noopener noreferrer">regulador argentino</a> dice de 50 a 100), y cargar un móvil del todo, 19 Wh, según la <a href={urls.epa} target="_blank" rel="noopener noreferrer">EPA de Estados Unidos</a>. Si hay dos números, la equivalencia usa el alto.</li>
       </ul>
 
@@ -138,7 +138,7 @@ const duchas = [
       <h2>¿Una botella de agua por pregunta? De dónde sale</h2>
       <p>De un <a href={urls.botella} target="_blank" rel="noopener noreferrer">estudio de la Universidad de California en Riverside</a> sobre GPT-3, un modelo de 2020. Pero no dice una botella por pregunta: dice medio litro por cada 10 a 50 respuestas de longitud media, según dónde y cuándo se hagan. Con la media de Estados Unidos sale a 16,9 mL por respuesta: 2,2 en el centro de datos y 14,7 en las centrales eléctricas.</p>
       <p>Era un cálculo hecho desde fuera, con medias públicas del sector. OpenAI y Google parten de datos reales de los centros que usan y, para una pregunta normal, les sale bastante menos. La media de OpenAI, en cambio, no queda tan lejos: 0,97 mL en el centro de datos y entre 5,7 y 11 en las centrales.</p>
-      <p>Tampoco son cifras perfectas. Las de OpenAI cubren algo más de la cuarta parte de su capacidad y buena parte de su dato de agua sale de medias por región. Nadie independiente ha comprobado los números de ninguna de las dos.</p>
+      <p>Tampoco son cifras perfectas. Las de OpenAI cubren algo más de la cuarta parte de su capacidad y buena parte de su dato de agua sale de medias por región. En Google, el agua y el CO₂ se calculan con sus medias de 2024. Nadie independiente ha comprobado los números de ninguna de las dos.</p>
 
       <h2>Cuántas preguntas gastan lo mismo que una ducha</h2>
       <p>Hemos dividido los 50 litros de una ducha de cinco minutos entre el agua de una pregunta, según cada fuente:</p>
@@ -150,7 +150,12 @@ const duchas = [
       <p>Falta a propósito una fila: los 0,002 mL de una pregunta normal en el centro de datos de OpenAI. La propia empresa sospecha que es agua de los baños y las cocinas de un centro que no enfría con agua.</p>
 
       <h2>¿Y crear una imagen o un vídeo?</h2>
-      <p>No hemos encontrado ninguna empresa que publique cuánto gasta una imagen o un vídeo. OpenAI cuenta las imágenes junto con el texto, sin separarlas. Lo más parecido es un <a href={urls.imagenes} target="_blank" rel="noopener noreferrer">estudio de 2023 con modelos abiertos</a>: crear una imagen gastaba 2,9 Wh de media, unas 60 veces más que un texto en el mismo estudio, y el modelo que más gastaba llegaba a 11,5 Wh. Son modelos antiguos y no sirven para calcular lo que gasta hoy ChatGPT o Gemini.</p>
+      <p>No hemos encontrado ninguna empresa que publique cuánto gasta una imagen o un vídeo. OpenAI cuenta las imágenes junto con el texto, sin separarlas. Hay estudios con modelos abiertos, que cualquiera puede medir:</p>
+      <ul>
+        <li><strong>Imágenes:</strong> 2,9 Wh de media cada una, unas 60 veces más que un texto, y 11,5 Wh con el modelo que más gastaba, según un <a href={urls.imagenes} target="_blank" rel="noopener noreferrer">estudio de 2023</a>.</li>
+        <li><strong>Vídeos cortos:</strong> desde 0,14 Wh hasta más de 415, según el modelo, en un <a href={urls.videos} target="_blank" rel="noopener noreferrer">estudio de septiembre de 2025</a>.</li>
+      </ul>
+      <p>Sirven para hacerse una idea, no para calcular lo que gasta hoy ChatGPT o Gemini.</p>
 
       <h2>Lo que estas cifras no dicen</h2>
       <ul>
@@ -214,7 +219,7 @@ const duchas = [
       const conLargas = Boolean(elegida?.larga);
       largas.disabled = !conLargas;
       const l = conLargas ? entero(largas) : 0;
-      poner('nota-largas', conLargas ? 'Informes, código o documentos enteros.' : 'Solo se calculan con ChatGPT: es la única con cifras de luz y de agua para tareas largas.');
+      poner('nota-largas', conLargas ? 'Informes, código o documentos enteros.' : 'Solo se calculan con ChatGPT: de las demás no hemos encontrado cifras de luz y de agua para tareas largas.');
 
       const total: PorPregunta = elegida ? calcular(elegida, n, l, cuando.dias) : {};
       for (const clave of ['luz', 'centro', 'centrales', 'ciclo'] as const) {
@@ -246,7 +251,7 @@ const duchas = [
       if (boton) boton.hidden = !paraCopiar || !navigator.clipboard;
       if (copiado) copiado.textContent = '';
 
-      poner('tabla-frase', `Con ${preguntas} al día, ${cuando.frase}:`);
+      poner('tabla-frase', `Con ${preguntas} al día${l ? ', sin contar las tareas largas' : ''}, ${cuando.frase}:`);
       for (const i of ias) {
         const fila = document.querySelector(`[data-fila="${i.id}"]`);
         const t = calcular(i, n, 0, cuando.dias);

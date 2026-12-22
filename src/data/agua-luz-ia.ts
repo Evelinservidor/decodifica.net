@@ -7,7 +7,7 @@
 
 export const consultado = '2026-12-22';
 
-/** Mínimo y máximo por pregunta. Si la fuente da un solo número, los dos son iguales. */
+/** Los dos números que da la fuente por pregunta. Si solo da uno, los dos son iguales. */
 export type Rango = readonly [min: number, max: number];
 
 export interface PorPregunta {
@@ -49,10 +49,12 @@ export const urls = {
   google: 'https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference',
   googleEstudio: 'https://arxiv.org/abs/2508.15734',
   microsoft: 'https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/06/15/scaling-ai-with-8-to-20x-energy-efficiency/',
+  microsoftEstudio: 'https://arxiv.org/abs/2509.20241',
   mistral: 'https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/',
   vibe: 'https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe',
   botella: 'https://arxiv.org/abs/2304.03271',
   imagenes: 'https://arxiv.org/abs/2311.16863',
+  videos: 'https://arxiv.org/abs/2509.19222',
   waterlens: 'https://waterlens.ai/data/',
   miteco: 'https://www.miteco.gob.es/content/dam/miteco/es/cambio-climatico/temas/educacion-formacion-sensibilizacion-del-publico/fichas-ahorro-agua_tcm30-171552.pdf',
   eras: 'https://www.argentina.gob.ar/eras/cuidado-del-agua',
@@ -74,7 +76,7 @@ export const ias: Ia[] = [
     datosDe: 'julio de 2026',
     mide: 'Todo lo que gasta el centro de datos: servidores, refrigeración y equipos en espera. Mezcla texto, imagen y audio, de ChatGPT y de Codex.',
     noMide: 'No cuenta fabricar los servidores, construir el centro, entrenar el modelo ni tu aparato.',
-    aviso: 'Son cifras de la propia OpenAI, con ChatGPT y Codex (su IA para programar) juntos. Una persona de fuera revisó el método, pero no vio los datos. El agua de las centrales solo está calculada para Estados Unidos.',
+    aviso: 'Son cifras de la propia OpenAI, de julio de 2026, con ChatGPT y Codex (su IA para programar) juntos. Una persona de fuera revisó el método, pero no vio los datos. El agua de las centrales solo está calculada para Estados Unidos.',
     url: urls.openai,
   },
   {
@@ -87,7 +89,7 @@ export const ias: Ia[] = [
     datosDe: 'mayo de 2025',
     mide: 'Una pregunta de texto en la aplicación de Gemini: servidores, refrigeración y equipos en espera.',
     noMide: 'No cuenta el agua de las centrales eléctricas, el entrenamiento ni tu aparato.',
-    aviso: 'Google avisa de que nadie independiente ha verificado estas cifras. Son solo de preguntas de texto.',
+    aviso: 'La cifra es de mayo de 2025 y solo de preguntas de texto. Google avisa de que nadie independiente la ha verificado.',
     url: urls.google,
   },
   {
@@ -95,13 +97,14 @@ export const ias: Ia[] = [
     opcion: 'Copilot (solo hay una estimación de Microsoft)',
     nombre: 'una IA como las que usa Copilot',
     origen: 'Microsoft',
-    normal: { luz: [0.16, 0.6], centro: [0, 0.067] },
+    // Medianas: 0,31 Wh en el estudio (arXiv) y 0,004 mL según lo cita el informe de OpenAI.
+    normal: { luz: uno(0.31), centro: uno(0.004) },
     co2: 'No la da',
-    datosDe: 'publicado en junio de 2026',
-    mide: 'Un cálculo de lo que gasta una pregunta normal en modelos grandes, no una medición de Copilot.',
-    noMide: 'Su resumen solo da la electricidad y el agua para refrigerar.',
-    aviso: 'Es un estudio con un modelo matemático, hecho por la propia Microsoft. No es una medición de Copilot.',
-    url: urls.microsoft,
+    datosDe: 'estimación de 2026, no una medición',
+    mide: 'Un cálculo de lo que gasta una pregunta típica en modelos grandes, no una medición de Copilot. La mitad de los casos queda entre 0,16 y 0,60 Wh.',
+    noMide: 'Solo da la electricidad y el agua para refrigerar; la mediana del agua la cita el informe de OpenAI.',
+    aviso: 'Es una estimación de la propia Microsoft para modelos grandes. No es una medición de Copilot.',
+    url: urls.microsoftEstudio,
   },
   {
     id: 'mistral',
@@ -111,9 +114,9 @@ export const ias: Ia[] = [
     normal: { ciclo: uno(45) },
     co2: '1,14 g',
     datosDe: 'publicado en julio de 2025',
-    mide: 'Una respuesta de 400 tokens (unas 300 palabras). Mete en la misma cifra parte del agua gastada antes, por ejemplo al fabricar los servidores.',
+    mide: 'Una respuesta de 400 tokens (unas 300 palabras, según nuestra cuenta). Mete en la misma cifra parte del agua gastada antes, por ejemplo al fabricar los servidores.',
     noMide: 'No cuenta tu aparato, no dice cuánta electricidad gasta ni separa de dónde sale el agua.',
-    aviso: 'Cuenta más cosas que las demás: por eso sale mucho más alta y no se puede comparar con ellas.',
+    aviso: 'La cifra es de 2025, cuando se llamaba Le Chat; hoy Vibe hace más cosas. Mistral cuenta más partes que las demás empresas: no se pueden comparar.',
     url: urls.mistral,
   },
 ];
@@ -135,7 +138,6 @@ export const maximo = 1000;
 export const comparar = {
   duchaMl: 50_000, // ducha de cinco minutos: unos 50 litros (MITECO)
   movilWh: 19, // carga completa de un móvil: 0,019 kWh (EPA)
-  teleW: 81, // televisor medio de EE. UU. (dato que usa OpenAI en su informe)
 };
 
 /** Suma de las preguntas normales y las largas durante unos días. Nunca mezcla un tipo de agua con otro. */
@@ -173,7 +175,7 @@ export const textoAgua = (r: Rango) => conUnidad(r, 'mL', 'litros');
 export function textoAguas(p: PorPregunta): string {
   const partes: string[] = [];
   if (p.centro) partes.push(`${textoAgua(p.centro)} en el centro de datos`);
-  if (p.centrales) partes.push(`${textoAgua(p.centrales)} en las centrales eléctricas`);
+  if (p.centrales) partes.push(`${textoAgua(p.centrales)} en las centrales eléctricas (datos de EE. UU.)`);
   if (p.ciclo) partes.push(`${textoAgua(p.ciclo)} en todo el ciclo, sin separar`);
   return partes.join('; ');
 }
@@ -205,7 +207,6 @@ export const comoDuchas = (r: Rango) => comparado(r, comparar.duchaMl, 'una duch
 export function preguntasPorDucha(mlPorPregunta: Rango): string {
   const [min, max] = mlPorPregunta;
   const pocas = texto(comparar.duchaMl / max);
-  if (min === 0) return `al menos ${pocas}`;
   return min === max ? pocas : `de ${pocas} a ${texto(comparar.duchaMl / min)}`;
 }
 
@@ -224,11 +225,11 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿La IA contamina?',
-    a: 'Sí, sobre todo por la electricidad. OpenAI calcula 0,15 gramos de CO₂ equivalente por pregunta típica en sus centros de Estados Unidos y Google 0,03 gramos por pregunta de texto. Mistral, que cuenta también parte de la fabricación de los equipos, da 1,14 gramos por respuesta. No se pueden comparar: Google descuenta la energía renovable que compra y OpenAI no.',
+    a: 'Sí, sobre todo por la electricidad. OpenAI calcula 0,15 gramos de CO₂ equivalente por pregunta típica en los centros de Estados Unidos que usa, Google 0,03 gramos por pregunta de texto y Mistral 1,14 gramos por respuesta. No se pueden comparar: Google descuenta la energía renovable que compra y OpenAI no; y Google y Mistral suman parte de la fabricación de los equipos y OpenAI no.',
   },
   {
     q: '¿Estas cifras valen si vivo en España o en Latinoamérica?',
-    a: 'Son cifras generales de cada empresa, no de tu país: tu pregunta puede resolverse en un centro de datos de otro lugar. El agua de las centrales eléctricas y el CO₂ de OpenAI solo se han calculado para sus centros de Estados Unidos, y en otro país pueden ser distintos.',
+    a: 'Son cifras generales de cada empresa, no de tu país: tu pregunta puede resolverse en un centro de datos de otro lugar. El agua de las centrales eléctricas y el CO₂ de OpenAI solo se han calculado para los centros de Estados Unidos que usa, y en otro país pueden ser distintos.',
   },
 ];
 
@@ -237,10 +238,12 @@ export const fuentes: { nombre: string; url: string }[] = [
   { nombre: 'Google: cuánto gasta una pregunta de texto en Gemini, 21 de agosto de 2025 (en inglés)', url: urls.google },
   { nombre: 'Google: el estudio técnico completo, con lo que cuenta y lo que no (en inglés)', url: urls.googleEstudio },
   { nombre: 'Microsoft: resumen de su estudio en la revista Joule, 15 de junio de 2026 (en inglés)', url: urls.microsoft },
+  { nombre: 'Microsoft: el estudio completo, en abierto (en inglés)', url: urls.microsoftEstudio },
   { nombre: 'Mistral: análisis de ciclo de vida con Carbone 4 y ADEME, 22 de julio de 2025 (en inglés)', url: urls.mistral },
   { nombre: 'Mistral: Le Chat ahora es Vibe (en inglés)', url: urls.vibe },
   { nombre: 'Li y otros: Making AI Less «Thirsty», el estudio de la botella de agua (en inglés)', url: urls.botella },
   { nombre: 'Luccioni y otros: Power Hungry Processing, gasto de crear textos e imágenes (en inglés)', url: urls.imagenes },
+  { nombre: 'Delavande y otros: Video Killed the Energy Budget, gasto de crear vídeos (en inglés)', url: urls.videos },
   { nombre: 'WaterLens: qué publica cada empresa de IA sobre su agua y su energía (en inglés)', url: urls.waterlens },
   { nombre: 'Ministerio para la Transición Ecológica (España): fichas de ahorro de agua (PDF)', url: urls.miteco },
   { nombre: 'ERAS (Argentina): cuánta agua gastamos en casa', url: urls.eras },

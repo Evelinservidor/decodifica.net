@@ -79,7 +79,8 @@ universitarias** (17 de las 54). Por eso la 2 y la 3 van delante del precio.
 - **Fuentes:** [OpenAI](https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf),
   [Google](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference),
   [Microsoft](https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/06/15/scaling-ai-with-8-to-20x-energy-efficiency/) y
-  [Mistral](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/). Todas, abiertas hoy. Dos revisiones de un verificador que no la había escrito: la primera encontró 14 fallos, ya corregidos.
+  [Mistral](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/). Todas, abiertas hoy. La han repasado dos verificadores que no la habían escrito: cada
+  uno encontró 14 puntos y se han corregido. Lo último que se corrigió no ha tenido una tercera lectura.
 - **Riesgos:** (a) Google puede contestar la cifra él mismo y que nadie entre; (b) no se parece al resto de la web; (c) son cifras de las
   propias empresas y nadie independiente las ha comprobado: la página lo dice.
 - **Cómo se mide:** 28 días después de que Google la lea. Funciona si pasa de 250 apariciones y 5 clics (lo que hace hoy la de IA local) **o**
