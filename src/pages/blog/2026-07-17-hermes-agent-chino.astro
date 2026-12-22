@@ -6,7 +6,7 @@ import Caja from '../../components/Caja.astro';
 
 const title = "Hermes Agent: qué es y cómo probar este agente open source";
 const description = "Hermes Agent, de Nous Research, es un agente open source con licencia MIT, memoria persistente y Skills. Qué hace, cómo instalarlo y probarlo con seguridad.";
-const modifiedDate = "2026-10-26";
+const modifiedDate = "2026-12-22";
 const pubDate = "2026-07-14";
 const readingTime = "6 min";
 const tema = "automatizar";
@@ -27,9 +27,14 @@ const pillarLabel = "Pilar 2: Tips productividad";
   citations={[
     "https://github.com/NousResearch/hermes-agent",
     "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
-    "https://hermes-agent.nousresearch.com/",
-    "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
-    "https://hermes-agent.nousresearch.com/docs/user-guide/security",
+    "https://hermesagent.com/",
+    "https://hermesagent.com/docs/getting-started/installation",
+    "https://hermesagent.com/docs/getting-started/termux",
+    "https://hermesagent.com/docs/integrations/providers",
+    "https://hermesagent.com/docs/user-guide/security",
+    "https://portal.nousresearch.com/terms",
+    "https://hermesagent.com/docs/user-guide/features/skills",
+    "https://hermesagent.com/mobile",
     "https://docs.ollama.com/integrations/hermes",
     "https://docs.ollama.com/integrations/hermes-desktop",
     "https://docs.ollama.com/context-length",
@@ -37,19 +42,19 @@ const pillarLabel = "Pilar 2: Tips productividad";
 >
   <Articulo slug="2026-07-17-hermes-agent-chino">
 
-    <p><strong>En resumen:</strong> Hermes Agent es un agente de IA gratuito y de código abierto (licencia MIT) creado por Nous Research. Lo instalas en tu ordenador o en un servidor, le encargas tareas (investigar, ordenar archivos, programar avisos) y guarda memoria y Skills entre sesiones. Tiene aplicación de escritorio para Mac con chip Apple y Windows, y con Ollama se usa con modelos en tu propio equipo con una sola orden. El programa no cuesta nada; el modelo que conectes puede costar.</p>
+    <p><strong>En resumen:</strong> Hermes Agent es un agente de IA gratuito y de código abierto (licencia MIT) creado por Nous Research, una empresa de Estados Unidos. Lo instalas en tu ordenador o en un servidor, le encargas tareas (investigar, ordenar archivos, programar avisos) y guarda memoria y Skills entre sesiones. Tiene aplicación de escritorio para Mac con chip Apple y Windows, y con Ollama se usa con modelos en tu propio equipo. El programa no cuesta nada; el modelo que conectes puede costar.</p>
 
-    <p>Esta guía forma parte de nuestra <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">guía de IA local en español</a>: qué programa elegir, qué ordenador hace falta y qué se puede hacer sin internet. Los datos salen del repositorio oficial, la documentación de Hermes Agent y la de Ollama, consultados el 26 de octubre de 2026.</p>
+    <p>Esta guía forma parte de nuestra <a href="/blog/ia-local-sin-internet/" class="text-brand-400 hover:text-brand-300">guía de IA local en español</a>: qué programa elegir, qué ordenador hace falta y qué se puede hacer sin internet. Los datos salen del repositorio oficial, la documentación de Hermes Agent y la de Ollama, consultados el 22 de diciembre de 2026.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es Hermes Agent</h2>
-    <p>Hermes Agent no es un modelo ni otro chat en el navegador: es un agente, un programa que recibe una tarea y usa herramientas para hacerla. Según su repositorio oficial, trae más de 40 herramientas, entre ellas:</p>
+    <p>Hermes Agent no es un modelo ni otro chat en el navegador: es un agente, un programa que recibe una tarea y usa herramientas para hacerla. Según su repositorio y su documentación, trae más de 40 herramientas, entre ellas:</p>
     <ul class="space-y-2">
       <li><strong>Ejecutar órdenes</strong> en tu equipo o en entornos aislados (Docker, SSH y servicios en la nube).</li>
       <li><strong>Navegador y control del ordenador:</strong> el instalador los añade por defecto, y se pueden dejar fuera.</li>
       <li><strong>Tareas programadas</strong> que se escriben en lenguaje normal («cada lunes, un informe de…») y se ejecutan solas.</li>
       <li><strong>Una pasarela de mensajería</strong> para hablarle desde Telegram, Discord, Slack, WhatsApp, Signal o el correo.</li>
     </ul>
-    <p>Su rasgo propio es la memoria: guarda lo que considera importante entre sesiones, busca en tus conversaciones anteriores y, después de una tarea compleja, crea una Skill (unas instrucciones reutilizables) que va mejorando con el uso. Según la documentación de Ollama, viene con más de 70 Skills de serie, y su repositorio dice que es compatible con el estándar abierto de Agent Skills.</p>
+    <p>Su rasgo propio es la memoria: guarda lo que considera importante entre sesiones, busca en tus conversaciones anteriores y, después de una tarea compleja, crea una Skill (unas instrucciones reutilizables) que va mejorando con el uso. Según la documentación de Ollama, viene con más de 70 Skills de serie, y su documentación dice que es compatible con el estándar abierto de Agent Skills.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-17-hermes-agent-chino/repositorio-github-hermes-agent.webp"
@@ -61,15 +66,15 @@ const pillarLabel = "Pilar 2: Tips productividad";
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo instalarlo</h2>
     <ul class="space-y-2">
-      <li><strong>Aplicación de escritorio (Hermes Desktop):</strong> se descarga en <a href="https://hermes-agent.nousresearch.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">hermes-agent.nousresearch.com</a>. En Windows se abre con el Instalador de aplicaciones; en Mac se arrastra a Aplicaciones. El paquete lleva todo lo necesario. Ojo: el de Mac es <strong>solo para chip Apple</strong>; los Mac con Intel no están admitidos.</li>
-      <li><strong>Desde la terminal:</strong> en Linux, macOS y WSL2, con <code>curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash</code>; en Windows, desde PowerShell, con <code>iex (irm https://hermes-agent.nousresearch.com/install.ps1)</code>. Después, <code>hermes</code> para empezar a hablarle.</li>
-      <li><strong>Android:</strong> con Termux, mediante su paquete para móviles aarch64 (la documentación tiene una guía aparte).</li>
+      <li><strong>Aplicación de escritorio (Hermes Desktop):</strong> se descarga en <a href="https://hermesagent.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">hermesagent.com</a>. En Windows pide Windows 11 (22H2 o posterior) y se instala desde Microsoft Store o con el Instalador de aplicaciones; en Mac pide macOS 13 y se arrastra a Aplicaciones. El paquete trae el programa completo; el modelo lo conectas tú. Ojo: el de Mac es <strong>solo para chip Apple</strong>; los Mac con Intel no están admitidos. En esos Mac y en Windows 10, usa la terminal.</li>
+      <li><strong>Desde la terminal:</strong> en Linux, macOS y WSL2, con <code>curl -fsSL https://hermesagent.com/install.sh | bash</code>; en Windows, desde PowerShell, con <code>iex (irm https://hermesagent.com/install.ps1)</code>. Después, <code>hermes</code> para empezar a hablarle.</li>
+      <li><strong>Móvil:</strong> hay aplicación oficial para iPhone y Android (<a href="https://hermesagent.com/mobile" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hermes Mobile</a>), para hablar con tu agente desde el teléfono; la de iPhone pide iOS 26. Instalar el agente en el propio Android, con Termux, no funciona bien por ahora: lo avisa <a href="https://hermesagent.com/docs/getting-started/termux" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">su documentación</a>.</li>
     </ul>
     <p>Hermes no te ata a un proveedor de modelos: puedes conectarlo a Nous Portal, OpenRouter, OpenAI, tu propio servidor y otros, y cambiar cuando quieras con <code>hermes model</code>. El repositorio tiene también la presentación en español.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Usarlo con modelos en tu ordenador (Ollama)</h2>
     <p>Si ya tienes <a href="/blog/ollama-que-es-como-usar/" class="text-brand-400 hover:text-brand-300">Ollama</a>, basta con <code>ollama launch hermes</code>. Según la documentación de Ollama, la orden instala Hermes si no lo tienes, te deja elegir el modelo (local o de su nube), configura la conexión con Ollama y, si quieres, enlaza una aplicación de mensajería. Para la aplicación de escritorio, <code>ollama launch hermes-desktop</code>.</p>
-    <Caja tipo="ojo">Un agente necesita mucha «memoria de trabajo». Ollama recomienda un contexto de al menos 64.000 tokens para agentes y herramientas de programación, y avisa de que un contexto mayor pide más memoria; en los equipos con menos de 24 GB de memoria gráfica, Ollama arranca con solo 4.000. Con un ordenador normal, prueba antes con una tarea pequeña o usa un modelo en la nube.</Caja>
+    <Caja tipo="ojo">Un agente necesita mucha «memoria de trabajo». Hermes exige un contexto de al menos 64.000 tokens y no arranca con menos; en los equipos con menos de 24 GB de memoria gráfica, Ollama pone solo 4.000. Se sube arrancando Ollama con <code>OLLAMA_CONTEXT_LENGTH=64000 ollama serve</code>, pero pide más memoria. Si tu ordenador no llega, usa un modelo en la nube.</Caja>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué puedes hacer con él</h2>
     <p>Los usos más claros son los que terminan en algo que puedes revisar:</p>
@@ -89,7 +94,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li>Qué permisos, claves o conexiones necesita.</li>
       <li>Si la memoria y las Skills ahorran trabajo la segunda vez.</li>
     </ol>
-    <p>No actives el primer día las tareas programadas, la mensajería ni acciones difíciles de deshacer. La guía de seguridad oficial describe ocho capas de protección; las dos que más importan al empezar son la <strong>aprobación de órdenes peligrosas</strong> (te pregunta antes de algo destructivo) y el <strong>aislamiento en contenedores</strong> (Docker), para que el agente trabaje separado de tus archivos.</p>
+    <p>No actives el primer día las tareas programadas, la mensajería ni acciones difíciles de deshacer. La guía de seguridad oficial describe ocho capas de protección; las dos que más importan al empezar son la <strong>aprobación de órdenes peligrosas</strong> (por defecto, la IA bloquea las que ve peligrosas y solo te pregunta si tiene dudas; con <code>approvals.mode: manual</code> te pregunta siempre) y el <strong>aislamiento en contenedores</strong> (Docker), para que el agente trabaje separado de tus archivos. El aislamiento viene apagado y, si lo activas, Hermes ya no revisa las órdenes peligrosas: se fía del contenedor.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-17-hermes-agent-chino/guia-seguridad-hermes-agent.webp"
@@ -106,12 +111,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Merece la prueba si tienes una tarea que se repite y quieres un agente bajo tu control. Para una consulta suelta, un chat en la nube es más sencillo. Lo práctico: instálalo en un entorno de prueba, limita los permisos y mira si la memoria y las Skills te ahorran pasos en la segunda tarea. Si no hay ahorro, no compensa mantenerlo.</p>
 
     <h2 id="fuentes" class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <p>Consultadas el 26 de octubre de 2026.</p>
+    <p>Consultadas el 22 de diciembre de 2026.</p>
     <ul class="space-y-2">
       <li><a href="https://github.com/NousResearch/hermes-agent" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Repositorio oficial de Hermes Agent</a> y su <a href="https://github.com/NousResearch/hermes-agent/blob/main/LICENSE" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">licencia MIT</a>: herramientas, memoria, Skills, proveedores e instalación.</li>
-      <li><a href="https://hermes-agent.nousresearch.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Web oficial de Hermes Agent</a>: aplicación de escritorio y plataformas de mensajería.</li>
-      <li><a href="https://hermes-agent.nousresearch.com/docs/getting-started/installation" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hermes Agent: Installation</a>: paquetes de escritorio (solo Mac con chip Apple), terminal y Android.</li>
-      <li><a href="https://hermes-agent.nousresearch.com/docs/user-guide/security" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Guía de seguridad de Hermes Agent</a>: las ocho capas, aprobación de órdenes y contenedores.</li>
+      <li><a href="https://hermesagent.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Web oficial de Hermes Agent</a>: aplicación de escritorio y plataformas de mensajería.</li>
+      <li><a href="https://hermesagent.com/docs/getting-started/installation" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hermes Agent: Installation</a>: paquetes de escritorio (Mac con chip Apple y Windows 11), terminal, navegador y control del ordenador. <a href="https://hermesagent.com/docs/getting-started/termux" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Termux</a>: estado en Android. <a href="https://hermesagent.com/docs/integrations/providers" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Providers</a>: contexto mínimo. <a href="https://hermesagent.com/mobile" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hermes Mobile</a>: la aplicación para iPhone y Android. <a href="https://portal.nousresearch.com/terms" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Condiciones de Nous Research</a>: país de la empresa.</li>
+      <li><a href="https://hermesagent.com/docs/user-guide/security" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Guía de seguridad de Hermes Agent</a>: las ocho capas, aprobación de órdenes y contenedores. <a href="https://hermesagent.com/docs/user-guide/features/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Skills System</a>: compatibilidad con Agent Skills.</li>
       <li><a href="https://docs.ollama.com/integrations/hermes" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: Hermes Agent</a> y <a href="https://docs.ollama.com/integrations/hermes-desktop" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Hermes Desktop</a>: instalarlo y configurarlo con Ollama.</li>
       <li><a href="https://docs.ollama.com/context-length" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ollama Docs: Context length</a>: contexto recomendado para agentes y memoria que pide.</li>
     </ul>

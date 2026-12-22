@@ -4,8 +4,8 @@ import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 
 const title = "Prompts para Nano Banana: cómo usar una biblioteca gratuita";
-const description = "Más de 10.000 prompts gratis para Nano Banana Pro en una biblioteca de GitHub (con README en español) y cómo escribir los tuyos según la guía de Google.";
-const modifiedDate = "2026-11-02";
+const description = "Más de 10.000 prompts gratis para Nano Banana Pro en la biblioteca de YouMind (con README en español) y cómo escribir los tuyos según la guía de Google.";
+const modifiedDate = "2026-12-22";
 const pubDate = "2026-07-21";
 const readingTime = "6 min";
 const tema = "crear";
@@ -25,20 +25,26 @@ const pillarLabel = "Pilar 2: Tips productividad";
   keywords={tags}
   citations={[
     "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-    "https://deepmind.google/models/gemini-image/",
-    "https://deepmind.google/models/gemini-image/prompt-guide/",
+    "https://deepmind.google/models/nano-banana/",
+    "https://deepmind.google/models/nano-banana/prompt-guide/",
+    "https://aistudio.google.com/docs/image-generation",
+    "https://support.google.com/gemini/answer/14286560?hl=es",
+    "https://support.google.com/docs/answer/17256710?hl=es",
     "https://huggingface.co/Qwen/Qwen-Image",
+    "https://huggingface.co/Qwen/Qwen-Image-2.1",
+    "https://qwen.ai/blog?id=qwen-image-2.1",
+    "https://qwen.ai/blog?id=qwen-image-3.0",
     "https://qwenlm.github.io/blog/qwen-image/",
   ]}
 >
   <Articulo slug="2026-07-22-nano-banana-1000-prompts">
 
-    <p><strong>En resumen:</strong> Nano Banana es el nombre de los modelos de imagen de Gemini (Nano Banana 2 Lite, Nano Banana 2 y Nano Banana Pro) y se usa en la app de Gemini, Google Pics, Google AI Studio y la API. La biblioteca gratuita de YouMind en GitHub reúne más de 10.000 prompts para Nano Banana Pro con su imagen de muestra y tiene el README en español. Para escribir los tuyos, la guía oficial de Google pide describir estilo, sujeto, escenario, acción y composición, y poner entre comillas el texto exacto que debe salir en la imagen.</p>
+    <p><strong>En resumen:</strong> Nano Banana es el nombre de los modelos de imagen de Gemini (los actuales son Nano Banana 3, Nano Banana 2.1 y Nano Banana 2 Lite) y se usa en la app de Gemini, Google Pics, Google AI Studio y la API. La biblioteca gratuita de YouMind reúne más de 10.000 prompts para Nano Banana Pro con su imagen de muestra y tiene el README en español. Para escribir los tuyos, la guía oficial de Google pide describir estilo, sujeto, escenario, acción y composición, y poner entre comillas el texto exacto que debe salir en la imagen.</p>
 
-    <p>Esta guía es parte del tema de prompts de Decodifica: si lo que quieres es montar un prompt de texto paso a paso, usa el <a href="/herramientas/generador-prompts/">generador de prompts gratis</a>. Aquí van los prompts de imagen. Los datos salen del repositorio de la biblioteca, de las páginas de Google DeepMind sobre Nano Banana y de las de Qwen-Image, consultados el 2 de noviembre de 2026.</p>
+    <p>Esta guía es parte del tema de prompts de Decodifica: si lo que quieres es montar un prompt de texto paso a paso, usa el <a href="/herramientas/generador-prompts/">generador de prompts gratis</a>. Aquí van los prompts de imagen. Los datos salen del repositorio de la biblioteca, de las páginas de Google DeepMind sobre Nano Banana y de las de Qwen-Image, consultados el 22 de diciembre de 2026.</p>
 
     <h2>Qué contiene la biblioteca de prompts</h2>
-    <p>El repositorio <code>awesome-nano-banana-pro-prompts</code> de YouMind se presenta como una colección de más de 10.000 prompts para Nano Banana Pro, cada uno con una imagen de vista previa, y con el README traducido a 16 idiomas: hay versión en español de España y en español de Latinoamérica. Está ordenada por usos (avatar, publicaciones para redes, infografías, miniaturas de YouTube, imágenes de producto, carteles), por estilos (fotografía, cine, anime, acuarela, 3D, pixel art) y por temas.</p>
+    <p>El repositorio <code>awesome-nano-banana-pro-prompts</code> de YouMind se presenta como una colección de más de 10.000 prompts para Nano Banana Pro, cada uno con una imagen de vista previa, y con el README traducido a 16 idiomas: hay versión en español de España y en español de Latinoamérica. En GitHub se ven unos 130; el resto está en su galería web, que enlaza el propio repositorio y está ordenada por usos (avatar, publicaciones para redes, infografías, miniaturas de YouTube, imágenes de producto, carteles), por estilos (fotografía, cine, anime, acuarela, 3D, pixel art) y por temas.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-22-nano-banana-1000-prompts/biblioteca-prompts-nano-banana-pro-github.webp"
@@ -48,7 +54,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       caption="Repositorio de la biblioteca en GitHub, con los README traducidos (captura de octubre de 2026)."
     />
     <p>Dos avisos del propio repositorio: su licencia es CC BY 4.0, y los prompts están <strong>recogidos de la comunidad con fines educativos</strong> (retiran lo que alguien reclame como suyo). Si vas a usar una imagen en un trabajo comercial, adapta el prompt a lo tuyo en vez de copiar el de otra persona tal cual.</p>
-    <p>No hace falta guardarlos todos: busca la categoría más cercana a lo que necesitas, fíjate en cómo describe la escena y quédate con tres o cinco que puedas reutilizar.</p>
+    <p>No hace falta guardarlos todos: busca en la galería la categoría más cercana a lo que necesitas, fíjate en cómo describe la escena y quédate con tres o cinco que puedas reutilizar.</p>
 
     <h2>Las cinco piezas de un prompt de imagen</h2>
     <p>Cuando ninguna plantilla encaja, la guía oficial de Google para Nano Banana propone pensar en cinco cosas:</p>
@@ -73,7 +79,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Texto dentro de la imagen:</strong> escribe las palabras exactas entre comillas («Feliz cumpleaños») y describe el tipo de letra, por ejemplo «letra gruesa sin adornos» o «rótulo de neón en cursiva».</li>
       <li><strong>Otro idioma:</strong> puedes escribir el prompt en español e indicar el idioma del texto final; si necesitas una frase concreta en otro idioma, ponla traducida y entre comillas.</li>
       <li><strong>Formato:</strong> pide la proporción (4:3, 1:1 o 9:16) y para qué es: «fondo panorámico», «publicación vertical para redes».</li>
-      <li><strong>Varias opciones a la vez:</strong> «tres variaciones distintas del envase» o «cuatro paletas de color» para comparar de un vistazo.</li>
+      <li><strong>Varias opciones a la vez:</strong> «tres variaciones distintas de la maqueta de producto» o «cuatro paletas de color» para comparar de un vistazo.</li>
       <li><strong>El mismo personaje en varias imágenes:</strong> sube imágenes de referencia claras y dale a cada personaje u objeto un nombre en el prompt.</li>
     </ul>
 
@@ -86,14 +92,14 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Empieza con una sola plantilla y genera una primera versión. Después cambia una cosa cada vez (la luz, el encuadre, el fondo o el estilo) y guarda juntos el prompt y la imagen que te sirvan. Si cambias cinco cosas a la vez, no sabrás cuál produjo la mejora.</p>
 
     <h2>Nano Banana frente a Qwen-Image</h2>
-    <p>Según Google DeepMind, Nano Banana es la familia de modelos de imagen construida sobre Gemini: <strong>Nano Banana Pro</strong> (Gemini 3 Pro Image, la de más precisión y control), <strong>Nano Banana 2</strong> (Gemini 3.1 Flash Image) y <strong>Nano Banana 2 Lite</strong> (Gemini 3.1 Flash-Lite Image, la más rápida y barata). Se usan en la app de Gemini, en Google Pics, en Google AI Studio y en la API de Gemini, y generan y editan imágenes con instrucciones en lenguaje normal.</p>
-    <p>Qwen-Image es un modelo de 20.000 millones de parámetros del equipo Qwen, con pesos descargables bajo licencia Apache 2.0. Su blog oficial destaca que escribe bien el texto dentro de las imágenes, tanto en alfabetos como el nuestro como en chino, y que edita imágenes (cambiar el estilo, añadir o quitar objetos, retocar texto). Se puede probar en Qwen Chat, en la opción de generar imágenes.</p>
+    <p>Según Google DeepMind, Nano Banana es la familia de modelos de imagen construida sobre Gemini: <strong>Nano Banana 3</strong> (la más nueva; según Google, la mejor y más precisa), <strong>Nano Banana 2.1</strong> (una mejora de Nano Banana 2) y <strong>Nano Banana 2 Lite</strong> (la más rápida y barata). Nano Banana Pro y Nano Banana 2 siguen disponibles en la API. En la app de Gemini, usar Nano Banana 3 o editar imágenes es solo para mayores de 18 años. Se usan en la app de Gemini, en Google Pics (con un plan de pago de Google AI o de Workspace), en Google AI Studio y en la API de Gemini, y generan y editan imágenes con instrucciones en lenguaje normal.</p>
+    <p>Qwen-Image es la familia de modelos de imagen del equipo Qwen. <strong>Qwen-Image 3.0</strong> (julio de 2026) se prueba en Qwen Chat y, según su blog, escribe texto en 12 idiomas, español incluido. Si quieres descargar uno, <strong>Qwen-Image 2.1</strong> (septiembre de 2026) genera y edita imágenes, pero su licencia no permite el uso comercial sin permiso; el <strong>Qwen-Image original</strong>, de agosto de 2025 y 20.000 millones de parámetros, sí lo permite, con licencia Apache 2.0.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-22-nano-banana-1000-prompts/nano-banana-frente-qwen-image.webp"
-      alt="Comparativa de Nano Banana de Google, disponible en la app de Gemini, AI Studio y la API, frente a Qwen-Image, de 20.000 millones de parámetros con pesos bajo licencia Apache 2.0"
+      alt="Comparativa de Nano Banana de Google, disponible en la app de Gemini, AI Studio y la API, frente a Qwen-Image: la versión 3.0 en Qwen Chat, la 2.1 descargable para uso no comercial y la original con licencia Apache 2.0"
       width={1200}
-      height={634}
+      height={594}
     />
     <p>Para compararlos, usa el mismo objetivo y la misma referencia, y fíjate en cuatro cosas: si respeta el sujeto, si el texto se lee bien, si es fácil de editar y cuántos intentos te ha costado.</p>
 
@@ -101,13 +107,13 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Una biblioteca pública puede contener estilos, marcas o personajes que no debas usar en un trabajo comercial. Revisa derechos, privacidad y exactitud antes de publicar, y no subas fotos de otras personas sin su permiso solo porque la herramienta deje editarlas. Desconfía también de cualquier prompt que prometa el mismo resultado en todos los modelos: cada uno interpreta a su manera el orden y el nivel de detalle.</p>
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 2 de noviembre de 2026.</p>
+    <p>Consultadas el 22 de diciembre de 2026.</p>
     <ul>
       <li><a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts" target="_blank" rel="noopener noreferrer">YouMind-OpenLab/awesome-nano-banana-pro-prompts (GitHub)</a>: número de prompts, idiomas, categorías, licencia y aviso sobre el origen de los prompts.</li>
-      <li><a href="https://deepmind.google/models/gemini-image/" target="_blank" rel="noopener noreferrer">Google DeepMind: Gemini Image (Nano Banana)</a>: modelos de la familia y dónde se usan.</li>
-      <li><a href="https://deepmind.google/models/gemini-image/prompt-guide/" target="_blank" rel="noopener noreferrer">Google DeepMind: How to create effective image prompts with Nano Banana</a>: las cinco piezas del prompt, la edición y los trucos de texto, idioma, formato y personajes.</li>
-      <li><a href="https://huggingface.co/Qwen/Qwen-Image" target="_blank" rel="noopener noreferrer">Qwen-Image en Hugging Face</a>: tamaño, licencia y dónde probarlo.</li>
-      <li><a href="https://qwenlm.github.io/blog/qwen-image/" target="_blank" rel="noopener noreferrer">Blog de Qwen: Qwen-Image</a>: texto dentro de las imágenes y edición.</li>
+      <li><a href="https://deepmind.google/models/nano-banana/" target="_blank" rel="noopener noreferrer">Google DeepMind: Gemini Image (Nano Banana)</a>: modelos de la familia y dónde se usan. <a href="https://aistudio.google.com/docs/image-generation" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Gemini API: Nano Banana image generation</a>: qué modelos siguen en la API. <a href="https://support.google.com/gemini/answer/14286560?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Gemini: generar y editar imágenes</a>: edad mínima. <a href="https://support.google.com/docs/answer/17256710?hl=es" target="_blank" rel="noopener noreferrer">Ayuda de Google Pics</a>: planes.</li>
+      <li><a href="https://deepmind.google/models/nano-banana/prompt-guide/" target="_blank" rel="noopener noreferrer">Google DeepMind: How to create effective image prompts with Nano Banana</a>: las cinco piezas del prompt, la edición y los trucos de texto, idioma, formato y personajes.</li>
+      <li><a href="https://huggingface.co/Qwen/Qwen-Image" target="_blank" rel="noopener noreferrer">Qwen-Image</a> y <a href="https://huggingface.co/Qwen/Qwen-Image-2.1" target="_blank" rel="noopener noreferrer">Qwen-Image-2.1</a> en Hugging Face: tamaño y licencia.</li>
+      <li><a href="https://qwenlm.github.io/blog/qwen-image/" target="_blank" rel="noopener noreferrer">Blog de Qwen: Qwen-Image</a>, <a href="https://qwen.ai/blog?id=qwen-image-2.1" target="_blank" rel="noopener noreferrer">Qwen-Image-2.1</a> y <a href="https://qwen.ai/blog?id=qwen-image-3.0" target="_blank" rel="noopener noreferrer">Qwen-Image-3.0</a>: fechas, idiomas, edición y dónde probarlo.</li>
     </ul>
 
     <h2>Sigue leyendo</h2>
