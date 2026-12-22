@@ -515,5 +515,16 @@
     "etiqueta": "Android y iPhone",
     "fondo": "verde",
     "alt": "Logos de Google AI Edge Gallery, AnythingLLM y Locally AI, tres aplicaciones para usar IA en el móvil sin conexión"
+  },
+  "claude-o-gemini": {
+    "plantilla": "herramienta",
+    "logos": [
+      "claude",
+      "gemini"
+    ],
+    "gancho": "Cuál abrir *para cada tarea*",
+    "etiqueta": "Comparativa",
+    "fondo": "verde",
+    "alt": "Logos de Claude y Gemini, los dos asistentes de IA que compara la guía por tareas, precio y privacidad"
   }
 }
