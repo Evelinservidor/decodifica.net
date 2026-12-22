@@ -469,5 +469,17 @@
     "etiqueta": "Ayuda oficial",
     "fondo": "azul",
     "alt": "Logo de Gemini sobre fondo azul: guía para quitar Gemini de un móvil Android, del botón de encendido y de «Hey Google»"
+  },
+  "ordenador-para-ia-local": {
+    "plantilla": "herramienta",
+    "casillas": [
+      "8 GB: modelos pequeños",
+      "16 GB: para empezar bien",
+      "32 GB: modelos medianos"
+    ],
+    "gancho": "¿Tu PC *puede* con la IA?",
+    "etiqueta": "Sin internet",
+    "fondo": "verde",
+    "alt": "Tarjeta con tres casillas: 8 GB, modelos pequeños; 16 GB, para empezar bien; 32 GB, modelos medianos"
   }
 }

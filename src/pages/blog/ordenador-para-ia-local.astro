@@ -1,0 +1,233 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Qué ordenador necesitas para usar IA local sin internet";
+const description = "Portátil de 8 o 16 GB, PC con tarjeta gráfica o Mac: qué modelos de IA te caben, con las cifras oficiales de Google, OpenAI, LM Studio y Ollama.";
+const pubDate = "2026-12-22";
+const modifiedDate = "2026-12-22";
+const readingTime = "9 min";
+const tema = "local";
+const tags = ["qué ordenador necesito para ia local", "requisitos ia local", "ram para ia local", "tarjeta gráfica ia", "npu", "copilot+ pc", "mac ia local", "laptop ia local"];
+const pillar = "tips-productividad";
+const pillarLabel = "Pilar 2: Tips productividad";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/ordenador-para-ia-local.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://lmstudio.ai/docs/app/system-requirements",
+    "https://lmstudio.ai/docs/app/basics/download-model",
+    "https://lmstudio.ai/docs/cli/local-models/load",
+    "https://lmstudio.ai/models/gemma-4",
+    "https://lmstudio.ai/models/qwen3.5",
+    "https://lmstudio.ai/models/gpt-oss",
+    "https://lmstudio.ai/models/qwen4",
+    "https://gemma.ai/models/gemma-4/",
+    "https://openai.com/index/introducing-gpt-oss/",
+    "https://ollama.com/library/gemma4/tags",
+    "https://ollama.com/library/qwen3.5/tags",
+    "https://ollama.com/library/gpt-oss/tags",
+    "https://ollama.com/library/qwen4/tags",
+    "https://ollama.com/download",
+    "https://docs.ollama.com/gpu",
+    "https://docs.ollama.com/windows",
+    "https://docs.ollama.com/macos",
+    "https://docs.ollama.com/faq",
+    "https://docs.ollama.com/context-length",
+    "https://www.microsoft.com/es-es/windows/windows-11-specifications",
+    "https://support.microsoft.com/es-es/windows/experience/find-information-about-your-windows-device",
+    "https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/",
+    "https://www.amd.com/en/blogs/2025/faqs-amd-variable-graphics-memory-vram-ai-model-sizes-quantization-mcp-more.html",
+    "https://support.apple.com/es-es/guide/mac-help/syspr35536/mac",
+    "https://support.apple.com/es-es/108317",
+    "https://www.apple.com/es/macbook-neo/specs/",
+    "https://www.apple.com/mx/macbook-neo/specs/",
+  ]}
+>
+  <Articulo slug="ordenador-para-ia-local">
+
+    <p><strong>En resumen:</strong> para usar IA sin internet basta un ordenador normal con <strong>16 GB de memoria RAM</strong>, que es lo que recomienda LM Studio. Con 8 GB también se puede, pero solo con modelos pequeños. La tarjeta gráfica no es obligatoria: sirve para que vaya más rápido, y lo que cuenta es su memoria. En un Mac con chip M, la memoria es una sola y hace las dos funciones. Si aún no sabes qué programa usar, empieza por la <a href="/blog/ia-local-sin-internet/">guía de IA local sin internet</a>.</p>
+
+    <p>Busca abajo tu caso. Las cifras son las que publican Google, OpenAI, LM Studio y Ollama, consultadas el 22 de diciembre de 2026, y valen igual en España y en Latinoamérica (donde dice «ordenador» o «portátil», lee «computadora» o «laptop»).</p>
+    <p>Una aclaración para leer los nombres: la <strong>«B»</strong> de «4B» o «12B» <strong>no son GB</strong>. Indica el tamaño del modelo en miles de millones de parámetros, los números que guarda por dentro. Cuanto más grande, más memoria pide.</p>
+
+    <h2>Primero, mira qué tienes</h2>
+    <ul>
+      <li><strong>Windows:</strong> clic derecho en Inicio, <strong>Configuración &gt; Sistema &gt; Acerca de</strong>. Ahí sale la RAM instalada.</li>
+      <li><strong>Tarjeta gráfica, en Windows:</strong> abre el Administrador de tareas, pestaña <strong>Rendimiento</strong>, y elige la GPU. Apunta la memoria <strong>dedicada</strong>, no la compartida: la compartida es la misma RAM de antes, contada otra vez. «GPU» es la tarjeta gráfica.</li>
+      <li><strong>Mac:</strong> menú Apple &gt; <strong>Acerca de este Mac</strong>. Apunta el chip y la memoria.</li>
+    </ul>
+
+    <p><strong>Cuándo decimos que un modelo «cabe»:</strong> miramos la cifra de LM Studio y la más baja de Ollama, nos quedamos con la mayor de las dos y dejamos libres 4 GB de RAM para el sistema, o 1 GB en la gráfica. Ese margen es una regla prudente de Decodifica, no una cifra oficial. La excepción es Qwen 4, que ocupa mucho menos en LM Studio que en Ollama: lo avisamos cada vez.</p>
+
+    <FiguraArticulo
+      src="/img/blog/ordenador-para-ia-local/que-cabe-segun-memoria.webp"
+      alt="Cuadro con los modelos de IA que caben según la memoria: con 8 GB de RAM, Qwen 3.5 4B; con 16 GB, Gemma 4 12B y Qwen 3.5 9B; con 24 GB, gpt-oss 20B, Gemma 4 31B y Qwen 3.5 27B; con 32 GB, Qwen 3.5 35B, Gemma 4 31B y Qwen 4 en LM Studio; con gráfica de 8 GB, Gemma 4 E4B y Qwen 3.5 9B muy justo; con gráfica de 16 GB, gpt-oss 20B y Gemma 4 12B"
+      width={1200}
+      height={754}
+      caption="Lo más grande que cabe de cada familia, con el margen explicado arriba."
+    />
+
+    <h2>«Tengo un portátil con 8 GB»</h2>
+    <p>Puedes usar IA local, con modelos pequeños y conversaciones cortas. Empieza por <strong>Qwen 3.5 de 4B</strong>: LM Studio le pone un mínimo de 4 GB. Si va justo, baja a la de 2B, con un mínimo de 2 GB. <strong>Gemma 4 E2B</strong> pide 4 GB en LM Studio, pero Ollama da al menos 4,6 GB: no llega con nuestro margen, así que déjalo para después.</p>
+    <p>Cierra el navegador antes de abrir el modelo. LM Studio solo habla de equipos de 8 GB en su apartado de Mac (aconseja «modelos más pequeños» y conversaciones no muy largas); en Windows recomienda al menos 16 GB.</p>
+
+    <h2>«Tengo un portátil normal con 16 GB, sin tarjeta gráfica»</h2>
+    <p>Es el punto de partida recomendado. Te caben <strong>Gemma 4 E4B</strong> (6 GB de mínimo en LM Studio), <strong>Qwen 3.5 de 9B</strong> (7 GB) y <strong>Gemma 4 12B</strong> (7 GB). Que quepan no significa que vayan rápido: sin gráfica trabaja el procesador, y Ollama avisa de que los modelos grandes son lentos sin una gráfica potente. Prueba primero el pequeño y sube solo si sus respuestas no te sirven.</p>
+    <p><strong>¿Y gpt-oss 20B, el modelo abierto de OpenAI?</strong> OpenAI dice que le bastan 16 GB de memoria y LM Studio pone un mínimo de 12 GB, pero Ollama da 14 GB solo para el modelo. En un equipo con 16 GB en total queda muy poco para el sistema y lo que tengas abierto: no cuentes con él. Con 24 GB, o con una gráfica de 16 GB, ya cabe.</p>
+    <p><strong>Si el PC tiene años:</strong> en Windows, LM Studio exige que el procesador (Intel o AMD) tenga unas instrucciones llamadas AVX2. Búscalas en la ficha de tu procesador, en la web del fabricante, antes de instalarlo.</p>
+
+    <h2>«Tengo un PC con tarjeta gráfica»</h2>
+    <p>Aquí manda la <strong>memoria dedicada de la gráfica</strong> (VRAM). Si el modelo cabe entero en ella, todo el trabajo lo hace la gráfica. Si no cabe, Ollama lo reparte con la RAM: funciona, pero pierde velocidad.</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Memoria de la gráfica</th><th>Lo más grande que cabe entero</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>4 GB</td><td>Qwen 3.5 2B</td></tr>
+          <tr><td>8 GB</td><td>Gemma 4 E4B o Qwen 3.5 9B, este muy justo</td></tr>
+          <tr><td>12 GB</td><td>Gemma 4 12B</td></tr>
+          <tr><td>16 GB</td><td>gpt-oss 20B</td></tr>
+          <tr><td>24 GB</td><td>Gemma 4 31B, Qwen 3.5 35B o Qwen 4 (este, solo en LM Studio); los dos últimos, muy justos</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>LM Studio recomienda en Windows una gráfica con al menos 4 GB. Ollama publica la lista de gráficas compatibles: en NVIDIA llega hasta modelos tan antiguos como la GTX 750, con el controlador (el programa de la tarjeta) actualizado. Otras AMD e Intel que no están en la lista también pueden funcionar en Windows, normalmente sin instalar nada más.</p>
+    <p>Para comprobar dónde está trabajando, abre la terminal (la ventana de órdenes del sistema) y, con el modelo en marcha, escribe <code>ollama ps</code>: «100% GPU» quiere decir que está entero en la gráfica.</p>
+
+    <h2>«Tengo un Mac»</h2>
+    <ul>
+      <li><strong>Chip M1 o posterior:</strong> Ollama usa el procesador y la gráfica del chip. LM Studio nombra del M1 al M4, pide macOS 14 o posterior y recomienda 16 GB. Lo que te cabe es lo del cuadro del principio, en la fila de tu memoria. En Ollama, las versiones para Mac (llevan «mlx» en el nombre) de Gemma 4 E2B y E4B ocupan más: 7,5 y 9,5 GB.</li>
+      <li><strong>MacBook Neo:</strong> lleva 8 GB de memoria, en España y en México, así que es el caso de los 8 GB. Además, su chip es un A18 Pro, no uno de la serie M, y ni Ollama ni LM Studio lo nombran en sus requisitos. Si ya lo tienes, instala el programa y prueba con un modelo de 2B antes de contar con él.</li>
+      <li><strong>Mac con procesador Intel:</strong> LM Studio no funciona. Ollama sí, con macOS 14 o posterior, pero solo con el procesador.</li>
+    </ul>
+
+    <h2>«Tengo 24 GB, 32 GB o más»</h2>
+    <p>Aquí entran modelos bastante mayores:</p>
+    <ul>
+      <li><strong>Con 24 GB:</strong> gpt-oss 20B, Gemma 4 26B (16 GB de mínimo en LM Studio), Qwen 3.5 27B (17 GB) y Gemma 4 31B (19 GB), este muy justo.</li>
+      <li><strong>Con 32 GB:</strong> además, Qwen 3.5 35B (21 GB) y <a href="/blog/qwen-4-en-tu-ordenador/">Qwen 4</a> en LM Studio (22 GB).</li>
+      <li><strong>Con 48 GB:</strong> también Qwen 4 en Ollama, que ocupa 37 GB.</li>
+    </ul>
+    <p>El hermano mayor de OpenAI, gpt-oss 120B, ya es otra liga: OpenAI habla de 80 GB.</p>
+    <p>Una trampa frecuente: Gemma 4 26B se anuncia como un modelo que solo activa 4.000 millones de parámetros a la vez. Google aclara que, aun así, hay que cargar en memoria los 26.000 millones. Mira siempre los GB, no los parámetros «activos».</p>
+
+    <h2>Si estás eligiendo ordenador</h2>
+    <p>Cinco cosas que mirar en la ficha, por orden de importancia para esto:</p>
+    <ol>
+      <li><strong>La RAM.</strong> 16 GB para empezar; 24 o 32 GB si quieres los modelos medianos.</li>
+      <li><strong>Si se puede ampliar.</strong> No siempre se puede. Apple lo avisa, por ejemplo, en el iMac de 24 pulgadas: la memoria va integrada con el chip y solo se elige al comprarlo. En un PC, búscalo en la web del fabricante con el modelo exacto.</li>
+      <li><strong>La memoria dedicada de la gráfica</strong>, si lleva una. Ese número importa más que el nombre de la tarjeta para saber qué modelos caben.</li>
+      <li><strong>El disco.</strong> Ollama ocupa al menos 4 GB en Windows y cada modelo se suma aparte: Gemma 4 12B figura con 7,7 GB. Su documentación avisa de que los modelos pueden sumar de decenas a cientos de GB, así que cuenta con ello si el disco es de 256 GB.</li>
+      <li><strong>La etiqueta «IA», la última.</strong> Lo explicamos ahora.</li>
+    </ol>
+
+    <h3>Qué te asegura la etiqueta «Copilot+ PC»</h3>
+    <p>Microsoft exige tres cosas para ponerla: al menos 16 GB de RAM, 256 GB de disco y una <strong>NPU</strong> (un componente dedicado a tareas de IA) de más de 40 TOPS, la medida de su potencia. La RAM te sirve seguro. La NPU acelera funciones de Windows, muchas de las cuales trabajan sin internet una vez descargadas.</p>
+    <p>Pero no la elijas pensando en chatear con Gemma o Qwen: en la documentación de Ollama y de LM Studio, leída el 22 de diciembre de 2026, la NPU no aparece. Hablan de procesador, de tarjeta gráfica y de memoria.</p>
+    <Caja tipo="nota">¿Un portátil con Windows y procesador ARM? LM Studio nombra como compatible el Snapdragon X Elite. Si el tuyo es otro Snapdragon, pruébalo antes de contar con él.</Caja>
+
+    <h2 id="cifras-oficiales">Las cifras oficiales de cada modelo</h2>
+    <p>No hay un único número por modelo, porque cada empresa cuenta una cosa distinta. Aquí están las tres. Las de Google son para la versión comprimida a 4 bits, que pierde algo de calidad a cambio de ocupar mucho menos:</p>
+    <div>
+      <table>
+        <thead>
+          <tr><th>Modelo</th><th>Mínimo según LM Studio</th><th>Cifra en Ollama</th><th>Lo que dice su creador</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Qwen 3.5 2B</td><td>2 GB</td><td>2,7-3,1 GB</td><td>—</td></tr>
+          <tr><td>Qwen 3.5 4B</td><td>4 GB</td><td>3,3-4 GB</td><td>—</td></tr>
+          <tr><td>Gemma 4 E2B</td><td>4 GB</td><td>4,6-7,5 GB</td><td>2,9 GB</td></tr>
+          <tr><td>Gemma 4 E4B</td><td>6 GB</td><td>6,6-9,5 GB</td><td>4,5 GB</td></tr>
+          <tr><td>Qwen 3.5 9B</td><td>7 GB</td><td>6,6-7,6 GB</td><td>—</td></tr>
+          <tr><td>Gemma 4 12B</td><td>7 GB</td><td>7,7-8 GB</td><td>6,7 GB</td></tr>
+          <tr><td>gpt-oss 20B</td><td>12 GB</td><td>14 GB</td><td>16 GB</td></tr>
+          <tr><td>Gemma 4 26B</td><td>16 GB</td><td>16-19 GB</td><td>14,4 GB</td></tr>
+          <tr><td>Qwen 3.5 27B</td><td>17 GB</td><td>17-20 GB</td><td>—</td></tr>
+          <tr><td>Gemma 4 31B</td><td>19 GB</td><td>19-20 GB</td><td>17,5 GB</td></tr>
+          <tr><td>Qwen 3.5 35B</td><td>21 GB</td><td>22 GB</td><td>—</td></tr>
+          <tr><td>Qwen 4 35B</td><td>22 GB</td><td>37 GB</td><td>—</td></tr>
+          <tr><td>gpt-oss 120B</td><td>65 GB</td><td>65 GB</td><td>80 GB</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ollama da un rango cuando hay varias versiones del mismo tamaño. El guion indica que no damos cifra del creador. Tómalas como el <strong>suelo</strong>, no como lo que debe tener tu ordenador. Google avisa de que su tabla no incluye ni el programa ni el <strong>contexto</strong> (el texto que el modelo tiene presente: tu conversación, el documento que le pasas), y el contexto pide más memoria cuanto más largo es. Por eso conviene dejar unos GB libres.</p>
+    <FiguraArticulo
+      src="/img/blog/ordenador-para-ia-local/memoria-gemma-4-google.webp"
+      alt="Captura de la tabla oficial de Google con la memoria aproximada que pide cada tamaño de Gemma 4: a 4 bits, 2,9 GB el E2B, 4,5 GB el E4B, 6,7 GB el 12B, 14,4 GB el 26B y 17,5 GB el 31B"
+      width={1200}
+      height={698}
+      caption="La tabla de memoria de Gemma 4 en gemma.ai (22 de diciembre de 2026). La columna que te interesa es «Q4_0 (4-bit)»."
+    />
+
+    <h2>Cómo comprobarlo antes de descargar nada</h2>
+    <ol>
+      <li><strong>Pon tus datos en la calculadora.</strong> En <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a> eliges tu memoria y tu gráfica y te sale la lista completa, con más familias que aquí. Es más prudente que esta guía, porque usa la cifra más alta de Ollama: con una gráfica de 4 u 8 GB te propondrá modelos más pequeños que los de nuestra tabla.</li>
+      <li><strong>Mira la ficha del modelo.</strong> En lmstudio.ai, el dato se llama «Minimum system memory».</li>
+      <li><strong>Elige una versión de 4 bits</strong> (en el nombre pone Q4) o más. Es el consejo de LM Studio si tu equipo puede con ella.</li>
+      <li><strong>Empieza por el pequeño.</strong> Descargarlo es gratis, y así ves a qué velocidad responde en tu equipo.</li>
+    </ol>
+    <FiguraArticulo
+      src="/img/blog/ordenador-para-ia-local/memoria-minima-lm-studio.webp"
+      alt="Captura de la ficha de Gemma 4 12B en la web de LM Studio: en la columna izquierda, el dato «Minimum system memory» marca 7 GB"
+      width={1200}
+      height={791}
+      caption="Abajo a la izquierda, la memoria mínima de Gemma 4 12B en su ficha de lmstudio.ai (22 de diciembre de 2026)."
+    />
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Puedo usar IA local sin tarjeta gráfica?",
+          a: "Sí. El modelo trabaja con el procesador y la memoria RAM. Va más lento, sobre todo con modelos grandes, así que empieza por uno pequeño, como Qwen 3.5 de 4B.",
+        },
+        {
+          q: "¿Cuánta RAM hace falta para IA local?",
+          a: "LM Studio recomienda 16 GB o más. Con 8 GB se pueden usar modelos pequeños, de 2B o 4B. Con 24 o 32 GB ya caben modelos medianos, como Gemma 4 26B o Qwen 3.5 27B.",
+        },
+        {
+          q: "¿Sirve la «memoria de GPU compartida» que enseña Windows?",
+          a: "No es memoria de más: es parte de la RAM que ya tienes, prestada a la gráfica. Para saber qué modelo cabe en la tarjeta, mira la memoria dedicada.",
+        },
+        {
+          q: "¿Necesito un ordenador con NPU o un Copilot+ PC?",
+          a: "No para Ollama ni LM Studio: su documentación no nombra la NPU (consultada el 22 de diciembre de 2026). Sí la usan funciones propias de Windows. Lo que más te ayuda de un Copilot+ PC es que trae al menos 16 GB de RAM.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 22 de diciembre de 2026.</p>
+    <ul>
+      <li>LM Studio: <a href="https://lmstudio.ai/docs/app/system-requirements" target="_blank" rel="noopener noreferrer">requisitos del sistema</a>, <a href="https://lmstudio.ai/docs/app/basics/download-model" target="_blank" rel="noopener noreferrer">qué versión descargar</a> y las fichas de <a href="https://lmstudio.ai/models/gemma-4" target="_blank" rel="noopener noreferrer">Gemma 4</a>, <a href="https://lmstudio.ai/models/qwen3.5" target="_blank" rel="noopener noreferrer">Qwen 3.5</a>, <a href="https://lmstudio.ai/models/gpt-oss" target="_blank" rel="noopener noreferrer">gpt-oss</a> y <a href="https://lmstudio.ai/models/qwen4" target="_blank" rel="noopener noreferrer">Qwen 4</a> (la memoria mínima sale al entrar en cada tamaño).</li>
+      <li><a href="https://gemma.ai/models/gemma-4/" target="_blank" rel="noopener noreferrer">Google: Gemma 4, memoria que pide cada tamaño</a> y qué no incluye la cifra.</li>
+      <li><a href="https://openai.com/index/introducing-gpt-oss/" target="_blank" rel="noopener noreferrer">OpenAI: presentación de gpt-oss</a>: 16 GB para el modelo de 20B y 80 GB para el de 120B.</li>
+      <li>Biblioteca de Ollama: <a href="https://ollama.com/library/gemma4/tags" target="_blank" rel="noopener noreferrer">gemma4</a>, <a href="https://ollama.com/library/qwen3.5/tags" target="_blank" rel="noopener noreferrer">qwen3.5</a>, <a href="https://ollama.com/library/gpt-oss/tags" target="_blank" rel="noopener noreferrer">gpt-oss</a> y <a href="https://ollama.com/library/qwen4/tags" target="_blank" rel="noopener noreferrer">qwen4</a>.</li>
+      <li>Ollama: <a href="https://docs.ollama.com/gpu" target="_blank" rel="noopener noreferrer">gráficas compatibles</a>, <a href="https://docs.ollama.com/windows" target="_blank" rel="noopener noreferrer">Windows</a>, <a href="https://docs.ollama.com/macos" target="_blank" rel="noopener noreferrer">macOS</a>, <a href="https://docs.ollama.com/faq" target="_blank" rel="noopener noreferrer">cómo saber si usa la gráfica</a>, <a href="https://docs.ollama.com/context-length" target="_blank" rel="noopener noreferrer">contexto y memoria</a> y <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">aviso sobre los modelos grandes sin GPU</a>.</li>
+      <li>Microsoft: <a href="https://www.microsoft.com/es-es/windows/windows-11-specifications" target="_blank" rel="noopener noreferrer">requisitos de los Copilot+ PC</a>, <a href="https://support.microsoft.com/es-es/windows/experience/find-information-about-your-windows-device" target="_blank" rel="noopener noreferrer">dónde ver la RAM instalada</a> y <a href="https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/" target="_blank" rel="noopener noreferrer">memoria dedicada y compartida en el Administrador de tareas</a> (artículo de 2017). <a href="https://www.amd.com/en/blogs/2025/faqs-amd-variable-graphics-memory-vram-ai-model-sizes-quantization-mcp-more.html" target="_blank" rel="noopener noreferrer">AMD</a> explica lo mismo en 2025.</li>
+      <li>Apple: <a href="https://support.apple.com/es-es/guide/mac-help/syspr35536/mac" target="_blank" rel="noopener noreferrer">Acerca de este Mac</a>, <a href="https://support.apple.com/es-es/108317" target="_blank" rel="noopener noreferrer">memoria del iMac</a> y ficha del MacBook Neo en <a href="https://www.apple.com/es/macbook-neo/specs/" target="_blank" rel="noopener noreferrer">España</a> y <a href="https://www.apple.com/mx/macbook-neo/specs/" target="_blank" rel="noopener noreferrer">México</a>.</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-local-sin-internet/">IA local: cómo usar IA en tu PC sin internet</a>, la guía principal: qué se puede hacer y los primeros pasos.</li>
+      <li><a href="/blog/ollama-o-lm-studio/">Ollama vs LM Studio</a>: cuál instalar en el ordenador que tienes.</li>
+      <li><a href="/herramientas/ia-local-mi-ordenador/">Calculadora de IA local</a>: qué modelos caben en tu equipo.</li>
+    </ul>
+
+  </Articulo>
+
+</BaseLayout>
