@@ -4,16 +4,35 @@ import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
+import { siteConfig } from '../../lib/site-config';
+import { DIAS_CADUCA, caducada, cifras, filas, grupos, nombreDonde, nombreVeredicto, ultimaComprobacion } from '../../data/ia-en-aplicaciones';
+import type { Donde, Veredicto } from '../../data/ia-en-aplicaciones';
 
 const title = "Cómo quitar la IA de WhatsApp, Google y Gmail";
-const description = "Qué IA se puede apagar de verdad en WhatsApp, Gmail, Google, Chrome, Android, Pinterest y DuckDuckGo, con los pasos de la ayuda oficial y lo que no se puede.";
+const description = "Busca tu aplicación y mira si su IA se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre España y Latinoamérica.";
 const pubDate = "2026-11-23";
-const modifiedDate = "2026-12-14";
-const readingTime = "9 min";
+const modifiedDate = "2026-12-22";
+const readingTime = "16 min";
 const tema = "oficina";
-const tags = ["quitar la ia", "como quitar la ia de whatsapp", "desactivar meta ai whatsapp", "quitar muse de whatsapp", "desactivar ia de google", "quitar gemini de gmail", "quitar gemini de chrome"];
+const tags = ["quitar la ia", "como quitar la ia de whatsapp", "desactivar meta ai whatsapp", "quitar muse de whatsapp", "desactivar ia de google", "quitar gemini de gmail", "quitar gemini de chrome", "quitar ia de las aplicaciones", "desactivar apple intelligence", "desactivar galaxy ai", "desactivar copilot"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
+
+// La tabla, la cifra y las fechas salen de src/data/ia-en-aplicaciones.ts.
+const c = cifras();
+const fechaCorta = (iso: string) => iso.split('-').reverse().map(Number).join('-');
+const fechaLarga = (iso: string) => new Date(iso).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const revisada = fechaLarga(ultimaComprobacion);
+const veredictos: { id: Veredicto; texto: string }[] = [
+  { id: 'si', texto: 'Sí' },
+  { id: 'a-medias', texto: 'A medias' },
+  { id: 'no', texto: 'No' },
+  { id: 'sin-confirmar', texto: 'Sin confirmar' },
+];
+const cuantas = (v: Veredicto) => filas.filter((f) => f.veredicto === v).length;
+const lugares = Object.keys(nombreDonde) as Donde[];
+const citasTabla = filas.flatMap((f) => f.fuentes.map((x) => x.url));
+const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 ---
 
 <BaseLayout
@@ -25,7 +44,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
   modifiedDate={modifiedDate}
   section={pillarLabel}
   keywords={tags}
-  citations={[
+  citations={citas([
     "https://faq.whatsapp.com/2257017191175152/",
     "https://faq.whatsapp.com/666767195111959/",
     "https://faq.whatsapp.com/757041863725594/",
@@ -48,35 +67,63 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://help.pinterest.com/es/article/see-fewer-ai-pins",
     "https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results",
     "https://noai.duckduckgo.com/",
-  ]}
+    "https://support.google.com/chrome/answer/16961953?hl=es",
+    "https://help.pinterest.com/es/article/tune-your-home-feed",
+  ])}
 >
   <Articulo slug="como-quitar-la-ia">
 
-    <p><strong>En resumen:</strong> según la ayuda oficial de cada empresa (comprobada de nuevo el 14 de diciembre de 2026), <strong>se puede apagar</strong> Gemini en Gmail, el botón de Gemini en Chrome (que aún no llega a España), Gemini como asistente de Android y los resúmenes de WhatsApp; <strong>Muse</strong>, el agente de Meta, se desconecta de WhatsApp si lo habías activado; DuckDuckGo tiene una versión sin IA. <strong>Solo se puede reducir</strong> la IA de Pinterest y esquivar los resúmenes de Google con el filtro «Web» en cada búsqueda. Y <strong>no hay ningún ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni las «Vistas creadas con IA» de Google: lo que sí puedes es no usarlas y borrar lo que les hayas escrito.</p>
+    <p><strong>En resumen:</strong> depende de la aplicación. <strong>Se puede apagar</strong> Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; <strong>solo una parte</strong> en el iPhone, en los Samsung, en Word y Excel o en Chrome; y <strong>no hay ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. <strong>Muse</strong>, si lo activaste, se desconecta de WhatsApp, pero su icono se queda. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.</p>
 
+    {c.total > 0 && <p class="cifra"><strong class="cifra-numero">{c.si} de {c.total}</strong> <span>De {c.total} funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo {c.si} tienen un ajuste oficial para apagarlas o quitarlas. Otras {c.aMedias} se quedan a medias, {c.no} no se pueden quitar y {c.sinConfirmar} están sin confirmar ({revisada}). <a href="#como-lo-comprobamos">Cómo lo contamos</a>.</span></p>}
 
     <h2>¿Qué IA se puede quitar? La tabla</h2>
-    <div>
-      <table>
-        <thead>
-          <tr><th>Aplicación</th><th>¿Se puede quitar?</th><th>Qué hay</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Meta AI en WhatsApp</td><td><strong>No</strong></td><td>No usarla, borrar sus chats, quitarla de los grupos que administras y apagar los resúmenes y la ayuda para escribir</td></tr>
-          <tr><td>Muse en WhatsApp</td><td><strong>Sí</strong>, si te registraste</td><td>Desconectarlo y borrar su chat; lo que sabe de ti, con «Restablecer Muse» (<a href="/blog/quitar-muse-whatsapp/">pasos</a>). La ayuda no trae ningún ajuste para ocultar su icono</td></tr>
-          <tr><td>Meta AI en Instagram</td><td><strong>No hay instrucciones oficiales</strong></td><td>No abrir sus chats</td></tr>
-          <tr><td>Gemini en Gmail</td><td><strong>Sí</strong></td><td>Ajuste «Funciones inteligentes de Google Workspace» (quita también otras funciones)</td></tr>
-          <tr><td>Vistas creadas con IA (Google)</td><td><strong>No</strong></td><td>Filtro «Web» después de cada búsqueda</td></tr>
-          <tr><td>Modo IA (Google)</td><td><strong>Solo no usarlo</strong></td><td>Es un botón aparte; se puede borrar su historial</td></tr>
-          <tr><td>Gemini en Chrome</td><td><strong>Sí, casi todo</strong></td><td>Quitar el botón y los atajos, y apagar sus permisos (no está en España ni en el resto de la UE)</td></tr>
-          <tr><td>Gemini en Android</td><td><strong>Sí</strong></td><td>Elegir otro asistente o ninguno (ya no se puede volver al Asistente de Google)</td></tr>
-          <tr><td>Pinterest</td><td><strong>Solo reducir</strong></td><td>«Ver menos» Pines de IA</td></tr>
-          <tr><td>DuckDuckGo</td><td><strong>Sí</strong></td><td>noai.duckduckgo.com o el filtro de imágenes de IA</td></tr>
-        </tbody>
-      </table>
+
+    <noscript set:html={'<style>.filtros-ia{display:none}</style>'} />
+    <div class="filtros-ia" id="filtros-ia" role="search" aria-label="Buscar en la tabla">
+      <label class="filtro-buscar" for="buscar-ia">Busca tu aplicación
+        <input type="search" id="buscar-ia" placeholder="WhatsApp, Copilot, Alexa…" autocomplete="off" aria-controls="tabla-ia" />
+      </label>
+      <div class="filtro" role="group" aria-label="¿Se puede quitar?">
+        <span class="filtro-nombre" aria-hidden="true">¿Se puede quitar?</span>
+        {veredictos.map((v) => <button type="button" class="chip" data-filtro="veredicto" data-valor={v.id} aria-pressed="false">{v.texto} ({cuantas(v.id)})</button>)}
+      </div>
+      <div class="filtro" role="group" aria-label="Dónde la usas">
+        <span class="filtro-nombre" aria-hidden="true">Dónde la usas</span>
+        {lugares.map((d) => <button type="button" class="chip" data-filtro="donde" data-valor={d} aria-pressed="false">{nombreDonde[d]}</button>)}
+      </div>
+      <div class="filtro" role="group" aria-label="Dónde vives">
+        <span class="filtro-nombre" aria-hidden="true">Dónde vives</span>
+        <button type="button" class="chip" data-filtro="zona" data-valor="espana" aria-pressed="false">España</button>
+        <button type="button" class="chip" data-filtro="zona" data-valor="latam" aria-pressed="false">Latinoamérica</button>
+      </div>
+      <p class="filtro-estado"><span id="estado-ia" role="status">{filas.length} filas</span> <button type="button" id="limpiar-ia" class="filtro-limpiar" hidden>Quitar filtros</button></p>
     </div>
 
-    <FiguraArticulo src="/img/blog/como-quitar-la-ia/que-se-puede-apagar.webp" alt="Esquema en tres columnas: se puede apagar (Gemini en Gmail, Chrome, que aún no está en España, y Android, resúmenes de WhatsApp, Muse en WhatsApp si te registraste, DuckDuckGo), solo reducir u ocultar (Pinterest, resúmenes de Google con el filtro Web, Modo IA) y no se puede (Meta AI en WhatsApp, donde solo se puede no usarla, borrar sus chats y sacarla de tus grupos; Meta AI en Instagram; Vistas creadas con IA de Google)" width={1200} height={968} caption="Resumen de la ayuda oficial de cada empresa, consultada el 23 de noviembre de 2026 y comprobada de nuevo el 14 de diciembre." />
+    <div class="directorio">
+      <table id="tabla-ia" role="table">
+        <caption class="sr-only">La IA en tus aplicaciones: si se puede quitar, cómo, y qué cambia entre España y Latinoamérica</caption>
+        <thead role="rowgroup">
+          <tr role="row"><th role="columnheader" scope="col">Aplicación e IA</th><th role="columnheader" scope="col">¿Se quita?</th><th role="columnheader" scope="col">Cómo, y qué queda</th><th role="columnheader" scope="col">País y fuente</th></tr>
+        </thead>
+        {grupos.map((g) => (
+          <tbody role="rowgroup" data-grupo>
+            <tr role="row" class="grupo" id={g.id}><th role="rowheader" colspan="4" scope="rowgroup">{g.nombre}</th></tr>
+            {g.filas.map((f) => (
+              <tr role="row" class="fila" id={f.id} data-veredicto={f.veredicto} data-donde={f.donde.join(' ')} data-espana={f.espana} data-latam={f.latam} data-alias={f.alias}>
+                <th role="rowheader" scope="row"><a class="fila-app" href={`#${f.id}`} title="Enlace directo a esta fila">{f.app}</a> <span class="fila-ia">{f.ia}</span></th>
+                <td role="cell" class="fila-veredicto"><span class={`veredicto veredicto-${f.veredicto}`}>{nombreVeredicto[f.veredicto]}</span></td>
+                <td role="cell"><span set:html={f.como} />{f.queda && <span class="fila-queda">{f.queda}</span>}{f.mas && <a class="fila-mas" href={f.mas.href}>{f.mas.texto}</a>}</td>
+                <td role="cell" class="fila-pais">{f.zonas && <span class="fila-zonas">{f.zonas}</span>}<span class="fila-fuente">{f.fuentes.map((x, i) => <>{i > 0 && ' · '}<a href={x.url} target="_blank" rel="noopener">{x.nombre}</a></>)}{f.fuentes.length > 0 && '. '}{caducada(f) ? <strong>Pendiente de volver a comprobar (última vez, el {fechaCorta(f.comprobado)}).</strong> : f.fuentes.length > 0 ? <>Comprobado el <span class="fila-fecha">{fechaCorta(f.comprobado)}</span>.</> : <>Buscada el {fechaCorta(f.comprobado)}.</>}</span></td>
+              </tr>
+            ))}
+          </tbody>
+        ))}
+      </table>
+      <p id="vacio-ia" class="filtro-vacio" hidden>Ninguna fila cumple todo eso. Quita algún filtro o <a href="#falta-tu-aplicacion">dinos qué aplicación falta</a>.</p>
+    </div>
+
+    <FiguraArticulo src="/img/blog/como-quitar-la-ia/que-se-puede-apagar.webp" alt="Esquema en tres columnas. Se puede quitar: Gemini en el móvil Android, Gemini en Gmail y Drive, la aplicación Copilot de Windows, Siri en el iPhone, la IA de Firefox, DuckDuckGo y Brave Search, y Alexa+ en acceso anticipado. Solo a medias: Muse en WhatsApp, Apple Intelligence en el iPhone, Galaxy AI en los Samsung, Copilot en Word y Excel, Gemini en Chrome, Pinterest y el doblaje de YouTube. No se puede: Meta AI en WhatsApp e Instagram, Vistas creadas con IA y Modo IA de Google, Gemini para Home una vez activado y el asistente de la tienda de Amazon" width={1200} height={784} caption="Las más usadas de la tabla, según la ayuda oficial de cada empresa consultada el 22 de diciembre de 2026." />
 
     <h2>WhatsApp: Meta AI no se puede quitar, pero sí apartar</h2>
     <p>La ayuda de WhatsApp presenta Meta AI como «un servicio opcional de Meta» y explica cómo usarla (el círculo de colores de la pestaña Chats, preguntarle desde la búsqueda o mencionar a @Meta AI en un grupo), pero <strong>no describe ningún ajuste para quitarla</strong> de la aplicación. Tampoco está en todos los países: la propia ayuda dice que puede no estar disponible para ti aunque otros de tu país la tengan.</p>
@@ -85,7 +132,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>No usarla.</strong> Meta solo puede leer los mensajes que mencionan a @Meta AI o que alguien elige compartir con ella; el resto de tus chats siguen cifrados de extremo a extremo.</li>
       <li><strong>Borrar sus chats.</strong> Mantén pulsado el chat con Meta AI › Eliminar chat. Para que Meta borre también su copia de lo que le enviaste, escribe <strong>/reset-ai</strong> en ese chat (o <strong>/reset-all-ais</strong> para todos tus chats con Meta AI, también los de grupos). No funciona en los chats de incógnito, que no se guardan.</li>
       <li><strong>Apagar los resúmenes y la ayuda para escribir:</strong> Ajustes › Chats › <strong>Tratamiento privado</strong>. Según la ayuda, viene <strong>desactivado</strong> de fábrica; si lo apagas, dejas de ver la opción de resumir los mensajes no leídos y la de pedir ayuda para escribir. Estas funciones solo admiten inglés, indonesio, portugués y español.</li>
-      <li><strong>Que nadie las use en tus chats:</strong> la opción <strong>Chat restringido</strong> impide que otros usen esas funciones en un chat; en un grupo la activa un administrador, y en un chat individual, cualquiera de los dos.</li>
+      <li><strong>Que nadie las use en tus chats:</strong> la opción <strong>Chat limitado</strong> impide que otros usen esas funciones en un chat; en un grupo la activa un administrador, y en un chat individual, cualquiera de los dos.</li>
       <li><strong>Sacarla de un grupo:</strong> si alguien añadió a Meta AI como miembro de un grupo, puede leer los mensajes nuevos de ese grupo. Quien lo administra puede quitarla: abre el grupo, toca su nombre, baja hasta los miembros, toca Meta AI › Quitar del grupo › OK (en iPhone, Quitar del grupo › Quitar).</li>
     </ul>
     <h3>¿Y Muse?</h3>
@@ -93,8 +140,9 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <Caja tipo="ojo">Si una guía promete «quitar Meta AI para siempre», mira qué pasos da. Si es archivar o borrar el chat con Meta AI, eso lo saca de tu lista de chats, pero la función sigue en la aplicación.</Caja>
 
     <h2>Instagram: sin instrucciones oficiales para quitar Meta AI</h2>
-    <p>El servicio de ayuda de Instagram explica cómo chatear con Meta AI y con otras IA, pero no tiene ningún artículo que explique cómo quitarla (consultado el 14 de diciembre de 2026). Lo práctico es lo mismo que en WhatsApp: no abrir sus chats. Esa ayuda sí avisa de una cosa: si borras de forma permanente un chat con una IA en aistudio.instagram.com y vuelves a empezar con la misma IA, los mensajes anteriores ya no estarán.</p>
-    <p>Si usas <strong>Muse</strong>, ojo con esto: según su ayuda, se conecta solo a tu Instagram, tu Facebook y tu Threads si están en el mismo Centro de cuentas. Esas conexiones se gestionan desde el Centro de cuentas.</p>
+    <p>El servicio de ayuda de Instagram explica cómo chatear con Meta AI y con otras IA, pero no tiene ningún artículo que explique cómo quitarla (consultado el 22 de diciembre de 2026). Lo práctico es lo mismo que en WhatsApp: no abrir sus chats. Esa ayuda sí avisa de una cosa: si borras de forma permanente un chat con una IA en aistudio.instagram.com y vuelves a empezar con la misma IA, los mensajes anteriores ya no estarán. Y trae una novedad: los <strong>personajes de IA personalizados</strong> de Instagram dejarán de estar disponibles el 18 de enero de 2027. Si creaste alguno, puedes exportar tu información antes de esa fecha.</p>
+    <p>Si usas <strong>Muse</strong>, ojo con esto: según su ayuda, se conecta solo a tu Instagram, tu Facebook y tu Threads si están en el mismo Centro de cuentas. Esas conexiones se gestionan desde ahí. Ojo con el nombre: Meta está cambiando «Centro de cuentas» por «cuenta de Meta», poco a poco.</p>
+    <p>En <strong>Messenger</strong> pasa lo mismo que en Instagram: la ayuda explica cómo chatear con Meta AI y cómo mencionarla, no cómo quitarla. Y avisa de algo que conviene saber: si alguien menciona a @Meta AI en un grupo, los mensajes de los últimos 30 días de ese chat se comparten con ella, aunque eso todavía no pasa en todos los países. Los permisos para compartir mensajes se cambian en la configuración de cada chat. En <strong>Facebook</strong> solo hemos encontrado una cosa oficial: quien administra un grupo puede desactivar la IA de ese grupo, que viene encendida si el grupo cumple los requisitos.</p>
 
     <h2>Gmail: Gemini sí se puede apagar (con efectos)</h2>
     <p>Gemini en Gmail depende de un ajuste llamado <strong>«Funciones inteligentes en Google Workspace»</strong>. Los pasos en el ordenador, según la ayuda de Gmail:</p>
@@ -111,14 +159,16 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Hay un tercer ajuste distinto:</strong> «Funciones inteligentes en Gmail, Chat y Meet» (la redacción inteligente o las tarjetas de resumen). Está en la misma pestaña General, en el apartado «Funciones inteligentes».</li>
       <li><strong>En España ya vienen apagados.</strong> La ayuda dice que en el Espacio Económico Europeo, Suiza, Reino Unido y Japón estos ajustes están desactivados por defecto. Fuera de esas zonas, la ayuda no dice que vengan apagados.</li>
       <li>En la aplicación de Gmail para Android, iPhone y iPad también se puede cambiar; la ayuda tiene pestañas con los pasos de cada una.</li>
+      <li><strong>Vale para todo Google Workspace.</strong> El cambio se aplica en todos los aparatos donde uses esa cuenta, y también apaga Gemini en Drive y Documentos. La misma ayuda avisa de que algunos cambios hechos en el ordenador no se ven en la aplicación del móvil: si lo sigues viendo ahí, repítelo en la aplicación.</li>
     </ul>
 
     <h2>Google: los resúmenes de IA no se pueden desactivar</h2>
     <p>Las <strong>Vistas creadas con IA</strong> (los resúmenes que salen encima de los resultados) no tienen interruptor. Lo dice la ayuda de Google: son «una función fundamental de la Búsqueda de Google» y «no se pueden desactivar». Lo que ofrece Google es el <strong>filtro Web</strong>: después de buscar, elige «Web» entre los filtros de la búsqueda y verás solo enlaces de texto, sin resúmenes. Hay que hacerlo en cada búsqueda.</p>
-    <FiguraArticulo src="/img/blog/como-quitar-la-ia/ayuda-google-resumenes-ia.webp" alt="Captura de la ayuda de Google: las Vistas creadas con IA son una función fundamental de la Búsqueda, no se pueden desactivar y se puede seleccionar el filtro Web" width={800} height={239} caption="Ayuda de la Búsqueda de Google, consultada el 23 de noviembre de 2026." />
-    <p>Otras dos cosas que sí se pueden hacer:</p>
+    <FiguraArticulo src="/img/blog/como-quitar-la-ia/ayuda-google-resumenes-ia.webp" alt="Captura de la ayuda de Google: las Vistas creadas con IA son una función fundamental de la Búsqueda, no se pueden desactivar y se puede seleccionar el filtro Web" width={800} height={239} caption="Ayuda de la Búsqueda de Google, capturada el 23 de noviembre de 2026. El 22 de diciembre seguía diciendo lo mismo." />
+    <p>Otras tres cosas que sí se pueden hacer:</p>
     <ul>
       <li><strong>Salir de los experimentos de IA</strong> si te apuntaste a Labs: en una pestaña nueva, Labs › Gestionar, y apaga «IA en la Búsqueda».</li>
+      <li><strong>Que no entrene con tus búsquedas.</strong> La ayuda dice que Google usa tu historial de los Servicios de Búsqueda para entrenar sus modelos de IA, y que puedes apagarlo en Mi Actividad, en el ajuste de entrenamiento de modelos de ese historial. No quita los resúmenes. Google avisa de que está cambiando estos ajustes: puede que los veas en otro sitio.</li>
       <li>Mucha gente añade <code>&amp;udm=14</code> a la dirección de búsqueda para ver solo la pestaña Web. <strong>Google no lo explica en su ayuda</strong>, así que puede dejar de funcionar sin aviso.</li>
     </ul>
 
@@ -127,7 +177,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Lo que sí puedes es <strong>borrar su historial</strong>: abre el panel lateral izquierdo del Modo IA, elige la conversación y pulsa «Eliminar». También puedes ir al historial de los Servicios de Búsqueda en Mi Actividad, filtrar por «Modo IA» y borrar desde ahí. Según la ayuda, lo que borres del panel puede seguir en Mi Actividad hasta 24 horas.</p>
 
     <h2>Chrome: quitar el botón de Gemini y sus permisos</h2>
-    <p>Gemini en Chrome llega poco a poco y no en todos los países: en la lista de territorios de su ayuda están México, Argentina, Colombia, Chile, Perú y casi toda Latinoamérica, pero <strong>no España ni ningún país de la Unión Europea</strong> (14-12-2026). Existe en ordenador (Chromebook Plus, Mac o Windows) y en iPhone y iPad. Si te ha aparecido en el ordenador, la ayuda de Chrome explica dónde se controla:</p>
+    <p>Gemini en Chrome llega poco a poco y no en todos los países: en la lista de territorios de su ayuda están México, Argentina, Colombia, Chile, Perú y casi toda Latinoamérica, pero <strong>no España ni ningún país de la Unión Europea</strong> (22-12-2026). Existe en ordenador (Chromebook Plus, Mac o Windows) y en iPhone y iPad; en Android, no. Si te ha aparecido en el ordenador, la ayuda de Chrome explica dónde se controla:</p>
     <ol>
       <li>En Chrome, abre <strong>Más › Configuración</strong>.</li>
       <li>Entra en <strong>Innovaciones de IA › Gemini en Chrome</strong> (también se llega escribiendo <code>chrome://settings/ai/gemini</code>).</li>
@@ -135,6 +185,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li>En «Permisos», apaga lo que no quieras: ubicación precisa, micrófono, «Compartir la pestaña actual de forma predeterminada» y «Deja que Gemini navegue por ti».</li>
     </ol>
     <p>Más rápido para el botón: clic derecho en la parte de arriba del navegador › <strong>Desfijar Gemini</strong>. En la misma página está «Comprensión de contenido multimedia», que viene activado y deja a Gemini responder sobre vídeos y audios que ya has reproducido. Los padres que supervisan la cuenta de un hijo con Family Link pueden quitarle el acceso a Gemini en Chrome.</p>
+    <p>Aparte está la <strong>«IA en el dispositivo»</strong>: modelos que Chrome se descarga en el ordenador para resumir páginas, ayudar a escribir o avisar de estafas. Se apaga en <strong>Más › Configuración › Innovaciones de IA › IA en el dispositivo</strong>. Al hacerlo, Chrome borra esos modelos (para bajarlos pide unos 20 GB libres), no los vuelve a descargar y las funciones que los usan dejan de funcionar. Las demás funciones de IA de Chrome pueden seguir.</p>
 
     <h2>Android: cambiar Gemini por otro asistente o por nada</h2>
     <p>En el móvil Android, Gemini puede ser el asistente que salta con «Hey Google» o con el botón de encendido. La ayuda de Gemini da dos salidas:</p>
@@ -146,31 +197,69 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <Caja tipo="nota">Volver al Asistente de Google ya no es posible: la ayuda de Gemini dice que «ya no puedes cambiar al Asistente de Google en teléfonos y tablets». Y desinstalar la aplicación Gemini no basta: según la ayuda, Gemini no deja de ser el asistente predeterminado por borrar la app. Primero cambia el asistente y después, si quieres, la desinstalas.</Caja>
 
     <h2>Pinterest y DuckDuckGo</h2>
-    <p><strong>Pinterest</strong> no deja quitar la IA, solo verla menos. En un Pin, pulsa los tres puntos (abajo a la derecha) y, si es de las categorías que lo admiten, elige «ver menos» Pines de IA. Pinterest dice que eso «enviará una señal» para recomendarte menos de ese contenido: no es un filtro total.</p>
+    <p><strong>Pinterest</strong> no deja quitar la IA, solo verla menos. En un Pin, pulsa los tres puntos (abajo a la derecha) y, si es de las categorías que lo admiten, elige «ver menos» Pines de IA. Pinterest dice que eso «enviará una señal» para recomendarte menos de ese contenido: no es un filtro total. Hay otro ajuste más amplio: <strong>Refinar tus recomendaciones › Contenido de IA</strong>, donde puedes apagar «Mostrar contenido de IA» para todos los temas o ir tema por tema.</p>
     <p><strong>DuckDuckGo</strong> es el que más opciones da:</p>
     <ul>
       <li>Busca desde <strong>noai.duckduckgo.com</strong>: sin respuestas con IA, sin sugerencias de funciones de IA (Duck.ai) y sin imágenes generadas con IA.</li>
       <li>En la búsqueda normal, en la pestaña Imágenes, el filtro de imágenes de IA › «Ocultar»; o en los ajustes de búsqueda, «Ocultar imágenes generadas por IA».</li>
       <li>En su navegador: Ajustes › funciones de IA, con la opción de usarlo sin IA.</li>
     </ul>
-    <p>DuckDuckGo avisa de que el filtro de imágenes se basa en listas públicas que «no son exhaustivas»: alguna imagen hecha con IA se colará.</p>
+    <p>DuckDuckGo avisa de que el filtro de imágenes se basa en listas públicas que no son completas: alguna imagen hecha con IA se colará.</p>
+
+    <h2 id="iphone-y-mac">iPhone y Mac: función a función</h2>
+    <p>En el iPhone, <strong>Apple Intelligence</strong> solo existe en los iPhone 15 Pro y 15 Pro Max y en los modelos a partir del 16. La guía de Apple (iOS 27) no da un botón único: explica cómo apagar cada función en <strong>Ajustes</strong>:</p>
+    <ul>
+      <li><strong>Mensajes:</strong> Apps › Mensajes › «Resumir mensajes».</li>
+      <li><strong>Correo:</strong> Apps › Mail › «Resumir previsualizaciones» y «Personalizar respuestas inteligentes».</li>
+      <li><strong>Avisos:</strong> Notificaciones › «Resumir notificaciones» y «Priorizar notificaciones».</li>
+      <li><strong>Teléfono y Diario:</strong> Apps › Teléfono › «Sugerencias en el buzón de voz»; Apps › Diario › «Obtener sugerencias de escritura».</li>
+      <li><strong>Para cortar por lo sano:</strong> en Tiempo de uso se puede restringir el acceso a las funciones de Siri y Apple Intelligence, también en el móvil de un hijo.</li>
+    </ul>
+    <p><strong>Siri</strong> va aparte y sí se apaga del todo: Ajustes › Siri › <strong>Desactivar Siri</strong>, al final de la pantalla. En la Unión Europea, la Siri nueva con IA no llega de momento al iPhone; al Mac, sí.</p>
+    <p>En el <strong>Mac</strong> (macOS 27): Ajustes del Sistema › Siri › Desactivar Siri. Si después la vuelves a activar, puedes elegir «Usar Siri (versión clásica)». Los resúmenes se apagan en los ajustes de Mensajes y de Mail, y en Ajustes del Sistema › Notificaciones.</p>
+
+    <h2 id="samsung-galaxy-ai-y-bixby">Samsung: Galaxy AI y Bixby</h2>
+    <p>La página de Samsung que explica cómo apagar <strong>Galaxy AI</strong> es la de Estados Unidos, en inglés; no hemos encontrado la misma en español, así que algún nombre puede cambiar en tu móvil. Los pasos: Ajustes › <strong>Galaxy AI</strong> (en algunos modelos está dentro de Funciones avanzadas) › entra en cada función y apaga su interruptor. Samsung recomienda reiniciar después y avisa de que algunas funciones vienen integradas y no se pueden desactivar. En esa misma pantalla hay un interruptor general para que los datos se procesen <strong>solo en el dispositivo</strong>: con él, Galaxy AI deja de usar la nube.</p>
+    <p>El resumen <strong>Now Brief</strong> de la pantalla de bloqueo sí tiene página en español, de Samsung Colombia: Ajustes › Pantalla de bloqueo y AOD › Now bar › apaga Now brief.</p>
+    <p><strong>Bixby</strong> no se puede desinstalar, pero sí desactivar, según la ayuda de Samsung de Estados Unidos: Ajustes › Aplicaciones › Bixby › Almacenamiento › borra la caché y los datos; vuelve atrás y pulsa <strong>Desactivar</strong>. Con eso ya no salta al mantener pulsado el botón, y se borra lo que tenía guardado. Si solo te molesta el botón, basta con cambiarlo: Ajustes › Funciones avanzadas › Botón lateral › Mantener presionado › Menú Apagado. Si lo que salta es Gemini, los pasos están en <a href="/blog/quitar-gemini-movil/">cómo quitar Gemini del móvil</a>.</p>
+
+    <h2 id="windows-office">Windows y Office: Copilot y Recuerdos</h2>
+    <ul>
+      <li><strong>La aplicación Copilot</strong> se desinstala. En Windows 11: Configuración › Aplicaciones › Aplicaciones instaladas › Copilot › Más opciones (…) › Desinstalar. En Windows 10: Configuración › Aplicaciones › Copilot › Desinstalar.</li>
+      <li><strong>Recuerdos (Recall)</strong>, que guarda capturas de lo que haces, solo existe en los ordenadores Copilot+ PC y no empieza a guardar nada hasta que lo aceptas. Para quitarlo, escribe en el buscador de la barra de tareas «Activar o desactivar las características de Windows», desmarca Recuerdos y reinicia. Las capturas guardadas se borran.</li>
+      <li><strong>Word, Excel, PowerPoint y OneNote:</strong> en Windows, Archivo › Opciones › Copilot › desmarca «Habilitar Copilot» y reinicia la aplicación. En Mac está en las Preferencias de Word, Excel y PowerPoint. Hay que repetirlo en cada aplicación y en cada ordenador, y solo vale para cuentas personales.</li>
+      <li><strong>Outlook</strong> tiene su propio interruptor, «Activar Copilot», en la configuración (en el móvil y en Mac, en la configuración rápida). Vale para todos los aparatos con esa cuenta, y también es solo para cuentas personales. El Outlook clásico de Windows no lo tiene.</li>
+    </ul>
+    <Caja tipo="ojo">En las versiones de Word, Excel y PowerPoint para el móvil y para la web no se puede apagar Copilot con ese ajuste. Microsoft propone cambiar la privacidad de la cuenta (en Windows: Archivo › Cuenta › Administrar configuración › Experiencias conectadas › desmarca «Activar experiencias que analizan el contenido»), pero eso apaga también otras cosas, como las predicciones de texto de Word o las respuestas sugeridas de Outlook.</Caja>
+
+    <h2 id="youtube-doblaje-y-preguntar">YouTube: el doblaje y el botón «Preguntar»</h2>
+    <p>El <strong>doblaje automático</strong> no se quita de una vez para todos los vídeos. La ayuda de YouTube da dos salidas a quien mira: decir qué idiomas prefieres o cambiar a la pista de audio original en cada vídeo. Los vídeos doblados llevan «Doblado automáticamente» en la descripción. Si subes vídeos, viene activado para los canales que cumplen los requisitos y se apaga desde YouTube Studio.</p>
+    <p><strong>Pregunta a YouTube</strong> es el botón «Preguntar» que resume un vídeo o responde sobre él. Está en España y en casi toda Latinoamérica, también en español, y su ayuda no trae ningún ajuste para esconderlo. Si no lo pulsas, no responde.</p>
+
+    <h2 id="casa-y-coche">Casa y coche: Alexa+, Google Home y Android Auto</h2>
+    <ul>
+      <li><strong>Alexa+</strong> se puede deshacer mientras dure el acceso anticipado: di «Finaliza el acceso anticipado» (en México, «detén el acceso anticipado») o entra en Pertenencia a programas y suscripciones, en la web de Amazon. Vuelve la Alexa de antes. Cuando termine esa etapa seguirá gratis con Prime. Sin Prime costará <a href="https://www.amazon.es/nuevaalexa/dp/B0DMYJ4BTL" target="_blank" rel="noopener">22,99 € al mes en España</a>, donde Amazon aclara que la suscripción no se activa sola, y <a href="https://www.amazon.com.mx/Alexa/dp/B0F1C6NR83" target="_blank" rel="noopener">399 pesos al mes en México</a>.</li>
+      <li><strong>Altavoces y pantallas de Google:</strong> aquí la decisión es de ida. Si empiezas a usar Gemini para Home, «no podrás volver al Asistente de Google», y el cambio afecta a todos los aparatos compatibles de la casa.</li>
+      <li><strong>Google TV:</strong> Gemini no tiene botón de apagado. La ayuda dice que se desactiva quitando la tele de Google Home. Ese paso es el de la versión original; para la nueva, que está llegando poco a poco, no lo menciona.</li>
+      <li><strong>Android Auto</strong> usa el asistente que tengas en el móvil. Qué se puede quitar en el coche, en <a href="/blog/gemini-android-auto/">Gemini en Android Auto</a>.</li>
+    </ul>
 
     <h2>Si lo que te preocupa es la privacidad</h2>
-    <p>Apagar estos ajustes cambia lo que ves, pero cada empresa trata los datos a su manera, y lo explica en la misma ayuda: en WhatsApp, Meta recibe lo que envías a Meta AI y puede usarlo para mejorar su IA, y también datos de tu dispositivo, de tu conexión y de cómo usas Meta AI (en algunos países, además, datos de las cuentas de tu Centro de cuentas, como tus intereses, edad o ubicación); si está en un grupo, puede leer los mensajes nuevos de ese grupo; en Gmail, con las funciones inteligentes activadas tus datos pueden usarse para mejorarlas. Si quieres usar IA sin enviar nada a nadie, la alternativa es tenerla en tu propio ordenador: lo explicamos en <a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>, y cómo esconder datos personales antes de pasárselos a un chatbot en <a href="/blog/2026-07-25-ia-local-oculta-datos/">esta guía</a>. En TikTok, los términos que entran en vigor el 14 de enero de 2027 permiten entrenar su IA con lo que publicas. No hemos encontrado un botón para apagarlo, pero en España puedes oponerte: <a href="/blog/tiktok-entrenar-ia-videos/">los pasos, aquí</a>.</p>
+    <p>Apagar estos ajustes cambia lo que ves, pero cada empresa trata los datos a su manera, y lo explica en la misma ayuda: en WhatsApp, Meta recibe lo que envías a Meta AI y puede usarlo para mejorar su IA, y también datos de tu dispositivo, de tu conexión y de cómo usas Meta AI (en algunos países, además, datos de las cuentas que añadiste a tu cuenta de Meta, como tus intereses, edad o ubicación); si está en un grupo, puede leer los mensajes nuevos de ese grupo; en Gmail, con las funciones inteligentes activadas tus datos pueden usarse para mejorarlas. Si quieres usar IA sin enviar nada a nadie, la alternativa es tenerla en tu propio ordenador: lo explicamos en <a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>, y cómo esconder datos personales antes de pasárselos a un chatbot en <a href="/blog/2026-07-25-ia-local-oculta-datos/">esta guía</a>. En TikTok, los términos que entran en vigor el 14 de enero de 2027 <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/es" target="_blank" rel="noopener">permiten entrenar su IA con lo que publicas</a>. No hemos encontrado un botón para apagarlo. En España puedes presentar una objeción, que TikTok puede aceptar o no: <a href="/blog/tiktok-entrenar-ia-videos/">los pasos, aquí</a>.</p>
 
     <FaqSection
       items={[
         {
           q: "¿Se puede desactivar Meta AI en WhatsApp?",
-          a: "No. La ayuda oficial de WhatsApp (consultada el 14-12-2026) no trae ningún ajuste para quitar Meta AI. Puedes no usarla, borrar sus chats, escribir /reset-ai en su chat para que Meta borre su copia de lo que le enviaste, sacarla de los grupos que administras y apagar los resúmenes y la ayuda para escribir en Ajustes › Chats › Tratamiento privado.",
+          a: "No. La ayuda oficial de WhatsApp (consultada el 22-12-2026) no trae ningún ajuste para quitar Meta AI. Puedes no usarla, borrar sus chats, escribir /reset-ai en su chat para que Meta borre su copia de lo que le enviaste, sacarla de los grupos que administras y apagar los resúmenes y la ayuda para escribir en Ajustes › Chats › Tratamiento privado.",
         },
         {
           q: "¿Cómo quito Muse de WhatsApp?",
-          a: "Tu agente de Muse y su chat solo existen si te registraste. Abre el chat con tu agente de Muse, toca su foto y elige Desconectar de (nombre del agente) › Desconectar; después borra el chat. Se hace desde el teléfono principal, no desde WhatsApp Web. Para borrar lo que sabe de ti: Configuración › Controles de datos › Restablecer Muse (ayuda de WhatsApp y de Meta, 14-12-2026).",
+          a: "Tu agente de Muse y su chat solo existen si te registraste. Abre el chat con tu agente de Muse, toca su foto y elige Desconectar de (nombre del agente) › Desconectar; después borra el chat. Se hace desde el teléfono principal, no desde WhatsApp Web. Para borrar lo que sabe de ti, entra en Muse, no en WhatsApp: Configuración › Controles de datos › Restablecer Muse. No se puede deshacer (ayuda de WhatsApp y de Meta, 22-12-2026).",
         },
         {
           q: "¿Cómo quito los resúmenes de IA de Google?",
-          a: "No se pueden desactivar: la ayuda de Google dice que las Vistas creadas con IA son una función fundamental de la Búsqueda. Después de cada búsqueda puedes elegir el filtro «Web», que muestra solo enlaces. Añadir &udm=14 a la dirección también lo hace, pero Google no lo documenta.",
+          a: "No se pueden desactivar: la ayuda de Google dice que las Vistas creadas con IA son una función fundamental de la Búsqueda. Después de cada búsqueda puedes elegir el filtro «Web», que muestra solo enlaces.",
         },
         {
           q: "¿Apagar Gemini en Gmail quita otras funciones?",
@@ -183,20 +272,43 @@ const pillarLabel = "Pilar 2: Tips productividad";
       ]}
     />
 
+    <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
+    <ul class="cambios">
+      <li><strong>22-12-2026:</strong> la guía pasa de 10 a 59 filas, todas comprobadas ese día. Muse en WhatsApp baja a «a medias», porque la ayuda no deja esconder su icono, y Gemini en Chrome también, porque lo que se quita es el botón. Instagram pasa a «no»: su ayuda no da ningún ajuste.</li>
+      <li><strong>7-12-2026:</strong> Muse llega a WhatsApp en España. El mismo día, Brave estrena un buscador sin IA, noai.search.brave.com.</li>
+      <li><strong>5-11-2026:</strong> Muse llega a México, el primer país de Latinoamérica.</li>
+      <li><strong>19-5-2026:</strong> los controles de IA de Firefox llegan al móvil. En el ordenador están desde el 24 de febrero.</li>
+    </ul>
+
+    <h2 id="como-lo-comprobamos">Cómo lo comprobamos</h2>
+    <p>Cada fila sale de una página oficial de la empresa, casi siempre su ayuda, abierta y leída el día que indica la fila. No son pruebas nuestras: contamos lo que dice cada página. Este es el criterio:</p>
+    <ul>
+      <li><strong>Sí:</strong> la ayuda da un ajuste que apaga, desconecta o desinstala esa IA.</li>
+      <li><strong>A medias:</strong> solo una parte, solo el botón, solo lo que hace con tus datos, solo en algunos aparatos o cuentas, o solo si administras la cuenta. También cuando se desconecta, pero su icono sigue ahí.</li>
+      <li><strong>No:</strong> la empresa dice que no se puede, o su ayuda explica la función y no da ningún ajuste para quitarla.</li>
+      <li><strong>Sin confirmar:</strong> no hemos encontrado una página oficial, o no lo aclara.</li>
+    </ul>
+    <p>Contamos funciones, no aplicaciones: WhatsApp suma dos, Meta AI y Muse, y Gmail y Drive cuentan por separado aunque compartan ajuste. Si una fila pasa más de {DIAS_CADUCA} días sin comprobarse, lo avisa y deja de contar en la cifra. El filtro de país solo esconde lo que la ayuda oficial deja fuera de esa zona; si no lo aclara, la fila se queda. Y si una fila no nombra países, es que su ayuda no da una lista: puede que esa función no esté en el tuyo. Los menús cambian con la versión, la marca y el país: si no ves un ajuste, búscalo por su nombre en el buscador de los ajustes.</p>
+    <p>Puedes citar la tabla o la cifra con un enlace a esta página. Para enlazar una sola fila, pulsa el nombre de la aplicación y copia la dirección: la de Gmail, por ejemplo, termina en <a href="#gmail">#gmail</a>.</p>
+
+    <h2 id="falta-tu-aplicacion">¿Falta tu aplicación?</h2>
+    <p>Escríbenos a <a href={`mailto:${siteConfig.author.email}?subject=${encodeURIComponent('Una aplicación para la tabla de la IA')}`}>{siteConfig.author.email}</a> con su nombre y, si la tienes, la página de ayuda. También si ves un ajuste que ha cambiado. Solo entra lo que se pueda comprobar en una página oficial.</p>
+
     <h2>Guías de este tema</h2>
     <ul>
       <li><a href="/blog/tiktok-entrenar-ia-videos/">TikTok podrá entrenar su IA con tus vídeos: qué hacer</a>: qué cambia el 14 de enero de 2027 y cómo presentar una objeción si vives en España.</li>
       <li><a href="/blog/quitar-muse-whatsapp/">Cómo quitar Muse de WhatsApp y qué hacer con Meta AI</a>: desconectarlo, borrar el chat y lo que sabe de ti, y cancelar la suscripción.</li>
+      <li><a href="/blog/quitar-gemini-movil/">Cómo quitar Gemini del móvil</a>: el asistente, el botón de encendido y «Hey Google», por marcas.</li>
       <li><a href="/blog/gemini-android-auto/">Gemini en Android Auto</a>: cómo se activa y qué se puede quitar en el coche.</li>
     </ul>
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 23 de noviembre de 2026 y comprobadas de nuevo el 14 de diciembre de 2026.</p>
+    <p>Las de los apartados, consultadas de nuevo el 22 de diciembre de 2026. Las demás están en su fila de la tabla.</p>
     <ul>
       <li><a href="https://faq.whatsapp.com/2257017191175152/" target="_blank" rel="noopener">WhatsApp: Información acerca de Meta AI</a></li>
       <li><a href="https://faq.whatsapp.com/666767195111959/" target="_blank" rel="noopener">WhatsApp: Cómo chatear con Meta AI</a></li>
       <li><a href="https://faq.whatsapp.com/757041863725594/" target="_blank" rel="noopener">WhatsApp: Cómo activar o desactivar las funciones de tratamiento privado</a></li>
-      <li><a href="https://faq.whatsapp.com/2089630958184255/" target="_blank" rel="noopener">WhatsApp: Información acerca del tratamiento privado (Chat restringido)</a></li>
+      <li><a href="https://faq.whatsapp.com/2089630958184255/" target="_blank" rel="noopener">WhatsApp: Información acerca del tratamiento privado (Chat limitado)</a></li>
       <li><a href="https://faq.whatsapp.com/9004571389643912/" target="_blank" rel="noopener">WhatsApp: Cómo utilizar Meta AI para resumir mensajes</a></li>
       <li><a href="https://faq.whatsapp.com/688464770796037/" target="_blank" rel="noopener">WhatsApp: Cómo eliminar tus chats con Meta AI (comandos /reset-ai y /reset-all-ais)</a></li>
       <li><a href="https://faq.whatsapp.com/1218480120491079/" target="_blank" rel="noopener">WhatsApp: Cómo añadir o quitar Meta AI como miembro de un grupo</a></li>
@@ -212,10 +324,30 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://support.google.com/websearch/answer/16011537?hl=es" target="_blank" rel="noopener">Búsqueda de Google: el Modo IA</a></li>
       <li><a href="https://support.google.com/websearch/answer/16296315?hl=es" target="_blank" rel="noopener">Búsqueda de Google: «Modo IA» en Search Labs</a></li>
       <li><a href="https://support.google.com/chrome/answer/16283624?hl=es" target="_blank" rel="noopener">Chrome: Usar Gemini en Chrome</a></li>
+      <li><a href="https://support.google.com/chrome/answer/16961953?hl=es" target="_blank" rel="noopener">Chrome: Gestionar modelos de IA generativa en el dispositivo</a></li>
       <li><a href="https://support.google.com/gemini/answer/16938321?hl=es" target="_blank" rel="noopener">Gemini: Gestionar la aplicación Gemini en Android o eliminarla</a></li>
       <li><a href="https://help.pinterest.com/es/article/see-fewer-ai-pins" target="_blank" rel="noopener">Pinterest: Ver menos Pines de IA</a></li>
+      <li><a href="https://help.pinterest.com/es/article/tune-your-home-feed" target="_blank" rel="noopener">Pinterest: Refinar tus recomendaciones</a></li>
       <li><a href="https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results" target="_blank" rel="noopener">DuckDuckGo: filtrar imágenes de IA (en inglés)</a></li>
       <li><a href="https://noai.duckduckgo.com/" target="_blank" rel="noopener">DuckDuckGo sin IA</a></li>
+      <li><a href="https://www.facebook.com/help/messenger-app/671966618200379" target="_blank" rel="noopener">Messenger: Cómo chatear con Meta AI</a></li>
+      <li><a href="https://www.facebook.com/help/1350183752800816" target="_blank" rel="noopener">Facebook: Cómo desactivar la IA de un grupo</a></li>
+      <li><a href="https://support.apple.com/es-es/guide/iphone/iph3fed3f2c3/ios" target="_blank" rel="noopener">Apple: Desactivar funciones de Apple Intelligence en el iPhone</a></li>
+      <li><a href="https://support.apple.com/es-es/guide/iphone/iph83aad8922/ios" target="_blank" rel="noopener">Apple: Siri en el iPhone</a></li>
+      <li><a href="https://support.apple.com/es-es/guide/mac-help/mchlb2e44f94/mac" target="_blank" rel="noopener">Apple: Siri y Apple Intelligence en el Mac</a></li>
+      <li><a href="https://www.samsung.com/us/support/answer/ANS10000753/" target="_blank" rel="noopener">Samsung EE. UU.: Galaxy AI (en inglés)</a></li>
+      <li><a href="https://www.samsung.com/us/support/answer/ANS10002630/" target="_blank" rel="noopener">Samsung EE. UU.: cambiar el botón o desactivar Bixby (en inglés)</a></li>
+      <li><a href="https://www.samsung.com/co/support/mobile-devices/how-to-disable-now-brief-on-lock-screen/" target="_blank" rel="noopener">Samsung Colombia: quitar Now Brief de la pantalla de bloqueo</a></li>
+      <li><a href="https://support.microsoft.com/es-es/microsoft-365-copilot/what-is-microsoft-copilot-app" target="_blank" rel="noopener">Microsoft: la aplicación Copilot</a></li>
+      <li><a href="https://support.microsoft.com/es-es/windows/ai/ai-features/retrace-your-steps-with-recall" target="_blank" rel="noopener">Microsoft: Recuerdos</a></li>
+      <li><a href="https://support.microsoft.com/es-es/privacy/turn-off-copilot-in-microsoft-365-apps" target="_blank" rel="noopener">Microsoft: Desactivar Copilot en Word, Excel, PowerPoint y Outlook</a></li>
+      <li><a href="https://support.google.com/youtube/answer/15569972?hl=es" target="_blank" rel="noopener">YouTube: el doblaje automático</a></li>
+      <li><a href="https://support.google.com/youtube/answer/14110396?hl=es" target="_blank" rel="noopener">YouTube: Pregunta a YouTube</a></li>
+      <li><a href="https://www.amazon.es/gp/help/customer/display.html?nodeId=TxQg5eM59c1YXhLnCu" target="_blank" rel="noopener">Amazon España: Finalizar el acceso anticipado de Alexa+</a></li>
+      <li><a href="https://www.amazon.es/nuevaalexa/dp/B0DMYJ4BTL" target="_blank" rel="noopener">Amazon España: Alexa+ y su precio</a></li>
+      <li><a href="https://www.amazon.com.mx/Alexa/dp/B0F1C6NR83" target="_blank" rel="noopener">Amazon México: Alexa+ y su precio</a></li>
+      <li><a href="https://support.google.com/googlehome/answer/16618650?hl=es" target="_blank" rel="noopener">Google Home: el asistente de voz de Gemini para Home</a></li>
+      <li><a href="https://support.google.com/googletv/answer/16522213?hl=es" target="_blank" rel="noopener">Google TV: Gemini para TV</a></li>
     </ul>
 
     <h2>Sigue leyendo</h2>
@@ -227,4 +359,148 @@ const pillarLabel = "Pilar 2: Tips productividad";
     </ul>
 
   </Articulo>
+
+  <script>
+    // El buscador y los filtros solo esconden filas: la tabla entera ya va escrita en la página.
+    const panel = document.getElementById('filtros-ia');
+    const tabla = document.getElementById('tabla-ia');
+    const buscar = document.getElementById('buscar-ia') as HTMLInputElement | null;
+    const estado = document.getElementById('estado-ia');
+    const limpiar = document.getElementById('limpiar-ia') as HTMLButtonElement | null;
+    const vacio = document.getElementById('vacio-ia');
+
+    if (panel && tabla && buscar && estado && limpiar && vacio) {
+      const normal = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const filas = Array.from(tabla.querySelectorAll<HTMLTableRowElement>('tr.fila')).map((tr) => ({
+        tr,
+        texto: normal(`${tr.cells[0]?.textContent ?? ''} ${tr.dataset.alias ?? ''}`),
+      }));
+      const cuerpos = Array.from(tabla.querySelectorAll<HTMLElement>('tbody[data-grupo]'));
+      const chips = Array.from(panel.querySelectorAll<HTMLButtonElement>('button[data-filtro]'));
+      const activo: Record<string, string> = {};
+
+      // «Quitar la IA de WhatsApp»: solo «WhatsApp» sirve para buscar la fila.
+      const relleno = new Set('quitar quito desactivar desactivo apagar apago eliminar elimino borrar desinstalar como la el los las lo un una de del en mi mis para por que ia'.split(' '));
+
+      const cumple = (tr: HTMLElement) =>
+        (!activo.veredicto || tr.dataset.veredicto === activo.veredicto) &&
+        (!activo.donde || (tr.dataset.donde ?? '').split(' ').includes(activo.donde)) &&
+        (!activo.zona || tr.dataset[activo.zona] !== 'no');
+
+      const aplicar = () => {
+        const palabras = normal(buscar.value).split(/\s+/).filter((p) => p && !relleno.has(p));
+        let visibles = 0;
+        for (const { tr, texto } of filas) {
+          const ver = cumple(tr) && palabras.every((p) => texto.includes(p));
+          tr.hidden = !ver;
+          if (ver) visibles += 1;
+        }
+        for (const cuerpo of cuerpos) cuerpo.hidden = !cuerpo.querySelector('tr.fila:not([hidden])');
+        const filtrando = palabras.length > 0 || Object.values(activo).some(Boolean);
+        estado.textContent = filtrando ? `Se ven ${visibles} de ${filas.length} filas` : `${filas.length} filas`;
+        limpiar.hidden = !filtrando;
+        vacio.hidden = visibles > 0;
+      };
+
+      const quitarTodo = () => {
+        buscar.value = '';
+        for (const k of Object.keys(activo)) delete activo[k];
+        for (const c of chips) c.setAttribute('aria-pressed', 'false');
+        aplicar();
+      };
+
+      for (const chip of chips) {
+        chip.addEventListener('click', () => {
+          const { filtro = '', valor = '' } = chip.dataset;
+          activo[filtro] = activo[filtro] === valor ? '' : valor;
+          for (const c of chips) if (c.dataset.filtro === filtro) c.setAttribute('aria-pressed', String(c.dataset.valor === activo[filtro]));
+          aplicar();
+        });
+      }
+      buscar.addEventListener('input', aplicar);
+      limpiar.addEventListener('click', () => {
+        quitarTodo();
+        buscar.focus();
+      });
+
+      // Un enlace directo (#gmail) a una fila escondida la vuelve a enseñar.
+      const irAFila = () => {
+        const destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (destino instanceof HTMLTableRowElement && (destino.hidden || destino.closest('tbody')?.hidden)) {
+          quitarTodo();
+          destino.scrollIntoView();
+        }
+      };
+      window.addEventListener('hashchange', irAFila);
+      // Al volver atrás, el navegador puede conservar lo escrito en el buscador.
+      aplicar();
+    }
+  </script>
 </BaseLayout>
+
+<style is:global>
+  /* Global a propósito: con estilos «scoped», Astro marca cada etiqueta y Articulo.astro deja de reconocer «En resumen:». */
+  .articulo-rejilla .articulo-lado .indice ol { padding-left: 27px; } /* más de nueve apartados: que quepan los números de dos cifras */
+  .prosa .cifra { display: flex; gap: 16px; align-items: center; border: 1px solid var(--linea); border-radius: 14px; background: var(--superficie); padding: 16px 18px; font-size: 16px; line-height: 1.5; }
+  .cifra-numero { flex: none; font-family: 'Inter Display', system-ui, sans-serif; font-size: 34px; line-height: 1; letter-spacing: -0.02em; color: var(--marca); }
+
+  .filtros-ia { border: 1px solid var(--linea); border-radius: 14px; background: var(--superficie); padding: 16px; margin: 1.2em 0; }
+  .filtro-buscar { display: block; font-weight: 700; font-size: 16px; color: var(--tinta); }
+  .filtro-buscar input { display: block; width: 100%; min-height: 48px; margin-top: 8px; padding: 0 14px; border: 1px solid var(--tinta-3); border-radius: 10px; background: var(--fondo); color: var(--tinta); font: inherit; font-weight: 400; }
+  .filtro { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+  .filtro-nombre { flex: 0 0 100%; font-size: 14px; font-weight: 700; color: var(--tinta-2); }
+  .prosa .filtro-estado { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; min-height: 40px; margin: 12px 0 0; font-size: 15px; color: var(--tinta-2); }
+  .filtro-limpiar { min-height: 40px; padding: 0 4px; border: 0; background: none; color: var(--marca); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+  .filtro-limpiar[hidden] { display: none; }
+  .prosa .filtro-vacio { margin: 0; padding: 16px; font-size: 16px; }
+
+  .prosa .directorio table { table-layout: fixed; font-size: 14.5px; }
+  .prosa .directorio thead th:nth-child(1) { width: 21%; }
+  .prosa .directorio thead th:nth-child(2) { width: 16%; }
+  .prosa .directorio thead th:nth-child(4) { width: 27%; }
+  .prosa .directorio .grupo th { background: rgb(var(--theme-700)); font-size: 16px; font-weight: 800; color: var(--tinta); }
+  .prosa .directorio :is(.grupo, .fila) { scroll-margin-top: 84px; }
+  .prosa .directorio .fila:target > * { background: var(--marca-suave); }
+  .prosa .directorio .fila th { font-weight: 400; overflow-wrap: break-word; }
+  .prosa a.fila-app { display: block; font-size: 15.5px; font-weight: 800; line-height: 1.3; }
+  /* Con el id se gana a la regla general de enlaces de .prosa, que va con !important. */
+  #tabla-ia a.fila-app { color: var(--tinta) !important; text-decoration: none; }
+  #tabla-ia a.fila-app::after { content: ' #' / ''; font-weight: 400; color: var(--tinta-3); }
+  #tabla-ia a.fila-app:is(:hover, :focus-visible) { color: var(--marca) !important; text-decoration: underline; }
+  .fila-ia { display: block; margin-top: 2px; font-size: 14px; color: var(--tinta-2); }
+  .fila-zonas { display: block; margin-bottom: 8px; }
+  .fila-queda, .fila-mas, .fila-fuente { display: block; }
+  .fila-queda, .fila-mas { margin-top: 8px; }
+  .fila-queda { color: var(--tinta-3); }
+  .fila-mas { font-weight: 700; }
+  .fila-fecha { white-space: nowrap; }
+  .fila-pais { overflow-wrap: break-word; }
+  .fila-fuente { font-size: 13.5px; color: var(--tinta-3); }
+  .veredicto { display: inline-block; white-space: nowrap; padding: 3px 9px; border: 1px solid currentColor; border-radius: 999px; font-size: 13.5px; font-weight: 800; line-height: 1.35; }
+  .veredicto-si { color: var(--ok); background: var(--ok-suave); }
+  .veredicto-a-medias { color: var(--aviso); background: var(--aviso-suave); }
+  .veredicto-no { color: var(--fondo); background: var(--tinta); border-color: var(--tinta); }
+  .veredicto-sin-confirmar { white-space: normal; color: var(--tinta-2); border-style: dashed; }
+
+  /* En el móvil, cada fila es una tarjeta: nada que deslizar de lado. */
+  @media (max-width: 699px) {
+    .prosa .cifra { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .prosa .directorio { overflow: visible; border: 0; border-radius: 0; background: none; }
+    .prosa .directorio::before { content: none !important; }
+    .prosa .directorio table { display: block; min-width: 0; font-size: 16px; }
+    .prosa .directorio thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .prosa .directorio tbody:not([hidden]), .prosa .directorio tr:not([hidden]) { display: block; }
+    .prosa .directorio .grupo th { display: block; padding: 18px 0 8px !important; border: 0; background: none; font-size: 19px; }
+    .prosa .directorio .fila { position: relative; margin-bottom: 12px; padding: 14px 16px; border: 1px solid var(--linea); border-radius: 12px; background: var(--superficie); }
+    .prosa .directorio .fila:not([hidden]) { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; }
+    .prosa .directorio .fila:target { background: var(--marca-suave); }
+    .prosa .directorio .fila > * { display: block; padding: 0 !important; border: 0; }
+    .prosa .directorio .fila > .fila-veredicto { padding-top: 2px !important; }
+    .prosa .directorio .fila > .fila-veredicto ~ td { grid-column: 1 / -1; margin-top: 10px; }
+    .prosa a.fila-app { font-size: 18px; padding: 2px 0; }
+    .fila-ia { font-size: 15px; }
+    .fila-pais { padding-top: 10px !important; border-top: 1px solid var(--linea) !important; font-size: 15px; }
+    .fila-fuente { font-size: 14.5px; }
+    .fila-mas, .fila-fuente a { padding: 3px 0; }
+  }
+</style>
