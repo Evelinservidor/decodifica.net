@@ -472,6 +472,16 @@
     "fondo": "azul",
     "alt": "Logo de Vibe, un programa gratuito para pasar un audio a texto en tu ordenador, sin internet"
   },
+  "tiktok-entrenar-ia-videos": {
+    "plantilla": "herramienta",
+    "logos": [
+      "tiktok"
+    ],
+    "gancho": "¿Puedes decir *que no*?",
+    "etiqueta": "España y Latam",
+    "fondo": "noche",
+    "alt": "Logo de TikTok sobre fondo oscuro: guía sobre los términos del 14 de enero de 2027 y el uso de tus vídeos para entrenar su IA"
+  },
   "quitar-gemini-movil": {
     "plantilla": "herramienta",
     "logos": ["gemini"],
