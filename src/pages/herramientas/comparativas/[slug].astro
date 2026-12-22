@@ -55,7 +55,7 @@ const revisadaEl = new Date(`${modifiedDate}T12:00:00Z`).toLocaleDateString('es-
     </section>
 
     {comparison.faq && comparison.faq.length > 0 && (
-      <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6 text-sm leading-6 text-dark-200 [&_a]:text-brand-300 [&_a]:underline">
+      <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6 text-sm leading-6 text-dark-200 [&_a]:text-[color:var(--marca)] [&_a]:underline">
         <h2 class="font-display text-2xl font-bold">Preguntas frecuentes</h2>
         <FaqSection items={comparison.faq} questionClass="font-display text-lg font-bold text-white mt-6 mb-2" />
       </section>

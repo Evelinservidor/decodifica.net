@@ -48,18 +48,22 @@ const sinIndexar = noindex || esNoindex(Astro.url.pathname);
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light" />
     <script is:inline>
       try {
         // Claro por defecto; el modo oscuro solo si la persona lo eligió con el botón.
-        if (localStorage.getItem('decodifica-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+        // La etiqueta color-scheme pinta el fondo mientras llega el CSS: que sea el del modo elegido.
+        if (localStorage.getItem('decodifica-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="color-scheme"]').content = 'dark';
+        }
       } catch {}
     </script>
-
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260711" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="apple-touch-icon" href="/favicon.svg?v=20260711" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <!-- SEO -->
     <SEO
@@ -99,8 +103,10 @@ const sinIndexar = noindex || esNoindex(Astro.url.pathname);
     <Footer />
     <script is:inline>
       // Tablas y bloques que se deslizan de lado: también con el teclado.
-      document.querySelectorAll('.overflow-x-auto, pre').forEach((el) => {
-        if (el.scrollWidth > el.clientWidth && !el.hasAttribute('tabindex')) el.tabIndex = 0;
+      document.querySelectorAll('.overflow-x-auto, pre, .prosa > div, .tabla').forEach((el) => {
+        if (el.scrollWidth <= el.clientWidth || el.hasAttribute('tabindex')) return;
+        if (!/auto|scroll/.test(getComputedStyle(el).overflowX)) return;
+        el.tabIndex = 0;
       });
       // Vídeos de YouTube: el reproductor solo se carga si la persona pulsa «Ver el vídeo».
       // Hasta entonces la página no se conecta con YouTube (así no hace falta aviso de cookies).
