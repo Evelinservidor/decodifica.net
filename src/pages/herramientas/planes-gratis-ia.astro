@@ -2,15 +2,19 @@
 // Herramienta del mes de diciembre de 2026 (plan de crecimiento, docs/PLAN-CRECIMIENTO-NOV-2026.md, y docs/plan-seo.md,
 // «Herramientas del mes»: grupos A y C). Datos y fuentes en src/data/planes-gratis-ia.ts. Todo se calcula en el
 // navegador: no se envía nada. Recoge lo que seguía siendo cierto de /blog/alternativas-gratis-chatgpt-2026/ (fusionada
-// aquí el 07-12-2026 con el sí de Jordi del 05-12).
+// aquí el 07-12-2026 con el sí de Jordi del 05-12). El 22-12-2026 se volvió a comprobar todo y entraron Duck.ai, Grok y
+// Perplexity. Título y descripción, sin tocar desde el 07-12 (regla de las 3 semanas).
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
-import { planes, paises, funciones, fuentes, consultado, faq } from '~/data/planes-gratis-ia';
+import { planes, paises, funciones, fuentes, consultado, faq, type Funcion } from '~/data/planes-gratis-ia';
 
 const title = 'Planes gratis de IA: qué te dan ChatGPT, Gemini y Claude';
 const description = 'Elige tu país y lo que necesitas y mira qué da hoy el plan gratis de ChatGPT, Claude, Gemini, Copilot, DeepSeek y Mistral, con sus límites y fuentes.';
 const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
+const juntar = (n: string[]) => n.join(', ').replace(/, ([^,]*)$/, ' y $1');
+/** Los que dan una función gratis, según los datos. */
+const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si').map((p) => p.nombre));
 ---
 
 <BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
@@ -18,7 +22,8 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
       <h1>Planes gratis de IA: qué te dan hoy</h1>
-      <p class="entradilla">Elige tu país y lo que necesitas, y te decimos qué da gratis cada asistente: {planes.map((p) => p.nombre).join(', ').replace(/, ([^,]*)$/, ' y $1')}. Cada dato sale de su web oficial (precios, ayuda, privacidad y lista de países), consultada el {fecha}.</p>
+      <p class="resumen-rapido"><strong>En resumen (a {fecha}):</strong> estos {planes.length} asistentes tienen plan gratis. ChatGPT da mensajes de texto «ilimitados», pero solo 3 archivos al día. Claude y Gemini renuevan su límite cada 5 horas, con otro semanal, y no dicen cuántos mensajes son. Perplexity da búsquedas básicas «prácticamente ilimitadas» y 3 búsquedas Pro al día. Crean imágenes gratis {con('imagenes')}. Sin cuenta puedes usar {con('sinCuenta')}, algunos no con todo. Y solo {con('noEntrena')} dicen que no entrenan con tus chats.</p>
+      <p class="entradilla">Elige tu país y lo que necesitas, y te decimos qué da gratis cada asistente: {juntar(planes.map((p) => p.nombre))}. Cada dato sale de su web oficial (precios, ayuda, privacidad y lista de países), consultada el {fecha}.</p>
     </header>
 
     <form id="planes" class="tarjeta" novalidate>
@@ -48,15 +53,25 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
     <article class="prosa guia">
       <h2>Cómo leer el resultado</h2>
       <ul>
-        <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Copilot, DeepSeek y Mistral no publican lista (solo excluyen países con sanciones o embargo, sin nombrarlos): por eso salen como «no consta» y no los quitamos del resultado.</li>
-        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Casi ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; las demás no dicen cada cuánto.</li>
-        <li><strong>Sin cuenta:</strong> ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo. Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué funciones da sin cuenta. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
+        <li><strong>En tu país:</strong> sale de la lista oficial de países de cada empresa. Si un país no está, la empresa no ofrece allí el servicio de forma oficial, aunque a veces se pueda abrir la web. Duck.ai hace lo contrario: publica los países donde no funciona. De Copilot, DeepSeek, Grok, Mistral y Perplexity no hemos encontrado lista: por eso salen como «no consta» y no los quitamos del resultado.</li>
+        <li><strong>Límite:</strong> copiamos lo que publica cada empresa. Ninguna da un número fijo de mensajes. Claude y Gemini dicen que su límite se renueva cada 5 horas, con otro semanal; el de Duck.ai es diario.</li>
+        <li><strong>Sin cuenta:</strong> Duck.ai no la pide. ChatGPT y Gemini se pueden usar sin cuenta, pero no con todo: Gemini pide iniciar sesión para subir archivos, y OpenAI no dice qué funciones da sin cuenta. Si marcas «sin cuenta» y algo más, te lo avisamos.</li>
         <li><strong>Tus chats:</strong> si la empresa usa lo que escribes para entrenar sus modelos en el plan gratis y dónde se apaga, cuando lo publica.</li>
-        <li><strong>Si pagas:</strong> el primer plan de pago y el precio que publica su web: en euros si hay precio oficial para España y, si no, en dólares. Decimos si lleva impuestos solo cuando la web lo dice. En tu país el precio puede ser otro, o el plan puede no existir.</li>
+        <li><strong>Si pagas:</strong> el primer plan de pago y el precio que publica su web: en euros si hay precio oficial para España y, si no, en dólares. Decimos si lleva impuestos solo cuando la web lo dice. A veces ponemos también el de la App Store de España, que puede ser distinto. En tu país el precio puede ser otro, o el plan puede no existir.</li>
       </ul>
 
-      <h2>Todos los planes gratis, de un vistazo</h2>
+      <h2>Qué función trae gratis cada uno</h2>
       <div class="tabla"><table>
+        <thead><tr><th>Asistente</th>{funciones.map((f) => <th>{f.nombre}</th>)}</tr></thead>
+        <tbody>
+          {planes.map((p) => (
+            <tr><td><strong>{p.nombre}</strong></td>{funciones.map((f) => <td class={`estado-${p.funciones[f.id]}`}>{icono[p.funciones[f.id]]}</td>)}</tr>
+          ))}
+        </tbody>
+      </table></div>
+
+      <h2>Todos los planes gratis, de un vistazo</h2>
+      <div class="tabla ancha"><table>
         <thead><tr><th>Asistente</th><th>Qué da gratis</th><th>Límite publicado</th><th>Cuenta y edad</th><th>Tus chats</th><th>Primer plan de pago</th></tr></thead>
         <tbody>
           {planes.map((p) => (
@@ -64,31 +79,23 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
           ))}
         </tbody>
       </table></div>
-
-      <h2>Qué función trae gratis cada uno</h2>
-      <div class="tabla"><table>
-        <thead><tr><th>Función</th>{planes.map((p) => <th>{p.nombre}</th>)}</tr></thead>
-        <tbody>
-          {funciones.map((f) => (
-            <tr><td>{f.nombre}</td>{planes.map((p) => <td class={`estado-${p.funciones[f.id]}`}>{icono[p.funciones[f.id]]}</td>)}</tr>
-          ))}
-        </tbody>
-      </table></div>
+      <p class="pequeno">Consultado el {fecha}. Si usas estas tablas en tu web, tu biblioteca o tu clase, cita la página así: «Planes gratis de IA», Decodifica, datos del {fecha}, decodifica.net/herramientas/planes-gratis-ia/.</p>
 
       <h2>Cuál elegir según lo que quieras hacer</h2>
       <p>Es un criterio nuestro a partir de lo que publica cada empresa, no una recomendación de ninguna de ellas:</p>
       <ul>
-        <li><strong>Una consulta rápida sin registrarte:</strong> ChatGPT, que se puede probar sin cuenta en los países admitidos, o la web de Gemini, que deja usar algunas funciones sin iniciar sesión.</li>
-        <li><strong>Investigar un tema con fuentes:</strong> Gemini (Deep Research está en el plan gratis, aunque puede no estar en horas de mucha demanda) o ChatGPT (investigación avanzada, limitada). En Claude y en Copilot no está gratis.</li>
+        <li><strong>Una consulta rápida sin registrarte:</strong> Duck.ai, que no pide cuenta; ChatGPT, que se puede probar sin cuenta en los países admitidos, o la web de Gemini, que deja usar algunas funciones sin iniciar sesión.</li>
+        <li><strong>Investigar un tema con fuentes:</strong> Gemini (Deep Research está en el plan gratis, aunque puede no estar en horas de mucha demanda) o ChatGPT (investigación avanzada, limitada). Para búsquedas rápidas con enlaces, Perplexity. En Claude y en Copilot los informes a fondo no están gratis.</li>
         <li><strong>Escribir y revisar documentos:</strong> Claude, con Artifacts, proyectos, memoria y archivos que crea y edita; o cualquiera de los otros si ya lo usas.</li>
-        <li><strong>Crear imágenes:</strong> Gemini (Nano Banana 2), ChatGPT y Copilot las crean gratis con límites; Mistral Vibe, «básicas».</li>
-        <li><strong>Que no entrenen con lo que escribes:</strong> Copilot dice que no lo hace en su app nueva. En los demás, apágalo antes de empezar (más abajo, en las preguntas).</li>
+        <li><strong>Crear imágenes:</strong> Gemini (con Nano Banana 3), ChatGPT, Copilot, Duck.ai y Grok las crean gratis con límites; Mistral Vibe, «básicas». Claude no crea fotos ni ilustraciones, y en Perplexity es de pago.</li>
+        <li><strong>Que no entrenen con lo que escribes:</strong> Duck.ai dice que no lo hace, y Copilot, que no lo hace en su app nueva. En los demás, apágalo antes de empezar (más abajo, en las preguntas).</li>
       </ul>
+      <p>¿Dudas si pasarte a uno de pago? Marca lo que haces en <a href="/herramientas/me-compensa-pagar/">¿Me compensa pagar por la IA?</a> y mira si te basta el gratis.</p>
 
       <h2>Cuándo no usar ninguna</h2>
       <ul>
         <li><strong>Decisiones médicas, legales o de dinero:</strong> úsalas para preparar preguntas o resumir, pero la decisión la valida un profesional.</li>
-        <li><strong>Datos personales de otros o de clientes:</strong> mejor no: en cinco de los seis, lo que escribes puede usarse para entrenar si no lo apagas. Si no puedes evitarlo, quita antes nombres y datos; aquí explicamos <a href="/blog/2026-07-25-ia-local-oculta-datos/">cómo ocultar datos personales antes de usar una IA</a>.</li>
+        <li><strong>Datos personales de otros o de clientes:</strong> mejor no: en siete de los nueve, lo que escribes puede usarse para entrenar si no lo apagas. Si no puedes evitarlo, quita antes nombres y datos; aquí explicamos <a href="/blog/2026-07-25-ia-local-oculta-datos/">cómo ocultar datos personales antes de usar una IA</a>.</li>
         <li><strong>Privacidad máxima (salud, despachos, información de empresa):</strong> mejor un modelo en tu propio ordenador, sin enviar nada a la nube: lo contamos en la <a href="/blog/ia-local-sin-internet/">guía de IA local</a> y puedes ver qué cabe en tu equipo con <a href="/herramientas/ia-local-mi-ordenador/">esta calculadora</a>.</li>
         <li><strong>Datos de última hora (precios, resultados, normas recién publicadas):</strong> aunque busquen en internet, comprueba la cifra en la fuente original.</li>
       </ul>
@@ -104,6 +111,7 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
 
       <h2>Sigue leyendo</h2>
       <ul>
+        <li><a href="/herramientas/me-compensa-pagar/">¿Me compensa pagar por la IA?</a>: marcas qué haces y cuánto, y te dice si te basta el gratis o qué plan conviene.</li>
         <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a>: qué da cada plan de Claude y cómo sacarle partido.</li>
         <li><a href="/herramientas/generador-prompts/">Generador de prompts gratis y sin registro</a>: para pedirle bien las cosas a cualquiera de estas IA.</li>
         <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude</a>: cuál elegir según la tarea.</li>
@@ -197,14 +205,14 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
       const fuera = filas.filter((f) => f.enPais === 'no');
       if (!marcadas.length) {
         const partes = [];
-        if (enLista.length) partes.push(`según su lista oficial de países, ${enLista.length === 1 ? 'está' : 'están'} ${nombres(enLista)}`);
-        if (sinLista.length) partes.push(`${nombres(sinLista)} no ${sinLista.length === 1 ? 'publica' : 'publican'} lista`);
-        if (fuera.length) partes.push(`${nombres(fuera)} no ${fuera.length === 1 ? 'está' : 'están'} en su lista`);
+        if (enLista.length) partes.push(`según lo que publica cada empresa, ${enLista.length === 1 ? 'funciona' : 'funcionan'} ${nombres(enLista)}`);
+        if (sinLista.length) partes.push(`de ${nombres(sinLista)} no hemos encontrado lista`);
+        if (fuera.length) partes.push(`${nombres(fuera)} no ${fuera.length === 1 ? 'funciona' : 'funcionan'} allí`);
         resumen.textContent = `En ${nombrePais}, ${partes.join('; ')}. Marca lo que necesitas para afinar.`;
       } else if (cumplen.length) {
         let texto = `En ${nombrePais}, ${cumplen.length === 1 ? 'uno cumple' : `${cumplen.length} cumplen`} todo lo que marcaste: ${nombres(cumplen)}.`;
         const dudosos = cumplen.filter((f) => f.enPais === 'no-consta');
-        if (dudosos.length) texto += ` Ojo: ${nombres(dudosos)} no ${dudosos.length === 1 ? 'publica' : 'publican'} lista de países; solo ${dudosos.length === 1 ? 'dice' : 'dicen'}, sin nombrarlos, que no se ${dudosos.length === 1 ? 'puede' : 'pueden'} usar donde lo impidan las sanciones o los embargos (mira su nota).`;
+        if (dudosos.length) texto += ` Ojo: de ${nombres(dudosos)} no hemos encontrado lista de países (mira su nota).`;
         resumen.textContent = texto;
       } else {
         resumen.textContent = `Ningún plan gratis cumple todo lo que marcaste en ${nombrePais}. Abajo van primero los que más se acercan.`;
@@ -220,6 +228,7 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
 <style>
   .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
   .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
+  .resumen-rapido { margin-top: 16px; padding: 14px 16px; border-radius: 12px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
   .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
   .tarjeta { margin-top: 28px; border: 1px solid var(--linea); background: var(--superficie); border-radius: 16px; padding: 20px; }
   .tarjeta h2 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 24px; color: var(--tinta); }
@@ -253,6 +262,7 @@ const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
   .herramienta :global(.estado-no-consta) { color: var(--aviso); }
   .herramienta :global(.marcadas li) { font-size: 14px; }
   .tabla { overflow-x: auto; margin-top: 14px; }
+  .ancha td:not(:first-child) { min-width: 230px; }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
   .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
   .herramienta td.estado-si { color: var(--ok); font-weight: 700; }
