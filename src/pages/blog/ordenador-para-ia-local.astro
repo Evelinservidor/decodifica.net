@@ -69,7 +69,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Mac:</strong> menú Apple &gt; <strong>Acerca de este Mac</strong>. Apunta el chip y la memoria.</li>
     </ul>
 
-    <p><strong>Cuándo decimos que un modelo «cabe»:</strong> miramos la cifra de LM Studio y la más baja de Ollama, nos quedamos con la mayor de las dos y dejamos libres 4 GB de RAM para el sistema, o 1 GB en la gráfica. Ese margen es una regla prudente de Decodifica, no una cifra oficial. La excepción es Qwen 4, que ocupa mucho menos en LM Studio que en Ollama: lo avisamos cada vez.</p>
+    <p><strong>Cuándo decimos que un modelo «cabe»:</strong> miramos la cifra de LM Studio y la de Ollama, nos quedamos con la mayor de las dos y dejamos libres 4 GB de RAM para el sistema, o 1 GB en la gráfica. Cuando Ollama da dos cifras, en un PC usamos la de la versión normal, y en un Mac con chip M, la más alta. Es la misma regla que usa nuestra <a href="/herramientas/ia-local-mi-ordenador/">calculadora de IA local</a>. El margen es una regla prudente de Decodifica, no una cifra oficial. La excepción es Qwen 4, que ocupa mucho menos en LM Studio que en Ollama: lo avisamos cada vez.</p>
 
     <FiguraArticulo
       src="/img/blog/ordenador-para-ia-local/que-cabe-segun-memoria.webp"
@@ -96,10 +96,10 @@ const pillarLabel = "Pilar 2: Tips productividad";
           <tr><th>Memoria de la gráfica</th><th>Lo más grande que cabe entero</th></tr>
         </thead>
         <tbody>
-          <tr><td>4 GB</td><td>Qwen 3.5 2B</td></tr>
-          <tr><td>8 GB</td><td>Gemma 4 E4B o Qwen 3.5 9B, este muy justo</td></tr>
+          <tr><td>4 GB</td><td>Qwen 3.5 2B, justo</td></tr>
+          <tr><td>8 GB</td><td>Gemma 4 E4B, justo, o Qwen 3.5 9B, muy justo</td></tr>
           <tr><td>12 GB</td><td>Gemma 4 12B</td></tr>
-          <tr><td>16 GB</td><td>gpt-oss 20B</td></tr>
+          <tr><td>16 GB</td><td>gpt-oss 20B, justo</td></tr>
           <tr><td>24 GB</td><td>Gemma 4 31B, Qwen 3.5 35B o Qwen 4 (este, solo en LM Studio); los dos últimos, muy justos</td></tr>
         </tbody>
       </table>
@@ -174,7 +174,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
 
     <h2>Cómo comprobarlo antes de descargar nada</h2>
     <ol>
-      <li><strong>Pon tus datos en la calculadora.</strong> En <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a> eliges tu memoria y tu gráfica y te sale la lista completa, con más familias que aquí. Es más prudente que esta guía, porque usa la cifra más alta de Ollama: con una gráfica de 4 u 8 GB te propondrá modelos más pequeños que los de nuestra tabla.</li>
+      <li><strong>Pon tus datos en la calculadora.</strong> En <a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a> eliges tu memoria y tu gráfica y te sale la lista completa, con más familias que aquí. Usa la misma regla que esta guía. También al revés: eliges un modelo y te dice qué ordenador pide.</li>
       <li><strong>Mira la ficha del modelo.</strong> En lmstudio.ai, el dato se llama «Minimum system memory».</li>
       <li><strong>Elige una versión de 4 bits</strong> (en el nombre pone Q4) o más. Es el consejo de LM Studio si tu equipo puede con ella.</li>
       <li><strong>Empieza por el pequeño.</strong> Descargarlo es gratis, y así ves a qué velocidad responde en tu equipo.</li>
