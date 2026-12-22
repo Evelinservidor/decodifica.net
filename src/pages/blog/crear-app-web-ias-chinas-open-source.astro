@@ -5,9 +5,9 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 
 const title = "Emergent IA: qué es, precios y cómo crear una app";
-const description = "Qué es Emergent (emergent.sh), qué apps crea, planes y créditos en octubre de 2026, plan gratis, exportación a GitHub, riesgos y alternativas.";
+const description = "Qué es Emergent (emergent.sh), qué apps crea, planes y créditos en diciembre de 2026, plan gratis, exportación a GitHub, riesgos y alternativas.";
 const pubDate = "2026-07-06";
-const modifiedDate = "2026-10-06";
+const modifiedDate = "2026-12-22";
 const readingTime = "9 min";
 const tema = "automatizar";
 const tags = ["Emergent", "Emergent IA", "crear apps con IA", "agentes de código", "herramientas IA"];
@@ -29,6 +29,9 @@ const linkClass = "text-brand-400 hover:text-brand-300";
   citations={[
     "https://emergent.sh/",
     "https://emergent.sh/pricing",
+    "https://emergent.sh/enterprise",
+    "https://help.emergent.sh/export-your-app",
+    "https://help.emergent.sh/faqs",
     "https://www.ycombinator.com/companies/emergent",
     "https://help.emergent.sh/",
     "https://help.emergent.sh/how-credits-work-basics",
@@ -46,11 +49,11 @@ const linkClass = "text-brand-400 hover:text-brand-300";
   <Articulo slug="crear-app-web-ias-chinas-open-source">
 
 
-    <p><strong>En resumen:</strong> Emergent (<a href="https://emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">emergent.sh</a>) es una plataforma en la que describes una aplicación en lenguaje natural y unos agentes de IA la diseñan, la programan y la publican. Tiene plan gratuito con 10 créditos, un plan Standard de 20 dólares al mes con 100 créditos y un plan Pro de 200 dólares con 750 créditos (precios consultados el 6 de octubre de 2026). El código es tuyo y se puede llevar a GitHub desde el plan Standard. Lo que más conviene vigilar es el gasto de créditos: según su documentación, tener una app publicada cuesta entre 50 y 1.100 créditos al mes.</p>
+    <p><strong>En resumen:</strong> Emergent (<a href="https://emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">emergent.sh</a>) es una plataforma en la que describes una aplicación en lenguaje natural y unos agentes de IA la diseñan, la programan y la publican. Tiene plan gratuito con 10 créditos, un plan Standard de 20 dólares al mes con 100 créditos y un plan Pro de 200 dólares con 750 créditos (precios consultados el 22 de diciembre de 2026). El código es tuyo y se puede llevar a GitHub desde el plan Standard. Lo que más conviene vigilar es el gasto de créditos: según su documentación, tener una app web publicada cuesta entre 50 y 1.100 créditos al mes.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es Emergent y quién está detrás</h2>
     <p>Emergent se presenta como una plataforma para "crear apps listas para producción conversando" con agentes de IA que diseñan, programan y despliegan la aplicación de principio a fin. No hace falta saber programar: escribes lo que quieres en el chat y el agente decide la arquitectura. Su centro de ayuda menciona React y MongoDB como parte de la pila técnica, aunque el agente elige el conjunto completo según el tipo de app.</p>
-    <p>La empresa fue fundada en 2024 por los hermanos Mukund Jha (CEO) y Madhav Jha (CTO), tiene sede en San Francisco y pasó por la aceleradora Y Combinator en la tanda de verano de 2024, según su <a href="https://www.ycombinator.com/companies/emergent" class={linkClass} target="_blank" rel="noopener noreferrer">ficha en Y Combinator</a>. Esa misma ficha indica que ha levantado 100 millones de dólares con inversores como Khosla Ventures, SoftBank, Google, Lightspeed India y Prosus Ventures. En su web oficial afirma tener certificaciones SOC 2 e ISO 27001.</p>
+    <p>La empresa fue fundada en 2024 por los hermanos Mukund Jha (CEO) y Madhav Jha (CTO), tiene sede en San Francisco y pasó por la aceleradora Y Combinator en la tanda de verano de 2024, según su <a href="https://www.ycombinator.com/companies/emergent" class={linkClass} target="_blank" rel="noopener noreferrer">ficha en Y Combinator</a>. Esa misma ficha indica que ha levantado 100 millones de dólares con inversores como Khosla Ventures, SoftBank, Google, Lightspeed India y Prosus Ventures, y enlaza la noticia de una ronda posterior de 130 millones. En su web oficial afirma tener certificaciones SOC 2 e ISO 27001.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué puedes construir con Emergent</h2>
     <p>La web oficial enumera estos tipos de proyecto:</p>
@@ -63,7 +66,7 @@ const linkClass = "text-brand-400 hover:text-brand-300";
     </ul>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo funciona, paso a paso</h2>
-    <p>El <a href="https://help.emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">centro de ayuda de Emergent</a> organiza el proceso en cuatro fases:</p>
+    <p>El <a href="https://help.emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">centro de ayuda de Emergent</a> explica el proceso así, en sus primeros pasos:</p>
     <ol class="space-y-2">
       <li><strong>Empieza con la idea.</strong> La documentación recomienda un primer mensaje con tres elementos: qué hace la app (una frase), para quién es y cuál es la acción principal del usuario.</li>
       <li><strong>Háblalo con el agente.</strong> Puedes conversar sobre la idea antes de generar nada.</li>
@@ -81,16 +84,16 @@ const linkClass = "text-brand-400 hover:text-brand-300";
     />
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Precios de Emergent: planes y créditos</h2>
-    <p>Datos de la <a href="https://emergent.sh/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">página de precios oficial</a>, consultada el 6 de octubre de 2026. Los precios están en dólares estadounidenses y pueden cambiar.</p>
+    <p>Datos de la <a href="https://emergent.sh/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">página de precios oficial</a>, consultada el 22 de diciembre de 2026. Los precios están en dólares estadounidenses y pueden cambiar.</p>
     <div class="overflow-x-auto">
       <table>
         <thead>
           <tr><th>Plan</th><th>Precio</th><th>Créditos</th><th>Qué añade</th></tr>
         </thead>
         <tbody>
-          <tr><td>Free</td><td>0 $</td><td>10</td><td>Funciones básicas de la plataforma, web y móvil, acceso a modelos avanzados</td></tr>
-          <tr><td>Standard</td><td>20 $/mes (17 $/mes en pago anual)</td><td>100 al mes, ampliables con compras</td><td>Alojamiento de proyectos privados, integración con GitHub, bifurcar tareas</td></tr>
-          <tr><td>Pro</td><td>200 $/mes (167 $/mes en pago anual)</td><td>750 al mes</td><td>Ventana de contexto de 1 millón de tokens, "ultra thinking", edición del prompt de sistema, agentes personalizados, soporte prioritario</td></tr>
+          <tr><td>Free</td><td>0 $</td><td>10</td><td>Apps web y móviles, importar proyectos de GitHub, acceso a modelos avanzados. Los proyectos son públicos</td></tr>
+          <tr><td>Standard</td><td>20 $/mes, con 7 días de prueba por 1 $ (17 $/mes en pago anual)</td><td>100 al mes, ampliables con compras</td><td>Apps ilimitadas, integración con GitHub, modo Plan, soporte por correo</td></tr>
+          <tr><td>Pro</td><td>200 $/mes (167 $/mes en pago anual)</td><td>750 al mes</td><td>Colaboradores ilimitados, soporte 24 horas, agente E-3, una publicación gratis, modelo de generación de vídeo</td></tr>
           <tr><td>Business</td><td>A medida</td><td>—</td><td>Control de acceso por roles (RBAC), SSO, espacios de equipo y edición simultánea</td></tr>
           <tr><td>Enterprise</td><td>A medida</td><td>—</td><td>Límites de créditos por usuario, registros de auditoría, base de datos autoalojada, despliegue en VPC</td></tr>
         </tbody>
@@ -99,15 +102,15 @@ const linkClass = "text-brand-400 hover:text-brand-300";
 
     <FiguraArticulo
       src="/img/blog/crear-app-web-ias-chinas-open-source/precios-emergent.webp"
-      alt="Captura de la página de precios de Emergent con tres planes individuales: Free a 0 dólares con 10 créditos, Standard a 20 dólares al mes con 100 créditos e integración con GitHub, y Pro a 200 dólares al mes con 750 créditos"
+      alt="Captura de la página de precios de Emergent con tres planes individuales: Free a 0 dólares con 10 créditos, Standard a 1 dólar los primeros 7 días y después 20 dólares al mes, con 100 créditos e integración con GitHub, y Pro a 200 dólares al mes con 750 créditos"
       width={1200}
-      height={618}
-      caption="Página de precios de emergent.sh, pago mensual (captura de octubre de 2026)."
+      height={652}
+      caption="Página de precios de emergent.sh, pago mensual (captura de diciembre de 2026)."
     />
     <h3 class="font-display text-2xl font-bold mt-8 mb-4">En qué se gastan los créditos</h3>
     <p>La guía <a href="https://help.emergent.sh/how-credits-work-basics" class={linkClass} target="_blank" rel="noopener noreferrer">How credits work</a> explica que consumen créditos:</p>
     <ul class="space-y-2">
-      <li>Cada mensaje que escribe o cambia código (los cambios grandes cuestan más).</li>
+      <li>Cada mensaje que escribe o cambia código: desde unos pocos créditos por un cambio pequeño hasta cientos por una función completa con pruebas.</li>
       <li>Las pruebas automáticas.</li>
       <li>Las llamadas a servicios externos, tareas programadas y procesos en segundo plano.</li>
       <li>Las operaciones pesadas de base de datos.</li>
@@ -115,7 +118,7 @@ const linkClass = "text-brand-400 hover:text-brand-300";
       <li>El modo "Maxx", que planifica con más cuidado y "usa bastantes más créditos que un mensaje normal".</li>
     </ul>
     <p>Los créditos del plan mensual se rellenan hasta el tope en cada ciclo de facturación y <strong>no se acumulan</strong>. Los créditos comprados aparte no caducan.</p>
-    <p>El dato que más pesa en el presupuesto: una app publicada cuesta <strong>entre 50 y 1.100 créditos al mes</strong> según el nivel de publicación elegido, y eso cubre alojamiento, ancho de banda, monitorización y escalado. Con los 100 créditos del plan Standard, la publicación más barata ya se lleva la mitad del mes antes de pedir ningún cambio.</p>
+    <p>El dato que más pesa en el presupuesto: una app web publicada cuesta <strong>entre 50 y 1.100 créditos al mes</strong> según el nivel de publicación elegido (10 más si incluye app móvil), y eso cubre alojamiento, ancho de banda y monitorización. Con los 100 créditos del plan Standard, la publicación más barata ya se lleva la mitad del mes antes de pedir ningún cambio.</p>
 
     <FiguraArticulo
       src="/img/blog/crear-app-web-ias-chinas-open-source/creditos-emergent-cuanto-rinden.webp"
@@ -125,22 +128,22 @@ const linkClass = "text-brand-400 hover:text-brand-300";
     />
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">¿Tiene plan gratis? Qué incluye</h2>
-    <p>Sí. La página de precios habla de "10 créditos gratis al mes", mientras que la guía <a href="https://help.emergent.sh/plans-the-free-tier" class={linkClass} target="_blank" rel="noopener noreferrer">Plans &amp; the free tier</a> los describe como "10 créditos en tu primer día". Las dos fuentes oficiales no coinciden, así que conviene mirar el saldo dentro de la cuenta.</p>
+    <p>Sí. Son 10 créditos para empezar: la guía <a href="https://help.emergent.sh/plans-the-free-tier" class={linkClass} target="_blank" rel="noopener noreferrer">Plans &amp; the free tier</a> los describe como "10 créditos en tu primer día". Las preguntas frecuentes de Emergent hablan de créditos diarios después, sin decir cuántos.</p>
     <p>Según esa guía, con el plan gratuito puedes conversar con los agentes, construir y probar la app en el espacio de trabajo. No puedes publicar en producción (requiere un mínimo de 50 créditos) ni usar dominio propio, aunque la documentación indica que los usuarios gratuitos "pueden optar" a una publicación gratuita solo de la parte visual (frontend). La integración con GitHub aparece en la página de precios como función del plan Standard.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Límites y riesgos antes de confiarle un proyecto</h2>
     <ul class="space-y-3">
       <li><strong>Propiedad del código.</strong> La página <a href="https://help.emergent.sh/your-data-ownership" class={linkClass} target="_blank" rel="noopener noreferrer">Your data ownership</a> cita sus condiciones de servicio (sección 3.4): conservas la propiedad del código, los proyectos, los datos y los archivos que creas, incluido lo generado por la IA.</li>
-      <li><strong>Exportación.</strong> Puedes guardar el proyecto en GitHub con "Save → Save to GitHub" desde el plan Standard, o ver y copiar los archivos con el botón Code en cualquier plan. La exportación <strong>no incluye</strong> variables de entorno, claves secretas, el contenido de la base de datos ni <code>node_modules</code>. La base de datos (MongoDB) se exporta aparte, con <code>mongodump</code>, MongoDB Compass o CSV por colección.</li>
+      <li><strong>Exportación.</strong> Puedes guardar el proyecto en GitHub con "+ → Save to GitHub" desde el plan Standard, o ver y copiar los archivos con el botón Code en cualquier plan. La exportación <strong>no incluye</strong> variables de entorno, claves secretas, el contenido de la base de datos ni <code>node_modules</code>. La base de datos (MongoDB) se descarga aparte, colección por colección, desde "Manage → Database", o pidiendo una copia completa a soporte.</li>
       <li><strong>Dependencia de la plataforma.</strong> Si tu app usa Emergent Auth o la Universal LLM Key, sacarla de Emergent implica sustituir esas piezas por servicios propios.</li>
-      <li><strong>Datos y entrenamiento de modelos.</strong> Según <a href="https://help.emergent.sh/ai-model-training" class={linkClass} target="_blank" rel="noopener noreferrer">AI model training</a>, Emergent no usa los datos personales de clientes para entrenar modelos y prohíbe por contrato a sus proveedores de IA hacerlo. Hay una excepción: puede usar "Service Data" (datos operativos de uso) para mejorar modelos, sin opción de exclusión descrita.</li>
-      <li><strong>Dónde se guardan los datos.</strong> En Estados Unidos, la Unión Europea e India, según <a href="https://help.emergent.sh/where-your-data-is-stored" class={linkClass} target="_blank" rel="noopener noreferrer">Where your data is stored</a>. Si manejas datos personales de clientes, revisa el acuerdo de tratamiento de datos (DPA) y la lista de subencargados antes de cargar nada real.</li>
+      <li><strong>Datos y entrenamiento de modelos.</strong> Según <a href="https://help.emergent.sh/ai-model-training" class={linkClass} target="_blank" rel="noopener noreferrer">AI model training</a>, Emergent no usa los datos personales de clientes para entrenar modelos y prohíbe por contrato a sus proveedores de IA hacerlo. Hay una excepción: puede usar "Service Data" (datos operativos de uso) para mejorar modelos, y no puedes negarte.</li>
+      <li><strong>Dónde se guardan los datos.</strong> Emergent los guarda en Estados Unidos, la Unión Europea e India. Si quieres tu app publicada fuera de EE. UU., hay que pedirlo a soporte y puede costar más, según <a href="https://help.emergent.sh/where-your-data-is-stored" class={linkClass} target="_blank" rel="noopener noreferrer">Where your data is stored</a>. Si manejas datos personales de clientes, revisa el acuerdo de tratamiento de datos (DPA) y la lista de subencargados antes de cargar nada real.</li>
       <li><strong>Seguridad del código generado.</strong> Las certificaciones SOC 2 e ISO 27001 cubren a la empresa, no revisan la lógica de tu app. Antes de abrirla al público, comprueba quién puede leer y modificar cada dato, y que las claves de pago o de API no queden expuestas en el frontend.</li>
       <li><strong>Coste variable.</strong> Cada iteración, prueba y tarea en segundo plano gasta créditos, y la app publicada sigue gastando cada mes. Un proyecto con muchas correcciones puede agotar el plan antes de lo previsto.</li>
     </ul>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo probarlo con una app pequeña</h2>
-    <p>Esta es una propuesta de prueba para medir Emergent con poco riesgo, no el relato de una prueba hecha por Decodifica. La idea es gastar los créditos gratuitos en algo pequeño y verificable.</p>
+    <p>Esta es una propuesta de prueba para medir Emergent con poco riesgo, no el relato de una prueba hecha por Decodifica. La idea es gastar los créditos gratuitos en algo pequeño y verificable, aunque 10 créditos pueden no llegar para la app entera.</p>
     <ol class="space-y-2">
       <li>Crea una cuenta gratuita en <a href="https://emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">emergent.sh</a> y anota cuántos créditos tienes al empezar.</li>
       <li>Elige una app con una sola acción principal y sin datos sensibles: por ejemplo, un registro de lecturas o una lista de tareas de un equipo pequeño.</li>
@@ -159,9 +162,9 @@ Interfaz en español, sencilla y usable en el teléfono.</code></pre>
     <p>Al terminar tendrás dos datos útiles: cuántos créditos cuesta una app mínima con una corrección, y si el código que genera es algo que tú o alguien de tu equipo podría mantener fuera de la plataforma.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Alternativas a Emergent</h2>
-    <p>Datos tomados de las páginas de precios oficiales, consultadas el 6 de octubre de 2026:</p>
+    <p>Datos tomados de las páginas de precios oficiales, consultadas el 22 de diciembre de 2026:</p>
     <ul class="space-y-3">
-      <li><strong><a href="https://lovable.dev/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Lovable</a></strong>: se define como un "ingeniero de software con IA" para crear aplicaciones web conversando. Su plan gratuito da 5 créditos de construcción al día (hasta 30 al mes) y 20 créditos mensuales de alojamiento en Lovable Cloud.</li>
+      <li><strong><a href="https://lovable.dev/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Lovable</a></strong>: se define como un "ingeniero de software con IA" para crear aplicaciones web conversando. Su plan gratuito da 5 créditos de construcción al día (hasta 30 al mes) y 20 créditos mensuales de Cloud; el plan Pro cuesta 25 dólares al mes con 100 créditos.</li>
       <li><strong><a href="https://bolt.new/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Bolt</a></strong>: cobra por tokens en lugar de créditos. El plan gratuito tiene un límite de 300.000 tokens al día y 1 millón al mes, con alojamiento web; el plan Pro cuesta 25 dólares al mes y parte de 10 millones de tokens.</li>
       <li><strong><a href="https://replit.com/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Replit</a></strong>: entorno de desarrollo en el navegador con un agente de IA (Replit Agent). El plan Core cuesta 20 dólares al mes (18 en pago anual). Encaja mejor si quieres ver y tocar el código mientras el agente trabaja.</li>
       <li><strong><a href="https://v0.app/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">v0</a></strong>: herramienta de Vercel para diseñar y generar interfaces y apps. El plan gratuito tiene un límite de 7 mensajes al día y los nuevos usuarios reciben 5 dólares en créditos de una sola vez.</li>
@@ -174,30 +177,30 @@ Interfaz en español, sencilla y usable en el teléfono.</code></pre>
       items={[
   {
     "q": "¿Emergent es gratis?",
-    "a": "Tiene un plan gratuito con 10 créditos para construir y probar en el espacio de trabajo, pero no permite publicar en producción ni usar dominio propio. Para eso hace falta un plan de pago, desde 20 dólares al mes (17 en pago anual), según la página de precios consultada en octubre de 2026."
+    "a": "Tiene un plan gratuito con 10 créditos para construir y probar en el espacio de trabajo, pero no permite publicar en producción ni usar dominio propio. Para eso hace falta un plan de pago, desde 20 dólares al mes (17 en pago anual), según la página de precios consultada en diciembre de 2026."
   },
   {
     "q": "¿Se puede exportar el código de Emergent?",
-    "a": "Sí. El código es tuyo según sus condiciones de servicio. En cualquier plan puedes ver y copiar los archivos desde el botón Code, y desde el plan Standard puedes guardarlo en GitHub. Las variables de entorno, las claves y el contenido de la base de datos no van incluidos y se exportan aparte."
+    "a": "Sí. El código es tuyo según sus condiciones de servicio. En cualquier plan puedes ver y copiar los archivos desde el botón Code, y desde el plan Standard puedes guardarlo en GitHub. No van incluidos ni las variables de entorno y las claves, que tienes que copiar tú, ni el contenido de la base de datos, que se descarga aparte."
   },
   {
     "q": "¿Emergent está en español?",
-    "a": "La web oficial y el centro de ayuda están en inglés (consultados en octubre de 2026), y la documentación no indica en qué idiomas se pueden escribir los mensajes al agente. No hemos encontrado una confirmación oficial de soporte en español, así que el prompt de ejemplo de arriba pide la interfaz en español de forma explícita."
+    "a": "La portada tiene versión en español, pero la página de precios y el centro de ayuda están en inglés (consultados en diciembre de 2026), aunque sus preguntas frecuentes dicen que puedes describir tu app en el idioma que prefieras. No nombran el español, así que el prompt de ejemplo de arriba pide la interfaz en español de forma explícita."
   }
 ]}
     />
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <p>Todas consultadas el 6 de octubre de 2026.</p>
+    <p>Todas consultadas el 22 de diciembre de 2026.</p>
     <ul class="space-y-2">
-      <li><a href="https://emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent: web oficial</a> (qué es, tipos de apps, propiedad del código, certificaciones)</li>
+      <li><a href="https://emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent: web oficial</a> (qué es, tipos de apps, propiedad del código) y su <a href="https://emergent.sh/enterprise" class={linkClass} target="_blank" rel="noopener noreferrer">página para empresas</a> (certificaciones)</li>
       <li><a href="https://emergent.sh/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent: precios</a> (planes, precios y créditos)</li>
       <li><a href="https://www.ycombinator.com/companies/emergent" class={linkClass} target="_blank" rel="noopener noreferrer">Y Combinator: ficha de Emergent</a> (fundadores, año, sede, financiación)</li>
-      <li><a href="https://help.emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: primeros pasos</a> (flujo de trabajo, integraciones, pila técnica)</li>
+      <li><a href="https://help.emergent.sh/" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: primeros pasos</a> (flujo de trabajo, integraciones, pila técnica) y <a href="https://help.emergent.sh/faqs" class={linkClass} target="_blank" rel="noopener noreferrer">preguntas frecuentes</a> (idiomas y créditos diarios)</li>
       <li><a href="https://help.emergent.sh/how-credits-work-basics" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: How credits work</a> (consumo y caducidad de créditos)</li>
       <li><a href="https://help.emergent.sh/put-your-app-live" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: Put your app live</a> (publicación y coste mensual de alojamiento)</li>
       <li><a href="https://help.emergent.sh/plans-the-free-tier" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: Plans &amp; the free tier</a> (límites del plan gratuito)</li>
-      <li><a href="https://help.emergent.sh/your-data-ownership" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: Your data ownership</a> (propiedad y exportación)</li>
+      <li><a href="https://help.emergent.sh/your-data-ownership" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: Your data ownership</a> y <a href="https://help.emergent.sh/export-your-app" class={linkClass} target="_blank" rel="noopener noreferrer">Export a full copy of your app</a> (propiedad y exportación)</li>
       <li><a href="https://help.emergent.sh/ai-model-training" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: AI model training</a> (uso de datos para entrenar modelos)</li>
       <li><a href="https://help.emergent.sh/where-your-data-is-stored" class={linkClass} target="_blank" rel="noopener noreferrer">Emergent Help: Where your data is stored</a> (ubicación de los datos)</li>
       <li><a href="https://lovable.dev/pricing" class={linkClass} target="_blank" rel="noopener noreferrer">Lovable: precios</a></li>
