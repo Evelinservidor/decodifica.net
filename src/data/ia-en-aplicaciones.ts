@@ -931,7 +931,7 @@ export const grupos: GrupoIA[] = [
         ia: 'Vision AI Companion',
         veredicto: 'si',
         como: 'Vision AI Companion › Configuración › Términos y condiciones › <strong>retira tu consentimiento</strong>. Samsung dice que eso desactiva el servicio.',
-        queda: 'Bixby va aparte: en Ajustes › Todas las configuraciones › Funciones avanzadas › Voz › Ajustes de Bixby tiene su interruptor «Funciones de IA mejoradas».',
+        queda: 'Si quieres seguir con Bixby, pero sin esto: Ajustes › Todas las configuraciones › Funciones avanzadas › Voz › Configuración de Bixby › Funciones de IA mejoradas › desactiva Vision AI Companion.',
         donde: ['casa'],
         espana: 'si',
         latam: 'no',

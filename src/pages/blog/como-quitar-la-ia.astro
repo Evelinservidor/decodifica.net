@@ -73,9 +73,9 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 >
   <Articulo slug="como-quitar-la-ia">
 
-    <p><strong>En resumen:</strong> depende de la aplicación. <strong>Se puede apagar</strong> Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; <strong>solo una parte</strong> en el iPhone, en los Samsung, en Word y Excel o en Chrome; y <strong>no hay ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.</p>
+    <p><strong>En resumen:</strong> depende de la aplicación. <strong>Se puede apagar</strong> Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; <strong>solo una parte</strong> en el iPhone, en los Samsung, en Word y Excel o en Chrome; y <strong>no hay ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. <strong>Muse</strong>, si lo activaste, se desconecta de WhatsApp, pero su icono se queda. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.</p>
 
-    <p class="cifra"><strong class="cifra-numero">{c.si} de {c.total}</strong> <span>De {c.total} funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo {c.si} tienen un ajuste oficial para apagarlas o quitarlas. Otras {c.aMedias} se quedan a medias, {c.no} no se pueden quitar y {c.sinConfirmar} están sin confirmar ({revisada}). <a href="#como-lo-comprobamos">Cómo lo contamos</a>.</span></p>
+    {c.total > 0 && <p class="cifra"><strong class="cifra-numero">{c.si} de {c.total}</strong> <span>De {c.total} funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo {c.si} tienen un ajuste oficial para apagarlas o quitarlas. Otras {c.aMedias} se quedan a medias, {c.no} no se pueden quitar y {c.sinConfirmar} están sin confirmar ({revisada}). <a href="#como-lo-comprobamos">Cómo lo contamos</a>.</span></p>}
 
     <h2>¿Qué IA se puede quitar? La tabla</h2>
 
@@ -274,7 +274,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 
     <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
     <ul class="cambios">
-      <li><strong>22-12-2026:</strong> la guía pasa de 10 a {filas.length} filas, todas comprobadas ese día. Muse en WhatsApp baja a «a medias», porque la ayuda no deja esconder su icono, y Gemini en Chrome también, porque lo que se quita es el botón. Instagram pasa a «no»: su ayuda no da ningún ajuste.</li>
+      <li><strong>22-12-2026:</strong> la guía pasa de 10 a 59 filas, todas comprobadas ese día. Muse en WhatsApp baja a «a medias», porque la ayuda no deja esconder su icono, y Gemini en Chrome también, porque lo que se quita es el botón. Instagram pasa a «no»: su ayuda no da ningún ajuste.</li>
       <li><strong>7-12-2026:</strong> Muse llega a WhatsApp en España. El mismo día, Brave estrena un buscador sin IA, noai.search.brave.com.</li>
       <li><strong>5-11-2026:</strong> Muse llega a México, el primer país de Latinoamérica.</li>
       <li><strong>19-5-2026:</strong> los controles de IA de Firefox llegan al móvil. En el ordenador están desde el 24 de febrero.</li>
@@ -284,7 +284,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
     <p>Cada fila sale de una página oficial de la empresa, casi siempre su ayuda, abierta y leída el día que indica la fila. No son pruebas nuestras: contamos lo que dice cada página. Este es el criterio:</p>
     <ul>
       <li><strong>Sí:</strong> la ayuda da un ajuste que apaga, desconecta o desinstala esa IA.</li>
-      <li><strong>A medias:</strong> solo una parte, solo el botón, solo lo que hace con tus datos, solo en algunos aparatos o cuentas, o solo si administras la cuenta.</li>
+      <li><strong>A medias:</strong> solo una parte, solo el botón, solo lo que hace con tus datos, solo en algunos aparatos o cuentas, o solo si administras la cuenta. También cuando se desconecta, pero su icono sigue ahí.</li>
       <li><strong>No:</strong> la empresa dice que no se puede, o su ayuda explica la función y no da ningún ajuste para quitarla.</li>
       <li><strong>Sin confirmar:</strong> no hemos encontrado una página oficial, o no lo aclara.</li>
     </ul>
@@ -379,13 +379,16 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
       const chips = Array.from(panel.querySelectorAll<HTMLButtonElement>('button[data-filtro]'));
       const activo: Record<string, string> = {};
 
+      // «Quitar la IA de WhatsApp»: solo «WhatsApp» sirve para buscar la fila.
+      const relleno = new Set('quitar quito desactivar desactivo apagar apago eliminar elimino borrar desinstalar como la el los las lo un una de del en mi mis para por que ia'.split(' '));
+
       const cumple = (tr: HTMLElement) =>
         (!activo.veredicto || tr.dataset.veredicto === activo.veredicto) &&
         (!activo.donde || (tr.dataset.donde ?? '').split(' ').includes(activo.donde)) &&
         (!activo.zona || tr.dataset[activo.zona] !== 'no');
 
       const aplicar = () => {
-        const palabras = normal(buscar.value).split(/\s+/).filter(Boolean);
+        const palabras = normal(buscar.value).split(/\s+/).filter((p) => p && !relleno.has(p));
         let visibles = 0;
         for (const { tr, texto } of filas) {
           const ver = cumple(tr) && palabras.every((p) => texto.includes(p));
