@@ -207,7 +207,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 - 16-12-2026: A hecha: resumen «qué cabe según tu memoria» visible sin el formulario, 9 tamaños para programar
   (Qwen2.5-Coder, Qwen3-Coder, Devstral Small 2, Qwen3-Coder-Next), contexto máximo de cada modelo y filtros nuevos
   (`docs/informes/miercoles-2026-12-16.md`).
-- 23-12-2026: toca B (corto que mejor fue en `docs/marcador/`). 30-12-2026: A.
+- 23-12-2026: tocaba B, pero el corto que mejor fue no tiene guía: A hecha. La calculadora deja elegir la gráfica por su
+  nombre (`src/data/graficas.ts`; `docs/informes/miercoles-2026-12-23.md`). 30-12-2026: B.
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.

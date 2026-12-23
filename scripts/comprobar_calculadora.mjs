@@ -6,10 +6,12 @@
 //   1. los casos que motivaron el cambio dan lo esperado;
 //   2. nada sale como «sí» si pide más de lo que hay según Ollama o según LM Studio;
 //   3. dice lo mismo que la tabla y los casos de la guía /blog/ordenador-para-ia-local/;
-//   4. «qué equipo necesito» y «qué cabe» no se contradicen.
+//   4. «qué equipo necesito» y «qué cabe» no se contradicen;
+//   5. cada tarjeta gráfica de la lista por nombre pone una memoria que existe en el formulario y nunca mayor que la suya.
 import { margenGraficaGb, margenSistemaGb, modelos } from '../src/data/ia-local-modelos.ts';
+import { graficas } from '../src/data/graficas.ts';
 import {
-  cifraOllama, entra, equipoMinimo, escalonesGrafica, escalonesMac, escalonesRam, evaluar, filtrar, libreGrafica, libreRam, mayorPorFamilia,
+  cifraOllama, entra, equipoMinimo, escalonDe, escalonesGrafica, escalonesMac, escalonesRam, evaluar, filtrar, libreGrafica, libreRam, mayorPorFamilia,
   nombre, paraEmpezar, parametros, pide,
 } from '../src/lib/ia-local-calculadora.ts';
 
@@ -131,5 +133,12 @@ for (const uso of ['todas', 'uso:general', 'uso:imagen', 'uso:programar']) for (
 }
 ok(libreRam(2) === 0 && libreGrafica(0) === 0 && pide(m('Gemma 4 e2b'), 'mac') === 7.5, 'cuentas básicas');
 
+// --- 5. Las tarjetas por su nombre ---
+ok(new Set(graficas.map((g) => g.id)).size === graficas.length, 'hay dos gráficas con el mismo id');
+for (const g of graficas) {
+  const e = escalonDe(g.vram);
+  ok(escalonesGrafica.includes(e) && e <= g.vram && (e === g.vram || g.vram === 11), `${g.id}: ${g.vram} GB no encaja en el formulario`);
+}
+
 if (fallos.length) { console.error(`\n✗ ${fallos.length} fallos:\n- ${[...new Set(fallos)].join('\n- ')}`); process.exit(1); }
-console.log(`\n✓ Todo bien: ${modelos.length} tamaños comprobados.`);
+console.log(`\n✓ Todo bien: ${modelos.length} tamaños y ${graficas.length} gráficas comprobados.`);
