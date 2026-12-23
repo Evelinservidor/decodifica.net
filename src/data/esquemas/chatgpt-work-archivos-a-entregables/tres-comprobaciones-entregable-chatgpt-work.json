@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "La prueba de tres comprobaciones",
+  "pasos": [
+    [
+      "Elige un archivo real sin datos sensibles",
+      "Pide un informe de una página y una presentación de cinco diapositivas"
+    ],
+    [
+      "¿Identifica los archivos utilizados?",
+      "Debe indicar de qué archivos sale cada dato"
+    ],
+    [
+      "¿Coinciden tres cifras con el original?",
+      "Compáralas con el archivo de partida"
+    ],
+    [
+      "¿Puedes modificar una diapositiva sin romper el resto?",
+      "Si falla alguna comprobación, pide partes más pequeñas"
+    ]
+  ],
+  "pie": "Método de prueba de Decodifica para entregables de ChatGPT"
+}

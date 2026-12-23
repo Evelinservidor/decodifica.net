@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo comprobar si GPT-Live te sirve",
+  "pasos": [
+    [
+      "Prueba la interrupción",
+      "Córtale a mitad de respuesta: ¿retoma desde tu corrección o vuelve a empezar?"
+    ],
+    [
+      "Prueba la pausa",
+      "Haz una pausa larga mientras piensas: ¿responde antes de que termines?"
+    ],
+    [
+      "Prueba la búsqueda en contexto",
+      "Pide un dato actual (un horario): ¿sigue la charla sin cortarse mientras busca?"
+    ],
+    [
+      "Cuenta las repeticiones",
+      "Si bajan respecto al modo de voz anterior, el cambio se nota en el uso real"
+    ]
+  ],
+  "pie": "Pruebas propuestas por Decodifica a partir de la system card de GPT-Live (OpenAI, 8 de julio de 2026)"
+}

@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primer cartel con Claude Design",
+  "pasos": [
+    [
+      "Reúne los datos",
+      "Título, fecha, hora, lugar y contacto; y tu logo o foto, si tienes"
+    ],
+    [
+      "Pídelo en un chat de Claude",
+      "Qué quieres, cómo se coloca, qué texto lleva y quién lo va a ver"
+    ],
+    [
+      "Compara dos o tres versiones",
+      "Elegir es más rápido que acertar a la primera"
+    ],
+    [
+      "Corrige",
+      "Cambios grandes, por el chat; pequeños, con un comentario o a mano"
+    ],
+    [
+      "Repasa el texto y exporta",
+      "PDF para imprimir o enviar"
+    ]
+  ],
+  "pie": "Según el centro de ayuda de Claude (consultado el 22-12-2026)"
+}

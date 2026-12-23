@@ -1,0 +1,35 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primer agente de voz con ElevenLabs (plan gratuito: 15 min al mes)",
+  "pasos": [
+    [
+      "Crea la cuenta",
+      "Entra en elevenlabs.io y abre la sección de agentes (ElevenAgents)"
+    ],
+    [
+      "Crea un agente nuevo",
+      "Elige el idioma principal"
+    ],
+    [
+      "Escribe las instrucciones",
+      "El prompt de sistema define qué hace el agente y qué no"
+    ],
+    [
+      "Sube tu información",
+      "Servicios, precios, horario y política de cancelación a la base de conocimiento"
+    ],
+    [
+      "Elige la voz",
+      "Filtra por idioma y escucha varias"
+    ],
+    [
+      "Pruébalo en el navegador",
+      "Habla como un cliente y ajusta las instrucciones"
+    ],
+    [
+      "Publícalo",
+      "Widget en tu web o teléfono con Twilio o SIP (la telefonía se paga aparte)"
+    ]
+  ],
+  "pie": "Según la documentación oficial de ElevenAgents y su página de precios (consultadas el 12 de octubre de 2026)"
+}

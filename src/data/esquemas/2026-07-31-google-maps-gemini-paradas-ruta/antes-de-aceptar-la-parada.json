@@ -1,0 +1,11 @@
+{
+  "tipo": "pasos",
+  "titulo": "Antes de aceptar la parada, comprueba",
+  "pasos": [
+    "El tiempo que añade al trayecto",
+    "El horario actual del lugar",
+    "La dirección y el acceso",
+    "El orden de las paradas y la ruta final"
+  ],
+  "pie": "Si algo no está claro, vuelve a la búsqueda manual"
+}

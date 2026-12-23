@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primer cuaderno en NotebookLM (Gemini Notebook)",
+  "pasos": [
+    [
+      "Entra en notebook.google",
+      "Con tu cuenta de Google; notebooklm.google redirige allí"
+    ],
+    [
+      "Crea un cuaderno nuevo",
+      "Uno por proyecto: no cruza información entre cuadernos"
+    ],
+    [
+      "Añade fuentes",
+      "Archivos, Google Drive, URL web o de YouTube, texto pegado"
+    ],
+    [
+      "Pregunta en el panel Chat",
+      "Preguntas concretas y nombrando la fuente"
+    ],
+    [
+      "Genera formatos en Studio",
+      "Audio, vídeo, informes, tarjetas didácticas… en segundo plano"
+    ]
+  ],
+  "pie": "Fuente: centro de ayuda de Gemini Notebook (consultado en diciembre de 2026)"
+}

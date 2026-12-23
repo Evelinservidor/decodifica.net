@@ -1,0 +1,27 @@
+{
+  "tipo": "resumen",
+  "titulo": "Los 5 atajos de IA y qué debe darte cada uno",
+  "filas": [
+    [
+      "1. Correo largo",
+      "Tres frases: la acción, el plazo y lo que tienes que responder"
+    ],
+    [
+      "2. Respuesta reutilizable",
+      "Plantilla de presupuesto con los datos variables entre corchetes"
+    ],
+    [
+      "3. Información con fuentes",
+      "Cinco fuentes con título, enlace, fecha y resumen; lo confirmado separado"
+    ],
+    [
+      "4. Traducción con contexto",
+      "Tono, sector, nombres y cifras conservados; ambigüedades marcadas"
+    ],
+    [
+      "5. Proyecto en tareas",
+      "Lista por prioridad con duración, dependencias y resultado verificable"
+    ]
+  ],
+  "pie": "Prompts de este artículo de Decodifica. Revisa siempre la salida antes de usarla."
+}

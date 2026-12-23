@@ -1,0 +1,246 @@
+---
+// Herramienta «¿Me compensa pagar?» (cola del grupo A de docs/plan-seo.md; adelantada el 22-12-2026).
+// Datos, reglas y fuentes en src/data/me-compensa-pagar.ts. Las mismas funciones pintan el resultado al construir la web
+// (se lee sin JavaScript) y en el navegador al cambiar una respuesta. No se envía ni se guarda nada.
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import FaqSection from '~/components/FaqSection.astro';
+import { ias, tareas, fuentes, faq, consultado, porDefecto, consejo, detalle, precio, cifra, alAnio, lista } from '~/data/me-compensa-pagar';
+
+const title = '¿Me compensa pagar por la IA? Gratis o de pago, según tu uso';
+const description = 'Marca qué haces con la IA y cuánto, y mira si te basta un plan gratis o qué plan de pago conviene, según los límites que publican ChatGPT, Claude, Gemini y otras.';
+const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const inicial = consejo(porDefecto);
+
+// Tabla por tarea: se calcula con los mismos datos que la calculadora.
+const porTarea = tareas.map((t) => {
+  const con = (g: string[]) => ias.filter((ia) => g.includes(ia.tareas[t.id].gratis));
+  const planDe = (ia: (typeof ias)[number]) => ia.planes.find((p) => p.id === ia.tareas[t.id].plan);
+  return {
+    nombre: t.nombre,
+    gratis: con(['si', 'limite', 'cifra']).map((ia) => ia.nombre),
+    pagando: con(['no']).filter(planDe).map((ia) => `${planDe(ia)!.nombre}, ${precio(planDe(ia)!)}`),
+    nunca: con(['no']).filter((ia) => !planDe(ia)).map((ia) => ia.nombre),
+    noConsta: con(['no-consta']).map((ia) => ia.nombre),
+  };
+});
+const planes = ias.flatMap((ia) => ia.planes);
+---
+
+<BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
+  <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <header>
+      <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
+      <h1>¿Me compensa pagar por la IA?</h1>
+      <p class="resumen-rapido"><strong>En resumen:</strong> para preguntar y escribir, normalmente no. ChatGPT da mensajes de texto «ilimitados» gratis y Perplexity, búsquedas básicas «prácticamente ilimitadas». Pagar tiene sentido en dos casos: si necesitas algo que el gratis no trae (vídeos, Claude Code, Copilot dentro de Word…) o si un límite te corta a menudo, como los 3 archivos al día de ChatGPT. El primer plan de pago va de 4,99 € al mes (Google AI Plus, en España) a 22 € (Perplexity Pro, en la App Store de España).</p>
+      <p class="entradilla">Marca qué haces con la IA y cuánto. Te decimos si te basta un plan gratis o qué plan de pago conviene y por qué, en {ias.length} asistentes: {lista(ias.map((ia) => ia.nombre))}. Los límites y los precios salen de sus webs oficiales, consultadas el {fecha}. Si una empresa no publica una cifra, te lo decimos: no la calculamos nosotros.</p>
+    </header>
+
+    <form id="uso" class="tarjeta" novalidate>
+      <label class="campo">
+        <span>1. ¿Qué IA usas o te estás planteando?</span>
+        <select id="ia" name="ia">
+          <option value="" selected>Ninguna en concreto: compáralas todas</option>
+          {ias.map((ia) => <option value={ia.id}>{ia.nombre}</option>)}
+        </select>
+      </label>
+      <h2 class="paso">2. ¿Qué haces con ella y cuánto?</h2>
+      {tareas.map((t) => (
+        <fieldset class="tarea">
+          <legend>{t.nombre}</legend>
+          <div class="cuanto">
+            <label><input type="radio" name={t.id} value="" checked={!porDefecto[t.id]} /><span>No lo hago</span></label>
+            <label><input type="radio" name={t.id} value="poco" checked={porDefecto[t.id] === 'poco'} /><span>{t.poco}</span></label>
+            <label><input type="radio" name={t.id} value="mucho" checked={porDefecto[t.id] === 'mucho'} /><span>{t.mucho}</span></label>
+          </div>
+        </fieldset>
+      ))}
+      <noscript><p class="pequeno">Tu navegador no tiene JavaScript, así que el formulario no cambia el resultado. Las tablas de abajo dicen lo mismo.</p></noscript>
+    </form>
+
+    <section id="resultado" class="tarjeta" aria-labelledby="res-titular">
+      <div aria-live="polite">
+        <h2 id="res-titular">{inicial.titular}</h2>
+        <p id="res-texto">{inicial.texto}</p>
+      </div>
+      <div id="res-detalle" set:html={detalle(porDefecto)} />
+      <p class="pequeno">La forma de decidir es un <strong>criterio nuestro</strong>, no de ninguna empresa: <a href="#criterio">así funciona</a>. Los que quedan igual van por orden alfabético y los de pago, de menor a mayor cifra, sin convertir euros y dólares. Antes de pagar, mira el precio en la web oficial desde tu país.</p>
+    </section>
+
+    <article class="prosa guia">
+      <h2>Qué entra en el gratis y qué es de pago</h2>
+      <p>Tarea por tarea, con lo que publica cada empresa. «Gratis» no quiere decir sin límite: casi todas ponen uno.</p>
+      <div class="tabla"><table>
+        <thead><tr><th>Qué quieres hacer</th><th>Entra en el gratis de</th><th>Solo pagando</th><th>No lo aclaran</th></tr></thead>
+        <tbody>
+          {porTarea.map((f) => (
+            <tr>
+              <td><strong>{f.nombre}</strong></td>
+              <td>{f.gratis.length ? lista(f.gratis) : 'Ninguna'}</td>
+              <td>{f.pagando.map((p) => <span class="linea">{p}</span>)}{f.nunca.length > 0 && <span class="linea">{lista(f.nunca)}: en ninguno de sus planes</span>}{!f.pagando.length && !f.nunca.length && '—'}</td>
+              <td>{f.noConsta.length ? lista(f.noConsta) : '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+
+      <h2>Qué límite publica cada plan gratis</h2>
+      <div class="tabla"><table>
+        <thead><tr><th>Asistente</th><th>Límite del plan gratis</th><th>Primer plan de pago</th></tr></thead>
+        <tbody>
+          {ias.map((ia) => (
+            <tr><td><strong>{ia.nombre}</strong></td><td>{ia.limite}</td><td>{ia.planes[0] ? `${ia.planes[0].nombre}, ${precio(ia.planes[0])}` : 'No publica ninguno para el chat'}</td></tr>
+          ))}
+        </tbody>
+      </table></div>
+      <p>Solo tres dan una cifra por día que puedas comparar con lo que haces: ChatGPT (3 archivos al día), Mistral Vibe (2 sesiones de programar al día) y Perplexity (3 búsquedas Pro al día). El detalle de cada plan gratis, con países, cuenta y privacidad, está en <a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>.</p>
+
+      <h2>Cuánto cuesta pagar: en la web y en la app</h2>
+      <div class="tabla"><table>
+        <thead><tr><th>Plan</th><th>En su web, al mes</th><th>En un año, mes a mes</th><th>Pago anual</th><th>App Store, España</th><th>App Store, México</th></tr></thead>
+        <tbody>
+          {planes.map((p) => (
+            <tr>
+              <td><strong>{p.nombre}</strong></td>
+              <td>{p.soloTienda ? 'Solo enseña el del pago anual' : <>{cifra(p)}{(p.moneda === '€' || p.nota) && <small> · {[p.moneda === '€' && 'España', p.nota].filter(Boolean).join(', ')}</small>}</>}</td>
+              <td>{p.soloTienda ? '—' : alAnio(p)}</td>
+              <td>{p.anual ?? '—'}</td>
+              <td>{p.appEs ?? '—'}</td>
+              <td>{p.appMx ?? '—'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+      <p class="pequeno">Consultado el {fecha}. Las columnas de la App Store son lo que sale en «Compras dentro de la app»; Apple no siempre pone si es al mes o al año: hemos cogido el importe que corresponde al mes. En ChatGPT, Mistral Vibe y Perplexity hay otro más alto, sin explicar, que no hemos puesto. En Grok, los planes de la App Store tienen otros nombres y no los hemos podido emparejar. «—» quiere decir que no lo hemos encontrado. En otros países el precio puede ser otro.</p>
+
+      <h2>Si trabajas con documentos muy largos</h2>
+      <p>Aquí el plan sí se nota: cambia cuánto texto puede tener la IA delante a la vez.</p>
+      <ul>
+        <li><strong>ChatGPT:</strong> con el modelo rápido (Instant), unas 12 páginas por mensaje en el gratis y unas 40 en Go y Plus. Con los modelos de razonamiento, unas 320 páginas en Go y Plus; en el gratis es «variable».</li>
+        <li><strong>Gemini:</strong> 32.000 tokens en el gratis, 128.000 en AI Plus y 1 millón en AI Pro, que Google traduce en hasta 1.500 páginas.</li>
+        <li><strong>Claude:</strong> su tabla de precios pone lo mismo en todos los planes: hasta 1 millón de tokens, según el modelo. Admite PDF de hasta 1.000 páginas; si pasa de 100, lee el texto pero no las imágenes.</li>
+      </ul>
+      <p>De las demás no hemos encontrado una cifra por plan. Un token es un trozo de palabra.</p>
+
+      <h2 id="criterio">Cómo decide la calculadora</h2>
+      <p>Las cifras son de las empresas; estas reglas son nuestras:</p>
+      <ul>
+        <li><strong>Te basta el gratis:</strong> la función entra en el plan gratis y la usas poco, o la empresa dice que no tiene tope. Si hay límite pero no lo publica, damos por hecho que llega para un uso suelto.</li>
+        <li><strong>Empieza por el gratis:</strong> entra en el gratis, la usas mucho y la empresa no dice cuánto deja. Nadie de fuera puede calcularlo, así que lo honrado es probar sin pagar.</li>
+        <li><strong>Hace falta pagar:</strong> la función no entra en el gratis, o pasas de una cifra publicada. Te decimos el primer plan que lo cubre.</li>
+        <li><strong>No queda claro:</strong> la empresa no lo dice, o dos páginas suyas no coinciden.</li>
+        <li><strong>No lo cubre:</strong> no lo hace en ninguno de los planes que hemos mirado.</li>
+      </ul>
+      <p>Los cortes de «3 archivos al día», «2 sesiones al día» y «un informe al mes» salen de los límites que publican ChatGPT, Mistral y Perplexity. Usamos los mismos para todas. Y si hay que pagar por una tarea, contamos lo que ese plan trae también para las que no quedaban claras en el gratis.</p>
+      <p>No medimos si una IA responde mejor que otra, ni recomendamos ninguna por su marca. Tampoco hay enlaces de afiliado: no ganamos nada si pagas. Hemos mirado los planes para una persona, hasta unos 30 al mes (y Claude Max); los más caros, los de empresa y los de estudiantes quedan fuera.</p>
+
+      <h2>Antes de pagar</h2>
+      <ol>
+        <li><strong>Apunta cuántas veces te corta el límite.</strong> Si en dos semanas te ha pasado una o dos veces, quizá te basta esperar a que se renueve (es una orientación nuestra).</li>
+        <li><strong>Mira si otra lo da gratis.</strong> Por ejemplo, Claude no crea imágenes, pero ChatGPT, Copilot, Duck.ai, Gemini, Grok y Mistral Vibe sí, sin pagar.</li>
+        <li><strong>Mira si hay prueba gratis.</strong> Hoy Microsoft ofrece en España un mes de prueba de Microsoft 365, y DuckDuckGo, 7 días. Se renuevan solas si no las cancelas.</li>
+        <li><strong>Paga un mes, no un año.</strong> El pago anual sale más barato al mes, pero solo si de verdad lo usas todo el año.</li>
+        <li><strong>Compara la web y la app.</strong> El mismo plan puede costar distinto (tabla de arriba).</li>
+        <li><strong>Busca si ya lo tienes.</strong> Si pagas Microsoft 365 Personal o Familia, Copilot ya viene incluido para el titular.</li>
+      </ol>
+
+      <h2>Preguntas frecuentes</h2>
+      <FaqSection questionClass="pregunta" items={faq} />
+
+      <h2 id="fuentes">Fuentes</h2>
+      <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar; si algo no te cuadra, manda la web oficial.</p>
+      <ul>
+        {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
+      </ul>
+
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>: qué da gratis cada asistente en tu país, si pide cuenta y si usa tus chats para entrenar.</li>
+        <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a>: qué trae cada plan de Claude.</li>
+        <li><a href="/blog/claude-o-gemini/">Claude o Gemini</a>: en qué se diferencian, si dudas entre los dos.</li>
+        <li><a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude</a>: cuál elegir según la tarea.</li>
+        <li><a href="/herramientas/ia-local-mi-ordenador/">¿Qué IA local puede mover tu ordenador?</a>: la opción sin cuota ni límites de uso, si tu equipo puede.</li>
+      </ul>
+    </article>
+  </div>
+
+  <script>
+    import { consejo, detalle, type Cuanto, type Marcadas, type TareaId } from '~/data/me-compensa-pagar';
+    const form = document.getElementById('uso') as HTMLFormElement | null;
+    const titular = document.getElementById('res-titular');
+    const texto = document.getElementById('res-texto');
+    const caja = document.getElementById('res-detalle');
+
+    function calcular() {
+      if (!form || !titular || !texto || !caja) return;
+      const marcadas: Marcadas = {};
+      let elegida = '';
+      for (const [campo, valor] of new FormData(form)) {
+        if (campo === 'ia') elegida = String(valor);
+        else if (valor) marcadas[campo as TareaId] = valor as Cuanto;
+      }
+      const c = consejo(marcadas, elegida);
+      titular.textContent = c.titular;
+      texto.textContent = c.texto;
+      caja.innerHTML = detalle(marcadas, elegida);
+    }
+
+    form?.addEventListener('change', calcular);
+    calcular(); // el navegador puede recordar lo marcado al volver atrás
+  </script>
+</BaseLayout>
+
+<style>
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 12px; }
+  .etiqueta { font-size: 16px; font-weight: 500; color: var(--marca); }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--tinta-3); }
+  .tarjeta { margin-top: 28px; background: var(--superficie); border-radius: 28px; padding: 24px; }
+  .tarjeta h2 { font-size: 26px; line-height: 1.2; color: var(--tinta); }
+  .tarjeta h2.paso { font-family: inherit; font-size: 16px; font-weight: 600; margin-top: 20px; }
+  .campo { display: block; }
+  .campo > span { display: block; font-weight: 600; color: var(--tinta); margin-bottom: 8px; }
+  select { width: 100%; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+  .tarea { border: 0; padding: 0; margin: 16px 0 0; }
+  .tarea legend { font-size: 15px; font-weight: 600; color: var(--tinta); margin-bottom: 6px; padding: 0; }
+  .cuanto { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .cuanto label { display: flex; gap: 8px; align-items: center; min-height: 48px; border: 1px solid var(--linea); border-radius: 14px; padding: 8px 10px; cursor: pointer; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.25; }
+  .cuanto label:has(input:checked) { border-color: var(--marca); background: var(--marca-suave); font-weight: 600; }
+  .cuanto label:focus-within, select:focus-visible { outline: 2px solid var(--marca); outline-offset: 2px; }
+  .cuanto input { flex: none; margin: 0; accent-color: var(--marca); }
+  #res-texto { margin-top: 8px; font-size: 17px; line-height: 1.55; color: var(--tinta); }
+  /* El detalle lo escribe una función (al construir la web y en el navegador): por eso estos selectores son globales. */
+  #resultado :global(h3) { font-weight: 600; font-size: 18px; color: var(--tinta); margin-top: 20px; }
+  #resultado :global(h3 + p) { margin-top: 4px; }
+  #resultado :global(p) { color: var(--tinta-2); }
+  #resultado :global(#res-texto) { color: var(--tinta); }
+  #resultado :global(.reparto) { margin-top: 8px; padding-left: 1.2em; list-style: disc; font-size: 15px; line-height: 1.5; color: var(--tinta); display: grid; gap: 6px; }
+  #resultado :global(.ia) { margin-top: 10px; border: 1px solid var(--linea); border-radius: 16px; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.5; }
+  #resultado :global(.ia summary) { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 12px 14px; cursor: pointer; list-style: none; border-radius: 16px; }
+  #resultado :global(.ia summary::-webkit-details-marker) { display: none; }
+  #resultado :global(.ia summary::before) { content: '+'; font-weight: 600; color: var(--marca); width: 12px; }
+  #resultado :global(.ia[open] summary::before) { content: '−'; }
+  #resultado :global(.ia summary:focus-visible) { outline: 2px solid var(--marca); outline-offset: 2px; }
+  #resultado :global(.ia-nombre) { font-weight: 600; font-size: 17px; }
+  #resultado :global(.ia-plan) { flex-basis: 100%; padding-left: 22px; font-size: 14px; color: var(--tinta-2); }
+  #resultado :global(.pastilla) { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 2px 10px; border: 1px solid currentColor; }
+  #resultado :global(.ia ul) { margin: 0; padding: 0 14px 12px 36px; list-style: disc; display: grid; gap: 6px; }
+  #resultado :global(.ia em) { font-style: normal; font-weight: 600; }
+  #resultado :global(.coste) { padding: 0 14px 14px; font-size: 14px; }
+  #resultado :global(.pastilla.v-basta), #resultado :global(.v-basta em) { color: var(--ok); }
+  #resultado :global(.pastilla.v-prueba), #resultado :global(.v-prueba em) { color: var(--marca); }
+  #resultado :global(.pastilla.v-paga), #resultado :global(.v-paga em) { color: var(--aviso); }
+  #resultado :global(.pastilla.v-duda), #resultado :global(.v-duda em), #resultado :global(.pastilla.v-no), #resultado :global(.v-no em) { color: var(--tinta-3); }
+  .herramienta :global(.pequeno) { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
+  .tabla { overflow-x: auto; margin-top: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); min-width: 110px; }
+  td small { color: var(--tinta-3); }
+  .linea { display: block; }
+  .linea + .linea { margin-top: 6px; }
+  .guia { margin-top: 36px; }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+  @media (max-width: 520px) {
+    .cuanto { gap: 6px; }
+    .cuanto label { flex-direction: column; justify-content: flex-start; gap: 4px; padding: 8px 6px; font-size: 14px; text-align: center; }
+  }
+</style>

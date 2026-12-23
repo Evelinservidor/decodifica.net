@@ -1,6 +1,10 @@
 ---
 // Imagen dentro de un artículo (captura o esquema): WebP ligero, carga diferida
 // y tamaño fijo para que la página no salte. Se generan con scripts/imagenes/.
+// Si la imagen es un esquema nuestro, en vez de la imagen se escribe el esquema en la página.
+import Esquema from './Esquema.astro';
+import { esquemaDe } from '~/lib/esquemas';
+
 export interface Props {
   src: string;
   alt: string;
@@ -10,17 +14,22 @@ export interface Props {
 }
 
 const { src, alt, width, height, caption } = Astro.props;
+const esquema = esquemaDe(src);
 ---
 
 <figure class="not-prose my-10">
-  <img
-    src={src}
-    alt={alt}
-    width={width}
-    height={height}
-    loading="lazy"
-    decoding="async"
-    class="h-auto w-full"
-  />
+  {esquema ? (
+    <Esquema datos={esquema} />
+  ) : (
+    <img
+      src={src}
+      alt={alt}
+      width={width}
+      height={height}
+      loading="lazy"
+      decoding="async"
+      class="h-auto w-full"
+    />
+  )}
   {caption && <figcaption set:html={caption} />}
 </figure>

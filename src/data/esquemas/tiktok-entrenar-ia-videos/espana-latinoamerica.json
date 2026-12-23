@@ -1,0 +1,25 @@
+{
+  "tipo": "comparativa",
+  "titulo": "TikTok y la IA: qué puedes hacer desde el 14 de enero",
+  "columnas": [
+    {
+      "nombre": "España",
+      "puntos": [
+        "✓ Los términos permiten entrenar IA con lo que publicas",
+        "✓ Puedes presentar una objeción (TikTok decide)",
+        "✓ El permiso termina si borras el vídeo o la cuenta, con excepciones",
+        "✗ No hemos encontrado un botón para apagarlo"
+      ]
+    },
+    {
+      "nombre": "Latinoamérica",
+      "puntos": [
+        "✓ Los términos permiten entrenar IA con lo que publicas",
+        "✓ Oponerse depende del país: en Brasil, sí; en México, «puede»",
+        "✗ El permiso es irrevocable, aunque borres la cuenta",
+        "✗ No hemos encontrado un botón para apagarlo"
+      ]
+    }
+  ],
+  "pie": "Fuente: términos y políticas de TikTok para cada región. Consultado el 22-12-2026."
+}

@@ -1,0 +1,43 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Qué IA se puede quitar, según la ayuda oficial",
+  "columnas": [
+    {
+      "nombre": "Se puede quitar",
+      "puntos": [
+        "✓ Gemini en el móvil Android",
+        "✓ Gemini en Gmail y Drive",
+        "✓ Aplicación Copilot de Windows",
+        "✓ Siri en el iPhone",
+        "✓ La IA de Firefox",
+        "✓ DuckDuckGo y Brave Search",
+        "✓ Alexa+, en acceso anticipado"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Solo a medias",
+      "puntos": [
+        "✓ Muse en WhatsApp",
+        "✓ Apple Intelligence en el iPhone",
+        "✓ Galaxy AI en los Samsung",
+        "✓ Copilot en Word y Excel",
+        "✓ Gemini en Chrome (no está en España)",
+        "✓ Pinterest",
+        "✓ Doblaje de YouTube"
+      ]
+    },
+    {
+      "nombre": "No se puede",
+      "puntos": [
+        "✗ Meta AI en WhatsApp",
+        "✗ Meta AI en Instagram",
+        "✗ Vistas creadas con IA de Google",
+        "✗ Modo IA de Google",
+        "✗ Gemini para Home, una vez activado",
+        "✗ Asistente de la tienda de Amazon"
+      ]
+    }
+  ],
+  "pie": "Ayuda oficial de cada empresa, consultada el 22-12-2026. Decodifica"
+}

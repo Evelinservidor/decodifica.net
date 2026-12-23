@@ -1,0 +1,30 @@
+{
+  "tipo": "comparativa",
+  "titulo": "¿Claude Code o Cowork?",
+  "columnas": [
+    {
+      "nombre": "Claude Code",
+      "precio": "Para crear o cambiar programas",
+      "puntos": [
+        "✓ Una web, un script, una pequeña app",
+        "✓ Pestaña Code de la app de Claude, sin terminal",
+        "✓ Trabaja en una carpeta de tu ordenador",
+        "✓ Te enseña cada cambio antes o después de hacerlo",
+        "✗ No está en el plan gratis"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Cowork",
+      "precio": "Para trabajo con documentos",
+      "puntos": [
+        "✓ Ordenar archivos, investigar, hacer informes",
+        "✓ Excel con fórmulas y presentaciones",
+        "✓ Sin terminal: se pide desde el mismo sitio que el chat",
+        "✓ Sigue trabajando en la nube si cierras",
+        "✗ No está en el plan gratis"
+      ]
+    }
+  ],
+  "pie": "Los dos, desde Pro (17 $/mes con pago anual o 20 $ al mes). Según code.claude.com, claude.com/pricing y el centro de ayuda de Claude (consultados el 16-11-2026)"
+}

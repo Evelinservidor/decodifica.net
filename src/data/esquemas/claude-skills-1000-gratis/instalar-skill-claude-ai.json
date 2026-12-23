@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Instalar una Skill en Claude.ai",
+  "pasos": [
+    [
+      "Configuración › Capacidades",
+      "Activa «Ejecución de código y creación de archivos» («Crear y editar archivos» en el diseño nuevo)"
+    ],
+    [
+      "Personalizar › Habilidades",
+      "Activa o desactiva las de Anthropic, o explora el directorio con «+»"
+    ],
+    [
+      "+ › Crear habilidad › Cargar una habilidad",
+      "Sube el ZIP con la carpeta de la Skill"
+    ],
+    [
+      "Actívala y pruébala",
+      "Claude la usa sola cuando la petición encaja"
+    ]
+  ],
+  "pie": "Fuente: centro de ayuda de Claude, «Usar habilidades en Claude» (consultado el 2 de noviembre de 2026)"
+}

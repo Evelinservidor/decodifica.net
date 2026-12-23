@@ -1,0 +1,37 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Muse y Meta AI en WhatsApp: qué se puede quitar",
+  "columnas": [
+    {
+      "nombre": "Se puede quitar",
+      "precio": "con la ayuda oficial",
+      "puntos": [
+        "✓ Tu chat con Muse (desconectar y borrar)",
+        "✓ Lo que Muse recuerda (Restablecer Muse)",
+        "✓ Que entrene la IA con tus chats con Muse",
+        "✓ Las conexiones de Muse (correo, calendario…)",
+        "✓ Meta AI de un grupo (si lo administras)",
+        "✓ Resúmenes y ayuda para escribir"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Solo no usarlo",
+      "precio": "sin ajuste para ocultarlo",
+      "puntos": [
+        "✗ Ocultar el icono de Muse en la pestaña Chats",
+        "✗ Quitar la invitación a probar Muse",
+        "✓ Si no te registras, no se crea ningún agente"
+      ]
+    },
+    {
+      "nombre": "No se puede",
+      "precio": "sin ajuste oficial",
+      "puntos": [
+        "✗ Quitar Meta AI (el círculo de colores)",
+        "✓ Lo que hay: no usarla y borrar sus chats"
+      ]
+    }
+  ],
+  "pie": "Ayuda de WhatsApp y de Muse (Meta), consultada el 14 de diciembre de 2026"
+}

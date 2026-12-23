@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo poner Claude en español",
+  "pasos": [
+    [
+      "Abre tu perfil",
+      "Icono abajo a la izquierda, en la web o en la app de escritorio"
+    ],
+    [
+      "Entra en Language",
+      "La sección de idioma de la interfaz"
+    ],
+    [
+      "Elige tu variante",
+      "Spanish (Spain) o Spanish (Latin America)"
+    ],
+    [
+      "Voz, aparte",
+      "Settings > Capabilities > Voice > Spoken language\n(si no está, Settings > General > Voice > Language)"
+    ]
+  ],
+  "pie": "Fuente: centro de ayuda de Claude, «How to use Claude in your preferred language» (consultado el 6 de noviembre de 2026)"
+}

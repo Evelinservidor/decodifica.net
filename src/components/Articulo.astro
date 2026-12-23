@@ -1,10 +1,12 @@
 ---
-// Plantilla común de los artículos del blog (diseño «Revista luminosa», docs/rediseno/).
+// Plantilla común de los artículos del blog (diseño de diciembre de 2026, docs/rediseno/).
 // Uso: <Articulo slug="mi-articulo"> …contenido… </Articulo> dentro de <BaseLayout>.
 // Pinta la cabecera (tema, título, entradilla, firma con fechas, portada) y transforma el contenido:
 //   - el primer párrafo que empieza por «En resumen:» → recuadro «Respuesta rápida»;
 //   - los <h2> reciben un id y forman el índice (solo si hay 5 o más);
+//   - en las guías de la lista de CompartirWhatsApp.astro, el botón tras la respuesta rápida y antes de «Fuentes».
 // Al final: recursos para seguir, autor y tres artículos relacionados con portada.
+import CompartirWhatsApp from './CompartirWhatsApp.astro';
 import ConversionBand from './ConversionBand.astro';
 import PortadaArticulo from './PortadaArticulo.astro';
 import TarjetaArticulo from './TarjetaArticulo.astro';
@@ -77,12 +79,19 @@ if (conIndice) {
   html = html.slice(0, i) + indiceHtml(false, 'indice-movil') + html.slice(i);
 }
 
+// 3. Dónde va el botón de compartir: tras la respuesta rápida y antes de «Fuentes» (o al final si no hay).
+const inicioCaja = html.indexOf('<section class="respuesta-rapida"');
+const trasResumen = inicioCaja === -1 ? 0 : html.indexOf('</section>', inicioCaja) + '</section>'.length;
+const inicioFuentes = html.search(/<h2[^>]*\sid="fuentes"/);
+const antesFuentes = inicioFuentes === -1 ? html.length : inicioFuentes;
+const trozos = [html.slice(0, trasResumen), html.slice(trasResumen, antesFuentes), html.slice(antesFuentes)];
+
 // 4. Relacionados: mismo tema primero, luego los más recientes.
 const otros = blogPostIndex.filter((p) => p.slug !== slug);
 const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ...otros.filter((p) => !p.tema || p.tema !== post.tema)].slice(0, 3);
 ---
 
-<div class="contenedor pt-5">
+<div class="contenedor articulo">
   <div class="articulo-rejilla">
     <aside class="articulo-lado" aria-label="Índice">
       {conIndice && <Fragment set:html={indiceHtml(true, '')} />}
@@ -94,7 +103,7 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
           <a href="/blog/">Guías</a>
           {esTema(post.tema) && <> › <a href={`/blog/?tema=${post.tema}`}>{nombreTema(post.tema)}</a></>}
         </p>
-        <h1 class="articulo-titulo font-display">{post.title}</h1>
+        <h1 class="articulo-titulo">{post.title}</h1>
         <p class="articulo-entradilla">{post.description}</p>
         <div class="articulo-firma">
           <span class="inicial" aria-hidden="true">J</span>
@@ -109,10 +118,14 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
         </div>
       </header>
 
-      <PortadaArticulo slug={slug} />
+      <PortadaArticulo slug={slug} tema={post.tema} />
 
       <div class="prosa">
-        <Fragment set:html={html} />
+        <Fragment set:html={trozos[0]} />
+        <CompartirWhatsApp slug={slug} title={post.title} />
+        <Fragment set:html={trozos[1]} />
+        <CompartirWhatsApp slug={slug} title={post.title} />
+        <Fragment set:html={trozos[2]} />
       </div>
 
       <ConversionBand
@@ -130,12 +143,12 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
     </article>
   </div>
 
-  <section class="py-6" aria-labelledby="relacionados">
+  <section class="py-10" aria-labelledby="relacionados">
     <div class="seccion-cabecera">
-      <h2 id="relacionados" class="font-display text-white">Sigue con esto</h2>
+      <h2 id="relacionados">Sigue con esto</h2>
       <a href={esTema(post.tema) ? `/blog/?tema=${post.tema}` : '/blog/'}>Más guías →</a>
     </div>
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="fichas">
       {relacionados.map((p) => <TarjetaArticulo post={p} track="related_article_click" />)}
     </div>
   </section>

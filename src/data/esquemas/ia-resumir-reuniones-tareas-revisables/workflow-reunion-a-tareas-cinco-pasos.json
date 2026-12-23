@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "De la transcripción a tareas revisables",
+  "pasos": [
+    [
+      "Limita la entrada",
+      "Reunión breve y sin datos sensibles; una línea con lo que quieres cerrar"
+    ],
+    [
+      "Pide extracción, no interpretación",
+      "Solo lo explícito; si falta evidencia, «por confirmar»"
+    ],
+    [
+      "Contrasta tres tipos de error",
+      "Propuestas como acuerdos, tareas mal atribuidas, fechas deducidas"
+    ],
+    [
+      "Confirma antes de ejecutar",
+      "Revisa el borrador con quien dirigió la reunión"
+    ],
+    [
+      "Guarda solo lo que vas a reutilizar",
+      "El prompt y la tabla de salida, tras tres o cuatro reuniones"
+    ]
+  ],
+  "pie": "Workflow de Decodifica, revisado el 11 de julio de 2026"
+}

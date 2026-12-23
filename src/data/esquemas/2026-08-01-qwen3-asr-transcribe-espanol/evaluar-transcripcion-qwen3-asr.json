@@ -1,0 +1,12 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo evaluar una transcripción de Qwen3-ASR",
+  "pasos": [
+    "Usa un audio real y conserva una referencia de lo que se dijo",
+    "Comprueba el idioma detectado y el sentido completo del texto",
+    "Revisa nombres propios, números y puntuación",
+    "Salta a varias palabras usando sus tiempos de inicio y final",
+    "Decide si el tiempo ahorrado compensa la revisión necesaria"
+  ],
+  "pie": "Método de Decodifica, a partir de nuestra prueba con la demo oficial de Qwen3-ASR"
+}

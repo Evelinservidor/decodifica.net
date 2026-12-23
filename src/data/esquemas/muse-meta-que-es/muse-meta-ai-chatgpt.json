@@ -1,0 +1,38 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Muse, Meta AI y ChatGPT: qué hace cada uno",
+  "columnas": [
+    {
+      "nombre": "Muse (Meta)",
+      "precio": "Gratis con límite; 20 y 100 US$ al mes",
+      "destacar": true,
+      "puntos": [
+        "✓ Agente: hace tareas por ti",
+        "✓ Su propio ordenador en la nube",
+        "✓ Siempre pide permiso antes de pagar",
+        "✓ App propia, muse.ai y WhatsApp",
+        "✗ Solo mayores de 18"
+      ]
+    },
+    {
+      "nombre": "Meta AI",
+      "precio": "Asistente dentro de WhatsApp",
+      "puntos": [
+        "✓ Responde preguntas y da ideas",
+        "✓ Crea imágenes en los chats",
+        "✓ «Servicio opcional», según WhatsApp"
+      ]
+    },
+    {
+      "nombre": "ChatGPT",
+      "precio": "Gratis; Go 8 US$, Plus 20 US$ al mes",
+      "puntos": [
+        "✓ Chat para preguntar y crear",
+        "✓ Herramientas de Work para tareas largas",
+        "✓ Dots, asistente proactivo, desde Plus",
+        "✗ Work, limitado en Gratis y Go"
+      ]
+    }
+  ],
+  "pie": "Fuentes: ayuda de Meta, de WhatsApp y de OpenAI (consultadas el 23-12-2026)"
+}

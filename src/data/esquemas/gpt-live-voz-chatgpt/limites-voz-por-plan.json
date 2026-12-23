@@ -1,0 +1,31 @@
+{
+  "tipo": "resumen",
+  "titulo": "Voz de ChatGPT: modelo y límite por plan",
+  "filas": [
+    [
+      "Gratis",
+      "Live 1.2 Quip, acceso limitado"
+    ],
+    [
+      "Go",
+      "Live 1.2 Quip, 3 horas*"
+    ],
+    [
+      "Plus",
+      "Live 1.2, pasando al límite general de uso"
+    ],
+    [
+      "Pro",
+      "Live 1.2, gasta del límite semanal"
+    ],
+    [
+      "Cámara y pantalla",
+      "Plus, Pro y Business, en la app del móvil"
+    ],
+    [
+      "Voces en español",
+      "México (Tinta y Arrullo) y España (llegando)"
+    ]
+  ],
+  "pie": "*En periodos móviles de 24 horas. Fuente: ayuda oficial de ChatGPT Voice (consultada el 22-12-2026)"
+}

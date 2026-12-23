@@ -117,7 +117,7 @@ Todos leen `docs/plan-seo.md` además de este archivo:
 
 ## Cómo se escribe un artículo con el diseño nuevo
 
-Diseño «Revista luminosa», elegido por Jordi en octubre de 2026 (maquetas y capturas en `docs/rediseno/`). Esqueleto mínimo:
+Diseño de diciembre de 2026 (fondo blanco, un solo azul, logos y pantallas reales), aprobado por Jordi y publicado el 23-12-2026: sus normas están al principio de `docs/rediseno/README.md`. El anterior, «Revista luminosa» (octubre), ya no vale: no copies sus colores, portadas ni esquemas, aunque los veas en documentos o ramas antiguas. Los artículos toman el diseño solos con la plantilla. Si haces algo aparte (calculadora, página interactiva), usa los colores y tarjetas de `src/styles/global.css` y míralo en móvil y ordenador, en claro y en oscuro. Si tu rama nació antes del 23-12, integra `main` y rehaz sus esquemas con `scripts/imagenes/esquema.py`. Esqueleto mínimo:
 
 ```astro
 ---

@@ -1,0 +1,66 @@
+---
+// El sello de la casa: una palabra técnica se convierte en una frase sencilla.
+// Es un adorno (aria-hidden): sin JavaScript o con «reducir movimiento» se ve la primera pareja, quieta.
+// Da una vuelta y para; se detiene si no está a la vista.
+export interface Props {
+  parejas: [string, string][];
+}
+
+const { parejas } = Astro.props;
+---
+
+<div class="deco ok" aria-hidden="true" data-parejas={JSON.stringify(parejas)}>
+  <div class="tec">{parejas[0][0]}</div>
+  <div class="fac">{parejas[0][1]}</div>
+</div>
+
+<script>
+  const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)');
+
+  document.querySelectorAll<HTMLElement>('.deco[data-parejas]').forEach((deco) => {
+    const parejas: [string, string][] = JSON.parse(deco.dataset.parejas ?? '[]');
+    const tec = deco.querySelector<HTMLElement>('.tec');
+    const fac = deco.querySelector<HTMLElement>('.fac');
+    if (!tec || !fac || quieto.matches || !('IntersectionObserver' in window)) return;
+    let visible = false;
+    let enMarcha = false;
+
+    const pintar = ([palabra, frase]: [string, string]) => {
+      tec.textContent = palabra;
+      fac.replaceChildren(
+        ...[...frase].map((letra, n) => {
+          const i = document.createElement('i');
+          i.textContent = letra;
+          i.style.setProperty('--n', String(n));
+          return i;
+        }),
+      );
+    };
+
+    const vuelta = async () => {
+      if (enMarcha) return;
+      enMarcha = true;
+      const orden = parejas.length > 1 ? [...parejas, parejas[0]] : parejas;
+      for (const [k, pareja] of orden.entries()) {
+        deco.className = 'deco fin';
+        pintar(pareja);
+        await espera(60);
+        deco.className = 'deco';
+        await espera(1300);
+        deco.className = 'deco ok';
+        if (k === orden.length - 1 || !visible) break;
+        await espera(3600);
+        deco.className = 'deco ok fin';
+        await espera(400);
+      }
+      enMarcha = false;
+    };
+
+    new IntersectionObserver((entradas) => {
+      const antes = visible;
+      visible = entradas[entradas.length - 1].isIntersecting;
+      if (visible && !antes) vuelta();
+    }).observe(deco);
+  });
+</script>

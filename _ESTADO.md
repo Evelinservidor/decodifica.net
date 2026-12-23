@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 22 de diciembre de 2026.
+Última actualización: 23 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -9,6 +9,17 @@ Repositorios:
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
+
+## 23-12-2026: diseño nuevo en toda la web (publicado)
+
+- Publicado el 23-12-2026 con el sí de Jordi (pull request #139). Es la muestra que aprobó ese día, llevada a todas las
+  páginas. Sustituye a «Revista luminosa». Cómo es y dónde se cambia: `docs/rediseno/README.md`.
+- La guía ampliada de Muse (pull request #140) se publicó después, ya con este diseño.
+- No cambian direcciones, títulos, descripciones, datos estructurados ni textos de los artículos. La portada sí tiene los
+  textos de la muestra. Página de error propia: `src/pages/404.astro`.
+- Los esquemas de los artículos y las imágenes para compartir ya llevan el diseño nuevo. Un esquema nuevo se hace igual que
+  antes, con `scripts/imagenes/esquema.py`: guarda también sus datos en `src/data/esquemas/` y la página lo escribe como texto.
+- En `src/data/portadas.json` ya no hay campo `fondo` (todas las imágenes llevan el mismo fondo claro).
 
 ## 07-12-2026
 
@@ -534,3 +545,8 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
     `claude-instalar-artefacto-como-app`; decidir hacia el 28-12 el grupo «IA al volante» (umbral superado); 3 piezas por
     semana, sigue pendiente (recomendación: enero). Informe: `docs/informes/2026-12-21.md`.
   - **Semana que viene (28-12):** grupo A, «Claude Design: qué es, si es gratis y cómo se usa» (n.º 2 del vigía).
+- **22-12-2026 (novedades):** rama `agente/novedad-2026-12-22` (espera a Jordi). Guía de Claude: apartado nuevo de Opus 5.6 y
+  Sonnet 5.6 (21-12). **Quitar el 04-01-2027** la caja del doble de uso de Navidad, el
+  párrafo del reinicio que va debajo y su fuente. Susto: ninguno confirmado en España o Latinoamérica. **Para la pieza de Muse (23-12):** desde el
+  18-12 Meta anuncia el conector «Intereses» (resumen de lo que hablas con Muse, para anuncios no antes del 31-03; no dice
+  países); la frase «Publicidad» de `muse-meta-que-es` se queda corta. Datos y fuente en `docs/novedades/2026-12-22.md`.

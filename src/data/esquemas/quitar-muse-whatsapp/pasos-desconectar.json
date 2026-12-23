@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Quitar Muse de WhatsApp (desde el móvil principal)",
+  "pasos": [
+    [
+      "Abre el chat con tu agente",
+      "El que tiene el nombre que le pusiste a tu Muse"
+    ],
+    [
+      "Toca la foto del agente",
+      "Se abren los ajustes de ese chat"
+    ],
+    [
+      "Desconectar de (nombre) › Desconectar",
+      "Ya no podrás escribirle desde WhatsApp"
+    ],
+    [
+      "Borra el chat",
+      "Pestaña Chats: mantenlo pulsado › Eliminar chat"
+    ]
+  ],
+  "pie": "Ayuda de WhatsApp, consultada el 14 de diciembre de 2026. No borra tu Muse: eso es Restablecer Muse"
+}

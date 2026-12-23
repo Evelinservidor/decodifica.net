@@ -29,7 +29,7 @@ Investigación hecha el 14 de octubre de 2026. Las fuentes están al final; las 
 Mirado en medios de tecnología en español (Xataka, Genbeta, Applesfera, Computer Hoy) y en miniaturas de YouTube de IA con muchas visitas. Solo patrones: no se copia ningún diseño ni se usan imágenes de otros.
 
 - **Un protagonista claro** que se reconozca de un vistazo: el logo o la interfaz real de la herramienta, un producto o una cara. En temas de IA, reconocer la herramienta (ChatGPT, Claude, Gemini…) es el gancho principal.
-- **Contraste alto** figura/fondo y **un color de marca constante**, para que la serie se reconozca en Discover y en el blog.
+- **Contraste alto** figura/fondo y **un aspecto constante**, para que la serie se reconozca en Discover y en las redes.
 - **Los medios en español no ponen texto en su `og:image`**: el titular va en el HTML. Usan 840x560 o 1920x1080 y WebP muy ligeros (30-110 KB).
 - **YouTube sí usa texto**: en un estudio de vidIQ (julio de 2026, 500 vídeos que despegaron) el 69 % lleva una cara, el 56 % contraste alto y la mediana es de **5 palabras**; solo 1 de cada 20 exagera la expresión. La prueba A/B de YouTube elige la ganadora por tiempo de visionado, no por clics: gana la miniatura que cumple lo que promete.
 - **Un número grande** funciona en listas y comparativas («5», «7»): se entiende sin leer.
@@ -48,15 +48,17 @@ Funciona en Linux (Python + Pillow) con las fuentes Inter guardadas en `scripts/
 
 | Archivo | Tamaño | Versión | Para qué |
 |---|---|---|---|
-| `<slug>.jpg` | 1200x630 | con gancho | `og:image`: redes al compartir (~80-110 KB) |
-| `<slug>-tarjeta.webp` / `-tarjeta-960.webp` | 640x360 / 960x540 | con gancho | Tarjeta en `/blog/` |
-| `<slug>-16x9.webp` / `-16x9-800.webp` | 1600x900 / 800x450 | limpia | Cabecera del artículo y datos estructurados (Discover, Imágenes) |
+| `<slug>.jpg` | 1200x630 | con gancho | `og:image`: redes al compartir (~45-75 KB) |
+| `<slug>-tarjeta.webp` / `-tarjeta-960.webp` | 640x360 / 960x540 | con gancho | Copia más pequeña, por si hace falta en otro sitio (la web ya no la enseña) |
+| `<slug>-16x9.webp` / `-16x9-800.webp` | 1600x900 / 800x450 | limpia | Datos estructurados (Discover, Imágenes) |
 | `<slug>-4x3.webp`, `<slug>-1x1.webp` | 1200x900, 1200x1200 | limpia | Datos estructurados |
 
-- **Con gancho:** imagen a la derecha y 3-6 palabras muy grandes a la izquierda. Es lo que se ve al compartir y en el blog.
+- **Aspecto (diciembre de 2026):** el mismo de la web. Fondo claro casi blanco, letra Inter en negro, lo resaltado en el azul de la web, logos en fichas blancas con sombra suave y «Decodifica» abajo. Los colores están en `scripts/imagenes/comun.py`; no se elige fondo.
+- **Con gancho:** imagen a la derecha y 3-6 palabras muy grandes a la izquierda. Es lo que se ve al compartir. Se lee aunque la miniatura mida 390 px de ancho.
 - **Limpia:** solo la imagen (logo, captura o número) sin el gancho, para lo que lee Google. Así cumplimos la recomendación de no usar imágenes cargadas de texto sin renunciar al gancho en redes.
 - `SEO.astro` lo conecta solo cuando el artículo usa `ogImage="/og/blog/<slug>.jpg"`: `og:image:width/height/alt`, `twitter:image:alt`, las tres imágenes limpias en el JSON-LD y `max-image-preview:large` en todas las páginas indexables.
-- En el artículo no hay que poner nada más: la plantilla `<Articulo slug="<slug>">` muestra la versión limpia en la cabecera. En `/blog/`, en la portada de la web y en «Sigue con esto» se usa la versión con gancho (`-tarjeta`).
+- En el artículo no hay que poner nada más: la plantilla `<Articulo slug="<slug>">` enseña arriba los mismos logos (o la captura) como piezas sueltas (`PortadaArticulo.astro`), y las fichas de `/blog/`, de la portada y de «Sigue con esto» enseñan los logos y el título.
+- Las páginas sin portada propia comparten `public/og-default.png`; se rehace con `python3 scripts/imagenes/portada.py --general`.
 
 ### Plantillas
 
@@ -64,7 +66,7 @@ Funciona en Linux (Python + Pillow) con las fuentes Inter guardadas en `scripts/
 |---|---|---|
 | `herramienta` | Guías de una herramienta o de varias concretas | Logo(s) de la web oficial (`logos`) o captura de la web oficial con el logo encima (`captura`). Para guías de método sin herramienta: `casillas` (3 frases cortas que salgan del artículo). |
 | `lista` | Comparativas y «N cosas» | Número grande (`numero`) con una palabra debajo (`rotulo`) y los logos de lo que se compara. El número tiene que ser el del artículo. |
-| `novedad` | Una función que salió hace menos de 30 días | Etiqueta verde «NUEVO» (también en la versión limpia). Pasado ese tiempo, el repaso mensual la cambia a `herramienta`. |
+| `novedad` | Una función que salió hace menos de 30 días | Etiqueta azul «Nuevo» (también en la versión limpia). Pasado ese tiempo, el repaso mensual la cambia a `herramienta`. |
 
 ### Cómo elegir el gancho (pensando en el CTR)
 
@@ -73,8 +75,7 @@ Funciona en Linux (Python + Pillow) con las fuentes Inter guardadas en `scripts/
 3. **Una palabra resaltada** (entre asteriscos en el JSON) en la idea clave: *gratis*, *en español*, *sin programar*.
 4. **Nada que el artículo no sostenga**: si dice «gratis», el artículo explica qué es gratis y con qué límites. Sin «increíble», «brutal», «secreto», ni falsas prisas.
 5. **Etiqueta** de 1-3 palabras que aporte un dato: «Precios 2026», «Comparativa», «Plantillas», «Guía paso a paso».
-6. **Fondo**: alterna colores (`indigo`, `noche`, `naranja`, `verde`, `rosa`, `azul`) para que el blog no quede monótono; el mismo color para la misma herramienta ayuda a reconocerla.
-7. **Texto alternativo (`alt`)**: describe lo que se ve en la versión limpia (el gancho se añade solo en la versión con texto). Al menos 40 caracteres.
+6. **Texto alternativo (`alt`)**: describe lo que se ve en la versión limpia (el gancho se añade solo en la versión con texto). Al menos 40 caracteres.
 
 ### Logos y capturas: solo oficiales
 
@@ -96,12 +97,14 @@ python3 scripts/imagenes/captura.py https://n8n.io/pricing/ public/img/blog/<slu
 
 Quita los avisos de cookies, pone un marco de navegador con el dominio (se ve de dónde sale) y guarda WebP de 1200 px. Si la página sale en blanco o con error, lo avisa: mírala antes de usarla. `--idioma en-US` si la versión en español falla.
 
-**Esquemas propios** con los colores de la web:
+**Esquemas propios** con el aspecto de la web:
 
 ```bash
 python3 scripts/imagenes/esquema.py public/img/blog/<slug>/<nombre>.webp --json '{
   "tipo": "pasos" | "comparativa" | "resumen", "titulo": "...", ..., "pie": "Fuente: ..."}'
 ```
+
+El script escribe dos cosas: la imagen `.webp` (para redes y vídeos) y los datos en `src/data/esquemas/<slug>/<nombre>.json`. Si están los datos, `FiguraArticulo` escribe el esquema como texto en la propia página en vez de enseñar la imagen: se lee bien en el móvil y en modo oscuro. Para corregir un esquema, vuelve a lanzar el script (o cambia el JSON y usa `--todos`).
 
 - `pasos`: pasos en orden (instalar, configurar, comprobar).
 - `comparativa`: columnas tipo gratis / de pago (puntos con «✓ » o «✗ »).

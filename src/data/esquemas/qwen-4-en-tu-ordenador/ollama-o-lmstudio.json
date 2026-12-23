@@ -1,0 +1,28 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Qwen 4 (35B-A3B) en tu ordenador",
+  "columnas": [
+    {
+      "nombre": "LM Studio",
+      "precio": "21,5 GB",
+      "puntos": [
+        "✓ Pide al menos 22 GB de memoria",
+        "✓ Con ventana y chat, sin terminal",
+        "✓ Lee imágenes",
+        "✓ Equipo de 32 GB: cabe"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Ollama",
+      "precio": "36-37 GB",
+      "puntos": [
+        "✓ Orden: ollama run qwen4",
+        "✓ Se conecta a Claude Code y otros",
+        "✓ Lee imágenes",
+        "✗ Equipo de 32 GB: no cabe"
+      ]
+    }
+  ],
+  "pie": "Biblioteca de Ollama y ficha de LM Studio, consultadas el 8 de diciembre de 2026. «Cabe» deja 4 GB al sistema (regla de Decodifica, no oficial)."
+}

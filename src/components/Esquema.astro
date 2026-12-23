@@ -1,0 +1,256 @@
+---
+// Esquema de un artículo escrito en la propia página: se lee a cualquier tamaño, en claro y en oscuro.
+import type { Esquema } from '~/lib/esquemas';
+
+export interface Props {
+  datos: Esquema;
+}
+
+const { datos } = Astro.props;
+---
+
+<div class="esquema">
+  {datos.titulo && <p class="esq-titulo">{datos.titulo}</p>}
+
+  {datos.tipo === 'pasos' && (
+    <ol class="esq-pasos" role="list">
+      {datos.pasos.map((paso) => {
+        const [cabecera, detalle] = Array.isArray(paso) ? paso : [paso];
+        return (
+          <li>
+            <b>{cabecera}</b>{' '}
+            {detalle && <span>{detalle}</span>}
+          </li>
+        );
+      })}
+    </ol>
+  )}
+
+  {datos.tipo === 'comparativa' && (
+    <div class:list={['esq-columnas', { tres: datos.columnas.length > 2 }]}>
+      {datos.columnas.map((columna) => (
+        <div class:list={['esq-columna', { destacada: columna.destacar }]}>
+          <p class="esq-nombre">{columna.nombre}</p>
+          {columna.precio && <p class="esq-precio">{columna.precio}</p>}
+          <ul role="list">
+            {columna.puntos.map((punto) => {
+              const no = punto.startsWith('✗');
+              return (
+                <li class:list={{ no }}>
+                  <svg viewBox="0 0 20 20" role="img" aria-label={no ? 'No' : 'Sí'}>
+                    <path d={no ? 'M5.5 5.5l9 9m0-9l-9 9' : 'M4 10.5l4 4 8-9'} />
+                  </svg>
+                  <span>{punto.replace(/^[✓✗]\s*/, '')}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))}
+    </div>
+  )}
+
+  {datos.tipo === 'resumen' && (
+    <dl class="esq-filas">
+      {datos.filas.map(([etiqueta, valor]) => (
+        <div>
+          <dt>{etiqueta}</dt>{' '}
+          <dd>{valor}</dd>
+        </div>
+      ))}
+    </dl>
+  )}
+
+  {datos.pie && <p class="esq-pie">{datos.pie}</p>}
+</div>
+
+<style>
+  .esquema {
+    container-type: inline-size;
+    padding: 28px 20px;
+    border-radius: 24px;
+    background: var(--gris);
+    color: var(--tinta);
+    font-size: 17px;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+
+  .esq-titulo {
+    margin: 0 0 22px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  .esq-pasos {
+    display: grid;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: paso;
+  }
+
+  .esq-pasos li {
+    position: relative;
+    min-height: 32px;
+    margin: 0;
+    padding: 4px 0 0 46px;
+    counter-increment: paso;
+  }
+
+  .esq-pasos li::before {
+    content: counter(paso);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--boton);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .esq-pasos b {
+    display: block;
+    font-weight: 600;
+  }
+
+  .esq-pasos span {
+    display: block;
+    margin-top: 2px;
+    font-size: 16px;
+    color: var(--tinta-2);
+    white-space: pre-line;
+  }
+
+  .esq-columnas {
+    display: grid;
+    gap: 12px;
+  }
+
+  .esq-columna {
+    padding: 22px 20px;
+    border-radius: 18px;
+    background: var(--fondo);
+  }
+
+  .esq-columna.destacada {
+    box-shadow: inset 0 0 0 1.5px var(--marca);
+  }
+
+  .esq-nombre {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .esq-precio {
+    margin: 4px 0 0;
+    font-weight: 500;
+    color: var(--marca);
+  }
+
+  .esq-columna ul {
+    display: grid;
+    gap: 10px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 16px;
+  }
+
+  .esq-columna li {
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .esq-columna svg {
+    width: 20px;
+    height: 20px;
+    margin-top: 1px;
+    fill: none;
+    stroke: var(--ok);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .esq-columna .no {
+    color: var(--tinta-3);
+  }
+
+  .esq-columna .no svg {
+    stroke: var(--tinta-3);
+  }
+
+  .esq-filas > div {
+    padding: 14px 0;
+    border-top: 1px solid var(--linea);
+  }
+
+  .esq-filas > div:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .esq-filas dt {
+    font-weight: 600;
+  }
+
+  .esq-filas dd {
+    margin-top: 2px;
+    color: var(--tinta-2);
+  }
+
+  .esq-pie {
+    margin: 22px 0 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--tinta-3);
+  }
+
+  @container (min-width: 520px) {
+    .esq-titulo {
+      font-size: 27px;
+    }
+
+    .esq-columnas {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .esq-columnas.tres {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .esq-filas > div {
+      display: grid;
+      grid-template-columns: 34% 1fr;
+      gap: 24px;
+    }
+
+    .esq-filas dd {
+      margin-top: 0;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .esquema {
+      padding: 36px;
+      border-radius: 28px;
+    }
+  }
+</style>

@@ -8,7 +8,7 @@ import Caja from '../../components/Caja.astro';
 const title = "Odysseus de PewDiePie: qué es y cómo se instala hoy";
 const description = "Odysseus, el espacio de trabajo de IA autoalojado que presentó PewDiePie: qué hace, si es gratis, cómo instalarlo con Docker o en Windows y qué revisar antes.";
 const pubDate = "2026-06-15";
-const modifiedDate = "2026-11-30";
+const modifiedDate = "2026-12-22";
 const tags = ["Odysseus", "Odysseus PewDiePie", "IA autoalojada", "modelos locales", "agentes de IA"];
 const readingTime = "7 min";
 const tema = "local";
@@ -30,14 +30,15 @@ const pillarLabel = "Pilar 1: Apps web";
     "https://github.com/odysseus-dev/odysseus/blob/main/website/setup.md",
     "https://github.com/odysseus-dev/odysseus/blob/main/LICENSE",
     "https://github.com/odysseus-dev/odysseus/blob/main/.env.example",
+    "https://github.com/odysseus-dev/odysseus/blob/main/docker-compose.yml",
     "https://www.youtube.com/watch?v=rAzT5lcezPs",
   ]}
 >
   <Articulo slug="odysseus-pewdiepie-ia-gratis">
 
-    <p><strong>En resumen:</strong> Odysseus no es un modelo de IA, sino un programa gratuito y de código abierto (licencia AGPL-3.0) que instalas en tu ordenador o servidor y que reúne chat con agentes, investigación, documentos, correo, notas, tareas y calendario. Usa los modelos que tú le conectes: locales (con Ollama o llama.cpp) o de pago por API. La guía oficial recomienda instalarlo con Docker; en Windows hay un lanzador de un solo comando que pide Python 3.11 o posterior (repositorio consultado el 30 de noviembre de 2026).</p>
+    <p><strong>En resumen:</strong> Odysseus no es un modelo de IA, sino un programa gratuito y de código abierto (licencia AGPL-3.0) que instalas en tu ordenador o servidor y que reúne chat con agentes, investigación, documentos, correo, notas, tareas y calendario. Usa los modelos que tú le conectes: locales (con Ollama o llama.cpp) o de pago por API. La guía oficial recomienda instalarlo con Docker; en Windows hay un lanzador de un solo comando que pide Python 3.11 o posterior (repositorio consultado el 22 de diciembre de 2026).</p>
 
-    <p>Forma parte de nuestra <a href="/blog/ia-local-sin-internet/">guía de IA local en español</a>, que explica qué programa elegir según tu ordenador. Odysseus es la opción más completa y también la que más mantenimiento pide.</p>
+    <p>Forma parte de nuestra <a href="/blog/ia-local-sin-internet/">guía de IA local en español</a>, que explica qué programa elegir según tu ordenador. A nuestro juicio, Odysseus es la opción más completa y también la que más mantenimiento pide.</p>
 
     <h2>Qué es Odysseus</h2>
     <p>El repositorio oficial lo define como «un espacio de trabajo de IA autoalojado para chat, agentes, investigación, documentos, correo, notas, calendario y flujos con modelos locales». Lo que trae, según su README:</p>
@@ -80,9 +81,9 @@ cp .env.example .env
 docker compose up -d --build</code></pre>
     <ol>
       <li>Clona la rama <code>main</code>: la guía avisa de que <code>dev</code>, la que se descarga si no indicas rama, recibe antes los cambios y puede ser inestable.</li>
-      <li>Cuando los contenedores estén en marcha, abre <code>http://localhost:7000</code>. Ojo: el inicio rápido del README dice <code>7011</code> y la guía de instalación, <code>7000</code>; si una no abre, prueba la otra. El puerto se cambia con <code>APP_PORT</code> en el archivo <code>.env</code>.</li>
+      <li>Cuando los contenedores estén en marcha, abre <code>http://localhost:7011</code>, el puerto que trae el archivo de Docker de la rama <code>main</code> (la guía de instalación todavía dice <code>7000</code>). El puerto se cambia con <code>APP_PORT</code> en el archivo <code>.env</code>.</li>
       <li>La primera contraseña de administración sale en los registros: <code>docker compose logs odysseus</code>.</li>
-      <li>Configura el resto (modelos, correo, búsqueda) en <strong>Settings</strong>.</li>
+      <li>Configura el resto (modelos, correo, búsqueda) en <strong>Settings</strong>. Si ya tienes Ollama en ese ordenador, la dirección es <code>http://host.docker.internal:11434/v1</code> y hay que arrancarlo con <code>OLLAMA_HOST=0.0.0.0:11434</code>. Con Outlook y Microsoft 365, la contraseña normal del correo no sirve.</li>
     </ol>
     <p>Docker deja la web solo accesible desde tu propio ordenador (<code>127.0.0.1</code>). En un Mac con chip Apple, Docker no puede usar la tarjeta gráfica (Metal) y los modelos locales irían solo con el procesador: la guía recomienda instalarlo sin Docker.</p>
 
@@ -91,11 +92,11 @@ docker compose up -d --build</code></pre>
     <pre class="overflow-x-auto rounded-lg bg-dark-900 p-4 text-sm text-dark-100"><code>git clone --branch main https://github.com/odysseus-dev/odysseus.git
 cd odysseus
 powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
-    <p>Para las descargas de modelos del Cookbook y la herramienta de terminal del agente hace falta también Git para Windows. Para usar un modelo local en Windows, la guía señala <a href="/blog/ollama-que-es-como-usar/">Ollama</a> como el camino más fácil: lo instalas aparte y en Settings de Odysseus pones la dirección <code>http://localhost:11434/v1</code>. vLLM y SGLang necesitan Linux o WSL2.</p>
-    <p><strong>Mac:</strong> la instalación nativa también pide Python 3.11 o posterior. Como el Receptor AirPlay de macOS suele ocupar el puerto 7000, el script de Mac abre Odysseus en <code>http://localhost:7860</code>.</p>
+    <p>Se abre en <code>http://localhost:7000</code>. Para las descargas de modelos del Cookbook y la herramienta de terminal del agente hace falta también Git para Windows. Para usar un modelo local en Windows, la guía señala <a href="/blog/ollama-que-es-como-usar/">Ollama</a> como el camino más fácil: lo instalas aparte y en Settings de Odysseus pones la dirección <code>http://localhost:11434/v1</code>. vLLM y SGLang necesitan Linux o WSL2.</p>
+    <p><strong>Mac:</strong> la instalación nativa también pide Python 3.11 o posterior. Como el Receptor AirPlay de macOS suele ocupar el puerto 7000, el script de Mac (<code>./start-macos.sh</code>) abre Odysseus en <code>http://localhost:7860</code>.</p>
 
     <h2>Qué ordenador necesitas</h2>
-    <p>Para abrir Odysseus y conectarlo a una API, casi cualquiera. La exigencia llega si el modelo corre en tu máquina, y depende del modelo, de cómo esté comprimido y del programa que lo sirve: no hay una cifra única. La guía oficial da una pista para empezar: con una tarjeta gráfica de portátil de <strong>8 GB</strong>, prueba primero modelos GGUF/Q4 con llama.cpp antes de pasar a formatos más exigentes en vLLM o SGLang. Para saber qué modelos caben en tu equipo, usa nuestra <a href="/herramientas/ia-local-mi-ordenador/">calculadora de IA local</a>.</p>
+    <p>Para abrir Odysseus y conectarlo a una API, casi cualquiera. La exigencia llega si el modelo corre en tu máquina, y depende del modelo, de cómo esté comprimido y del programa que lo sirve: no hay una cifra única. La guía oficial da una pista para empezar: con una tarjeta gráfica de portátil de <strong>8 GB</strong>, prueba primero modelos GGUF/Q4 con llama.cpp antes de probar modelos GPTQ o AWQ en vLLM o SGLang. Para saber qué modelos caben en tu equipo, usa nuestra <a href="/herramientas/ia-local-mi-ordenador/">calculadora de IA local</a>.</p>
 
     <h2>Seguridad: lo que pide la guía</h2>
     <p>Odysseus tiene herramientas potentes (terminal, correo, archivos), así que un descuido en la configuración se nota. Lo que recomienda el proyecto:</p>
@@ -131,22 +132,22 @@ powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
         },
         {
           q: "¿En qué dirección se abre?",
-          a: "La guía de instalación dice http://localhost:7000 (el inicio rápido del README dice 7011, y se cambia con APP_PORT). En Mac, el script nativo usa http://localhost:7860 porque AirPlay suele ocupar el 7000.",
+          a: "Con Docker, en http://localhost:7011 (se cambia con APP_PORT); con el lanzador de Windows, en http://localhost:7000. En Mac, el script nativo usa http://localhost:7860 porque AirPlay suele ocupar el 7000.",
         },
         {
           q: "¿Mis datos salen de mi ordenador?",
-          a: "Solo si conectas servicios externos: una API de modelos, un correo en la nube o la búsqueda web. Con un modelo local y Odysseus solo en 127.0.0.1, el trabajo se queda en tu equipo.",
+          a: "Sí, si conectas una API de modelos o un correo en la nube, y también cuando busca en internet: con Docker, el buscador (SearXNG) ya viene conectado. Con un modelo local y sin esas conexiones, el trabajo se queda en tu equipo.",
         },
       ]}
     />
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 30 de noviembre de 2026 (rama <code>main</code> del repositorio).</p>
+    <p>Consultadas el 22 de diciembre de 2026 (rama <code>main</code> del repositorio).</p>
     <ul>
       <li><a href="https://github.com/odysseus-dev/odysseus" target="_blank" rel="noopener">Repositorio y README de Odysseus</a>: funciones, inicio rápido y seguridad.</li>
       <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/website/setup.md" target="_blank" rel="noopener">Guía oficial de instalación</a>: Docker, Linux, Mac, Windows, GPU, Ollama y seguridad.</li>
       <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/LICENSE" target="_blank" rel="noopener">Licencia GNU AGPL v3</a>.</li>
-      <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/.env.example" target="_blank" rel="noopener">Archivo de configuración de ejemplo</a>: puerto y opciones.</li>
+      <li><a href="https://github.com/odysseus-dev/odysseus/blob/main/.env.example" target="_blank" rel="noopener">Archivo de configuración de ejemplo</a> y <a href="https://github.com/odysseus-dev/odysseus/blob/main/docker-compose.yml" target="_blank" rel="noopener">archivo de Docker</a>: puerto y opciones.</li>
       <li><a href="https://www.youtube.com/watch?v=rAzT5lcezPs" target="_blank" rel="noopener">Vídeo de presentación de PewDiePie</a> (31-05-2026), como contexto del lanzamiento.</li>
     </ul>
 
