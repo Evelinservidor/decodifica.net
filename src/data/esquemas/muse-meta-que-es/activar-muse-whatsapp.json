@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Activar Muse en WhatsApp",
+  "pasos": [
+    [
+      "Toca el icono de Muse",
+      "En la pestaña Chats, o «Probar Muse» si te llegó la invitación"
+    ],
+    [
+      "Revisa la cuenta de Meta",
+      "Si quieres otra, toca «Usar otra cuenta»"
+    ],
+    [
+      "Mira qué perfiles tendrán acceso",
+      "Es el paso que conviene leer despacio"
+    ],
+    [
+      "Lee lo que podrá hacer y toca Empezar",
+      "Se abre el chat con tu agente"
+    ]
+  ],
+  "pie": "Ayuda de WhatsApp, consultada el 23-12-2026. Solo en el teléfono principal y en ciertos países"
+}
