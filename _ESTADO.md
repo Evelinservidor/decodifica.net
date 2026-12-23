@@ -10,10 +10,11 @@ Repositorios:
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
 
-## 23-12-2026: diseño nuevo en toda la web (espera a Jordi)
+## 23-12-2026: diseño nuevo en toda la web (publicado)
 
-- Rama `agente/2026-12-23-diseno`, pull request en borrador: **no publicar hasta que Jordi lo vea**. Es la muestra que aprobó
-  el 23-12, llevada a todas las páginas. Cómo es y dónde se cambia: `docs/rediseno/README.md`.
+- Publicado el 23-12-2026 con el sí de Jordi (pull request #139). Es la muestra que aprobó ese día, llevada a todas las
+  páginas. Sustituye a «Revista luminosa». Cómo es y dónde se cambia: `docs/rediseno/README.md`.
+- La guía ampliada de Muse (pull request #140) se publicó después, ya con este diseño.
 - No cambian direcciones, títulos, descripciones, datos estructurados ni textos de los artículos. La portada sí tiene los
   textos de la muestra. Página de error propia: `src/pages/404.astro`.
 - Los esquemas de los artículos y las imágenes para compartir ya llevan el diseño nuevo. Un esquema nuevo se hace igual que
