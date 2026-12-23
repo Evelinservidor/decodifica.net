@@ -1,0 +1,12 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo probar Hy3 sin instalarlo",
+  "pasos": [
+    "Elige una tarea de agente con archivos, reglas y una salida verificable",
+    "Quita secretos, datos personales y código que no pueda salir",
+    "Ejecuta el mismo encargo en Hy3 y en el modelo que ya uses",
+    "Mide instrucciones cumplidas, citas correctas, errores y tiempo de revisión",
+    "Repite con una segunda tarea antes de decidir"
+  ],
+  "pie": "Método de Decodifica para evaluar Hy3 por API (octubre de 2026)"
+}

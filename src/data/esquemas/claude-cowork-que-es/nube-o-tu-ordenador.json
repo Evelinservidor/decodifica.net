@@ -1,0 +1,29 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Cowork: qué sigue con el portátil cerrado",
+  "columnas": [
+    {
+      "nombre": "Sigue en la nube",
+      "precio": "portátil cerrado o app cerrada",
+      "puntos": [
+        "✓ La tarea que ya has empezado",
+        "✓ Las tareas programadas sin carpeta",
+        "✓ Tus conectores en la nube (Gmail, Drive...)",
+        "✓ Los archivos guardados en tu cuenta",
+        "✓ Revisarla desde el móvil o la web"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Necesita Claude Desktop abierto",
+      "precio": "en tu ordenador",
+      "puntos": [
+        "✓ Leer y escribir en carpetas de tu ordenador",
+        "✓ El navegador de la app o tu Chrome",
+        "✓ El uso del ordenador (clics en tu pantalla)",
+        "✓ Conectores locales y sus complementos"
+      ]
+    }
+  ],
+  "pie": "Según el centro de ayuda de Claude (Pro, Max y Ultra), consultado el 22 de diciembre de 2026. En organizaciones con acceso al ordenador, una tarea con carpeta solo se ejecuta con el ordenador despierto."
+}

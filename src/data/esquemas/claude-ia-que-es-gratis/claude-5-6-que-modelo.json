@@ -1,0 +1,26 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Los modelos nuevos de Claude, según tu plan",
+  "columnas": [
+    {
+      "nombre": "Plan gratis",
+      "precio": "0 $",
+      "puntos": [
+        "✓ Sonnet 5.6, por defecto",
+        "✓ Haiku",
+        "✗ Opus 5.6"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Planes de pago",
+      "precio": "Desde 20 $/mes",
+      "puntos": [
+        "✓ Sonnet 5.6",
+        "✓ Haiku",
+        "✓ Opus 5.6 (en Enterprise lo activa el propietario)"
+      ]
+    }
+  ],
+  "pie": "Según Anthropic (anuncio, notas de versión y precios, consultados el 22-12-2026)"
+}

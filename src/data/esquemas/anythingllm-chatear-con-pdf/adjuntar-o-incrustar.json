@@ -1,0 +1,27 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Dos formas de usar un documento",
+  "columnas": [
+    {
+      "nombre": "Adjuntarlo al chat",
+      "precio": "Lo hace por defecto",
+      "puntos": [
+        "✓ Lee el texto entero",
+        "✓ Respuestas más precisas",
+        "✗ Solo en esa conversación",
+        "✗ Tiene que caber en la memoria del modelo"
+      ]
+    },
+    {
+      "nombre": "Incrustarlo (RAG)",
+      "precio": "Para documentos largos",
+      "puntos": [
+        "✓ Sirve para documentos muy largos",
+        "✓ Lo usan todas las conversaciones del espacio",
+        "✗ Solo lee los trozos que parecen relacionados",
+        "✗ Puede pasar por alto la respuesta"
+      ]
+    }
+  ],
+  "pie": "Según la documentación oficial de AnythingLLM 1.8.5 o posterior (consultada el 9-12-2026)"
+}

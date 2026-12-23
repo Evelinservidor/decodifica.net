@@ -1,0 +1,12 @@
+{
+  "tipo": "pasos",
+  "titulo": "Comparar modelos en Battle Mode",
+  "pasos": [
+    "Escribe una tarea que puedas revisar en pocos minutos",
+    "Elimina nombres, correos, contratos, claves y cualquier dato sensible",
+    "Ejecuta la misma entrada en Battle Mode sin cambiar el objetivo",
+    "Puntúa ambas salidas con los criterios definidos antes de empezar",
+    "Vota, revela los modelos y guarda solo la conclusión que puedas repetir"
+  ],
+  "pie": "Método de Decodifica"
+}

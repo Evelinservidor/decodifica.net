@@ -62,13 +62,13 @@ def marco(img: Image.Image, dominio: str) -> Image.Image:
     """Marco de navegador sencillo con la dirección de la web."""
     barra = 44
     ancho = img.width
-    lienzo = Image.new("RGB", (ancho, img.height + barra), (30, 33, 52))
+    lienzo = Image.new("RGB", (ancho, img.height + barra), (236, 236, 240))
     d = ImageDraw.Draw(lienzo)
     for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
         d.ellipse((16 + i * 22, 15, 30 + i * 22, 29), fill=c)
     x0 = 96
-    d.rounded_rectangle((x0, 8, min(ancho - 16, x0 + 520), barra - 8), 8, fill=(15, 17, 30))
-    d.text((x0 + 14, barra // 2), dominio, font=fuente("medium", 17), fill=COLORES["suave"], anchor="lm")
+    d.rounded_rectangle((x0, 8, min(ancho - 16, x0 + 520), barra - 8), 10, fill=COLORES["pagina"])
+    d.text((x0 + 14, barra // 2), dominio, font=fuente("medium", 17), fill=COLORES["tinta3"], anchor="lm")
     lienzo.paste(img.convert("RGB"), (0, barra))
     return lienzo
 

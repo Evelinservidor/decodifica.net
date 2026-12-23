@@ -1,0 +1,29 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Ollama o LM Studio: diferencias prácticas",
+  "columnas": [
+    {
+      "nombre": "Ollama",
+      "precio": "Gratis, código abierto (MIT)",
+      "puntos": [
+        "✓ Se maneja desde la terminal",
+        "✓ Fácil de conectar con agentes de programación y tus programas",
+        "✓ Funciona en Mac con Intel (solo con el procesador)",
+        "✓ Modelos en la nube de pago"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "LM Studio",
+      "precio": "Gratis, código no abierto",
+      "puntos": [
+        "✓ Ventana con buscador de modelos, chat y documentos",
+        "✓ Interfaz en español",
+        "✗ No admite Mac con Intel",
+        "✓ Licencia para uso personal e interno en empresas",
+        "✓ Modelos en la nube de pago"
+      ]
+    }
+  ],
+  "pie": "Fuente: documentación oficial de Ollama y de LM Studio (consultadas en octubre de 2026)"
+}

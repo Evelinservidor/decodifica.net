@@ -1,0 +1,27 @@
+{
+  "tipo": "resumen",
+  "titulo": "Con qué apps conecta cada IA",
+  "filas": [
+    [
+      "Manus",
+      "Gmail, Calendar, Notion, Slack y cientos de conectores más"
+    ],
+    [
+      "ChatGPT",
+      "Gmail, Google Calendar, Drive, Notion, SharePoint, GitHub, HubSpot"
+    ],
+    [
+      "Claude",
+      "Gmail, Calendar y Drive (oficiales) + cualquier app con servidor MCP"
+    ],
+    [
+      "Gemini en Workspace",
+      "Gmail, Calendar, Drive, Docs, Sheets y Slides"
+    ],
+    [
+      "Microsoft 365 Copilot",
+      "Outlook, Teams, Word, Excel y PowerPoint"
+    ]
+  ],
+  "pie": "Según la documentación oficial de cada una (consultada en noviembre de 2026; ChatGPT, en octubre)"
+}

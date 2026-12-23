@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Primeros pasos con LM Studio",
+  "pasos": [
+    [
+      "Descarga LM Studio",
+      "En lmstudio.ai/download, la aplicación «LM Studio» (no Bionic)"
+    ],
+    [
+      "Ponla en español",
+      "Settings > Preferences > Language (Ctrl + , o Cmd + ,)"
+    ],
+    [
+      "Busca un modelo",
+      "Pestaña Discover (Ctrl + 2 o Cmd + 2): qwen, gemma…"
+    ],
+    [
+      "Elige la cuantización",
+      "4 bits o más si tu equipo puede con ella"
+    ],
+    [
+      "Carga el modelo y chatea",
+      "Desde aquí ya no necesitas internet"
+    ]
+  ],
+  "pie": "Según la documentación oficial de LM Studio (consultada el 7 de octubre de 2026)"
+}

@@ -1,0 +1,31 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primer flujo en n8n, paso a paso",
+  "pasos": [
+    [
+      "Crea una cuenta de prueba",
+      "En n8n.io, sin tarjeta"
+    ],
+    [
+      "Crea un flujo nuevo",
+      "Start from Scratch o Create Workflow"
+    ],
+    [
+      "Añade un disparador",
+      "Schedule Trigger: por ejemplo, los lunes a las 9:00"
+    ],
+    [
+      "Añade el siguiente paso",
+      "Pulsa el conector y busca la aplicación"
+    ],
+    [
+      "Configura las credenciales",
+      "Las claves que dejan a n8n entrar en tus cuentas"
+    ],
+    [
+      "Ejecútalo a mano y revisa",
+      "Execute Workflow: mira qué sale de cada nodo antes de activarlo"
+    ]
+  ],
+  "pie": "Fuente: documentación oficial de n8n, «Build your first workflow» (consultada en octubre de 2026)"
+}

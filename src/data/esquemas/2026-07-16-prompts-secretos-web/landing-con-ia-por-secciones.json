@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Crea la landing por secciones, de una en una",
+  "pasos": [
+    [
+      "Hero",
+      "Título, subtítulo y un botón con la llamada a la acción"
+    ],
+    [
+      "Características",
+      "Tres columnas centradas en el beneficio; en móvil, una columna"
+    ],
+    [
+      "Testimonios",
+      "Solo textos reales; los de ejemplo, claramente señalados"
+    ],
+    [
+      "Precios",
+      "Tres planes, uno destacado y botones con URL real"
+    ],
+    [
+      "Footer",
+      "Contacto, enlaces legales y formulario con destino real"
+    ]
+  ],
+  "pie": "En cada prompt di qué cambia y qué queda igual, como recomienda la documentación oficial de Bolt (consultada en octubre de 2026)"
+}

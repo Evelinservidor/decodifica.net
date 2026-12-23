@@ -60,6 +60,8 @@ const sinIndexar = noindex || esNoindex(Astro.url.pathname);
       } catch {}
     </script>
 
+    <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260711" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -89,7 +91,7 @@ const sinIndexar = noindex || esNoindex(Astro.url.pathname);
   <body class="site-body min-h-screen antialiased">
     <a
       href="#main"
-      class="skip-link sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-brand-500 focus:px-4 focus:py-2 focus:font-semibold focus:text-dark-900"
+      class="skip-link sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-brand-500 focus:px-5 focus:py-3 focus:font-semibold"
     >
       Saltar al contenido
     </a>

@@ -1,0 +1,23 @@
+{
+  "tipo": "resumen",
+  "titulo": "Prueba de 20 minutos",
+  "filas": [
+    [
+      "5 minutos",
+      "Prepara una transcripción de menos de una hora y elimina lo sensible"
+    ],
+    [
+      "10 minutos",
+      "Ejecuta el prompt y compara decisiones, responsables y fechas con tus notas"
+    ],
+    [
+      "5 minutos",
+      "Marca cada fila como correcta, incompleta o inventada"
+    ],
+    [
+      "Lo conservas si",
+      "Recupera los acuerdos reales y no añade compromisos"
+    ]
+  ],
+  "pie": "Método de prueba de Decodifica"
+}

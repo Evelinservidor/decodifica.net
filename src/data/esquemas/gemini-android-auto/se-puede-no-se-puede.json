@@ -1,0 +1,24 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Gemini en Android Auto: qué se puede",
+  "columnas": [
+    {
+      "nombre": "Se puede",
+      "puntos": [
+        "✓ Usarlo en España y México (llega poco a poco)",
+        "✓ Hablarle en español con «Hey Google»",
+        "✓ Desactivar «Hey Google» en el móvil",
+        "✓ Elegir otro asistente o ninguno en el móvil"
+      ]
+    },
+    {
+      "nombre": "No se puede",
+      "puntos": [
+        "✗ Volver al Asistente de Google en el móvil (según la página de gestión de Gemini)",
+        "✗ Usar Android Auto sin plan de datos",
+        "✗ Fiarse de él para nada de seguridad al volante"
+      ]
+    }
+  ],
+  "pie": "Ayuda de Gemini y de Android Auto (consultada el 30-11-2026)"
+}

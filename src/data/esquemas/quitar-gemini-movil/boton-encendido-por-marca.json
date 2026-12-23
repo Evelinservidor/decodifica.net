@@ -1,0 +1,23 @@
+{
+  "tipo": "resumen",
+  "titulo": "Quitar Gemini del botón de encendido",
+  "filas": [
+    [
+      "General (Google)",
+      "Ajustes › Sistema › Gestos › Mantener pulsado el botón de encendido"
+    ],
+    [
+      "Samsung",
+      "Ajustes › Funciones avanzadas › Botón Función › Pulsación larga › menú de encendido"
+    ],
+    [
+      "Xiaomi",
+      "Ajustes › Configuración adicional › Atajos de gestos › Iniciar asistente digital › apagar «Mantén pulsado el botón de encendido durante 0.5s»"
+    ],
+    [
+      "Motorola",
+      "Ajustes › Gestos › Botón de encendido › Mantener pulsado › Menú de encendido o Ninguna acción"
+    ]
+  ],
+  "pie": "Ayuda oficial de cada marca (consultada el 21-12-2026). Los nombres cambian según el modelo."
+}

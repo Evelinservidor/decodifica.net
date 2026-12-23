@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Un prompt para Claude, por partes",
+  "pasos": [
+    [
+      "El documento, arriba",
+      "Si es largo, pégalo primero entre etiquetas: <documento> … </documento>"
+    ],
+    [
+      "La tarea y para qué es",
+      "Qué quieres y por qué: el motivo le ayuda a acertar en casos parecidos"
+    ],
+    [
+      "Un ejemplo de lo que te gusta",
+      "Entre <ejemplo> … </ejemplo>; la guía oficial recomienda de 3 a 5"
+    ],
+    [
+      "El formato de la respuesta",
+      "Di qué hacer, no qué evitar: «en párrafos» mejor que «sin listas»"
+    ],
+    [
+      "Que lo compruebe",
+      "«Antes de terminar, revisa que cumple…» y tu criterio"
+    ]
+  ],
+  "pie": "Según la guía oficial de prompts de Anthropic (consultada el 2 de noviembre de 2026)"
+}

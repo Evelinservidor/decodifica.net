@@ -1,0 +1,25 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Nano Banana frente a Qwen-Image",
+  "columnas": [
+    {
+      "nombre": "Nano Banana",
+      "precio": "Google, sobre Gemini",
+      "puntos": [
+        "✓ Nano Banana 3, Nano Banana 2.1 y Nano Banana 2 Lite",
+        "✓ App de Gemini, Google AI Studio y API de Gemini",
+        "✓ Genera y edita con lenguaje natural"
+      ]
+    },
+    {
+      "nombre": "Qwen-Image",
+      "precio": "Equipo Qwen",
+      "puntos": [
+        "✓ Qwen-Image 3.0, en Qwen Chat",
+        "✓ Qwen-Image 2.1, con pesos descargables (uso no comercial)",
+        "✓ Qwen-Image original, con licencia Apache 2.0"
+      ]
+    }
+  ],
+  "pie": "Fuentes: Google DeepMind, Hugging Face y blog oficial de Qwen (consultados el 22 de diciembre de 2026)"
+}

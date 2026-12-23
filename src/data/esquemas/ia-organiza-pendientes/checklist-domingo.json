@@ -1,0 +1,26 @@
+{
+  "tipo": "pasos",
+  "titulo": "Organiza tu semana con IA en 15 minutos",
+  "pasos": [
+    [
+      "Una sola fuente",
+      "Gmail, Outlook o Calendar"
+    ],
+    [
+      "Limita la ventana",
+      "Los últimos 7 días o la semana que entra"
+    ],
+    [
+      "Pide una propuesta",
+      "Primero el resumen; tú apruebas"
+    ],
+    [
+      "Conviértelo en tareas",
+      "Reuniones, respuestas y documentos"
+    ],
+    [
+      "Quita permisos",
+      "A la app que no te aporte nada"
+    ]
+  ]
+}

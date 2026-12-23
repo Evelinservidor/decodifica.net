@@ -1,11 +1,10 @@
 // Temas para navegar por las guías. Cada artículo declara `const tema = "<clave>";`.
-// El color es uno de los fondos de las portadas (scripts/imagenes/comun.py).
 export const temas = {
-  chatbots: { nombre: 'Chatbots y asistentes', color: 'indigo' },
-  local: { nombre: 'IA en tu ordenador', color: 'verde' },
-  automatizar: { nombre: 'Agentes y automatización', color: 'rosa' },
-  oficina: { nombre: 'Trabajo y día a día', color: 'azul' },
-  crear: { nombre: 'Imagen, vídeo y webs', color: 'naranja' },
+  chatbots: { nombre: 'Chatbots y asistentes' },
+  local: { nombre: 'IA en tu ordenador' },
+  automatizar: { nombre: 'Agentes y automatización' },
+  oficina: { nombre: 'Trabajo y día a día' },
+  crear: { nombre: 'Imagen, vídeo y webs' },
 } as const;
 
 export type Tema = keyof typeof temas;

@@ -1,0 +1,35 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Qué incluye Claude gratis y qué añade Pro",
+  "columnas": [
+    {
+      "nombre": "Free",
+      "precio": "0 $",
+      "puntos": [
+        "✓ Chat en web, ordenador y móvil",
+        "✓ Búsqueda en internet y modo de voz",
+        "✓ Archivos, código, Artifacts, Design, Slides y Docs",
+        "✓ Memoria, conectores y Skills",
+        "✓ Hasta 5 Proyectos",
+        "✓ Modelos Sonnet y Haiku",
+        "✗ Opus, Research y Claude Code",
+        "✓ Límite cada 5 horas y otro semanal"
+      ]
+    },
+    {
+      "nombre": "Pro",
+      "precio": "20 $/mes (17 $ pagando el año)",
+      "puntos": [
+        "✓ Todo lo del plan Free",
+        "✓ Más uso",
+        "✓ Modelos Opus",
+        "✓ Research y Claude Code",
+        "✓ Claude en Chrome y en Microsoft 365",
+        "✓ Más de 5 Proyectos",
+        "✓ Límite cada 5 horas y otro semanal"
+      ],
+      "destacar": true
+    }
+  ],
+  "pie": "Fuente: claude.com/pricing y centro de ayuda de Claude (consultados el 2 de noviembre de 2026)"
+}

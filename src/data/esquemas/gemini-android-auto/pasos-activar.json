@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Gemini en Android Auto: cómo se activa",
+  "pasos": [
+    [
+      "Actualiza las apps",
+      "Google y Gemini, en el móvil"
+    ],
+    [
+      "Gemini como asistente",
+      "App Gemini › tu foto › Ajustes › Asistentes digitales de Google"
+    ],
+    [
+      "Conecta el móvil al coche",
+      "Con cable USB o sin cables"
+    ],
+    [
+      "Habla",
+      "«Hey Google», el micrófono de la pantalla o el botón de voz del volante"
+    ]
+  ],
+  "pie": "Según la ayuda oficial de Google y android.com (consultadas el 30-11-2026)"
+}

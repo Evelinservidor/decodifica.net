@@ -190,41 +190,41 @@ const planes = ias.flatMap((ia) => ia.planes);
 </BaseLayout>
 
 <style>
-  .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
-  .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
-  .resumen-rapido { margin-top: 16px; padding: 14px 16px; border-radius: 12px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
-  .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
-  .tarjeta { margin-top: 28px; border: 1px solid var(--linea); background: var(--superficie); border-radius: 16px; padding: 20px; }
-  .tarjeta h2 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; color: var(--tinta); }
-  .tarjeta h2.paso { font-family: inherit; font-size: 16px; font-weight: 700; margin-top: 20px; }
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 12px; }
+  .etiqueta { font-size: 16px; font-weight: 500; color: var(--marca); }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--tinta-3); }
+  .tarjeta { margin-top: 28px; background: var(--superficie); border-radius: 28px; padding: 24px; }
+  .tarjeta h2 { font-size: 26px; line-height: 1.2; color: var(--tinta); }
+  .tarjeta h2.paso { font-family: inherit; font-size: 16px; font-weight: 600; margin-top: 20px; }
   .campo { display: block; }
-  .campo > span { display: block; font-weight: 700; color: var(--tinta); margin-bottom: 8px; }
-  select { width: 100%; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+  .campo > span { display: block; font-weight: 600; color: var(--tinta); margin-bottom: 8px; }
+  select { width: 100%; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
   .tarea { border: 0; padding: 0; margin: 16px 0 0; }
   .tarea legend { font-size: 15px; font-weight: 600; color: var(--tinta); margin-bottom: 6px; padding: 0; }
   .cuanto { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .cuanto label { display: flex; gap: 8px; align-items: center; min-height: 48px; border: 1px solid var(--linea); border-radius: 10px; padding: 8px 10px; cursor: pointer; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.25; }
+  .cuanto label { display: flex; gap: 8px; align-items: center; min-height: 48px; border: 1px solid var(--linea); border-radius: 14px; padding: 8px 10px; cursor: pointer; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.25; }
   .cuanto label:has(input:checked) { border-color: var(--marca); background: var(--marca-suave); font-weight: 600; }
   .cuanto label:focus-within, select:focus-visible { outline: 2px solid var(--marca); outline-offset: 2px; }
   .cuanto input { flex: none; margin: 0; accent-color: var(--marca); }
   #res-texto { margin-top: 8px; font-size: 17px; line-height: 1.55; color: var(--tinta); }
   /* El detalle lo escribe una función (al construir la web y en el navegador): por eso estos selectores son globales. */
-  #resultado :global(h3) { font-weight: 800; font-size: 18px; color: var(--tinta); margin-top: 20px; }
+  #resultado :global(h3) { font-weight: 600; font-size: 18px; color: var(--tinta); margin-top: 20px; }
   #resultado :global(h3 + p) { margin-top: 4px; }
   #resultado :global(p) { color: var(--tinta-2); }
   #resultado :global(#res-texto) { color: var(--tinta); }
   #resultado :global(.reparto) { margin-top: 8px; padding-left: 1.2em; list-style: disc; font-size: 15px; line-height: 1.5; color: var(--tinta); display: grid; gap: 6px; }
-  #resultado :global(.ia) { margin-top: 10px; border: 1px solid var(--linea); border-radius: 12px; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.5; }
-  #resultado :global(.ia summary) { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 12px 14px; cursor: pointer; list-style: none; border-radius: 12px; }
+  #resultado :global(.ia) { margin-top: 10px; border: 1px solid var(--linea); border-radius: 16px; background: var(--fondo); color: var(--tinta); font-size: 15px; line-height: 1.5; }
+  #resultado :global(.ia summary) { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 12px 14px; cursor: pointer; list-style: none; border-radius: 16px; }
   #resultado :global(.ia summary::-webkit-details-marker) { display: none; }
-  #resultado :global(.ia summary::before) { content: '+'; font-weight: 800; color: var(--marca); width: 12px; }
+  #resultado :global(.ia summary::before) { content: '+'; font-weight: 600; color: var(--marca); width: 12px; }
   #resultado :global(.ia[open] summary::before) { content: '−'; }
   #resultado :global(.ia summary:focus-visible) { outline: 2px solid var(--marca); outline-offset: 2px; }
-  #resultado :global(.ia-nombre) { font-weight: 800; font-size: 17px; }
+  #resultado :global(.ia-nombre) { font-weight: 600; font-size: 17px; }
   #resultado :global(.ia-plan) { flex-basis: 100%; padding-left: 22px; font-size: 14px; color: var(--tinta-2); }
-  #resultado :global(.pastilla) { font-size: 13px; font-weight: 700; border-radius: 999px; padding: 2px 10px; border: 1px solid currentColor; }
+  #resultado :global(.pastilla) { font-size: 13px; font-weight: 600; border-radius: 999px; padding: 2px 10px; border: 1px solid currentColor; }
   #resultado :global(.ia ul) { margin: 0; padding: 0 14px 12px 36px; list-style: disc; display: grid; gap: 6px; }
-  #resultado :global(.ia em) { font-style: normal; font-weight: 700; }
+  #resultado :global(.ia em) { font-style: normal; font-weight: 600; }
   #resultado :global(.coste) { padding: 0 14px 14px; font-size: 14px; }
   #resultado :global(.pastilla.v-basta), #resultado :global(.v-basta em) { color: var(--ok); }
   #resultado :global(.pastilla.v-prueba), #resultado :global(.v-prueba em) { color: var(--marca); }
@@ -238,7 +238,7 @@ const planes = ias.flatMap((ia) => ia.planes);
   .linea { display: block; }
   .linea + .linea { margin-top: 6px; }
   .guia { margin-top: 36px; }
-  .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
   @media (max-width: 520px) {
     .cuanto { gap: 6px; }
     .cuanto label { flex-direction: column; justify-content: flex-start; gap: 4px; padding: 8px 6px; font-size: 14px; text-align: center; }

@@ -1,0 +1,27 @@
+{
+  "tipo": "resumen",
+  "titulo": "Lo que una app tiene que pedirte antes",
+  "filas": [
+    [
+      "Notificaciones",
+      "Avisarte mientras usas otras apps"
+    ],
+    [
+      "Atajos de teclado",
+      "Responder a teclas en otras apps"
+    ],
+    [
+      "Flotar sobre ventanas",
+      "Ponerse encima y ver dónde está el ratón"
+    ],
+    [
+      "Barra de menú o bandeja",
+      "Un icono mientras está abierta"
+    ],
+    [
+      "Acceso completo",
+      "Ejecutar programas y cambiar o borrar archivos"
+    ]
+  ],
+  "pie": "Cada permiso se responde con «Permitir» o «No permitir». Ayuda oficial de Claude, 27-11-2026"
+}

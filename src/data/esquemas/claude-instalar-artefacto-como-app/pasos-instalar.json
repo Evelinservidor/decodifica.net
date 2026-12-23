@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "De un chat a una app en tu ordenador",
+  "pasos": [
+    [
+      "Pídela en un chat",
+      "Describe la app que quieres"
+    ],
+    [
+      "Abre el artefacto",
+      "En la ventana principal de Claude Desktop"
+    ],
+    [
+      "Instalar como aplicación",
+      "En el menú del título o con clic derecho"
+    ],
+    [
+      "Confirma con «Instalar»",
+      "Aparece en Claude Apps (Mac) o en Inicio (Windows)"
+    ]
+  ],
+  "pie": "Según la ayuda oficial de Claude (consultada el 27 de noviembre de 2026)"
+}

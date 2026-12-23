@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "De un audio a un texto con Vibe",
+  "pasos": [
+    [
+      "Instala Vibe",
+      "Windows, Mac o Linux. Gratis y de código abierto."
+    ],
+    [
+      "Espera a que baje el modelo",
+      "1,6 GB. Solo la primera vez: después ya no hace falta internet."
+    ],
+    [
+      "Arrastra el audio o el vídeo",
+      "MP3, M4A, WAV, OGG, MP4… También una carpeta entera."
+    ],
+    [
+      "Elige Español y pulsa Transcribir",
+      "El texto aparece según avanza."
+    ],
+    [
+      "Repasa, copia o exporta",
+      "Word, PDF, texto sin formato o subtítulos (SRT, VTT)."
+    ]
+  ],
+  "pie": "Según la web, la documentación y los textos de la app de Vibe 3.4.0 (21-12-2026)"
+}
