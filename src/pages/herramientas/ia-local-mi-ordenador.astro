@@ -6,13 +6,17 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
 import { modelos, modelosMovil, familias, fuentes, consultado, margenSistemaGb, margenGraficaGb, type ModeloLocal } from '~/data/ia-local-modelos';
-import { entra, equipoMinimo, escalonesGrafica, escalonesRam, evaluar, gb, mayorPorFamilia, nombre, ordenados, type Datos } from '~/lib/ia-local-calculadora';
+import { graficas, gruposGrafica, nombreGrafica, dosMemorias, fuentesGraficas, consultadoGraficas, type Grafica } from '~/data/graficas';
+import { entra, equipoMinimo, escalonDe, escalonesGrafica, escalonesRam, evaluar, gb, mayorPorFamilia, nombre, ordenados, type Datos } from '~/lib/ia-local-calculadora';
 import { pintarModelo, pintarOrdenador } from '~/lib/ia-local-pintar';
 import { amazonActivo, amazonBusqueda, avisoAmazon } from '~/data/afiliados';
 
 const title = '¿Qué IA local puede mover tu ordenador? Calculadora';
 const description = 'Pon tu RAM y tu tarjeta gráfica y mira qué modelos caben: Gemma 4, Qwen 3.5, gpt-oss, Llama, DeepSeek-R1 y más, con cifras de Ollama. Gratis.';
-const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const enLetra = (dia: string) => new Date(`${dia}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const fecha = enLetra(consultado);
+const fechaGraficas = enLetra(consultadoGraficas);
+const todasLasFuentes = [...fuentes, ...fuentesGraficas];
 
 // Resultado y modelo de partida: se pintan al construir la web, para que se lean sin JavaScript.
 const partida: Datos = { equipo: 'pc-sin', ram: 16, vram: 8 };
@@ -36,6 +40,12 @@ const filasMemoria = escalonesRam.filter((r) => r <= 64).map((r) => ({ gb: r, ge
 const filasGrafica = escalonesGrafica.map((v) => ({ gb: v, general: celda(conGrafica(v), general), programar: celda(conGrafica(v), paraProgramar) }));
 const o = (d: Datos, elegir: (m: ModeloLocal) => boolean) => mayorPorFamilia(d, elegir).map(nombre).join(', ').replace(/, ([^,]*)$/, ' o $1');
 
+// «Tu gráfica, por su nombre»: qué tarjetas hay en cada escalón de memoria. Si una se vende con dos memorias, se marca.
+const tarjetasDe = (gb: number, grupo: string) => graficas.filter((g) => g.grupo === grupo && escalonDe(g.vram) === gb);
+const marca = (g: Grafica) => (g.vram !== escalonDe(g.vram) ? ` (${g.vram} GB)` : dosMemorias(g) ? '*' : '');
+const unido = (nombre: string) => nombre.replaceAll(' ', '\u00a0'); // que «RTX 4060» no se parta en dos líneas
+const enGrafica = (vram: number) => o(conGrafica(vram), general);
+
 const conLm = modelos.filter((m) => m.lm);
 const programar = modelos.filter(paraProgramar);
 const familiasProgramar = [...new Set(programar.map((m) => m.familia))];
@@ -43,12 +53,12 @@ const necesita = ordenados.map((m) => ({ m, e: equipoMinimo(m) }));
 const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
 ---
 
-<BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
+<BaseLayout title={title} description={description} citations={todasLasFuentes.map((f) => f.url)}>
   <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · lo que eliges no sale de tu navegador</p>
       <h1>¿Qué IA local puede mover tu ordenador?</h1>
-      <p class="resumen-rapido"><strong>En resumen:</strong> con 8 GB de memoria RAM caben los modelos pequeños, como {o(conRam(8), general)}; con 16 GB, {o(conRam(16), general)}; con 32 GB, {o(conRam(32), general)}. Si tienes tarjeta gráfica, manda su memoria: en una de 8 GB entran enteros {o(conGrafica(8), general).replace(' o ', ' y ')}, los dos justos. Para programar, con 16 GB de RAM llega {o(conRam(16), paraProgramar)}. Son las cifras de Ollama y LM Studio, dejando {margenSistemaGb} GB libres para el sistema o {margenGraficaGb} GB en la gráfica.</p>
+      <p class="resumen-rapido"><strong>En resumen:</strong> con 8 GB de memoria RAM caben los modelos pequeños, como {o(conRam(8), general)}; con 16 GB, {o(conRam(16), general)}; con 32 GB, {o(conRam(32), general)}. Si tienes tarjeta gráfica, manda su memoria: en una de 8 GB, como la RTX 4060, entran enteros {o(conGrafica(8), general).replace(' o ', ' y ')}, los dos justos. Para programar, con 16 GB de RAM llega {o(conRam(16), paraProgramar)}. Son las cifras de Ollama y LM Studio, dejando {margenSistemaGb} GB libres para el sistema o {margenGraficaGb} GB en la gráfica.</p>
       <p class="entradilla">Elige cómo es tu equipo y verás cuáles de estos {modelos.length} modelos abiertos, de {familias.length} familias (Gemma 4, Qwen, gpt-oss, Llama, DeepSeek-R1, Mistral, Phi y otras), caben en su memoria. O al revés: <a href="#al-reves">elige un modelo y mira qué ordenador pide</a>. Cifras consultadas el {fecha}.</p>
     </header>
 
@@ -65,8 +75,20 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
         </div>
       </fieldset>
 
+      <label class="campo" id="campo-grafica" hidden>
+        <span>¿Qué tarjeta gráfica tienes? <small>Elígela por su nombre y ponemos nosotros la memoria. Si es un portátil, busca en los grupos «de portátil»: con el mismo nombre puede llevar menos.</small></span>
+        <select id="grafica">
+          <option value="" selected>No la sé o no sale: pongo la memoria</option>
+          {gruposGrafica.map((grupo) => (
+            <optgroup label={grupo}>
+              {graficas.filter((g) => g.grupo === grupo).map((g) => <option value={g.id} data-gb={g.vram} data-nombre={nombreGrafica(g)}>{nombreGrafica(g)} ({g.vram} GB)</option>)}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+
       <label class="campo" id="campo-vram" hidden>
-        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida). Si no sale la tuya, elige la inmediatamente menor; si tiene menos de 4 GB, marca arriba «sin tarjeta gráfica aparte».</small></span>
+        <span>Memoria de la tarjeta gráfica <small>En Windows: Administrador de tareas → Rendimiento → GPU → «Memoria de GPU dedicada» (no la compartida); si salen dos números, el segundo. Si no sale la cifra de la tuya, elige la inmediatamente menor; si tiene menos de 4 GB, marca arriba «sin tarjeta gráfica aparte».</small></span>
         <select id="vram">
           {escalonesGrafica.map((v) => <option value={v} selected={v === partida.vram}>{v} GB{v === 32 ? ' o más' : ''}</option>)}
         </select>
@@ -149,6 +171,34 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       </table></div>
       <p>En un PC con gráfica, lo que no cabe en ella pero sí en la RAM también funciona, repartido y más despacio. <strong>Qwen 4 35b</strong> es un caso aparte. En Ollama ocupa 37 GB: con nuestra cuenta, hacen falta 48 GB de RAM. LM Studio le pone un mínimo de 22 GB: con la misma cuenta, bastan 32 GB de RAM, y por eso puede salir «solo con LM Studio». Su ficha no habla de gráficas. Para usarlo en una, pedimos nosotros que el archivo entero quepa entre la gráfica y la RAM: una de 24 GB y otros 24 GB de RAM.</p>
 
+      <h2 id="tu-grafica">Tu tarjeta gráfica, por su nombre</h2>
+      <p>Para saber qué cabe, lo que cuenta es la memoria de la tarjeta, no si es nueva o vieja. Busca la tuya y quédate con los GB de su fila; lo que entra en cada una está en la tabla de arriba. Para que vaya rápido, además, el programa tiene que poder usarla: mira <a href="#graficas-ollama">qué gráficas usa Ollama</a>.</p>
+      <div class="tabla larga" tabindex="0" role="region" aria-label="Memoria de cada tarjeta gráfica"><table>
+        <caption><span>Datos de NVIDIA y AMD, {fechaGraficas}. El asterisco (*) marca las que se venden con dos memorias distintas</span></caption>
+        <thead><tr><th scope="col">Memoria</th>{gruposGrafica.map((g) => <th scope="col">{g}</th>)}</tr></thead>
+        <tbody>
+          {escalonesGrafica.map((v) => (
+            <tr>
+              <th scope="row">{v} GB</th>
+              {gruposGrafica.map((grupo) => {
+                const suyas = tarjetasDe(v, grupo);
+                return <td>{suyas.length ? suyas.map((g, i) => <Fragment>{i > 0 && ', '}{g.ficha ? <a href={g.ficha} target="_blank" rel="noopener noreferrer">{unido(g.nombre)}</a> : unido(g.nombre)}{marca(g)}</Fragment>) : '—'}</td>;
+              })}
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+      <p><strong>Ojo con los portátiles:</strong> el mismo nombre no siempre lleva la misma memoria. Según NVIDIA, la RTX 4070 tiene 12 GB en un ordenador de sobremesa y 8 GB en un portátil; la RTX 4090, 24 y 16; la RTX 5090, 32 y 24. Y la RTX 3060, 12 u 8 GB en sobremesa, y 6 en portátil. Eso cambia lo que te cabe: de Gemma 4 y Qwen 3.5, lo más grande que entra entero en 12 GB es {enGrafica(12).replace(' o ', ' y ')}; en 6 GB, {enGrafica(6).replace(' o ', ' y ')}, este último justo.</p>
+      <p>La tabla no trae todas. Faltan, entre otras, las GTX 10 y anteriores y las GTX 16 y RTX 20 de portátil (las comparativas de NVIDIA no dan su memoria), las Radeon anteriores a la serie RX 6000 y las Intel Arc (no hemos podido abrir su web). Si la tuya no sale, o si no sabes cuál de las dos versiones tienes, mira los GB en tu equipo.</p>
+
+      <h3 id="mirar-memoria">Cómo ver la memoria de tu ordenador</h3>
+      <ul>
+        <li><strong>RAM, en Windows:</strong> clic derecho en Inicio → Configuración → Sistema → Acerca de. Sale en «Especificaciones del dispositivo».</li>
+        <li><strong>Memoria de la gráfica, en Windows:</strong> abre el Administrador de tareas, pestaña Rendimiento, y elige la GPU. Cuenta la «dedicada», que es la de la tarjeta. Si salen dos números, como «1,2/8,0 GB», el primero es lo que se está usando: quédate con el segundo. La «compartida» es la RAM normal del ordenador.</li>
+        <li><strong>Gráfica integrada en el procesador:</strong> también puede enseñar algo de memoria dedicada, pero según Microsoft es un trozo de la RAM reservado para ella. Si es la única que tienes, marca «sin tarjeta gráfica aparte».</li>
+        <li><strong>Mac:</strong> menú Apple → Acerca de este Mac. Ahí salen el chip (o el procesador, si es Intel) y la memoria.</li>
+      </ul>
+
       <h2>Cómo se calcula</h2>
       <p>Para la IA local, lo que más manda es la <strong>memoria</strong>: la RAM del ordenador y, si tienes tarjeta gráfica, la de la gráfica. Cada modelo viene en varios tamaños (los «b» son miles de millones de parámetros, no GB) y hay dos cifras oficiales que miden cosas distintas:</p>
       <ul>
@@ -163,7 +213,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
         <li><strong>Sin tarjeta gráfica, o en un Mac con Intel:</strong> todo lo hace el procesador. Ollama avisa de que los modelos grandes van lentos sin una gráfica potente.</li>
       </ul>
       <p>La sugerencia «para empezar» también es un criterio nuestro: el primer tamaño de Gemma 4 o Qwen 3.5 que te cabe y pide 3,5 GB o más (o el mayor que quepa, si ninguno llega). Si eliges programar o una familia, sale de lo que elijas.</p>
-      <p><strong>Qué gráficas usa Ollama:</strong> las NVIDIA con «compute capability» 5.0 o superior (desde la GTX 750) y controlador 550 o posterior (551.61 en Windows), 570 en las más antiguas, y las AMD Radeon de su lista oficial (la de Windows es más corta que la de Linux). En Windows y Linux puede usar otras, de Intel o AMD, a través de Vulkan, que viene activado: en Windows, la mayoría de los controladores ya lo traen; en la mayoría de las distribuciones de Linux hay que instalar componentes adicionales. Si la tuya no sirve con ninguna de las dos vías, elige «sin tarjeta gráfica aparte».</p>
+      <p id="graficas-ollama"><strong>Qué gráficas usa Ollama:</strong> las NVIDIA con «compute capability» 5.0 o superior (desde la GTX 750) y controlador 550 o posterior (551.61 en Windows), 570 en las más antiguas, y las AMD Radeon de su lista oficial (la de Windows es más corta que la de Linux). En Windows y Linux puede usar otras, de Intel o AMD, a través de Vulkan, que viene activado: en Windows, la mayoría de los controladores ya lo traen; en la mayoría de las distribuciones de Linux hay que instalar componentes adicionales. Si la tuya no sirve con ninguna de las dos vías, elige «sin tarjeta gráfica aparte».</p>
 
       {amazonActivo && (
         <aside class="afiliado-amazon">
@@ -287,8 +337,8 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
             a: 'Con Ollama, escribe <code>ollama ps</code> con el modelo abierto. La columna «PROCESSOR» dice «100% GPU» si está entero en la gráfica, «100% CPU» si está en la memoria del sistema, o un reparto como «48%/52% CPU/GPU» si va entre las dos (más lento). En LM Studio, si no lo cambias, el programa decide solo el reparto.',
           },
           {
-            q: '¿Qué IA local cabe en una tarjeta gráfica de 8 GB?',
-            a: `Enteros en la gráfica entran ${o(conGrafica(8), general).replace(' o ', ' y ')}, los dos muy justos. Si vas a tener conversaciones largas, elige Qwen 3.5 4b, que deja más sitio. Con 16 GB de RAM, los de 12b a 14b funcionan repartidos entre la gráfica y la RAM, más lentos.`,
+            q: '¿Qué IA local cabe en una tarjeta gráfica de 8 GB, como la RTX 4060?',
+            a: `Enteros en la gráfica entran ${o(conGrafica(8), general).replace(' o ', ' y ')}, los dos muy justos. Si vas a tener conversaciones largas, elige Qwen 3.5 4b, que deja más sitio. Con 16 GB de RAM, los de 12b a 14b funcionan repartidos entre la gráfica y la RAM, más lentos. ¿No sabes cuánta memoria tiene la tuya? Búscala por su nombre en <a href="#tu-grafica">la tabla de gráficas</a>.`,
           },
           {
             q: '¿Por qué Gemma 4 ocupa distinto en un Mac?',
@@ -314,9 +364,9 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       />
 
       <h2 id="fuentes">Fuentes</h2>
-      <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar.</p>
+      <p>Las de los modelos y los programas, consultadas el {fecha}; las de NVIDIA, AMD, Microsoft y Apple, el {fechaGraficas}. El repaso mensual de Decodifica las vuelve a comprobar.</p>
       <ul>
-        {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
+        {todasLasFuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
       </ul>
 
       <h2>Sigue leyendo</h2>
@@ -335,28 +385,36 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
 
   <script>
     import { modelos } from '~/data/ia-local-modelos';
-    import { nombre, type Equipo } from '~/lib/ia-local-calculadora';
+    import { escalonDe, nombre, type Equipo } from '~/lib/ia-local-calculadora';
     import { pintarModelo, pintarMovil, pintarOrdenador } from '~/lib/ia-local-pintar';
 
     const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
     const form = el<HTMLFormElement>('calc');
     const ram = el<HTMLSelectElement>('ram');
     const vram = el<HTMLSelectElement>('vram');
+    const grafica = el<HTMLSelectElement>('grafica');
     const ramMovil = el<HTMLSelectElement>('ram-movil');
     const uso = el<HTMLSelectElement>('uso');
     const modelo = el<HTMLSelectElement>('modelo');
     const equipo = () => (form.elements.namedItem('equipo') as RadioNodeList).value;
+    // La gráfica elegida por su nombre pone los GB; si después se cambian a mano, manda lo que se ponga a mano.
+    const tarjeta = () => {
+      const { gb, nombre: n } = grafica.selectedOptions[0]?.dataset ?? {};
+      return gb && n ? { nombre: n, vram: Number(gb) } : undefined;
+    };
+    const ponerMemoria = () => { const t = tarjeta(); if (t) vram.value = String(escalonDe(t.vram)); };
     const esMovil = (e: string) => e === 'android' || e === 'iphone';
 
     function calcular() {
       const e = equipo();
+      el('campo-grafica').hidden = e !== 'pc-grafica';
       el('campo-vram').hidden = e !== 'pc-grafica';
       el('campo-ram').hidden = esMovil(e);
       el('campo-ram-movil').hidden = e !== 'android';
       el('campo-uso').hidden = esMovil(e);
       const r = esMovil(e)
         ? pintarMovil(e as 'android' | 'iphone', Number(ramMovil.value))
-        : pintarOrdenador({ equipo: e as Equipo, ram: Number(ram.value), vram: Number(vram.value) }, uso.value);
+        : pintarOrdenador({ equipo: e as Equipo, ram: Number(ram.value), vram: Number(vram.value), tarjeta: tarjeta() }, uso.value);
       el('res-titulo').textContent = r.titulo;
       el('res-resumen').textContent = r.resumen;
       el('res-detalle').innerHTML = r.html;
@@ -371,6 +429,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       else if (e !== 'iphone') {
         p.set('ram', ram.value);
         if (e === 'pc-grafica') p.set('vram', vram.value);
+        if (e === 'pc-grafica' && grafica.value) p.set('grafica', grafica.value);
         if (uso.value !== 'todas') p.set('uso', uso.value);
       }
       return `${location.origin}${location.pathname}#${p}`;
@@ -383,6 +442,9 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       const poner = (s: HTMLSelectElement, v: string | null) => { if (v && [...s.options].some((x) => x.value === v)) s.value = v; };
       poner(radio.value === 'android' ? ramMovil : ram, p.get('ram'));
       poner(vram, p.get('vram'));
+      grafica.value = '';
+      poner(grafica, p.get('grafica'));
+      ponerMemoria();
       poner(uso, p.get('uso') ?? 'todas');
       return true;
     }
@@ -402,7 +464,11 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
       else { history.replaceState(null, '', url); el('copiado').textContent = 'Cópialo de la barra de direcciones.'; }
     });
 
-    form.addEventListener('change', calcular);
+    form.addEventListener('change', (ev) => {
+      if (ev.target === grafica) ponerMemoria();
+      if (ev.target === vram) grafica.value = '';
+      calcular();
+    });
     form.addEventListener('submit', (ev) => ev.preventDefault());
     modelo.addEventListener('change', () => {
       const m = modelos.find((x) => nombre(x) === modelo.value);
@@ -411,6 +477,7 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
     const abrir = () => { if (leerEnlace()) { calcular(); el('resultado').scrollIntoView(); } };
     window.addEventListener('hashchange', abrir);
     el('compartir').hidden = false;
+    ponerMemoria();
     calcular(); // el navegador puede haber recordado lo elegido al volver atrás
     abrir();
   </script>

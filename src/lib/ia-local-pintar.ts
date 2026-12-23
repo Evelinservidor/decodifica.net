@@ -37,7 +37,7 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   const lentos = caben.filter(({ v }) => v.estado === 'lento').length;
   const conGrafica = d.equipo === 'pc-grafica';
 
-  const equipo = conGrafica ? `una gráfica de ${d.vram} GB y ${d.ram} GB de RAM`
+  const equipo = conGrafica ? `una gráfica de ${d.vram} GB${d.tarjeta && d.tarjeta.vram === d.vram ? ` (${d.tarjeta.nombre})` : ''} y ${d.ram} GB de RAM`
     : d.equipo === 'mac' ? `un Mac de ${d.ram} GB`
     : d.equipo === 'mac-intel' ? `un Mac con Intel de ${d.ram} GB` : `${d.ram} GB de RAM y sin tarjeta gráfica`;
   const cuantos = (n: number) => (todos.length === 1 ? 'el modelo elegido' : `${n} de los ${todos.length} tamaños`);
@@ -81,6 +81,7 @@ export function pintarOrdenador(d: Datos, uso: Uso): Resultado {
   avisos.push(`Dejamos libres ${margenes}. Es una regla prudente nuestra, no una cifra oficial, y las conversaciones muy largas piden más.`);
   if (d.equipo === 'mac-intel') avisos.push('En un Mac con Intel, Ollama funciona solo con el procesador (macOS 14 o posterior) y LM Studio no es compatible.');
   else if (d.ram < 16) avisos.push(d.equipo === 'mac' ? 'LM Studio recomienda 16 GB; con 8 GB aconseja modelos pequeños y poco contexto.' : 'LM Studio recomienda al menos 16 GB de RAM en Windows.');
+  if (conGrafica && d.tarjeta && d.tarjeta.vram !== d.vram) avisos.push(`La ${d.tarjeta.nombre} tiene ${d.tarjeta.vram} GB. Contamos ${d.vram}, el tamaño inmediatamente menor de nuestra lista.`);
   if (conGrafica) avisos.push('Mira más abajo si Ollama puede usar tu gráfica. Si no, elige «sin tarjeta gráfica aparte».');
   if (conGrafica || d.equipo === 'pc-sin') avisos.push('En Windows (x64), LM Studio pide un procesador con instrucciones AVX2.');
   if (uso === 'uso:programar') avisos.push('Para agentes de programación, Ollama recomienda al menos 64.000 tokens de contexto, que piden más memoria: elige uno que te quepa con holgura. En Ollama, Qwen2.5-Coder admite como máximo 32K.');

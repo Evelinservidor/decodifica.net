@@ -12,13 +12,17 @@ import { margenGraficaGb, margenSistemaGb, modelos, type ModeloLocal } from '../
 export type Equipo = 'pc-sin' | 'pc-grafica' | 'mac' | 'mac-intel';
 export type Uso = string; // 'todas', 'uso:general', 'uso:imagen', 'uso:programar' o el nombre de una familia
 export type Estado = 'si' | 'lento' | 'solo-lm' | 'dudoso' | 'no';
-export interface Datos { equipo: Equipo; ram: number; vram: number }
+/** `tarjeta`: la gráfica elegida por su nombre. Solo cambia los textos; las cuentas usan siempre `vram`. */
+export interface Datos { equipo: Equipo; ram: number; vram: number; tarjeta?: { nombre: string; vram: number } }
 export interface Veredicto { estado: Estado; justo: boolean; pide: number; hay: number; texto: string; porque: string }
 
 /** Memorias habituales: los escalones del formulario y de «qué equipo necesito». */
 export const escalonesRam = [8, 12, 16, 24, 32, 48, 64, 96];
 export const escalonesMac = escalonesRam.filter((r) => r !== 12); // Apple no vende Mac con 12 GB
 export const escalonesGrafica = [4, 6, 8, 10, 12, 16, 20, 24, 32];
+
+/** El escalón del formulario que corresponde a la memoria de una tarjeta: el suyo o el inmediatamente menor (11 → 10). */
+export const escalonDe = (vram: number) => escalonesGrafica.filter((v) => v <= vram).at(-1)!;
 
 export const gb = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
 export const nombre = (m: ModeloLocal) => `${m.familia} ${m.tamano}`;

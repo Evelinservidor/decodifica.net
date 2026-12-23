@@ -34,8 +34,7 @@ Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente ori
   `/blog/claude-o-gemini/`. Enlazadas desde sus guías pilar, la calculadora de IA local y ChatGPT vs Claude. No repetirlas.
 - Repasar: `claude-o-gemini` el 31-12-2026 (acaba el plan gratis de Google para universitarios) y `tiktok-entrenar-ia-videos`
   el 14-01-2027 (entran en vigor los términos).
-- Pendiente de mirar en la calculadora: dice que LM Studio no publica memoria por modelo (sus fichas dan un mínimo) y usa para
-  Gemma 4 E2B y E4B la cifra de las versiones para Mac.
+- Calculadora: lo pendiente (memoria de LM Studio y cifra de Gemma 4 para Mac) quedó arreglado el 22-12 (pull request #127).
 
 ## 21-12-2026: guía «Cómo quitar Gemini del móvil Android»
 
@@ -550,3 +549,10 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   párrafo del reinicio que va debajo y su fuente. Susto: ninguno confirmado en España o Latinoamérica. **Para la pieza de Muse (23-12):** desde el
   18-12 Meta anuncia el conector «Intereses» (resumen de lo que hablas con Muse, para anuncios no antes del 31-03; no dice
   países); la frase «Publicidad» de `muse-meta-que-es` se queda corta. Datos y fuente en `docs/novedades/2026-12-22.md`.
+- **23-12-2026 (agente de los miércoles, 4.º turno, tarea A):** rama `agente-miercoles/2026-12-23`, pull request propio (espera
+  a Jordi). Tocaba B, pero el corto con más vistas («El celular en silencio», 8.506) no tiene guía. Calculadora
+  `/herramientas/ia-local-mi-ordenador/` (241 apariciones y 7 clics en 28 días): se puede elegir la gráfica por su nombre (114
+  opciones NVIDIA y AMD, `src/data/graficas.ts`), tabla de gráficas por memoria, aviso de los portátiles y cómo ver la memoria
+  del ordenador, con fuentes. Cuentas, título y descripción, sin tocar. Una frase puesta al día en cuatro guías del grupo B.
+  Pendiente: `qwen-4-en-tu-ordenador` da 21,5 GB como descarga de LM Studio y es la memoria mínima (el archivo pesa 36 GB).
+  Informe: `docs/informes/miercoles-2026-12-23.md`. **El miércoles 30-12 toca B.**
