@@ -1,0 +1,16 @@
+---
+// Una pantalla oficial de una aplicación (public/img/apps/, scripts/imagenes/pantallas.py).
+import type { Pantalla } from '~/data/portada';
+
+export interface Props {
+  pantalla: Pantalla;
+  class?: string;
+  sizes?: string;
+  prioridad?: boolean; // la que se ve al abrir la página
+}
+
+const { pantalla: p, class: clase, sizes = '264px', prioridad = false } = Astro.props;
+const avif = `/img/apps/${p.nombre}.avif`;
+---
+
+<picture><source type="image/avif" srcset={p.grande ? `${avif} ${p.ancho}w, /img/apps/${p.nombre}-grande.avif 800w` : avif} sizes={p.grande ? sizes : undefined} /><img class={clase} src={`/img/apps/${p.nombre}.webp`} width={p.ancho} height={p.alto} alt={p.alt} loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : undefined} decoding={prioridad ? undefined : 'async'} /></picture>
