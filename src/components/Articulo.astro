@@ -1,5 +1,5 @@
 ---
-// Plantilla común de los artículos del blog (diseño «Revista luminosa», docs/rediseno/).
+// Plantilla común de los artículos del blog (diseño de diciembre de 2026, docs/rediseno/).
 // Uso: <Articulo slug="mi-articulo"> …contenido… </Articulo> dentro de <BaseLayout>.
 // Pinta la cabecera (tema, título, entradilla, firma con fechas, portada) y transforma el contenido:
 //   - el primer párrafo que empieza por «En resumen:» → recuadro «Respuesta rápida»;
@@ -91,7 +91,7 @@ const otros = blogPostIndex.filter((p) => p.slug !== slug);
 const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ...otros.filter((p) => !p.tema || p.tema !== post.tema)].slice(0, 3);
 ---
 
-<div class="contenedor pt-5">
+<div class="contenedor articulo">
   <div class="articulo-rejilla">
     <aside class="articulo-lado" aria-label="Índice">
       {conIndice && <Fragment set:html={indiceHtml(true, '')} />}
@@ -103,7 +103,7 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
           <a href="/blog/">Guías</a>
           {esTema(post.tema) && <> › <a href={`/blog/?tema=${post.tema}`}>{nombreTema(post.tema)}</a></>}
         </p>
-        <h1 class="articulo-titulo font-display">{post.title}</h1>
+        <h1 class="articulo-titulo">{post.title}</h1>
         <p class="articulo-entradilla">{post.description}</p>
         <div class="articulo-firma">
           <span class="inicial" aria-hidden="true">J</span>
@@ -118,7 +118,7 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
         </div>
       </header>
 
-      <PortadaArticulo slug={slug} />
+      <PortadaArticulo slug={slug} tema={post.tema} />
 
       <div class="prosa">
         <Fragment set:html={trozos[0]} />
@@ -143,12 +143,12 @@ const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ..
     </article>
   </div>
 
-  <section class="py-6" aria-labelledby="relacionados">
+  <section class="py-10" aria-labelledby="relacionados">
     <div class="seccion-cabecera">
-      <h2 id="relacionados" class="font-display text-white">Sigue con esto</h2>
+      <h2 id="relacionados">Sigue con esto</h2>
       <a href={esTema(post.tema) ? `/blog/?tema=${post.tema}` : '/blog/'}>Más guías →</a>
     </div>
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="fichas">
       {relacionados.map((p) => <TarjetaArticulo post={p} track="related_article_click" />)}
     </div>
   </section>

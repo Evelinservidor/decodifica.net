@@ -1,26 +1,21 @@
 ---
-// Imagen de cabecera del artículo: versión limpia (sin texto) de la portada,
-// ligera (WebP) y con tamaño fijo para no mover la página al cargar.
-import { portada } from '~/lib/portadas';
+// Imagen de cabecera del artículo: los logos oficiales (y la captura, si la hay) sobre fondo claro.
+// Las portadas de colores siguen siendo las de redes, Google y los datos estructurados (docs/portadas.md).
+import IconoTema from './IconoTema.astro';
+import { capturaDe, logosDe } from '~/lib/logos';
 
 export interface Props {
   slug: string;
+  tema?: string | null;
 }
 
-const p = portada(Astro.props.slug);
+const { slug, tema } = Astro.props;
+const captura = await capturaDe(slug);
+const logos = await logosDe(slug, captura ? 48 : 80, captura ? 1 : 5);
 ---
 
-{p && (
-  <img
-    src={p.cabecera800}
-    srcset={`${p.cabecera800} 800w, ${p.cabecera} 1600w`}
-    sizes="(min-width: 760px) 700px, 100vw"
-    width="1600"
-    height="900"
-    alt={p.alt}
-    class="articulo-portada"
-    loading="eager"
-    fetchpriority="high"
-    decoding="async"
-  />
-)}
+<div class:list={['cabecera-visual', captura && 'con-captura', logos.length > 3 && 'muchos']} aria-hidden="true">
+  {captura && <img class="captura" src={captura.src} width={captura.width} height={captura.height} alt="" fetchpriority="high" decoding="async" />}
+  {logos.map((src) => <span class="ic"><img src={src} alt="" width="80" height="80" decoding="async" /></span>)}
+  {!captura && logos.length === 0 && <span class="ic"><IconoTema tema={tema} /></span>}
+</div>

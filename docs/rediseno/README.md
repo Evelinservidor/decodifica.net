@@ -1,5 +1,23 @@
 # Rediseño de Decodifica
 
+## Diciembre de 2026: diseño nuevo (el que vale)
+
+Jordi aprobó la muestra el 23-12-2026 («está perfecto, me gusta así esta nueva versión»). Sustituye a «Revista luminosa»,
+que se cuenta más abajo. Capturas: [`diciembre-2026/`](diciembre-2026/).
+
+- **Aspecto:** fondo blanco, cajas gris claro (`#f5f5f7`) sin bordes, tarjetas blancas con sombra suave, un solo azul
+  (`#0a66d8`) para enlaces y botones, esquinas redondas y mucho blanco. Titulares de peso 600, nunca gigantes; sin
+  mayúsculas ni degradados de colores. Los colores están en `src/styles/global.css` (variables de `:root`).
+- **Letra:** Inter variable (licencia OFL), un archivo de 40 KB en `public/fonts/`, servido desde la propia web.
+- **El sello:** `PalabraFacil.astro` (la palabra técnica que se convierte en una frase sencilla) y «Toca la palabra rara».
+- **Pantallas reales, no dibujos de móviles:** `scripts/imagenes/pantallas/FUENTES.md`.
+- **Tarjetas y cabecera de los artículos:** enseñan el logo y la captura de `src/data/portadas.json` (`src/lib/logos.ts`).
+  Un artículo nuevo no necesita nada más. Las portadas de colores se siguen generando igual (`docs/portadas.md`): son las
+  de redes, Google y los datos estructurados.
+- **Los artículos se escriben igual que antes** (`docs/AGENTE-SEMANAL.md`).
+
+## Octubre de 2026: «Revista luminosa» (sustituido)
+
 Octubre de 2026. **Jordi eligió la propuesta A («Revista luminosa») y ya está aplicada a toda la web** (ver «Fase 2: resultado» al final). Primero se hicieron tres propuestas para la página principal, la lista del blog y la página de artículo, pensadas para lucir las portadas nuevas (pull request #13, `docs/portadas.md`), como maquetas con los artículos, portadas y datos de Search Console reales.
 
 ## Qué falla hoy (móvil)

@@ -1,0 +1,45 @@
+---
+// Página de error: GitHub Pages enseña /404.html cuando una dirección no existe.
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PalabraFacil from '~/components/PalabraFacil.astro';
+---
+
+<BaseLayout title="Página no encontrada" description="Esta dirección no existe o ha cambiado de sitio. Busca la guía que necesitas o vuelve al inicio de Decodifica." noindex>
+  <div class="contenedor error">
+    <PalabraFacil parejas={[['Error 404', 'Esta página no existe']]} />
+    <h1>No encontramos esa página.</h1>
+    <p>Puede que la dirección esté mal escrita o que la guía haya cambiado de sitio.</p>
+    <div class="error-botones">
+      <a class="cta-primary" href="/blog/#buscar">Buscar una guía</a>
+      <a class="boton-suave" href="/">Ir al inicio</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .error {
+    padding-block: 56px 40px;
+    text-align: center;
+  }
+
+  h1 {
+    margin-top: 20px;
+    font-size: clamp(34px, 6vw, 52px);
+  }
+
+  p {
+    max-width: 24em;
+    margin: 14px auto 0;
+    font-size: 19px;
+    line-height: 1.45;
+    color: var(--tinta-3);
+  }
+
+  .error-botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+  }
+</style>

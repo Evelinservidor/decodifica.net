@@ -4,22 +4,19 @@ import { siteConfig } from '~/lib/site-config';
 const year = new Date().getFullYear();
 ---
 
-<footer class="site-footer mt-12 border-t border-dark-600">
+<footer class="site-footer">
   <div class="contenedor py-10">
-    <div class="grid grid-cols-1 gap-8 md:grid-cols-4">
-      <div class="md:col-span-2">
-        <a href="/" class="site-logo flex w-fit items-center gap-2 text-xl text-white">
-          <span class="theme-brand-mark brand-mark inline-flex h-7 w-7 items-center justify-center rounded-lg fondo-indigo font-display text-sm text-white" aria-hidden="true">D</span>
-          <span class="font-display">{siteConfig.name}</span>
-        </a>
-        <p class="mt-3 max-w-md text-sm leading-6 text-dark-200">
+    <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+      <div class="col-span-2">
+        <a href="/" class="pie-marca">{siteConfig.name}</a>
+        <p class="mt-1 max-w-md text-sm leading-6 text-dark-300">
           Guías de IA práctica en español, con fuentes oficiales. Jordi revisa cada artículo antes de publicarlo.
         </p>
       </div>
 
       <div>
-        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Web</h2>
-        <ul class="mt-3 text-sm">
+        <h2 class="text-sm font-semibold text-white">Web</h2>
+        <ul class="mt-2 text-sm">
           <li><a href="/blog/" class="pie-enlace">Guías</a></li>
           <li><a href="/herramientas/" class="pie-enlace">Herramientas IA</a></li>
           <li><a href="/recursos/" class="pie-enlace">Recursos IA</a></li>
@@ -30,8 +27,8 @@ const year = new Date().getFullYear();
       </div>
 
       <div>
-        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Seguir</h2>
-        <ul class="mt-3 text-sm">
+        <h2 class="text-sm font-semibold text-white">Seguir</h2>
+        <ul class="mt-2 text-sm">
           {siteConfig.social.facebook && (
             <li><a href={siteConfig.social.facebook} class="pie-enlace" target="_blank" rel="noopener">Facebook</a></li>
           )}
@@ -65,11 +62,26 @@ const year = new Date().getFullYear();
 </footer>
 
 <style>
+  .site-footer {
+    margin-top: 72px;
+    background: var(--gris);
+  }
+
+  .pie-marca {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--tinta);
+  }
+
   .pie-enlace {
     display: inline-flex;
     align-items: center;
-    min-height: 36px;
-    color: rgb(var(--theme-300));
+    min-height: 40px;
+    color: var(--tinta-3);
   }
 
   .pie-enlace:hover {

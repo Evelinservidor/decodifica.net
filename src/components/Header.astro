@@ -11,135 +11,166 @@ const navItems = [
 const activo = (href: string) => currentPath === href || (href !== '/' && currentPath.startsWith(href));
 ---
 
-<header class="site-header sticky top-0 z-50 border-b border-dark-600 bg-dark-900/95 backdrop-blur-md">
-  <nav class="contenedor flex h-14 items-center justify-between gap-4" aria-label="Navegación principal">
-    <a href="/" class="site-logo flex items-center gap-2 text-[21px] text-white">
-      <span class="theme-brand-mark brand-mark inline-flex h-7 w-7 items-center justify-center rounded-lg fondo-indigo font-display text-[15px] text-white" aria-hidden="true">D</span>
-      <span class="font-display">{siteConfig.name}</span>
-    </a>
+<header class="site-header">
+  <nav class="contenedor cabecera-fila" aria-label="Navegación principal">
+    <a href="/" class="site-logo">{siteConfig.name}</a>
 
-    <ul class="hidden items-center gap-7 lg:flex">
+    <ul class="cabecera-enlaces">
       {navItems.map((item) => (
-        <li>
-          <a
-            href={item.href}
-            aria-current={activo(item.href) ? 'page' : undefined}
-            class:list={['site-nav-link text-[15px] font-semibold', activo(item.href) ? 'text-brand-400' : 'text-white hover:text-brand-400']}
-          >
-            {item.label}
-          </a>
-        </li>
+        <li><a href={item.href} aria-current={activo(item.href) ? 'page' : undefined}>{item.label}</a></li>
       ))}
     </ul>
 
-    <div class="flex items-center gap-1">
-      <a href="/blog/#buscar" class="cabecera-boton" aria-label="Buscar guías" title="Buscar guías">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-      </a>
-      <button id="theme-toggle" type="button" class="cabecera-boton" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
-        <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
-        <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
-      </button>
-      <button
-        id="mobile-menu-button"
-        type="button"
-        class="cabecera-boton lg:hidden"
-        aria-controls="mobile-menu"
-        aria-expanded="false"
-        aria-label="Abrir menú"
-      >
-        <span class="relative h-4 w-5" aria-hidden="true">
-          <span class="menu-line absolute left-0 top-0 h-0.5 w-5 rounded bg-current transition-transform"></span>
-          <span class="menu-line absolute left-0 top-1.5 h-0.5 w-5 rounded bg-current transition-opacity"></span>
-          <span class="menu-line absolute left-0 top-3 h-0.5 w-5 rounded bg-current transition-transform"></span>
-        </span>
-      </button>
-    </div>
+    <a href="/blog/#buscar" class="cabecera-boton" aria-label="Buscar guías" title="Buscar guías">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+    </a>
+    <button type="button" class="cabecera-boton cabecera-tema" data-cambiar-tema aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+      <svg class="icono-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a6.6 6.6 0 0 0 9.5 9.5z" /></svg>
+      <svg class="icono-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+    </button>
+    <button
+      id="mobile-menu-button"
+      type="button"
+      class="cabecera-boton"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+      aria-label="Abrir menú"
+    >
+      <span class="menu-dibujo" aria-hidden="true"><i></i><i></i></span>
+    </button>
   </nav>
 
-  <div id="mobile-menu" class="hidden border-t border-dark-600 lg:hidden">
-    <ul class="contenedor grid gap-1 py-3">
+  <div id="mobile-menu" hidden>
+    <ul class="contenedor">
       {navItems.map((item) => (
-        <li>
-          <a
-            href={item.href}
-            aria-current={activo(item.href) ? 'page' : undefined}
-            class:list={['flex min-h-[44px] items-center rounded-lg px-3 text-base font-semibold', activo(item.href) ? 'bg-brand-500/10 text-brand-400' : 'text-white hover:bg-dark-700']}
-          >
-            {item.label}
-          </a>
-        </li>
+        <li><a href={item.href} aria-current={activo(item.href) ? 'page' : undefined}>{item.label}</a></li>
       ))}
-      <li><a href="/empieza/" class="flex min-h-[44px] items-center rounded-lg px-3 text-base font-semibold text-white hover:bg-dark-700">Empieza por tu tarea</a></li>
+      <li><a href="/empieza/">Empieza por tu tarea</a></li>
+      <li><button type="button" data-cambiar-tema data-con-texto>Modo oscuro</button></li>
     </ul>
   </div>
 </header>
 
 <script>
-  const button = document.querySelector('#mobile-menu-button');
-  const menu = document.querySelector('#mobile-menu');
+  const boton = document.querySelector<HTMLButtonElement>('#mobile-menu-button');
+  const menu = document.querySelector<HTMLElement>('#mobile-menu');
 
-  button?.addEventListener('click', () => {
-    const isOpen = button.getAttribute('aria-expanded') === 'true';
-    button.setAttribute('aria-expanded', String(!isOpen));
-    button.setAttribute('aria-label', isOpen ? 'Abrir menú' : 'Cerrar menú');
-    menu?.classList.toggle('hidden', isOpen);
-    button.classList.toggle('is-open', !isOpen);
-  });
-
-  menu?.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', () => {
-      button?.setAttribute('aria-expanded', 'false');
-      button?.setAttribute('aria-label', 'Abrir menú');
-      button?.classList.remove('is-open');
-      menu.classList.add('hidden');
-    });
-  });
-
-  const themeToggle = document.querySelector<HTMLButtonElement>('#theme-toggle');
-
-  const setTheme = (theme: 'dark' | 'light') => {
-    document.documentElement.dataset.theme = theme;
-    themeToggle?.setAttribute('aria-label', theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+  const abrir = (abierto: boolean) => {
+    boton?.setAttribute('aria-expanded', String(abierto));
+    boton?.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+    if (menu) menu.hidden = !abierto;
   };
 
-  setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-
-  themeToggle?.addEventListener('click', () => {
-    const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    setTheme(nextTheme);
-    try {
-      localStorage.setItem('decodifica-theme', nextTheme);
-    } catch {}
+  boton?.addEventListener('click', () => abrir(boton.getAttribute('aria-expanded') !== 'true'));
+  menu?.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('a')) abrir(false);
   });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || menu?.hidden !== false) return;
+    abrir(false);
+    boton?.focus();
+  });
+
+  const botonesTema = document.querySelectorAll<HTMLButtonElement>('[data-cambiar-tema]');
+
+  const ponerTema = (tema: 'dark' | 'light') => {
+    document.documentElement.dataset.theme = tema;
+    const otro = tema === 'dark' ? 'claro' : 'oscuro';
+    botonesTema.forEach((b) => {
+      if (b.hasAttribute('data-con-texto')) b.textContent = `Modo ${otro}`;
+      else b.setAttribute('aria-label', `Cambiar a modo ${otro}`);
+    });
+  };
+
+  ponerTema(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+
+  botonesTema.forEach((b) =>
+    b.addEventListener('click', () => {
+      const tema = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      ponerTema(tema);
+      try {
+        localStorage.setItem('decodifica-theme', tema);
+      } catch {}
+    }),
+  );
 </script>
 
 <style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--velo);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+
+  .cabecera-fila {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 52px;
+  }
+
+  .site-logo {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-right: auto;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--tinta);
+  }
+
+  .cabecera-enlaces {
+    display: none;
+    gap: 30px;
+    margin-right: 18px;
+    font-size: 15px;
+  }
+
+  .cabecera-enlaces a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--tinta-2);
+  }
+
+  .cabecera-enlaces a:hover,
+  .cabecera-enlaces a[aria-current] {
+    color: var(--marca);
+  }
+
   .cabecera-boton {
     display: grid;
     place-items: center;
     width: 44px;
     height: 44px;
-    border-radius: 10px;
+    border-radius: 50%;
     color: var(--tinta);
   }
 
-  @media (min-width: 1024px) {
-    #mobile-menu-button {
-      display: none;
+  #mobile-menu-button {
+    margin-right: -10px;
+  }
+
+  .cabecera-tema {
+    display: none;
+  }
+
+  @media (hover: hover) {
+    .cabecera-boton:hover {
+      background: var(--gris);
     }
   }
 
-  .cabecera-boton:hover {
-    background: rgb(var(--theme-700));
-  }
-
   .cabecera-boton svg {
-    width: 22px;
-    height: 22px;
+    width: 23px;
+    height: 23px;
     fill: none;
     stroke: currentColor;
-    stroke-width: 2;
+    stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
   }
@@ -153,15 +184,73 @@ const activo = (href: string) => currentPath === href || (href !== '/' && curren
     display: block;
   }
 
-  #mobile-menu-button.is-open .menu-line:first-child {
-    transform: translateY(6px) rotate(45deg);
+  .menu-dibujo {
+    position: relative;
+    width: 20px;
+    height: 10px;
   }
 
-  #mobile-menu-button.is-open .menu-line:nth-child(2) {
-    opacity: 0;
+  .menu-dibujo i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 1.8px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform 0.25s;
   }
 
-  #mobile-menu-button.is-open .menu-line:last-child {
-    transform: translateY(-6px) rotate(-45deg);
+  .menu-dibujo i + i {
+    top: 8px;
+  }
+
+  [aria-expanded='true'] .menu-dibujo i {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  [aria-expanded='true'] .menu-dibujo i + i {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  #mobile-menu ul {
+    padding-block: 8px 28px;
+  }
+
+  #mobile-menu :is(a, button) {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 52px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--tinta);
+  }
+
+  #mobile-menu button {
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--tinta-3);
+  }
+
+  #mobile-menu a[aria-current] {
+    color: var(--marca);
+  }
+
+  @media (min-width: 800px) {
+    .cabecera-enlaces {
+      display: flex;
+    }
+
+    .cabecera-tema {
+      display: grid;
+    }
+
+    #mobile-menu-button,
+    #mobile-menu {
+      display: none;
+    }
   }
 </style>

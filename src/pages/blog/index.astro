@@ -18,12 +18,12 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
   description="Guías de IA en español con fuentes: herramientas gratis, prompts, comparativas y pasos para aplicarlas en tareas reales sin perder tiempo."
 >
   <div class="contenedor">
-    <header class="pb-2 pt-7">
-      <h1 class="font-display text-[clamp(30px,7vw,46px)] leading-tight text-white">Guías de IA práctica</h1>
-      <p class="mt-2 max-w-2xl text-base leading-relaxed text-dark-200">
+    <header class="listado-cabecera">
+      <h1>Guías de IA práctica</h1>
+      <p class="listado-entradilla">
         {posts.length} guías en español con fuentes oficiales: qué es cada herramienta, cuánto cuesta y cómo se usa.
       </p>
-      <label for="buscar" class="buscador mt-4">
+      <label for="buscar" class="buscador">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
         <span class="sr-only">Buscar guías</span>
         <input id="buscar" type="search" placeholder="Busca una herramienta o una tarea…" autocomplete="off" />
@@ -32,7 +32,7 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
 
     <EmpiezaAqui track="blog_pillar_click" />
 
-    <div class="chips my-4" role="group" aria-label="Filtrar por tema">
+    <div class="chips" role="group" aria-label="Filtrar por tema">
       <button type="button" class="chip" data-tema="" aria-pressed="true">Todas</button>
       {Object.entries(temas).map(([clave, tema]) => (
         <button type="button" class="chip" data-tema={clave} aria-pressed="false">{tema.nombre}</button>
@@ -43,7 +43,7 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
       No hay ninguna guía con esa búsqueda. Prueba con otra palabra o <a class="text-brand-400 underline" href="/empieza/">empieza por tu tarea</a>.
     </p>
 
-    <div id="lista-guias" class="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+    <div id="lista-guias" class="fichas">
       {posts.map((post, i) => (
         <div
           data-guia
@@ -51,13 +51,13 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
           data-pilar={slugsPilar.has(post.slug) ? '' : undefined}
           data-texto={quitarTildes(`${post.title} ${post.description} ${post.tags.join(' ')} ${nombreTema(post.tema)}`)}
         >
-          <TarjetaArticulo post={post} prioridad={i === 0} nivel="h2" track="blog_card_click" />
+          <TarjetaArticulo post={post} prioridad={i < 3} nivel="h2" track="blog_card_click" />
         </div>
       ))}
     </div>
 
     <div class="mt-8 flex justify-center">
-      <button id="ver-mas" type="button" class="hidden min-h-[48px] rounded-xl border border-dark-600 bg-dark-800 px-5 font-bold text-white hover:border-brand-400">
+      <button id="ver-mas" type="button" class="boton-suave hidden">
         Ver más guías
       </button>
     </div>
@@ -124,22 +124,40 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
 </script>
 
 <style>
+  .listado-cabecera {
+    padding: 44px 0 8px;
+    text-align: center;
+  }
+
+  .listado-cabecera h1 {
+    font-size: clamp(38px, 6vw, 56px);
+  }
+
+  .listado-entradilla {
+    max-width: 30em;
+    margin: 12px auto 0;
+    font-size: 19px;
+    line-height: 1.4;
+    color: var(--tinta-3);
+    text-wrap: balance;
+  }
+
   .buscador {
     display: flex;
     align-items: center;
     gap: 10px;
-    max-width: 640px;
-    min-height: 50px;
-    padding: 0 14px;
-    border: 1px solid rgb(var(--theme-500));
-    border-radius: 12px;
-    background: var(--superficie);
+    max-width: 560px;
+    min-height: 54px;
+    margin: 26px auto 0;
+    padding: 0 20px;
+    border-radius: 27px;
+    background: var(--gris);
     color: var(--tinta-3);
   }
 
   .buscador:focus-within {
-    border-color: var(--marca);
-    box-shadow: 0 0 0 3px rgb(79 70 229 / 18%);
+    outline: 2px solid var(--marca);
+    outline-offset: 2px;
   }
 
   .buscador svg {
@@ -148,19 +166,32 @@ const quitarTildes = (texto: string) => texto.normalize('NFD').replace(/[̀-ͯ]/
     height: 22px;
     fill: none;
     stroke: currentColor;
-    stroke-width: 2;
+    stroke-width: 1.8;
     stroke-linecap: round;
   }
 
   .buscador input {
     flex: 1;
     min-width: 0;
-    height: 48px;
+    height: 52px;
     border: 0;
     background: none;
-    font-size: 16px;
+    font-size: 17px;
     color: var(--tinta);
-    outline: none;
+    outline: none !important;
+  }
+
+  .buscador input::placeholder {
+    color: var(--tinta-3);
+    opacity: 1;
+  }
+
+  .chips {
+    margin: 20px 0 24px;
+  }
+
+  [data-guia] {
+    display: flex;
   }
 
   [data-guia][hidden] {

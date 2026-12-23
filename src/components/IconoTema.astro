@@ -1,0 +1,17 @@
+---
+// Dibujo de línea para los artículos sin logo (guías de método). Uno por tema (src/lib/temas.ts).
+export interface Props {
+  tema?: string | null;
+}
+
+const trazos: Record<string, string> = {
+  chatbots: 'M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.7A8.4 8.4 0 1 1 21 11.5Z',
+  local: 'M5 5h14v10H5zM2.5 19h19',
+  automatizar: 'M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5',
+  oficina: 'M6 3h12v18H6zM9.5 12.5l2 2 3.5-4M9.5 7h5',
+  crear: 'M3 5h18v14H3zM3 16l5-5 5 5 3-3 5 5M15.5 9.5h.01',
+};
+const trazo = trazos[Astro.props.tema ?? ''] ?? trazos.oficina;
+---
+
+<svg class="icono-tema" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={trazo} /></svg>
