@@ -157,6 +157,7 @@ export function calcular(ia: Ia, normales: number, largas: number, dias: number)
 const redondo = (n: number) => Number(n.toPrecision(2));
 const texto = (n: number) => redondo(n).toLocaleString('es-ES', { maximumSignificantDigits: 2, useGrouping: 'always' } as Intl.NumberFormatOptions);
 
+// El espacio que no se parte (\u00a0) evita que el número quede en una línea y su unidad en la siguiente.
 function conUnidad([min, max]: Rango, pequena: string, grande: string): string {
   // La unidad la manda el valor más alto, para no escribir «900 mL y 1,2 L».
   const enGrande = redondo(max) >= 1000;
@@ -164,8 +165,8 @@ function conUnidad([min, max]: Rango, pequena: string, grande: string): string {
   const unidad = enGrande ? grande : pequena;
   const a = texto(min / f);
   const b = texto(max / f);
-  if (a !== b) return `${a} a ${b} ${unidad}`;
-  return b === '1' && unidad === 'litros' ? '1 litro' : `${b} ${unidad}`;
+  if (a !== b) return `${a} a ${b}\u00a0${unidad}`;
+  return b === '1' && unidad === 'litros' ? '1\u00a0litro' : `${b}\u00a0${unidad}`;
 }
 
 export const textoLuz = (r: Rango) => conUnidad(r, 'Wh', 'kWh');
@@ -184,9 +185,9 @@ export function textoAguas(p: PorPregunta): string {
 function comparado([min, max]: Rango, medida: number, una: string, varias: string): string {
   const n = max / medida;
   if (n === 0) return '';
-  if (n < 0.01) return `menos del 1 % de ${una}`;
+  if (n < 0.01) return `menos del 1\u00a0% de ${una}`;
   const cual = min === max ? '' : 'con el número alto, ';
-  if (n < 0.95) return `${cual}un ${texto(n * 100)} % de ${una}`;
+  if (n < 0.95) return `${cual}un ${texto(n * 100)}\u00a0% de ${una}`;
   return cual + (redondo(n) === 1 ? una : `${texto(n)} ${varias}`);
 }
 

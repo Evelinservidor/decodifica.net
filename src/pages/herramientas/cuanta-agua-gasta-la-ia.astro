@@ -41,7 +41,8 @@ const duchas = [
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · lo que pones no sale de tu navegador</p>
       <h1>Cuánta agua y luz gasta la IA</h1>
-      <p class="entradilla">Una pregunta normal a ChatGPT o a Codex, su IA para programar, gasta 0,33 vatios hora (Wh) de electricidad: como una tele media de Estados Unidos encendida 15 segundos. En agua, gasta 0,002 mililitros en el centro de datos y, con datos de Estados Unidos, entre 0,55 y 0,91 en las centrales que producen esa electricidad. Las tareas largas gastan mucho más. Lo calcula la propia OpenAI. Aquí puedes hacer tu cuenta y ver qué dicen las demás empresas.</p>
+      <p class="resumen-rapido">Una pregunta normal a ChatGPT o a Codex, su IA para programar, gasta 0,33 vatios hora (Wh) de electricidad: como una tele media de Estados Unidos encendida 15 segundos. En agua, gasta 0,002 mililitros en el centro de datos y, con datos de Estados Unidos, entre 0,55 y 0,91 en las centrales que producen esa electricidad. Las tareas largas gastan mucho más. Lo calcula la propia OpenAI.</p>
+      <p class="entradilla">Aquí puedes hacer tu cuenta y ver qué dicen las demás empresas.</p>
     </header>
 
     <form id="cuenta" class="tarjeta" novalidate>
@@ -70,6 +71,7 @@ const duchas = [
           {periodos.map((p) => <option value={p.id} selected={p.id === porDefecto.periodo}>{p.nombre}</option>)}
         </select>
       </label>
+      <noscript><p class="pequeno">Tu navegador no tiene JavaScript, así que el formulario no cambia el resultado. Abajo tienes la cuenta de {porDefecto.normales} preguntas al día durante un año y, en las tablas, lo que gasta cada pregunta.</p></noscript>
     </form>
 
     <section id="resultado" class="tarjeta" aria-live="polite">
@@ -83,21 +85,22 @@ const duchas = [
       </div>
       <p id="res-media" class="media">{siFueraLaMedia(chatgpt, porDefecto.normales, dias)}</p>
       <p id="res-aviso" class="pequeno">{chatgpt.aviso}</p>
-      <p class="acciones"><button id="copiar" type="button" hidden>Copiar el resultado con su fuente</button> <span id="copiado" role="status"></span></p>
+      <p class="acciones"><button id="copiar" type="button" class="boton-suave" hidden>Copiar el resultado con su fuente</button> <span id="copiado" role="status"></span></p>
     </section>
 
     <section class="tarjeta">
-      <h2>La misma cuenta con las cifras de cada empresa</h2>
+      <h2 id="tabla-titulo">La misma cuenta con las cifras de cada empresa</h2>
       <p id="tabla-frase">Con {porDefecto.normales} preguntas normales al día, en un año:</p>
-      <div class="tabla"><table>
-        <thead><tr><th>Cifras de</th><th>Electricidad</th><th>Agua</th></tr></thead>
-        <tbody>
+      {/* En el móvil cada fila se ve como un bloque; los «role» mantienen la tabla para los lectores de pantalla. */}
+      <table class="empresas" role="table" aria-labelledby="tabla-titulo">
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Cifras de</th><th role="columnheader" scope="col">Electricidad</th><th role="columnheader" scope="col">Agua</th></tr></thead>
+        <tbody role="rowgroup">
           {ias.map((i) => {
             const t = calcular(i, porDefecto.normales, 0, dias);
-            return <tr data-fila={i.id}><td><strong>{i.origen}</strong></td><td data-luz>{t.luz ? textoLuz(t.luz) : 'No la da'}</td><td data-agua>{textoAguas(t)}</td></tr>;
+            return <tr role="row" data-fila={i.id}><th role="rowheader" scope="row">{i.origen}</th><td role="cell"><span class="movil" aria-hidden="true">Electricidad</span><span data-luz>{t.luz ? textoLuz(t.luz) : 'No la da'}</span></td><td role="cell"><span class="movil" aria-hidden="true">Agua</span><span data-agua>{textoAguas(t)}</span></td></tr>;
           })}
         </tbody>
-      </table></div>
+      </table>
       <p class="pequeno">No es una clasificación: cada empresa cuenta cosas distintas, con datos de fechas distintas. Una cifra más alta puede querer decir solo que cuenta más cosas. Todos los resultados van redondeados a dos cifras.</p>
     </section>
 
@@ -113,7 +116,7 @@ const duchas = [
       </ul>
 
       <h2>Qué publica cada empresa por pregunta</h2>
-      <div class="tabla"><table>
+      <div class="tabla ancha" tabindex="0" role="region" aria-label="Tabla: qué publica cada empresa por pregunta"><table>
         <thead><tr><th>Empresa</th><th>Electricidad (Wh)</th><th>Agua del centro de datos (mL)</th><th>Agua de las centrales, en EE. UU. (mL)</th><th>CO₂ equivalente</th><th>Datos de</th></tr></thead>
         <tbody>
           {ias.map((i) => (
@@ -161,7 +164,7 @@ const duchas = [
       <ul>
         <li><strong>El efecto donde está el centro de datos.</strong> Que tu parte sea pequeña no quiere decir que el centro gaste poca agua en su zona. OpenAI avisa de que su informe no mide el impacto de un centro concreto.</li>
         <li><strong>El total.</strong> Todos los centros de datos de Estados Unidos, no solo los de IA, gastaron en 2023 unos 66.000 millones de litros de agua en sus instalaciones y casi 800.000 millones más en las centrales eléctricas. Es la estimación del Laboratorio Lawrence Berkeley que cita OpenAI.</li>
-        <li><strong>El entrenamiento.</strong> OpenAI calculó la fase principal del de un modelo reciente: repartida entre todas sus consultas, 2,43 Wh por cada una a 7 de octubre de 2026, casi tanto como la consulta media. Recomienda no sumarla, porque baja a medida que el modelo se usa.</li>
+        <li><strong>El entrenamiento.</strong> OpenAI calculó la fase principal del entrenamiento de un modelo reciente: repartida entre todas sus consultas, 2,43 Wh por cada una a 7 de octubre de 2026, casi tanto como la consulta media. Recomienda no sumarla, porque baja a medida que el modelo se usa.</li>
         <li><strong>La fabricación.</strong> OpenAI no cuenta fabricar los servidores ni construir los edificios. Google suma la fabricación de los chips, pero solo en el CO₂, según su <a href={urls.googleEstudio} target="_blank" rel="noopener noreferrer">estudio completo</a>. Mistral incluye una parte en todas sus cifras.</li>
       </ul>
 
@@ -271,43 +274,68 @@ const duchas = [
     });
     form?.addEventListener('submit', (e) => e.preventDefault());
     form?.addEventListener('input', pintar);
+    // Al salir de la casilla se escribe el número que se ha usado (de 0 a 1.000, sin decimales).
+    for (const campo of [normales, largas]) campo?.addEventListener('change', () => { campo.value = String(entero(campo)); });
     pintar();
   </script>
 </BaseLayout>
 
 <style>
-  .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
-  .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
-  .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
-  .tarjeta { margin-top: 28px; border: 1px solid var(--linea); background: var(--superficie); border-radius: 16px; padding: 20px; color: var(--tinta); }
-  .tarjeta h2 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; color: var(--tinta); }
-  .campo { display: block; margin-top: 18px; }
-  .campo > span { display: block; font-weight: 700; color: var(--tinta); margin-bottom: 8px; }
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 12px; }
+  .etiqueta { font-size: 16px; font-weight: 500; color: var(--marca); }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--tinta-3); }
+  .tarjeta { margin-top: 28px; background: var(--superficie); border-radius: 28px; padding: 24px; color: var(--tinta); }
+  .tarjeta h2 { font-size: 26px; line-height: 1.2; color: var(--tinta); }
+  .campo { display: block; margin-top: 20px; }
   .tarjeta > .campo:first-child { margin-top: 0; }
-  .campo small { display: block; margin-top: 6px; color: var(--tinta-3); font-size: 14px; }
-  .dos { display: grid; gap: 0 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
-  select, input { width: 100%; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
-  input:disabled { opacity: .5; }
-  #res-frase, #tabla-frase { margin-top: 8px; font-size: 17px; }
-  .cajas { display: grid; gap: 12px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
-  .cajas > div { border: 1px solid var(--linea); border-radius: 12px; padding: 14px 16px; background: var(--fondo); }
+  .campo > span { display: block; font-weight: 600; color: var(--tinta); margin-bottom: 8px; }
+  .campo small { display: block; margin-top: 6px; color: var(--tinta-3); font-size: 14px; line-height: 1.45; }
+  .dos { display: grid; gap: 0 18px; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+  select, input { width: 100%; min-height: 48px; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+
+  #res-frase, #tabla-frase { margin-top: 8px; font-size: 17px; line-height: 1.5; color: var(--tinta-2); }
+  .cajas { display: grid; gap: 12px; margin-top: 18px; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); }
+  .cajas > div { display: flex; flex-direction: column; border-radius: 20px; padding: 18px 20px; background: var(--fondo); }
   .cajas > div[hidden] { display: none; }
-  .cajas h3 { font-weight: 700; font-size: 15px; color: var(--tinta-2); margin: 0; }
-  .valor { margin-top: 6px; font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.15; color: var(--marca); }
-  .pie { margin-top: 6px; font-size: 14px; color: var(--tinta-3); }
-  .cajas h3 small { font-weight: 400; color: var(--tinta-3); }
-  .media { margin-top: 14px; font-size: 16px; line-height: 1.55; }
+  .cajas h3 { font-weight: 500; font-size: 15px; line-height: 1.35; letter-spacing: 0; color: var(--tinta-2); }
+  .cajas h3 small { display: block; font-size: 14px; color: var(--tinta-3); }
+  .valor { margin-top: 8px; font-weight: 600; font-size: 30px; line-height: 1.12; letter-spacing: -0.026em; color: var(--marca); }
+  .pie { margin-top: 8px; font-size: 14px; line-height: 1.45; color: var(--tinta-3); }
+  .media { margin-top: 18px; font-size: 16px; line-height: 1.55; color: var(--tinta-2); }
   .media:empty { display: none; }
-  .acciones { margin-top: 14px; }
-  .acciones button { border: 1px solid var(--marca); border-radius: 10px; padding: 9px 14px; font-weight: 700; color: var(--marca); background: transparent; cursor: pointer; }
-  .acciones button[hidden] { display: none; }
-  .tabla { overflow-x: auto; margin-top: 14px; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
-  .herramienta :global(th) { text-transform: none; letter-spacing: 0; font-size: 14px; } /* «mL» y «Wh» no van en mayúsculas */
-  .guia .corta :global(table) { min-width: 0; } /* dos columnas: caben en el móvil sin deslizar */
-  .prosa.guia .corta:has(> table)::before { content: none; }
-  .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
+  .pequeno { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--tinta-3); }
+  .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; }
+  #copiado { font-weight: 600; color: var(--ok); }
+
+  .acciones button { padding-inline: 18px; font-size: 16px; }
+  /* En pantallas anchas, las cifras quedan a la misma altura aunque un rótulo ocupe más líneas. */
+  @media (min-width: 640px) { .cajas > div { padding-inline: 16px; } .valor { font-size: 26px; } .cajas > div:not([hidden]) { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; } .cajas > div > * { margin-top: 0; } }
+
+  .empresas { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 16px; line-height: 1.45; }
+  .empresas :is(th, td) { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; color: var(--tinta-2); }
+  .empresas thead th { font-size: 14px; font-weight: 600; color: var(--tinta-3); }
+  .empresas tbody th { font-weight: 600; color: var(--tinta); }
+  .empresas tbody tr:last-child > * { border-bottom: 0; }
+  .empresas .movil { display: none; }
+  @media (min-width: 600px) { .empresas td:nth-child(2) { white-space: nowrap; } }
+  @media (max-width: 599px) {
+    .empresas, .empresas tbody { display: block; }
+    .empresas thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .empresas tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--linea); }
+    .empresas tbody tr:last-child { border-bottom: 0; }
+    .empresas tbody :is(th, td) { display: grid; grid-template-columns: 104px 1fr; gap: 10px; padding: 0; border: 0; }
+    .empresas tbody th { display: block; font-size: 17px; }
+    .empresas td { margin-top: 6px; }
+    .empresas .movil { display: block; color: var(--tinta-3); }
+  }
+
   .guia { margin-top: 36px; }
-  .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+  .guia .ancha :is(th, td) { overflow-wrap: normal; }
+  @media (max-width: 767px) { .guia .ancha table { min-width: 780px; } .guia .ancha :is(th, td) { min-width: 104px; } }
+  @media (min-width: 768px) { .guia .ancha :is(th, td) { padding: 14px 10px !important; } .guia .ancha :is(th, td):first-child { padding-left: 18px !important; } }
+  .guia .ancha:focus-visible { outline: 2px solid var(--marca); outline-offset: 3px; }
+  .guia .corta table { min-width: 0; } /* dos columnas: caben en el móvil sin deslizar */
+  .prosa.guia .corta:has(> table)::before { content: none; }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
 </style>
