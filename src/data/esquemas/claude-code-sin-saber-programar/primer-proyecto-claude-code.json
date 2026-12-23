@@ -1,0 +1,31 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primera sesión en la pestaña Code",
+  "pasos": [
+    [
+      "Instala la app de Claude e inicia sesión",
+      "Mac, Windows o Linux (beta). Con plan Pro o superior"
+    ],
+    [
+      "Abre la pestaña Code",
+      "Arriba en la barra lateral"
+    ],
+    [
+      "Elige Local y una carpeta nueva",
+      "Open folder… y una carpeta vacía, solo para esta prueba"
+    ],
+    [
+      "Pon el modo Manual o Plan",
+      "En el selector, antes del primer mensaje"
+    ],
+    [
+      "Pide el resultado en español",
+      "Qué quieres, para quién y cómo se verá"
+    ],
+    [
+      "Revisa los cambios",
+      "Aprueba o rechaza; abre el archivo en el panel Browser"
+    ]
+  ],
+  "pie": "Según las guías de la aplicación de escritorio en code.claude.com (consultadas el 16-11-2026)"
+}

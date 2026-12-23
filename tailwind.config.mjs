@@ -7,34 +7,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Brand palette: Violet trust + orange conversion
+        // Diseño de diciembre de 2026: un solo azul para enlaces y botones, y grises neutros.
         brand: {
-          50: '#eef2ff',
-          100: '#e0e7ff',
-          200: '#c7d2fe',
-          300: '#a5b4fc',
-          400: '#818cf8',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#4338ca',
-          800: '#3730a3',
-          900: '#312e81',
-          950: '#1e1b4b',
+          50: '#eaf2fd',
+          100: '#d5e5fb',
+          200: '#a9cbf7',
+          300: '#6fb1ff',
+          400: '#2b7de9',
+          500: '#0a66d8',
+          600: '#0958bd',
+          700: '#084b9f',
+          800: '#073e84',
+          900: '#0b2f5e',
+          950: '#0b1f3a',
         },
         cta: {
-          50: '#fff7ed',
-          100: '#ffedd5',
-          200: '#fed7aa',
-          300: '#fdba74',
-          400: '#fb923c',
-          500: '#ff6b00',
-          600: '#ea580c',
-          700: '#c2410c',
+          300: '#6fb1ff',
+          400: '#2b7de9',
+          500: '#0a66d8',
+          600: '#0958bd',
         },
         accent: {
-          green: '#00FF88',
-          orange: '#FF9500',
-          pink: '#EC4899',
+          green: '#11713a',
+          orange: '#8a5200',
         },
         dark: {
           50: themeColor(50),
@@ -50,9 +45,24 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
-        display: ['"Inter Display"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+        sans: ['Inter', '"Inter respaldo"', 'system-ui', 'sans-serif'],
+        display: ['Inter', '"Inter respaldo"', 'system-ui', 'sans-serif'],
         mono: ['ui-monospace', 'SFMono-Regular', 'Cascadia Code', 'Consolas', 'monospace'],
+      },
+      fontSize: {
+        xs: ['13px', '1.5'],
+        sm: ['15px', '1.55'],
+      },
+      fontWeight: {
+        semibold: '600',
+        bold: '600',
+        extrabold: '600',
+        black: '600',
+      },
+      borderRadius: {
+        lg: '14px',
+        xl: '20px',
+        '2xl': '28px',
       },
       typography: {
         DEFAULT: {

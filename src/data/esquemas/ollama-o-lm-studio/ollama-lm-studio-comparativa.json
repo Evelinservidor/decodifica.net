@@ -1,0 +1,32 @@
+{
+  "tipo": "comparativa",
+  "titulo": "LM Studio y Ollama, punto por punto",
+  "columnas": [
+    {
+      "nombre": "LM Studio",
+      "precio": "Gratis en local",
+      "puntos": [
+        "✓ Ventana con buscador de modelos",
+        "✓ Interfaz en español",
+        "✓ Chat con PDF, Word y TXT",
+        "✓ Windows, también ARM",
+        "✗ Mac con Intel",
+        "✗ Código cerrado (uso personal e interno)"
+      ]
+    },
+    {
+      "nombre": "Ollama",
+      "precio": "Gratis en local",
+      "puntos": [
+        "✓ Órdenes cortas en la terminal",
+        "✓ App con chat en Mac y Windows",
+        "✓ Chat con textos y PDF",
+        "✓ Windows, también ARM",
+        "✓ Mac con Intel (solo procesador)",
+        "✓ Código abierto (MIT)",
+        "✗ No documenta su app en español"
+      ]
+    }
+  ],
+  "pie": "Fuente: páginas oficiales de LM Studio y Ollama (21 de diciembre de 2026)"
+}

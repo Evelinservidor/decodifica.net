@@ -1,0 +1,29 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Claude Sheets: qué hace y qué todavía no",
+  "columnas": [
+    {
+      "nombre": "Ya lo hace",
+      "precio": "En todos los planes, también el gratis",
+      "puntos": [
+        "✓ Pestañas y fórmulas (más de 350 funciones)",
+        "✓ Hasta 1 millón de celdas con datos",
+        "✓ Tablas dinámicas y vistas de filtro guardadas",
+        "✓ Gráficos que le describes con palabras",
+        "✓ Pestañas que se llenan desde tus apps conectadas y se actualizan con un clic",
+        "✓ Importa CSV, Excel y Google Sheets; exporta a .xlsx o CSV"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Todavía no",
+      "precio": "Para esto, Excel o Google Sheets",
+      "puntos": [
+        "✗ Macros, VBA, Power Query y DAX",
+        "✗ Exportar a PDF",
+        "✗ Diseño para imprimir"
+      ]
+    }
+  ],
+  "pie": "Según las notas de versión de Claude (17-12-2026) y su centro de ayuda («Get started with Claude Sheets»), consultados el 18 de diciembre de 2026"
+}

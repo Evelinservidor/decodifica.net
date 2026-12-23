@@ -417,41 +417,41 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
 </BaseLayout>
 
 <style>
-  .afiliado-amazon { margin: 1.5rem 0; padding: 1rem 1.25rem; border: 1px solid rgba(148,163,184,.35); border-radius: .75rem; }
+  .afiliado-amazon { margin: 1.5rem 0; padding: 1rem 1.25rem; border-radius: 20px; background: var(--gris); }
   .afiliado-amazon h3 { margin-top: 0; }
-  .afiliado-amazon .nota-afiliado { font-size: .8rem; opacity: .8; }
-  .herramienta h1 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -0.02em; color: var(--tinta); margin-top: 12px; }
-  .etiqueta { display: inline-block; font-size: 13px; font-weight: 700; color: var(--marca); background: var(--marca-suave); border-radius: 999px; padding: 4px 12px; }
-  .resumen-rapido { margin-top: 16px; padding: 14px 16px; border-radius: 12px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
-  .entradilla { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--tinta-2); }
+  .afiliado-amazon .nota-afiliado { font-size: 14px; color: var(--tinta-3); }
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 12px; }
+  .etiqueta { font-size: 16px; font-weight: 500; color: var(--marca); }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--tinta-3); }
   .entradilla a, .tarjeta :global(a) { color: var(--marca); text-decoration: underline; }
-  .tarjeta { margin-top: 28px; border: 1px solid var(--linea); background: var(--superficie); border-radius: 16px; padding: 20px; scroll-margin-top: 80px; }
-  .tarjeta h2 { font-family: 'Inter Display', system-ui, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2; color: var(--tinta); }
+  .tarjeta { margin-top: 28px; background: var(--superficie); border-radius: 28px; padding: 24px; scroll-margin-top: 80px; }
+  .tarjeta h2 { font-size: 26px; line-height: 1.2; color: var(--tinta); }
   fieldset { border: 0; padding: 0; margin: 0; }
-  legend, .campo > span { display: block; font-weight: 700; color: var(--tinta); margin-bottom: 8px; }
+  legend, .campo > span { display: block; font-weight: 600; color: var(--tinta); margin-bottom: 8px; }
   .campo { display: block; margin-top: 18px; }
   .campo[hidden] { display: none; }
   .campo small { display: block; font-weight: 400; color: var(--tinta-3); font-size: 14px; }
   .opciones { display: grid; gap: 8px; }
   @media (min-width: 640px) { .opciones { grid-template-columns: 1fr 1fr; } }
-  .opciones label { display: flex; gap: 10px; align-items: center; min-height: 44px; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; cursor: pointer; color: var(--tinta); background: var(--fondo); }
+  .opciones label { display: flex; gap: 10px; align-items: center; min-height: 44px; border: 1px solid var(--linea); border-radius: 14px; padding: 10px 12px; cursor: pointer; color: var(--tinta); background: var(--fondo); }
   .opciones label:has(input:checked) { border-color: var(--marca); background: var(--marca-suave); }
-  select { width: 100%; min-height: 44px; border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+  select { width: 100%; min-height: 44px; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
   #res-resumen { margin-top: 8px; font-size: 17px; line-height: 1.5; color: var(--tinta); }
   .pequeno { margin-top: 12px; font-size: 14px; color: var(--tinta-3); }
   .guia { margin-top: 36px; }
   .guia h2 { scroll-margin-top: 80px; }
-  .guia :global(.pregunta) { font-weight: 800; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
-  .compartir { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; color: var(--ok); font-weight: 700; }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+  .compartir { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; color: var(--ok); font-weight: 600; }
   .compartir[hidden] { display: none; }
 
   /* El resultado lo pinta src/lib/ia-local-pintar.ts, y las tablas de la guía comparten su aspecto: selectores globales. */
   .herramienta :global(.tabla) { overflow-x: auto; margin-top: 12px; }
-  .herramienta :global(.larga) { max-height: 70vh; overflow: auto; border: 1px solid var(--linea); border-radius: 12px; }
+  .herramienta :global(.larga) { max-height: 70vh; overflow: auto; border: 1px solid var(--linea); border-radius: 16px; }
   .herramienta :global(table) { width: 100%; border-collapse: collapse; font-size: 15px; }
   .herramienta :global(caption) { text-align: left; padding: 8px 10px; font-size: 14px; color: var(--tinta-3); }
   .herramienta :global(th), .herramienta :global(td) { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; color: var(--tinta); }
-  .herramienta :global(tbody th) { font-weight: 700; }
+  .herramienta :global(tbody th) { font-weight: 600; }
   .herramienta :global(.larga thead th) { position: sticky; top: 0; background: var(--superficie); z-index: 1; min-width: 104px; }
   /* Al deslizar la tabla en el móvil, el nombre del modelo y el título se quedan a la vista. */
   .herramienta :global(.larga tbody th), .herramienta :global(.larga thead th:first-child) { position: sticky; left: 0; background: var(--superficie); }
@@ -462,20 +462,20 @@ const ram = (n?: number) => (n ? `${n} GB` : 'más de 96 GB');
   .herramienta :global(.estado-si td b) { color: var(--ok); }
   .herramienta :global(.estado-lento td b), .herramienta :global(.estado-solo-lm td b), .herramienta :global(.estado-dudoso td b) { color: var(--aviso); }
   .herramienta :global(.estado-no td b) { color: var(--tinta-3); }
-  .tarjeta :global(h3) { margin-top: 20px; font-weight: 800; font-size: 18px; color: var(--tinta); }
+  .tarjeta :global(h3) { margin-top: 20px; font-weight: 600; font-size: 18px; color: var(--tinta); }
   .tarjeta :global(p) { color: var(--tinta-2); line-height: 1.55; }
   .tarjeta :global(#res-detalle > p), .tarjeta :global(#reves-detalle > p) { margin-top: 14px; }
-  .tarjeta :global(.empieza) { margin-top: 16px; padding: 14px 16px; border-radius: 12px; background: var(--ok-suave); }
-  .tarjeta :global(.empieza-etiqueta) { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--ok); }
-  .tarjeta :global(.empieza-modelo) { font-size: 24px; font-weight: 800; color: var(--tinta); }
+  .tarjeta :global(.empieza) { margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--ok-suave); }
+  .tarjeta :global(.empieza-etiqueta) { font-size: 13px; font-weight: 600; color: var(--ok); }
+  .tarjeta :global(.empieza-modelo) { font-size: 24px; font-weight: 600; color: var(--tinta); }
   .tarjeta :global(.orden) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
   .tarjeta :global(.orden code) { flex: 1 1 200px; padding: 10px 12px; border: 1px solid var(--linea); border-radius: 8px; background: var(--fondo); color: var(--tinta); font-size: 14px; overflow-wrap: anywhere; }
-  .boton, .tarjeta :global(.boton-copiar) { min-height: 44px; padding: 8px 16px; border: 1px solid var(--marca); border-radius: 8px; background: var(--fondo); color: var(--marca); font-weight: 700; font-size: 15px; cursor: pointer; }
+  .boton, .tarjeta :global(.boton-copiar) { min-height: 44px; padding: 8px 20px; border-radius: 22px; background: var(--marca-suave); color: var(--marca); font-weight: 600; font-size: 15px; cursor: pointer; }
   .tarjeta :global(details) { margin-top: 14px; }
-  .tarjeta :global(summary) { min-height: 44px; padding: 10px 0; font-weight: 700; color: var(--marca); cursor: pointer; }
+  .tarjeta :global(summary) { min-height: 44px; padding: 10px 0; font-weight: 600; color: var(--marca); cursor: pointer; }
   .tarjeta :global(.avisos) { margin-top: 16px; padding-left: 1.2em; list-style: disc; color: var(--tinta-2); font-size: 15px; line-height: 1.5; }
   .tarjeta :global(.necesitas) { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
-  .tarjeta :global(.necesitas div) { padding: 12px; border: 1px solid var(--linea); border-radius: 10px; background: var(--fondo); }
+  .tarjeta :global(.necesitas div) { padding: 12px; border: 1px solid var(--linea); border-radius: 14px; background: var(--fondo); }
   .tarjeta :global(.necesitas dt) { font-size: 14px; color: var(--tinta-3); }
   .tarjeta :global(.necesitas b) { display: block; font-size: 18px; color: var(--tinta); }
   .tarjeta :global(.necesitas small) { font-size: 13px; color: var(--tinta-3); }

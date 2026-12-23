@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo saber que la app de DeepSeek es la oficial",
+  "pasos": [
+    [
+      "iPhone: vendedor «Hangzhou DeepSeek Artificial Intelligence Co., Ltd.»",
+      "Sin compras dentro de la app"
+    ],
+    [
+      "Android: paquete com.deepseek.chat",
+      "Desarrollador: DeepSeek"
+    ],
+    [
+      "O escanea el código QR de deepseek.com",
+      "La vía más segura si dudas de la tienda"
+    ],
+    [
+      "Desconfía si pide suscripción al abrir",
+      "O permisos de contactos o SMS"
+    ]
+  ],
+  "pie": "Datos de las fichas del App Store y Google Play y de deepseek.com"
+}

@@ -1,0 +1,35 @@
+{
+  "tipo": "resumen",
+  "titulo": "Ollama o LM Studio: cuál elegir",
+  "filas": [
+    [
+      "Nunca has usado la terminal",
+      "LM Studio: todo con el ratón"
+    ],
+    [
+      "Quieres la ventana en español",
+      "LM Studio (su documentación lo confirma)"
+    ],
+    [
+      "Tienes un Mac con Intel",
+      "Ollama (solo con el procesador)"
+    ],
+    [
+      "Windows con Snapdragon X Elite",
+      "Los dos; LM Studio lo nombra en sus requisitos"
+    ],
+    [
+      "Prefieres código abierto",
+      "Ollama (licencia MIT)"
+    ],
+    [
+      "Conectarlo con Claude Code",
+      "Los dos; con Ollama, menos pasos"
+    ],
+    [
+      "No te decides",
+      "Instala los dos: usan puertos distintos"
+    ]
+  ],
+  "pie": "Según la documentación oficial de LM Studio y Ollama (consultada el 21 de diciembre de 2026)"
+}

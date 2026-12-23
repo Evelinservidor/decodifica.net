@@ -1,0 +1,27 @@
+{
+  "tipo": "resumen",
+  "titulo": "Qué programa de IA local elegir",
+  "filas": [
+    [
+      "Quieres la ventana en español",
+      "LM Studio"
+    ],
+    [
+      "Quieres conectarlo con otras aplicaciones",
+      "Ollama"
+    ],
+    [
+      "Quieres código abierto con ventana",
+      "Jan"
+    ],
+    [
+      "Quieres preguntar a tus documentos",
+      "AnythingLLM"
+    ],
+    [
+      "Quieres probarla en el móvil",
+      "Google AI Edge Gallery"
+    ]
+  ],
+  "pie": "Según la documentación oficial de cada programa (consultada el 26-10-2026)"
+}

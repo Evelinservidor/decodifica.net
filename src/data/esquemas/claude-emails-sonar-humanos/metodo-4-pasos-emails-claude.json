@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo pedirle a Claude un email que suene a ti",
+  "pasos": [
+    [
+      "Guarda tu voz como instrucciones fijas",
+      "En Configuración › Tu Claude › Instrucciones o en un Proyecto «Emails»"
+    ],
+    [
+      "Describe la relación con el destinatario",
+      "Quién es, cuánta confianza hay, si es de tú, de usted o de vos"
+    ],
+    [
+      "Pega un email anterior que te gustó",
+      "Mismo tono, estructura y longitud; sin datos de terceros"
+    ],
+    [
+      "Envía el prompt completo",
+      "Destinatario, relación, objetivo en una frase, puntos clave y reglas"
+    ]
+  ],
+  "pie": "Método basado en la guía Prompting best practices de Anthropic y el centro de ayuda de Claude (consultados el 16 de noviembre de 2026)"
+}

@@ -2,107 +2,153 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import TarjetaArticulo from '~/components/TarjetaArticulo.astro';
 import EmpiezaAqui from '~/components/EmpiezaAqui.astro';
+import PalabraFacil from '~/components/PalabraFacil.astro';
 import { blogPostIndex } from '~/lib/blog-post-index';
 import { masLeidos } from '~/lib/mas-leidos';
 import { nombreTema, temas } from '~/lib/temas';
 import { tools } from '~/data/tools';
 import { practicalWorkflows } from '~/data/workflows';
 
-const [destacado, ...resto] = blogPostIndex;
-const ultimos = resto.slice(0, 4);
-const masGuias = resto.slice(4, 8);
+const ultimas = blogPostIndex.slice(0, 9);
 const top = masLeidos(5);
 const cuenta = (clave: string) => blogPostIndex.filter((post) => post.tema === clave).length;
+
+// Pantallas oficiales de la App Store: scripts/imagenes/pantallas/FUENTES.md
+const parejas: [string, string][] = [
+  ['Ventana de contexto', 'Cuánto recuerda la IA'],
+  ['Prompt', 'Lo que le pides a la IA'],
+  ['Alucinación', 'Cuando la IA se lo inventa'],
+  ['Modelo local', 'Una IA dentro de tu móvil'],
+];
 ---
 
 <BaseLayout
   title="Guías de IA práctica en español"
   description="Guías en español para usar la IA sin complicarte: qué es cada herramienta, si es gratis, cuánto cuesta y cómo se usa, con fuentes oficiales y fecha de revisión."
 >
-  <nav class="border-b border-dark-600" aria-label="Temas">
-    <div class="contenedor"><div class="chips py-2.5">
-      <a class="chip activo" href="/blog/">Todas</a>
-      {Object.entries(temas).map(([clave, tema]) => (
-        <a class="chip" href={`/blog/?tema=${clave}`}>{tema.nombre}</a>
-      ))}
-    </div></div>
-  </nav>
+  <script is:inline>
+    if ('IntersectionObserver' in window) document.documentElement.classList.add('js');
+  </script>
+
+  <header class="hero">
+    <h1>La IA, explicada fácil.</h1>
+    <PalabraFacil parejas={parejas} />
+    <a class="cta-primary" href="#lo-ultimo">Ver las guías</a>
+    <picture><source type="image/avif" srcset="/img/apps/gemini-movil.avif 510w, /img/apps/gemini.avif 580w" sizes="290px" /><img class="foto" src="/img/apps/gemini.webp" width="580" height="1199" alt="Gemini en el móvil: ¿Cada cuánto tengo que regar esta planta?" fetchpriority="high" /></picture>
+  </header>
+
+  <div class="grid-losas">
+    <section class="losa">
+      <h2 class="v">Quita la IA de WhatsApp.</h2>
+      <p class="sub v">Qué se puede apagar de verdad y qué no.</p>
+      <a class="link v" href="/blog/como-quitar-la-ia/" data-track="home_tile_click" data-track-label="como-quitar-la-ia">Leer la guía</a>
+      <picture><source type="image/avif" srcset="/img/apps/whatsapp.avif" /><img class="pantalla v" src="/img/apps/whatsapp.webp" width="528" height="810" alt="Lista de chats de WhatsApp" loading="lazy" decoding="async" /></picture>
+    </section>
+
+    <section class="losa">
+      <h2 class="v">¿Claude o Gemini?</h2>
+      <p class="sub v">Cuál te conviene según lo que quieras hacer.</p>
+      <a class="link v" href="/blog/claude-o-gemini/" data-track="home_tile_click" data-track-label="claude-o-gemini">Comparar</a>
+      <div class="par v">
+        <figure><picture><source type="image/avif" srcset="/img/apps/claude.avif" /><img src="/img/apps/claude.webp" width="480" height="680" alt="La aplicación de Claude, en inglés" loading="lazy" decoding="async" /></picture><figcaption>Claude</figcaption></figure>
+        <figure><picture><source type="image/avif" srcset="/img/apps/gemini-chat.avif" /><img src="/img/apps/gemini-chat.webp" width="480" height="680" alt="La aplicación de Gemini" loading="lazy" decoding="async" /></picture><figcaption>Gemini</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="losa">
+      <h2 class="v">Toca la palabra rara.</h2>
+      <p class="sub v">Y te la decimos en cristiano.</p>
+      <div class="hoja v" aria-live="polite">
+        Si la charla es muy larga, se llena <button type="button" class="pal" data-facil="lo que puede recordar">la ventana de contexto</button> y la IA puede <button type="button" class="pal" data-facil="inventarse cosas">alucinar</button>.
+        <noscript><small>La ventana de contexto es lo que puede recordar; alucinar, inventarse cosas.</small></noscript>
+      </div>
+    </section>
+
+    <section class="losa">
+      <h2 class="v">¿Te compensa pagar?</h2>
+      <p class="sub v">Di cómo la usas y te decimos si te basta la gratis.</p>
+      <div class="calc v">
+        <p id="calc-escribir">Preguntar y escribir</p>
+        <div class="seg" role="group" aria-labelledby="calc-escribir">
+          <button type="button" aria-pressed="false">Nada</button><button type="button" aria-pressed="true">Un rato</button><button type="button" aria-pressed="false">Horas</button>
+        </div>
+        <p id="calc-archivos">Subir archivos al día</p>
+        <div class="seg" role="group" aria-labelledby="calc-archivos">
+          <button type="button" aria-pressed="false">Nada</button><button type="button" aria-pressed="true">Hasta 3</button><button type="button" aria-pressed="false">Más de 3</button>
+        </div>
+        <div class="res" aria-live="polite"><b>Te basta la gratis</b><span>No hace falta que pagues nada.</span></div>
+      </div>
+      <a class="link link-final v" href="/herramientas/me-compensa-pagar/" data-track="home_tile_click" data-track-label="me-compensa-pagar">Hacer la cuenta completa</a>
+    </section>
+
+    <section class="losa oscura">
+      <h2 class="v">IA sin internet.</h2>
+      <p class="sub v">En tu propio móvil, sin que nada salga de él.</p>
+      <a class="link v" href="/blog/ia-movil-sin-internet/" data-track="home_tile_click" data-track-label="ia-movil-sin-internet">Cómo se hace</a>
+      <picture><source type="image/avif" srcset="/img/apps/locally-ai.avif" /><img class="pantalla v" src="/img/apps/locally-ai.webp" width="528" height="789" alt="Locally AI, una aplicación que funciona sin internet: le enseñan una foto y preguntan «¿Qué me puedes decir sobre este edificio?»" loading="lazy" decoding="async" /></picture>
+    </section>
+  </div>
+  <p class="nota-pantallas">Pantallas de las fichas oficiales de Gemini, WhatsApp, Claude y Locally AI en la App Store.</p>
+
+  <section class="ultimas" aria-labelledby="lo-ultimo">
+    <div class="contenedor seccion-cabecera">
+      <h2 id="lo-ultimo">Lo último</h2>
+      <a href="/blog/">Todas las guías</a>
+    </div>
+    <div class="carrusel" tabindex="0" role="region" aria-label="Las últimas guías (se desliza de lado)">
+      {ultimas.map((post) => <TarjetaArticulo post={post} conTema={false} track="home_latest_click" />)}
+    </div>
+  </section>
 
   <div class="contenedor">
-    <header class="pt-6">
-      <h1 class="font-display text-[26px] leading-tight text-white sm:text-3xl">Guías de IA práctica en español</h1>
-      <p class="mt-1.5 text-[15px] leading-6 text-dark-200">
-        Qué es cada herramienta, cuánto cuesta y cómo se usa. Con fuentes oficiales y sin relleno.
-      </p>
+    <header class="presentacion">
+      <h2>Guías de IA práctica en español</h2>
+      <p class="sub">Qué es cada herramienta, cuánto cuesta y cómo se usa. Con fuentes oficiales y sin relleno.</p>
     </header>
 
     <EmpiezaAqui track="home_pillar_click" />
 
-    <section class="py-6" aria-labelledby="lo-ultimo">
-      <div class="seccion-cabecera">
-        <h2 id="lo-ultimo" class="font-display text-white">Lo último</h2>
-        <a href="/blog/">Todas las guías →</a>
-      </div>
-      <div class="grid gap-x-9 lg:grid-cols-[1.55fr_1fr]">
-        {destacado && <TarjetaArticulo post={destacado} variante="destacado" prioridad track="home_latest_click" />}
-        <div class="mt-4 lg:mt-0 [&>a:first-child]:lg:border-t-0 [&>a:first-child]:lg:pt-0">
-          {ultimos.map((post) => <TarjetaArticulo post={post} variante="fila" track="home_latest_click" />)}
-        </div>
-      </div>
-    </section>
-
-    <div class="grid gap-x-10 lg:grid-cols-[2fr_1fr]">
-      <section class="py-6" aria-labelledby="mas-guias">
-        <div class="seccion-cabecera"><h2 id="mas-guias" class="font-display text-white">Más guías</h2></div>
-        <div class="grid gap-6 sm:grid-cols-2">
-          {masGuias.map((post) => <TarjetaArticulo post={post} track="home_more_click" />)}
-        </div>
-      </section>
-
-      <section class="py-6" aria-labelledby="mas-leido">
-        <div class="seccion-cabecera"><h2 id="mas-leido" class="font-display text-white">Lo más leído</h2></div>
+    <div class="dos-columnas">
+      <section aria-labelledby="mas-leido">
+        <div class="seccion-cabecera"><h2 id="mas-leido">Lo más leído</h2></div>
         <ol class="top5">
           {top.map((post) => (
             <li>
               <a href={`/blog/${post.slug}/`} data-track="home_popular_click" data-track-label={post.slug}>
-                <h3 class="font-display text-white">{post.title}</h3>
-                <p class="tarjeta-meta mt-1">{nombreTema(post.tema)}</p>
+                <h3>{post.title}</h3>
+                <p>{nombreTema(post.tema)}</p>
               </a>
             </li>
           ))}
         </ol>
       </section>
+
+      <section aria-labelledby="por-tema">
+        <div class="seccion-cabecera"><h2 id="por-tema">Explora por tema</h2></div>
+        <ul class="lista-temas">
+          {Object.entries(temas).map(([clave, tema]) => (
+            <li><a href={`/blog/?tema=${clave}`}><b>{tema.nombre}</b> <span>{cuenta(clave)} guías</span></a></li>
+          ))}
+        </ul>
+      </section>
     </div>
 
-    <section class="py-6" aria-labelledby="por-tema">
-      <div class="seccion-cabecera"><h2 id="por-tema" class="font-display text-white">Explora por tema</h2></div>
-      <div class="mosaico-temas">
-        {Object.entries(temas).map(([clave, tema]) => (
-          <a href={`/blog/?tema=${clave}`} class={`fondo-${tema.color}`}>
-            <b>{tema.nombre}</b>
-            <span>{cuenta(clave)} guías</span>
-          </a>
-        ))}
-      </div>
-    </section>
-
-
-    <section class="py-6" aria-labelledby="utilidades">
+    <section class="py-8" aria-labelledby="utilidades">
       <div class="seccion-cabecera">
-        <h2 id="utilidades" class="font-display text-white">Herramientas gratis</h2>
-        <a href="/herramientas/">Ver todas →</a>
+        <h2 id="utilidades">Herramientas gratis</h2>
+        <a href="/herramientas/">Ver todas</a>
       </div>
-      <div class="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
-        <a href="/herramientas/generador-prompts/" data-track="home_utility_opened" data-track-label="generador-prompts" class="utilidad">
+      <div class="losetas">
+        <a href="/herramientas/generador-prompts/" data-track="home_utility_opened" data-track-label="generador-prompts" class="loseta">
           <b>Generador de prompts</b><span>Ordena tu petición: tarea, contexto y resultado.</span>
         </a>
-        <a href="/herramientas/comparador/" data-track="home_utility_opened" data-track-label="comparador" class="utilidad">
+        <a href="/herramientas/comparador/" data-track="home_utility_opened" data-track-label="comparador" class="loseta">
           <b>Comparador de IA</b><span>Pon dos o tres herramientas frente a frente.</span>
         </a>
-        <a href="/herramientas/preflight-datos/" data-track="home_utility_opened" data-track-label="preflight-datos" class="utilidad">
+        <a href="/herramientas/preflight-datos/" data-track="home_utility_opened" data-track-label="preflight-datos" class="loseta">
           <b>¿Puedo subir estos datos?</b><span>Revisa el riesgo antes de usar una IA.</span>
         </a>
-        <a href="/empieza/" data-track="home_utility_opened" data-track-label="empieza" class="utilidad">
+        <a href="/empieza/" data-track="home_utility_opened" data-track-label="empieza" class="loseta">
           <b>Empieza por tu tarea</b><span>{practicalWorkflows.length} procesos y {tools.length} fichas de herramientas.</span>
         </a>
       </div>
@@ -110,26 +156,124 @@ const cuenta = (clave: string) => blogPostIndex.filter((post) => post.tema === c
   </div>
 </BaseLayout>
 
-<style>
-  .utilidad {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    min-height: 44px;
-    padding: 14px 16px;
-    border: 1px solid var(--linea);
-    border-radius: 12px;
-    background: var(--superficie);
-    color: var(--tinta);
+<script>
+  // Las losas aparecen al bajar.
+  const ver = new IntersectionObserver(
+    (entradas) =>
+      entradas.forEach((x) => {
+        if (!x.isIntersecting) return;
+        x.target.classList.add('ya');
+        ver.unobserve(x.target);
+      }),
+    { threshold: 0.12 },
+  );
+  document.querySelectorAll('.v').forEach((x) => ver.observe(x));
+
+  // «Toca la palabra rara»: el término cambia por una frase sencilla, y al revés.
+  document.querySelectorAll<HTMLButtonElement>('.pal').forEach((b) => {
+    const rara = b.textContent ?? '';
+    b.addEventListener('click', () => {
+      b.classList.add('x');
+      setTimeout(() => {
+        const facil = b.classList.toggle('s');
+        b.textContent = facil ? (b.dataset.facil ?? rara) : rara;
+        b.classList.remove('x');
+      }, 200);
+    });
+  });
+
+  // «¿Te compensa pagar?»: versión corta de /herramientas/me-compensa-pagar/.
+  const grupos = [...document.querySelectorAll<HTMLElement>('.seg')];
+  const res = document.querySelector<HTMLElement>('.res');
+  grupos.forEach((grupo) =>
+    grupo.addEventListener('click', (e) => {
+      const pulsado = (e.target as Element).closest('button');
+      if (!pulsado || !res) return;
+      grupo.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === pulsado)));
+      const mucho = grupos.some((g) => g.lastElementChild?.getAttribute('aria-pressed') === 'true');
+      res.classList.toggle('mucho', mucho);
+      const [titulo, texto] = mucho
+        ? ['Mira un plan de pago', 'El límite del gratis se te puede quedar corto.']
+        : ['Te basta la gratis', 'No hace falta que pagues nada.'];
+      res.querySelector('b')!.textContent = titulo;
+      res.querySelector('span')!.textContent = texto;
+    }),
+  );
+</script>
+
+<style is:global>
+  .hero { display: flex; flex-direction: column; align-items: center; padding: 44px 22px 0; text-align: center; }
+  .hero h1 { font-size: clamp(40px, 11vw, 64px); }
+  :is(.hero, .losa) picture { display: contents; }
+  .foto { width: 290px; margin: 40px auto 0; }
+
+  .grid-losas { display: grid; gap: 12px; max-width: 1480px; margin: 44px auto 0; padding: 0 12px; }
+  .losa { position: relative; display: flex; flex-direction: column; align-items: center; overflow: hidden; padding: 44px 22px 0; border-radius: 28px; background: var(--gris); text-align: center; }
+  .losa h2, .presentacion h2 { font-size: clamp(33px, 4.4vw, 44px); }
+  .sub { max-width: 19em; margin: 12px auto 0; font-size: 19px; line-height: 1.4; color: var(--tinta-3); text-wrap: balance; }
+  .link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; font-size: 18px; color: var(--marca); }
+  .link::after { content: ''; width: 7px; height: 7px; margin-left: 7px; border: solid; border-width: 1.8px 1.8px 0 0; transform: rotate(45deg); }
+  .link:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .link-final { margin: 0 0 34px; }
+  .pantalla { width: 264px; margin: auto auto 0; padding-top: 34px; filter: drop-shadow(0 24px 34px rgb(20 30 60 / 0.18)); }
+  .oscura { background: linear-gradient(180deg, #0b1220, #16233a); color: #f5f5f7; }
+  .oscura h2 { color: #f5f5f7; }
+  .oscura .sub { color: #a9b2c1; }
+  .oscura .link { color: #6fb1ff; }
+  .par { display: flex; gap: 12px; width: 100%; max-width: 480px; margin: auto; padding: 34px 0 30px; }
+  .par figure { width: 50%; }
+  .par img { width: 100%; border-radius: 22px; box-shadow: 0 14px 34px rgb(30 40 70 / 0.14); }
+  .par figcaption { margin-top: 12px; font-size: 15px; font-weight: 600; }
+  .hoja { width: 100%; max-width: 330px; min-height: 142px; margin: auto; padding: 22px 20px; border-radius: 24px; background: var(--carta); font-size: 20px; line-height: 1.6; text-align: left; box-shadow: 0 20px 50px rgb(30 40 70 / 0.12); }
+  .losa .hoja { margin-block: 34px 44px; }
+  .pal { display: inline; padding: 0 1px; border-bottom: 2px dotted var(--marca); font: inherit; color: inherit; text-align: left; cursor: pointer; transition: opacity 0.2s, filter 0.2s; }
+  .pal.x { opacity: 0; filter: blur(6px); }
+  .pal.s { border-bottom-color: transparent; font-weight: 600; color: var(--marca); }
+  .hoja small { display: block; margin-top: 10px; font-size: 14px; line-height: 1.45; color: var(--tinta-3); }
+  .calc { width: 100%; max-width: 330px; margin: 36px auto 18px; padding: 20px; border-radius: 24px; background: var(--carta); text-align: left; box-shadow: 0 20px 50px rgb(30 40 70 / 0.12); }
+  .calc p { margin-bottom: 9px; font-size: 16px; font-weight: 600; }
+  .seg { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 18px; padding: 3px; border-radius: 12px; background: rgb(var(--theme-700)); }
+  .seg button { min-height: 44px; border-radius: 10px; font-size: 14px; font-weight: 500; color: var(--tinta-2); }
+  .seg button[aria-pressed='true'] { background: var(--pulsado); color: var(--tinta); box-shadow: 0 2px 7px rgb(0 0 0 / 0.14); }
+  .res { padding: 14px 16px; border-radius: 16px; background: var(--ok-suave); font-size: 15px; line-height: 1.4; }
+  .res b { display: block; font-size: 18px; font-weight: 600; color: var(--ok); }
+  .res.mucho { background: var(--aviso-suave); }
+  .res.mucho b { color: var(--aviso); }
+  .nota-pantallas { margin: 14px 22px 0; font-size: 13px; text-align: center; color: var(--tinta-3); }
+
+  .ultimas { padding-top: 56px; }
+  .carrusel { display: flex; gap: 14px; overflow-x: auto; padding: 4px 22px 38px; scroll-snap-type: x mandatory; scroll-padding: 22px; scrollbar-width: none; }
+  .carrusel::-webkit-scrollbar { display: none; }
+  .carrusel .ficha { flex: none; width: 264px; min-height: 290px; scroll-snap-align: start; }
+  .presentacion { padding: 40px 0 8px; text-align: center; }
+  .dos-columnas { display: grid; gap: 40px; padding: 32px 0; }
+  .top5 { counter-reset: puesto; }
+  .top5 li { border-top: 1px solid var(--linea); }
+  .top5 li:first-child, .lista-temas li:first-child { border-top: 0; }
+  .top5 a { display: block; position: relative; padding: 16px 0 16px 44px; }
+  .top5 a::before { counter-increment: puesto; content: counter(puesto); position: absolute; left: 2px; top: 14px; font-size: 24px; font-weight: 600; color: var(--tinta-3); }
+  .top5 h3 { font-size: 19px; line-height: 1.25; }
+  .top5 p { margin-top: 4px; font-size: 15px; color: var(--tinta-3); }
+  .top5 a:hover h3, .lista-temas a:hover b { color: var(--marca); }
+  .lista-temas li { border-top: 1px solid var(--linea); }
+  .lista-temas a { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 64px; font-size: 19px; }
+  .lista-temas b { font-weight: 600; letter-spacing: -0.015em; }
+  .lista-temas span { font-size: 15px; color: var(--tinta-3); white-space: nowrap; }
+
+  .js .v { opacity: 0; transform: translateY(34px); transition: opacity 0.8s, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .js .v.ya { opacity: 1; transform: none; }
+
+  @media (min-width: 800px) {
+    .hero { padding-top: 70px; }
+    .grid-losas { grid-template-columns: 1fr 1fr; margin-top: 60px; }
+    .losa { min-height: 600px; padding-top: 52px; }
+    .losa .hoja { max-width: 420px; margin-block: auto; padding: 32px; font-size: 25px; transform-origin: top; }
+    .losa.oscura { grid-column: 1 / -1; min-height: 0; }
+    .ultimas .carrusel { padding-inline: max(32px, calc(50vw - 568px)); scroll-padding: max(32px, calc(50vw - 568px)); }
+    .dos-columnas { grid-template-columns: 1.3fr 1fr; gap: 72px; }
   }
 
-  .utilidad span {
-    font-size: 14px;
-    line-height: 1.45;
-    color: var(--tinta-2);
-  }
-
-  .utilidad:hover {
-    border-color: var(--marca);
+  @media (prefers-reduced-motion: reduce), print {
+    .js .v { opacity: 1; transform: none; transition: none; }
   }
 </style>

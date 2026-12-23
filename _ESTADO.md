@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 22 de diciembre de 2026.
+Última actualización: 23 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -9,6 +9,16 @@ Repositorios:
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
+
+## 23-12-2026: diseño nuevo en toda la web (espera a Jordi)
+
+- Rama `agente/2026-12-23-diseno`, pull request en borrador: **no publicar hasta que Jordi lo vea**. Es la muestra que aprobó
+  el 23-12, llevada a todas las páginas. Cómo es y dónde se cambia: `docs/rediseno/README.md`.
+- No cambian direcciones, títulos, descripciones, datos estructurados ni textos de los artículos. La portada sí tiene los
+  textos de la muestra. Página de error propia: `src/pages/404.astro`.
+- Los esquemas de los artículos y las imágenes para compartir ya llevan el diseño nuevo. Un esquema nuevo se hace igual que
+  antes, con `scripts/imagenes/esquema.py`: guarda también sus datos en `src/data/esquemas/` y la página lo escribe como texto.
+- En `src/data/portadas.json` ya no hay campo `fondo` (todas las imágenes llevan el mismo fondo claro).
 
 ## 07-12-2026
 

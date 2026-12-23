@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primera IA sin internet con LM Studio",
+  "pasos": [
+    [
+      "Descarga LM Studio",
+      "Desde lmstudio.ai, gratis para Mac, Windows y Linux"
+    ],
+    [
+      "Ponlo en español",
+      "Ajustes > Preferences > Language (modo Power User)"
+    ],
+    [
+      "Descarga un modelo pequeño",
+      "Pestaña Discover: busca gemma o qwen, versión de 4 bits o más"
+    ],
+    [
+      "Desconecta internet y pregunta",
+      "Si responde, todo pasa en tu ordenador"
+    ],
+    [
+      "Prueba con un documento",
+      "Arrastra un PDF, .docx o .txt al chat"
+    ]
+  ],
+  "pie": "Según la documentación oficial de LM Studio (consultada el 26-10-2026)"
+}

@@ -1,0 +1,33 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Lo que incluye gratis cada uno",
+  "columnas": [
+    {
+      "nombre": "Claude",
+      "precio": "Gratis",
+      "puntos": [
+        "✓ Crear hojas de cálculo",
+        "✓ Borradores en Gmail",
+        "✓ Responder y enviar en Gmail",
+        "✓ Hasta 5 proyectos",
+        "✓ Voz en español (beta)",
+        "✗ Informes de Investigación",
+        "✗ Fotos e ilustraciones"
+      ]
+    },
+    {
+      "nombre": "Gemini",
+      "precio": "Gratis",
+      "puntos": [
+        "✓ Crear hojas de cálculo",
+        "✓ Borradores en Gmail",
+        "✓ Informes con Deep Research",
+        "✓ Crear imágenes",
+        "✓ Cuestionarios y tarjetas",
+        "✓ Asistente del móvil en Android",
+        "✗ Ayuda para escribir dentro de Gmail*"
+      ]
+    }
+  ],
+  "pie": "* Con cuenta personal sin plan, solo en EE. UU. Los dos tienen límite cada 5 horas y semanal. Fuente: páginas oficiales de Anthropic y Google (22-12-2026)."
+}

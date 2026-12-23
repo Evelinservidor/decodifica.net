@@ -1,0 +1,27 @@
+{
+  "tipo": "comparativa",
+  "titulo": "¿Adoptar o descartar una herramienta de IA?",
+  "columnas": [
+    {
+      "nombre": "Descártala si…",
+      "puntos": [
+        "✗ Necesita demasiada preparación",
+        "✗ Inventa datos que no puedes detectar",
+        "✗ Pide permisos excesivos para una tarea menor",
+        "✗ Exige tanta revisión que no ahorra nada",
+        "✗ Solo funciona en demos ideales"
+      ]
+    },
+    {
+      "nombre": "Adóptala si…",
+      "puntos": [
+        "✓ Funciona con material real",
+        "✓ Reduce fricción",
+        "✓ Puedes repetir el flujo la semana que viene",
+        "✓ Mejor aún si guarda instrucciones, plantillas o proyectos"
+      ],
+      "destacar": true
+    }
+  ],
+  "pie": "Método de Decodifica para elegir herramientas de IA"
+}

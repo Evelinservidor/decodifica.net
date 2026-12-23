@@ -1,0 +1,31 @@
+{
+  "tipo": "resumen",
+  "titulo": "Cuánto rinden los créditos de Emergent",
+  "filas": [
+    [
+      "Plan Free",
+      "10 créditos el primer día; no permite publicar en producción"
+    ],
+    [
+      "Plan Standard",
+      "100 créditos al mes por 20 $"
+    ],
+    [
+      "Publicar una app",
+      "Mínimo 50 créditos"
+    ],
+    [
+      "App publicada",
+      "Entre 50 y 1.100 créditos al mes según el nivel"
+    ],
+    [
+      "Créditos del plan",
+      "Se rellenan cada ciclo y no se acumulan"
+    ],
+    [
+      "Créditos comprados",
+      "No caducan"
+    ]
+  ],
+  "pie": "Fuentes: emergent.sh/pricing y centro de ayuda de Emergent (consultados el 22 de diciembre de 2026)"
+}

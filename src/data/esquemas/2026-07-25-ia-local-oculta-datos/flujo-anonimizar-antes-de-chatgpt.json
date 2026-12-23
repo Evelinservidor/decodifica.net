@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Filtrar un documento con Presidio antes de usar ChatGPT",
+  "pasos": [
+    [
+      "Extrae el texto",
+      "Sin enviarlo todavía a una IA externa"
+    ],
+    [
+      "Analízalo con Presidio",
+      "En tu propio equipo"
+    ],
+    [
+      "Sustituye los datos detectados",
+      "Por etiquetas como <EMAIL_ADDRESS>, <PHONE_NUMBER> o <IBAN_CODE>"
+    ],
+    [
+      "Compara original y versión filtrada",
+      "Busca lo que se haya escapado"
+    ],
+    [
+      "Corrige a mano y envía",
+      "Solo la copia anonimizada"
+    ]
+  ],
+  "pie": "Pasos 2 y 3, según la documentación de Presidio; el resto, consejo nuestro"
+}

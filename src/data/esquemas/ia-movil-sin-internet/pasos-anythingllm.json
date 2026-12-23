@@ -1,0 +1,12 @@
+{
+  "tipo": "pasos",
+  "titulo": "IA sin internet en Android con AnythingLLM",
+  "pasos": [
+    "Instálala desde Google Play",
+    "Elige el modelo que marca como «Recomendado»",
+    "Descárgalo con wifi: de 0,8 a 3,8 GB",
+    "¿Fotos o documentos? Estrénalos aún con conexión",
+    "Pon el modo avión y hazle una pregunta"
+  ],
+  "pie": "Según la documentación y el código de AnythingLLM Mobile (22-12-2026)."
+}

@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo probar una herramienta de IA en 20-30 minutos",
+  "pasos": [
+    [
+      "Define la tarea en una frase",
+      "Convertir [entrada] en [salida] con menos tiempo, menos errores o más claridad"
+    ],
+    [
+      "Entrada real, pero no sensible",
+      "Un email, documento, tabla o briefing anonimizado"
+    ],
+    [
+      "Salida esperada",
+      "Formato, longitud y nivel de detalle antes de empezar"
+    ],
+    [
+      "Tiempo límite",
+      "Si se alarga demasiado, la herramienta ya está fallando"
+    ],
+    [
+      "Revisión",
+      "Mide cuánta corrección humana necesita y compárala con tu método actual"
+    ]
+  ],
+  "pie": "Método de Decodifica para elegir herramientas de IA"
+}

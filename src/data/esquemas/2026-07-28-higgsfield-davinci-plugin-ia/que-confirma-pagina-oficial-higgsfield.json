@@ -1,0 +1,26 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Higgsfield en DaVinci Resolve: qué está confirmado y qué no",
+  "columnas": [
+    {
+      "nombre": "Lo confirma la página oficial",
+      "puntos": [
+        "✓ El panel existe dentro de Resolve",
+        "✓ Qué siete funciones anuncia",
+        "✓ Funciona con planes y créditos",
+        "✗ No es gratis ni ilimitado"
+      ]
+    },
+    {
+      "nombre": "Lo tienes que medir tú",
+      "puntos": [
+        "✓ Calidad final del resultado",
+        "✓ Estabilidad con tu equipo",
+        "✓ Ahorro de tiempo real tras corregir",
+        "✓ Derechos de uso de tu plan"
+      ],
+      "destacar": true
+    }
+  ],
+  "pie": "Fuente: higgsfield.ai/plugins/davinci y página de precios de Higgsfield (octubre de 2026)"
+}

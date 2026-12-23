@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo preparar un plan B con un modelo abierto",
+  "pasos": [
+    [
+      "Escoge una tarea repetida",
+      "Resumir documentos, escribir una respuesta, generar ideas o analizar un texto largo"
+    ],
+    [
+      "Hazla con tu modelo habitual",
+      "Guarda el resultado"
+    ],
+    [
+      "Repítela con una alternativa abierta",
+      "Por ejemplo, Gemma 4 en Ollama o LM Studio, o un modelo Qwen"
+    ],
+    [
+      "Compara",
+      "Calidad, tiempo, privacidad, coste y facilidad para repetir el flujo"
+    ]
+  ],
+  "pie": "Método de Decodifica"
+}

@@ -1,0 +1,35 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Dónde guardar lo que repites en Claude",
+  "columnas": [
+    {
+      "nombre": "Instrucciones de la cuenta",
+      "precio": "Configuración › Tu Claude",
+      "puntos": [
+        "✓ Se aplican a todas tus conversaciones",
+        "✓ Para tu forma de trabajar y de escribir",
+        "✓ Plan gratis: sí"
+      ]
+    },
+    {
+      "nombre": "Instrucciones del Proyecto",
+      "precio": "Proyectos › Establecer instrucciones",
+      "puntos": [
+        "✓ Solo en los chats de ese Proyecto",
+        "✓ Con documentos fijos (tu CV, apuntes)",
+        "✓ Plan gratis: hasta 5 Proyectos"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Skill",
+      "precio": "Personalizar › Habilidades",
+      "puntos": [
+        "✓ Se activa solo cuando la tarea la pide",
+        "✓ Para un procedimiento que repites",
+        "✓ Plan gratis: sí (con ejecución de código)"
+      ]
+    }
+  ],
+  "pie": "Según el centro de ayuda de Claude y su página de precios (consultados el 2 de noviembre de 2026)"
+}
