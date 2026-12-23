@@ -48,7 +48,7 @@ Escrito el 22-12-2026 por encargo de Jordi. Un agente lee este plan cada mañana
 | Sáb 26-12 | **8** | «Sigue con esto»: que recomiende lo que toca | Enlaces |
 | Dom 27-12 | **3** | Arena AI | Ampliar |
 | Lun 28-12 | **6** | Claude Skills | Ampliar |
-| Mar 29-12 | **9** | Gemini y ChatGPT en CarPlay (**necesita el sí de Jordi**) | Artículo nuevo |
+| Mar 29-12 | **9** | Gemini y ChatGPT en CarPlay (**Jordi dijo que sí el 23-12-2026**) | Artículo nuevo |
 | Mié 30-12 | **7** | LM Studio | Ampliar |
 | Jue 31-12 | **11** | ChatGPT vs Claude | Mejorar |
 | **Vie 01-01** | **13** | Lo que caduca con el año | Arreglo pequeño |
@@ -403,7 +403,7 @@ Jordi para estos días; no cambia la norma del agente del lunes («Piezas por se
 
 ## 8. Lo que decide Jordi
 
-1. **¿Escribimos la guía de Gemini y ChatGPT en CarPlay el 29-12?** Abre el grupo «IA al volante». *Recomendación: sí, solo esa, y medir.*
+1. **¿Escribimos la guía de Gemini y ChatGPT en CarPlay el 29-12?** Abre el grupo «IA al volante». *Recomendación: sí, solo esa, y medir.* **Contestado el 23-12-2026: sí.**
 2. **¿Puedes pedir a mano que Google relea tres páginas?** Search Console › «Solicitar indexación»: `/blog/como-quitar-la-ia/` y
    `/herramientas/ia-local-mi-ordenador/` (cuando se publiquen los cambios de hoy) y `/blog/claude-instalar-artefacto-como-app/`.
    *Recomendación: sí. Son cinco minutos y Google aún mide las versiones viejas.*
