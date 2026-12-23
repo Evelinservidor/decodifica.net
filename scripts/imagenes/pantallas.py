@@ -33,6 +33,7 @@ PANTALLAS = {
         "recorte": (222, 842, 1068, 2140),
         "formas": [(222, 842, 1067, 2640, 88)],
         "ancho": 528,
+        "grande": 800,  # guía destacada en el ordenador
     },
     "claude": {
         "origen": "PurpleSource221/v4/5c/05/79/5c057955-dd51-8b70-9a67-167b9d8b3ba7/Useful_answers.png",
@@ -70,7 +71,7 @@ def main() -> None:
                 ImageDraw.Draw(mascara).rounded_rectangle((x0, y0, x1, y1), radio, fill=255)
             img.putalpha(mascara)
         img = img.crop(p["recorte"])
-        for ancho, sufijo in ((p["ancho"], ""), (p.get("movil"), "-movil")):
+        for ancho, sufijo in ((p["ancho"], ""), (p.get("movil"), "-movil"), (p.get("grande"), "-grande")):
             if not ancho:
                 continue
             chica = img.resize((ancho, round(img.height * ancho / img.width)), Image.LANCZOS)

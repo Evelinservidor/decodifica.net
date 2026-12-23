@@ -3,7 +3,10 @@ import BaseLayout from '~/layouts/BaseLayout.astro';
 import TarjetaArticulo from '~/components/TarjetaArticulo.astro';
 import EmpiezaAqui from '~/components/EmpiezaAqui.astro';
 import PalabraFacil from '~/components/PalabraFacil.astro';
+import PantallaApp from '~/components/PantallaApp.astro';
+import { acompanantes, esLaMasLeida, guiaDestacada } from '~/data/portada';
 import { blogPostIndex } from '~/lib/blog-post-index';
+import { logosDe } from '~/lib/logos';
 import { masLeidos } from '~/lib/mas-leidos';
 import { nombreTema, temas } from '~/lib/temas';
 import { tools } from '~/data/tools';
@@ -11,9 +14,13 @@ import { practicalWorkflows } from '~/data/workflows';
 
 const ultimas = blogPostIndex.slice(0, 9);
 const top = masLeidos(5);
+const otras = masLeidos(4).filter((post) => post.slug !== guiaDestacada.slug).slice(0, 3);
 const cuenta = (clave: string) => blogPostIndex.filter((post) => post.tema === clave).length;
 
-// Pantallas oficiales de la App Store: scripts/imagenes/pantallas/FUENTES.md
+// Con una sola pantalla se enseña grande; si no, los logos de la guía.
+const pantalla = guiaDestacada.pantallas.length === 1 ? guiaDestacada.pantallas[0] : null;
+const logos = await logosDe(guiaDestacada.slug, pantalla ? 52 : 130, 2);
+
 const parejas: [string, string][] = [
   ['Ventana de contexto', 'Cuánto recuerda la IA'],
   ['Prompt', 'Lo que le pides a la IA'],
@@ -30,34 +37,48 @@ const parejas: [string, string][] = [
     if ('IntersectionObserver' in window) document.documentElement.classList.add('js');
   </script>
 
-  <header class="hero">
-    <h1>La IA, explicada fácil.</h1>
-    <PalabraFacil parejas={parejas} />
-    <a class="cta-primary" href="#lo-ultimo">Ver las guías</a>
-    <a class="hero-gemini" href="/blog/claude-o-gemini/" data-track="home_tile_click" data-track-label="gemini-planta">
-      <span class="hero-texto">Enséñale una planta a Gemini y pregúntale cómo <span>cuidarla</span></span>
-      <picture><source type="image/avif" srcset="/img/apps/gemini-movil.avif 510w, /img/apps/gemini.avif 580w" sizes="(min-width: 800px) 290px, 260px" /><img class="foto" src="/img/apps/gemini.webp" width="580" height="1199" alt="Gemini en el móvil: ¿Cada cuánto tengo que regar esta planta?" fetchpriority="high" /></picture>
-    </a>
-  </header>
+  {/* La guía destacada se cambia en src/data/portada.ts */}
+  <div class="apertura">
+    <header class="hero">
+      <h1>La IA, explicada fácil.</h1>
+      <PalabraFacil parejas={parejas} />
+      <a class="action-secondary" href="#lo-ultimo">Ver las guías</a>
+    </header>
+    <section class="losa losa-enlace destacada">
+      <div class="losa-texto">
+        {pantalla && <div class="logos">{logos.map((src) => <img src={src} width="52" height="52" alt="" />)}</div>}
+        {esLaMasLeida && <p class="cinta">La guía más leída</p>}
+        <h2>{guiaDestacada.titulo}</h2>
+        <p class="sub">{guiaDestacada.sub}</p>
+        <a class="cta-primary" href={`/blog/${guiaDestacada.slug}/`} data-track="home_tile_click" data-track-label={`destacada-${guiaDestacada.slug}`}>{guiaDestacada.boton}</a>
+      </div>
+      {pantalla
+        ? <PantallaApp pantalla={pantalla} class="pantalla" sizes="(min-width: 1200px) 400px, 264px" prioridad />
+        : <div class="logos logos-grandes">{logos.map((src) => <img src={src} width="130" height="130" alt="" />)}</div>}
+    </section>
+    <nav class="otras" aria-labelledby="tambien">
+      <h2 id="tambien">También se leen mucho</h2>
+      <ul>
+        {otras.map((post) => (
+          <li><a href={`/blog/${post.slug}/`} data-track="home_popular_click" data-track-label={`cabecera-${post.slug}`}>{post.title}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
 
   <div class="grid-losas">
-    <section class="losa losa-enlace">
-      <h2 class="v">Quita la IA de WhatsApp.</h2>
-      <p class="sub v">Qué se puede apagar de verdad y qué no.</p>
-      <a class="link v" href="/blog/como-quitar-la-ia/" data-track="home_tile_click" data-track-label="como-quitar-la-ia">Leer la guía</a>
-      <picture><source type="image/avif" srcset="/img/apps/whatsapp.avif" /><img class="pantalla v" src="/img/apps/whatsapp.webp" width="528" height="810" alt="Lista de chats de WhatsApp" loading="lazy" decoding="async" /></picture>
-    </section>
-
-    <section class="losa losa-enlace">
-      <h2 class="v">¿Claude o Gemini?</h2>
-      <p class="sub v">Cuál te conviene según lo que quieras hacer.</p>
-      <a class="link v" href="/blog/claude-o-gemini/" data-track="home_tile_click" data-track-label="claude-o-gemini">Comparar</a>
-      <div class="par v">
-        <figure><picture><source type="image/avif" srcset="/img/apps/claude.avif" /><img src="/img/apps/claude.webp" width="480" height="680" alt="La aplicación de Claude, en inglés" loading="lazy" decoding="async" /></picture><figcaption>Claude</figcaption></figure>
-        <figure><picture><source type="image/avif" srcset="/img/apps/gemini-chat.avif" /><img src="/img/apps/gemini-chat.webp" width="480" height="680" alt="La aplicación de Gemini" loading="lazy" decoding="async" /></picture><figcaption>Gemini</figcaption></figure>
-      </div>
-    </section>
-
+    {acompanantes.map((f) => (
+      <section class:list={['losa losa-enlace', { oscura: f.oscura }]}>
+        <div class="losa-texto">
+          <h2 class="v">{f.titulo}</h2>
+          <p class="sub v">{f.sub}</p>
+          <a class="link v" href={`/blog/${f.slug}/`} data-track="home_tile_click" data-track-label={f.slug}>{f.boton}</a>
+        </div>
+        {f.pantallas.length > 1
+          ? <div class="par v">{f.pantallas.map((p) => <figure><PantallaApp pantalla={p} /><figcaption>{p.app}</figcaption></figure>)}</div>
+          : <PantallaApp pantalla={f.pantallas[0]} class="pantalla v" />}
+      </section>
+    ))}
     <section class="losa">
       <h2 class="v">Toca la palabra rara.</h2>
       <p class="sub v">Y te la decimos en cristiano.</p>
@@ -83,15 +104,8 @@ const parejas: [string, string][] = [
       </div>
       <a class="link link-final v" href="/herramientas/me-compensa-pagar/" data-track="home_tile_click" data-track-label="me-compensa-pagar">Hacer la cuenta completa</a>
     </section>
-
-    <section class="losa losa-enlace oscura">
-      <h2 class="v">IA sin internet.</h2>
-      <p class="sub v">En tu propio móvil, sin que nada salga de él.</p>
-      <a class="link v" href="/blog/ia-movil-sin-internet/" data-track="home_tile_click" data-track-label="ia-movil-sin-internet">Cómo se hace</a>
-      <picture><source type="image/avif" srcset="/img/apps/locally-ai.avif" /><img class="pantalla v" src="/img/apps/locally-ai.webp" width="528" height="789" alt="Locally AI, una aplicación que funciona sin internet: le enseñan una foto y preguntan «¿Qué me puedes decir sobre este edificio?»" loading="lazy" decoding="async" /></picture>
-    </section>
   </div>
-  <p class="nota-pantallas">Pantallas de las fichas oficiales de Gemini, WhatsApp, Claude y Locally AI en la App Store.</p>
+  <p class="nota-pantallas">Pantallas de las fichas oficiales de WhatsApp, Claude, Gemini y Locally AI en la App Store.</p>
 
   <section class="ultimas" aria-labelledby="lo-ultimo">
     <div class="contenedor seccion-cabecera">
@@ -205,17 +219,31 @@ const parejas: [string, string][] = [
 </script>
 
 <style is:global>
-  .hero { display: flex; flex-direction: column; align-items: center; padding: 26px 22px 0; text-align: center; }
+  .hero { display: flex; flex-direction: column; align-items: center; padding: 22px 22px 0; text-align: center; }
   .hero h1 { font-size: clamp(40px, 11vw, 64px); }
-  :is(.hero, .losa) picture { display: contents; }
-  .hero-gemini { display: flex; flex-direction: column; align-items: center; margin-top: 14px; padding: 8px 12px; border-radius: 24px; }
-  .hero-texto { max-width: 17em; font-size: 18px; line-height: 1.35; color: var(--marca); text-wrap: balance; }
-  .hero-texto span { white-space: nowrap; }
-  .hero-texto span::after { content: ''; display: inline-block; width: 7px; height: 7px; margin-left: 6px; border: solid; border-width: 1.8px 1.8px 0 0; transform: translateY(-2px) rotate(45deg); }
-  .hero-gemini:hover .hero-texto, .losa-enlace:hover .link { text-decoration: underline; text-underline-offset: 4px; }
-  .foto { width: 260px; margin: 14px auto 0; }
+  .losa picture { display: contents; }
 
-  .grid-losas { display: grid; gap: 12px; max-width: 1480px; margin: 36px auto 0; padding: 0 12px; }
+  .apertura { display: grid; max-width: 1480px; margin: 0 auto; padding: 0 12px; }
+  .apertura .destacada { margin-top: 24px; }
+  .otras { padding: 34px 10px 10px; }
+  .otras h2 { font-size: 19px; }
+  .otras ul { margin-top: 6px; }
+  .otras li { border-top: 1px solid var(--linea); }
+  .otras li:first-child { border-top: 0; }
+  .otras a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 10px 0; font-size: 17px; line-height: 1.35; }
+  .otras a::after { content: ''; flex: none; width: 8px; height: 8px; margin-right: 3px; border: solid var(--tinta-3); border-width: 1.8px 1.8px 0 0; transform: rotate(45deg); }
+  .otras a:hover { color: var(--marca); }
+  .losa-texto { display: flex; flex-direction: column; align-items: center; }
+  .losa.destacada { background: var(--marca-suave); }
+  .destacada .sub { color: var(--tinta-2); }
+  .destacada .cta-primary { margin-top: 20px; }
+  .logos { display: flex; gap: 12px; margin-bottom: 18px; }
+  .logos img { width: 52px; height: 52px; padding: 8px; border-radius: 14px; background: #fff; object-fit: contain; box-shadow: 0 6px 18px rgb(30 40 70 / 0.12); }
+  .logos-grandes { gap: 20px; margin: auto; padding: 34px 0 44px; }
+  .logos-grandes img { width: 130px; height: 130px; padding: 22px; border-radius: 32px; }
+  .cinta { margin-bottom: 8px; font-size: 15px; font-weight: 500; color: var(--marca); }
+
+  .grid-losas { display: grid; gap: 12px; max-width: 1480px; margin: 12px auto 0; padding: 0 12px; }
   .losa { position: relative; display: flex; flex-direction: column; align-items: center; overflow: hidden; padding: 44px 22px 0; border-radius: 28px; background: var(--gris); text-align: center; }
   .losa h2, .presentacion h2 { font-size: clamp(33px, 4.4vw, 44px); }
   .sub { max-width: 19em; margin: 12px auto 0; font-size: 19px; line-height: 1.4; color: var(--tinta-3); text-wrap: balance; }
@@ -223,7 +251,7 @@ const parejas: [string, string][] = [
   .link::after { content: ''; width: 7px; height: 7px; margin-left: 7px; border: solid; border-width: 1.8px 1.8px 0 0; transform: rotate(45deg); }
   .link:hover { text-decoration: underline; text-underline-offset: 4px; }
   /* Al tocar la imagen (o cualquier parte de la losa) se abre el enlace de la losa. */
-  .losa-enlace .link::before { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .losa-enlace :is(.link, .cta-primary)::before { content: ''; position: absolute; inset: 0; z-index: 1; }
   .link-final { margin: 0 0 34px; }
   .pantalla { width: 264px; margin: auto auto 0; padding-top: 34px; filter: drop-shadow(0 24px 34px rgb(20 30 60 / 0.18)); }
   .oscura { background: linear-gradient(180deg, #0b1220, #16233a); color: #f5f5f7; }
@@ -232,7 +260,7 @@ const parejas: [string, string][] = [
   .oscura .link { color: #6fb1ff; }
   .par { display: flex; gap: 12px; width: 100%; max-width: 480px; margin: auto; padding: 34px 0 30px; }
   .par figure { width: 50%; }
-  .par img { width: 100%; border-radius: 22px; box-shadow: 0 14px 34px rgb(30 40 70 / 0.14); }
+  .par img { width: 100%; height: auto; border-radius: 22px; box-shadow: 0 14px 34px rgb(30 40 70 / 0.14); }
   .par figcaption { margin-top: 12px; font-size: 15px; font-weight: 600; }
   .hoja { width: 100%; max-width: 330px; min-height: 142px; margin: auto; padding: 22px 20px; border-radius: 24px; background: var(--carta); font-size: 20px; line-height: 1.6; text-align: left; box-shadow: 0 20px 50px rgb(30 40 70 / 0.12); }
   .losa .hoja { margin-block: 34px 44px; }
@@ -272,18 +300,32 @@ const parejas: [string, string][] = [
 
   .js .v { opacity: 0; transform: translateY(34px); transition: opacity 0.8s, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
   .js .v.ya { opacity: 1; transform: none; }
+  /* Sin mover el enlace, cubre toda la losa también mientras aparece. */
+  .js .losa-enlace .link.v { z-index: 1; transform: none; }
 
   @media (min-width: 800px) {
-    .hero { padding-top: 70px; }
-    .hero-gemini { margin-top: 20px; }
-    .hero-texto { max-width: none; }
-    .foto { width: 290px; margin-top: 18px; }
-    .grid-losas { grid-template-columns: 1fr 1fr; margin-top: 52px; }
-    .losa { min-height: 600px; padding-top: 52px; }
+    .hero { padding-top: 34px; }
+    .grid-losas { grid-template-columns: 1fr 1fr; }
+    .grid-losas .losa { min-height: 600px; padding-top: 52px; }
     .losa .hoja { max-width: 420px; margin-block: auto; padding: 32px; font-size: 25px; transform-origin: top; }
-    .losa.oscura { grid-column: 1 / -1; min-height: 0; }
     .ultimas .carrusel { padding-inline: max(32px, calc(50vw - 568px)); scroll-padding: max(32px, calc(50vw - 568px)); }
     .dos-columnas { grid-template-columns: 1.3fr 1fr; gap: 72px; }
+  }
+
+  /* En el ordenador: a la izquierda, qué es la web y tres guías; a la derecha, la destacada. Todo sin bajar. */
+  @media (min-width: 1200px) {
+    .apertura { grid-template-columns: 1fr 1.12fr; grid-template-rows: 1fr auto; column-gap: clamp(28px, 4vw, 72px); min-height: clamp(600px, calc(100svh - 76px), 860px); padding-top: 6px; }
+    .apertura .hero { align-items: flex-start; align-self: center; padding: 12px 0 0 clamp(24px, 3.6vw, 64px); text-align: left; }
+    .hero h1 { font-size: clamp(60px, 5.5vw, 88px); }
+    .hero .deco { height: clamp(104px, 8vw, 140px); margin: clamp(18px, 2vw, 32px) 0 0; }
+    .hero .deco .tec { font-size: clamp(27px, 2.2vw, 38px); transform-origin: left center; }
+    .hero .deco .fac { top: clamp(36px, 3vw, 52px); font-size: clamp(27px, 2.2vw, 38px); }
+    .otras h2 { font-size: clamp(19px, 1.3vw, 23px); }
+    .otras a { min-height: clamp(54px, 7svh, 68px); font-size: clamp(17px, 1.1vw, 20px); }
+    .otras { align-self: end; padding: 16px 0 20px clamp(24px, 3.6vw, 64px); }
+    .apertura .destacada { grid-area: 1 / 2 / 3 / 3; margin-top: 0; padding-top: clamp(30px, 5svh, 56px); }
+    .destacada h2 { font-size: clamp(38px, 3.5vw, 52px); }
+    .destacada .pantalla { flex: 1 1 0; width: clamp(300px, 25vw, 380px); height: auto; min-height: 0; margin-top: 30px; padding: 0; object-fit: cover; object-position: top; }
   }
 
   @media (prefers-reduced-motion: reduce), print {
