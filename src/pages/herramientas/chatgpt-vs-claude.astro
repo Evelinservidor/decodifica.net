@@ -110,16 +110,16 @@ const sources = [
 
 const faq = [
   {
-    question: 'Es mejor ChatGPT o Claude?',
+    question: '¿Es mejor ChatGPT o Claude?',
     answer: 'Para uso general, ChatGPT suele ser mejor punto de partida. Para escritura larga, documentos y tono cuidado, Claude suele ser una apuesta más natural. La decisión buena depende de la tarea, no del nombre del modelo.',
   },
   {
-    question: 'Cual es mejor para escribir?',
-    answer: 'Claude suele destacar en textos largos, emails y documentos donde el tono importa. ChatGPT también escribe bien, pero su ventaja esta en ser más versátil para tareas mezcladas.',
+    question: '¿Cuál es mejor para escribir?',
+    answer: 'Claude suele destacar en textos largos, emails y documentos donde el tono importa. ChatGPT también escribe bien, pero su ventaja está en ser más versátil para tareas mezcladas.',
   },
   {
-    question: 'Cual conviene para datos sensibles?',
-    answer: 'No subas datos sensibles a ningún chat sin revisar el plan, la configuración y la política de datos. En empresas, mira especificamente las condiciones de Business, Enterprise, Team o API.',
+    question: '¿Cuál conviene para datos sensibles?',
+    answer: 'No subas datos sensibles a ningún chat sin revisar el plan, la configuración y la política de datos. En empresas, mira específicamente las condiciones de Business, Enterprise, Team o API.',
   },
 ];
 
@@ -278,7 +278,7 @@ const faqLd = {
       <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
         <h2 class="font-display text-2xl font-bold text-white">Fichas relacionadas</h2>
         <ul class="mt-4 space-y-3 text-sm leading-6">
-          {chatgpt && <li><a href={enlace(`/herramientas/${chatgpt.slug}/`)} class="text-brand-300 hover:text-brand-200">{chatgpt.name}: cuando usarlo</a></li>}
+          {chatgpt && <li><a href={enlace(`/herramientas/${chatgpt.slug}/`)} class="text-brand-300 hover:text-brand-200">{chatgpt.name}: cuándo usarlo</a></li>}
           <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-300 hover:text-brand-200">NotebookLM vs Perplexity, si lo que necesitas es investigar con fuentes</a></li>
           <li><a href="/blog/2026-07-26-arena-ai-modelos-gratis/" class="text-brand-300 hover:text-brand-200">Arena AI: comparar ChatGPT, Claude y otros modelos a ciegas, gratis</a></li>
           <li><a href="/blog/claude-ia-que-es-gratis/" class="text-brand-300 hover:text-brand-200">Guía de Claude en español: qué es, si es gratis y cuánto cuesta</a></li>
