@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primera columna de fórmulas con Copilot en Excel",
+  "pasos": [
+    [
+      "Haz una copia de la hoja",
+      "En modo Editar, Copilot cambia el libro directamente"
+    ],
+    [
+      "Abre Copilot",
+      "Icono de Copilot, abajo a la derecha de Excel"
+    ],
+    [
+      "Elige el modo",
+      "Editar, Planificar o Solo chat"
+    ],
+    [
+      "Pide la columna",
+      "Por ejemplo: «Añade una columna que calcule el margen de cada producto»"
+    ],
+    [
+      "Revisa la fórmula",
+      "Comprueba unas filas a mano antes de fiarte"
+    ]
+  ],
+  "pie": "Según la ayuda oficial de Microsoft (consultada el 20 de octubre de 2026)"
+}

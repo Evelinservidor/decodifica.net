@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Preguntar a un PDF con AnythingLLM",
+  "pasos": [
+    [
+      "Instálalo",
+      "Mac, Windows o Linux, desde anythingllm.com/download"
+    ],
+    [
+      "Elige un modelo local",
+      "El motor que trae la app (o tu Ollama o LM Studio)"
+    ],
+    [
+      "Crea un espacio de trabajo",
+      "Cada tema o proyecto, en el suyo"
+    ],
+    [
+      "Arrastra el PDF al chat",
+      "O pulsa el + de la caja de texto"
+    ],
+    [
+      "Pregunta",
+      "Usa palabras que salgan en el documento"
+    ]
+  ],
+  "pie": "Según la documentación oficial de AnythingLLM (consultada el 9-12-2026)"
+}

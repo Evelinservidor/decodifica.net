@@ -1,0 +1,23 @@
+{
+  "tipo": "resumen",
+  "titulo": "Qué cabe en tu Android según su memoria RAM",
+  "filas": [
+    [
+      "4 GB",
+      "Qwen 3.5 0.8B: 0,8 GB. Va justo: solo tareas muy simples"
+    ],
+    [
+      "6 GB",
+      "Qwen 3.5 2B o Gemma 4 E2B comprimido: 2,2 GB (AnythingLLM)"
+    ],
+    [
+      "8 GB",
+      "Gemma 4 E2B: 2,6 GB, o Qwen 3.5 4B: 3,8 GB"
+    ],
+    [
+      "12 GB o más",
+      "Gemma 4 E4B: 3,7 GB"
+    ]
+  ],
+  "pie": "Datos de Google y AnythingLLM (22-12-2026). Las filas de 4 y 6 GB son un cálculo de Decodifica."
+}

@@ -1,0 +1,19 @@
+{
+  "tipo": "resumen",
+  "titulo": "Cómo carga Claude una Skill",
+  "filas": [
+    [
+      "1. Siempre",
+      "Solo el nombre y la descripción: unos 100 tokens por Skill"
+    ],
+    [
+      "2. Al activarse",
+      "Las instrucciones de SKILL.md (recomendado: menos de 5.000 tokens)"
+    ],
+    [
+      "3. Si hace falta",
+      "Archivos extra y scripts; del script solo entra su resultado"
+    ]
+  ],
+  "pie": "Fuente: documentación de Agent Skills de Anthropic"
+}

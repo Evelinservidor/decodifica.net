@@ -8,12 +8,16 @@ que se cuenta más abajo. Capturas: [`diciembre-2026/`](diciembre-2026/).
 - **Aspecto:** fondo blanco, cajas gris claro (`#f5f5f7`) sin bordes, tarjetas blancas con sombra suave, un solo azul
   (`#0a66d8`) para enlaces y botones, esquinas redondas y mucho blanco. Titulares de peso 600, nunca gigantes; sin
   mayúsculas ni degradados de colores. Los colores están en `src/styles/global.css` (variables de `:root`).
-- **Letra:** Inter variable (licencia OFL), un archivo de 40 KB en `public/fonts/`, servido desde la propia web.
+- **Letra:** Inter variable (licencia OFL), un archivo de 26 KB en `public/fonts/`, servido desde la propia web.
 - **El sello:** `PalabraFacil.astro` (la palabra técnica que se convierte en una frase sencilla) y «Toca la palabra rara».
 - **Pantallas reales, no dibujos de móviles:** `scripts/imagenes/pantallas/FUENTES.md`.
 - **Tarjetas y cabecera de los artículos:** enseñan el logo y la captura de `src/data/portadas.json` (`src/lib/logos.ts`).
-  Un artículo nuevo no necesita nada más. Las portadas de colores se siguen generando igual (`docs/portadas.md`): son las
-  de redes, Google y los datos estructurados.
+  Un artículo nuevo no necesita nada más. Las imágenes para compartir (`docs/portadas.md`) llevan el
+  mismo aspecto, con las mismas direcciones y medidas de antes.
+- **Esquemas de los artículos:** se escriben como texto en la página a partir de `src/data/esquemas/` (los pinta
+  `Esquema.astro`), para que se lean bien en el móvil y en modo oscuro.
+- **Velocidad:** las pantallas de la portada van en AVIF (WebP para navegadores antiguos), la primera con una versión
+  justa para el móvil (`scripts/imagenes/pantallas.py`).
 - **Los artículos se escriben igual que antes** (`docs/AGENTE-SEMANAL.md`).
 
 ## Octubre de 2026: «Revista luminosa» (sustituido)

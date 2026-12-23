@@ -1,0 +1,22 @@
+{
+  "tipo": "resumen",
+  "titulo": "Cómo pedirle una parada a Gemini en Maps",
+  "filas": [
+    [
+      "Lugar",
+      "Cafetería, gasolinera, supermercado o restaurante"
+    ],
+    [
+      "Condición",
+      "Abierto ahora, con aparcamiento, buena valoración…"
+    ],
+    [
+      "Límite",
+      "Cerca del trayecto o con poco desvío"
+    ],
+    [
+      "Acción",
+      "Mostrar opciones primero y añadir solo la elegida"
+    ]
+  ]
+}

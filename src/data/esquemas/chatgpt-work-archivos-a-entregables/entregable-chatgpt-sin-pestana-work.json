@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Un entregable en ChatGPT sin la pestaña Work",
+  "pasos": [
+    [
+      "Pulsa el nombre del modelo en la caja de mensaje",
+      "Se abre el deslizador de razonamiento"
+    ],
+    [
+      "Mueve el deslizador a medio o más",
+      "Con medio o más puede hacer diapositivas, webs y archivos y usar el navegador"
+    ],
+    [
+      "Describe el entregable y sube los archivos",
+      "O empieza en Instant y deja que ChatGPT suba el nivel solo"
+    ],
+    [
+      "Vuelve a Instant para las preguntas rápidas",
+      "El texto en Instant no gasta tu límite de uso"
+    ]
+  ],
+  "pie": "Ayuda de OpenAI, consultada el 20-12-2026. En Pro y Business; en Plus, poco a poco"
+}

@@ -1,0 +1,32 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Claude Fable 5.2: qué te da cada plan",
+  "columnas": [
+    {
+      "nombre": "Free",
+      "precio": "0 $",
+      "puntos": [
+        "✗ Sin Fable",
+        "✓ Sonnet y Haiku"
+      ]
+    },
+    {
+      "nombre": "Pro",
+      "precio": "20 $/mes",
+      "puntos": [
+        "✓ Fable con créditos de uso (se pagan aparte)",
+        "✓ Oferta de lanzamiento, solo del 9 al 16 de noviembre de 2026: incluido hasta el 50 % del límite semanal"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Max y Ultra",
+      "precio": "100 $ y 200 $/mes",
+      "puntos": [
+        "✓ Fable incluido hasta el 50 % del límite semanal",
+        "✓ De 1 a 3 reinicios de Fable (hasta el 8 de marzo de 2027)"
+      ]
+    }
+  ],
+  "pie": "Según la página de precios y el centro de ayuda de Claude (consultados el 16 de noviembre de 2026)"
+}

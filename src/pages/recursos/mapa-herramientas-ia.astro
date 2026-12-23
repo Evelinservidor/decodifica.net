@@ -8,12 +8,12 @@ const title = 'Mapa Decodifica de herramientas IA';
 const description = 'Mapa práctico para decidir que herramienta de IA usar según tu tarea: escribir, investigar, estudiar, programar, disenar, presentar o crear voz.';
 
 const routes = [
-  { task: 'Escribir, resumir o arrancar una idea', start: 'ChatGPT', why: 'Punto de entrada versátil cuando todavía no sabes que herramienta especializada necesitas.', href: '/herramientas/chatgpt/', next: 'Si el texto es largo o delicado, compara con Claude.' },
+  { task: 'Escribir, resumir o arrancar una idea', start: 'ChatGPT', why: 'Punto de entrada versátil cuando todavía no sabes qué herramienta especializada necesitas.', href: '/herramientas/chatgpt/', next: 'Si el texto es largo o delicado, compara con Claude.' },
   { task: 'Pulir documentos, emails o tono profesional', start: 'Claude', why: 'Encaja cuando la calidad depende de matiz, contexto largo y escritura cuidada.', href: '/blog/claude-ia-que-es-gratis/', next: 'Usa ChatGPT vs Claude si dudas entre ambos.' },
   { task: 'Investigar un tema desde cero', start: 'Perplexity', why: 'Ayuda a descubrir fuentes, contexto y términos relevantes antes de profundizar.', href: '/herramientas/perplexity/', next: 'Pasa las fuentes buenas a NotebookLM para trabajarlas.' },
   { task: 'Estudiar o trabajar con fuentes propias', start: 'NotebookLM', why: 'Funciona mejor cuando ya tienes PDFs, notas, webs o vídeos que quieres entender.', href: '/herramientas/notebooklm/', next: 'Usa NotebookLM vs Perplexity si dudas entre buscar o analizar.' },
   { task: 'Crear una presentación desde una idea', start: 'Gamma', why: 'Convierte esquemas, notas y prompts en un primer deck o documento visual.', href: '/herramientas/gamma/', next: 'Pulir marca y formatos puede ser mejor en Canva AI.' },
-  { task: 'Crear piezas visuales para marca o redes', start: 'Canva AI', why: 'Encaja con plantillas, formatos, brand kits y materiales visuales recurrentes.', href: '/herramientas/canva-ai/', next: 'Usa Gamma vs Canva AI si dudas entre estructura o diseno.' },
+  { task: 'Crear piezas visuales para marca o redes', start: 'Canva AI', why: 'Encaja con plantillas, formatos, brand kits y materiales visuales recurrentes.', href: '/herramientas/canva-ai/', next: 'Usa Gamma vs Canva AI si dudas entre estructura o diseño.' },
   { task: 'Generar locuciones, doblaje o voz IA', start: 'ElevenLabs', why: 'Opción fuerte para voz publicable, con cuidado extra en permisos y uso comercial.', href: '/herramientas/elevenlabs/', next: 'Mira alternativas si priorizas API, latencia o clonación segura.' },
   { task: 'Trabajar con código desde terminal', start: 'Qwen Code', why: 'Tiene sentido si ya trabajas con repositorios, git, tests y tareas técnicas supervisadas.', href: '/herramientas/qwen-code/', next: 'No lo uses sin revisar diff, permisos y cambios de seguridad.' },
   { task: 'Comparar modelos o probar bajo coste', start: 'DeepSeek', why: 'Sirve como segunda opinión y alternativa de coste bajo, sobre todo para código y razonamiento.', href: '/herramientas/deepseek/', next: 'Evitalo con datos sensibles si no has revisado privacidad.' },
@@ -78,7 +78,7 @@ const gpt56Prices = [
         <p class="mb-4 inline-flex rounded-lg border border-brand-500/30 bg-brand-500/10 px-3 py-1 text-xs font-semibold text-brand-300">Recurso Decodifica</p>
         <h1 class="font-display text-4xl font-bold leading-tight sm:text-5xl">Mapa Decodifica: que IA usar según tu tarea</h1>
         <p class="mt-5 max-w-3xl text-lg leading-8 text-dark-200">
-          No necesitas probar veinte herramientas. Necesitas saber cual abrir primero, que riesgo revisar y cuando cambiar de herramienta.
+          No necesitas probar veinte herramientas. Necesitas saber cuál abrir primero, qué riesgo revisar y cuándo cambiar de herramienta.
         </p>
         <p class="mt-3 max-w-3xl text-sm leading-6 text-dark-300">
           Si prefieres una vista visual por fases, abre el <a href="/recursos/mapas-ia/" class="font-semibold text-brand-300 hover:text-brand-200">archivo de Mapas IA seleccionados</a>.
@@ -133,7 +133,7 @@ const gpt56Prices = [
           <p class="text-sm font-semibold text-brand-300">De gratis a pago</p>
           <h2 class="mt-2 font-display text-3xl font-bold">Paga por un límite repetido, no por curiosidad</h2>
           <p class="mt-4 text-sm leading-6 text-dark-200">
-            El plan gratuito sirve para comprobar si una herramienta resuelve tu tarea. No basta con abrirla una vez: repite el mismo trabajo con material real no sensible y anota donde se interrumpe.
+            El plan gratuito sirve para comprobar si una herramienta resuelve tu tarea. No basta con abrirla una vez: repite el mismo trabajo con material real no sensible y anota dónde se interrumpe.
           </p>
         </div>
         <ol class="grid gap-4 sm:grid-cols-3">
@@ -219,7 +219,7 @@ const gpt56Prices = [
 
       <div class="mt-6 grid gap-4 md:grid-cols-3">
         <div class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">API.</strong> Calcula entrada y salida, pero registra también reintentos y tiempo de corrección.</div>
-        <div class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">Suscripción.</strong> Mira cuantos créditos consume una tarea terminada, no conviertas la tarifa API en una cuota mensual imaginaria.</div>
+        <div class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">Suscripción.</strong> Mira cuántos créditos consume una tarea terminada, no conviertas la tarifa API en una cuota mensual imaginaria.</div>
         <div class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><strong class="text-white">Decisión.</strong> Empieza por el nivel más barato que cumpla tu criterio y sube solo cuando mejore el resultado o reduzca correcciones.</div>
       </div>
     </section>

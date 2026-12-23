@@ -84,10 +84,10 @@ const coreTools: Tool[] = [
     ],
     hasDetailPage: true,
     detail: {
-      verdict: 'ChatGPT es la opción más versátil para empezar: sirve para escribir, razonar, resumir, programar y convertir ideas sueltas en borradores. Su valor esta en la amplitud, no en ser siempre la mejor herramienta especializada.',
+      verdict: 'ChatGPT es la opción más versátil para empezar: sirve para escribir, razonar, resumir, programar y convertir ideas sueltas en borradores. Su valor está en la amplitud, no en ser siempre la mejor herramienta especializada.',
       idealFor: [
         'Primer borrador de emails, artículos, guiones, planes o documentos.',
-        'Análisis rápido de una decisión cuando aun no sabes que herramienta concreta usar.',
+        'Análisis rápido de una decisión cuando aún no sabes qué herramienta concreta usar.',
         'Ayuda con código, depuración y explicación de errores.',
         'Reformular información en formatos útiles: tabla, lista, resumen ejecutivo o checklist.',
       ],
@@ -152,7 +152,7 @@ const coreTools: Tool[] = [
         'Subir información sensible sin revisar plan, privacidad y retención.',
       ],
       workflow: [
-        'Empieza dando rol, objetivo, publico y criterio de calidad.',
+        'Empieza dando rol, objetivo, público y criterio de calidad.',
         'Incluye ejemplos de tono o una versión anterior que quieras mejorar.',
         'Pide primero estructura y luego redacción final.',
         'Guarda las mejores instrucciones como plantilla reutilizable.',
@@ -215,7 +215,7 @@ const coreTools: Tool[] = [
       ],
       privacyNotes: [
         'La privacidad depende de la cuenta, configuración y tipo de material subido.',
-        'Anonimiza documentos cuando el valor esta en el contenido y no en los datos personales.',
+        'Anonimiza documentos cuando el valor está en el contenido y no en los datos personales.',
       ],
       priceNotes: [
         'Sin plan de pago: hasta 100 cuadernos y 50 fuentes por cuaderno; el uso se renueva cada 5 horas hasta un límite semanal (ayuda de Google, consultada en noviembre de 2026).',
@@ -239,7 +239,7 @@ const coreTools: Tool[] = [
     price: 'Freemium',
     privacy: 'Baja',
     difficulty: 'Baja',
-    bestFor: 'Cuando necesitas contexto rápido, fuentes y una primera comparación antes de decidir que leer a fondo.',
+    bestFor: 'Cuando necesitas contexto rápido, fuentes y una primera comparación antes de decidir qué leer a fondo.',
     avoidIf: 'Vas a aceptar la respuesta sin abrir fuentes o necesitas una verificación legal, médica o financiera.',
     tags: ['búsqueda', 'fuentes', 'comparación', 'contexto'],
     officialUrl: 'https://www.perplexity.ai/pro',
@@ -253,7 +253,7 @@ const coreTools: Tool[] = [
     ],
     hasDetailPage: true,
     detail: {
-      verdict: 'Perplexity es útil cuando necesitas orientarte rápido, encontrar fuentes y decidir que merece una lectura más seria. No sustituye la verificación: su valor esta en acelerar la primera fase de investigación.',
+      verdict: 'Perplexity es útil cuando necesitas orientarte rápido, encontrar fuentes y decidir qué merece una lectura más seria. No sustituye la verificación: su valor está en acelerar la primera fase de investigación.',
       idealFor: [
         'Explorar un tema nuevo y sacar fuentes iniciales.',
         'Comparar puntos de vista antes de escribir un artículo, guion o informe.',
@@ -273,7 +273,7 @@ const coreTools: Tool[] = [
       ],
       privacyNotes: [
         'Funciona como buscador con IA: evita introducir datos privados si la tarea puede resolverse con información publica.',
-        'Para investigación sensible, separa búsqueda de contexto publico y análisis de documentos internos.',
+        'Para investigación sensible, separa búsqueda de contexto público y análisis de documentos internos.',
       ],
       priceNotes: [
         'Tiene plan gratuito y planes Pro/Max para uso más intensivo.',
@@ -315,7 +315,7 @@ const coreTools: Tool[] = [
         'Preparar una presentación inicial para ordenar una propuesta.',
         'Transformar notas en una estructura visual que puedas revisar.',
         'Crear documentos, páginas o decks internos sin empezar desde cero.',
-        'Probar varios enfoques de una misma idea antes de disenar a mano.',
+        'Probar varios enfoques de una misma idea antes de diseñar a mano.',
       ],
       notFor: [
         'Presentaciones finales con identidad visual muy estricta.',
@@ -323,7 +323,7 @@ const coreTools: Tool[] = [
         'Decks donde cada gráfico, dato y estilo debe estar auditado manualmente.',
       ],
       workflow: [
-        'Escribe primero el objetivo, publico y decisión que quieres provocar.',
+        'Escribe primero el objetivo, público y decisión que quieres provocar.',
         'Pide un esquema antes de generar el deck completo.',
         'Edita titulares y orden de ideas antes de tocar colores o imágenes.',
         'Exporta y revisa manualmente datos, claims y consistencia visual.',
@@ -345,13 +345,13 @@ const coreTools: Tool[] = [
   {
     slug: 'canva-ai',
     name: 'Canva AI',
-    summary: 'Suite visual con funciones de IA para crear piezas graficas, editar disenos y producir materiales de comunicación.',
+    summary: 'Suite visual con funciones de IA para crear piezas gráficas, editar diseños y producir materiales de comunicación.',
     metaDescription: 'Ficha de Canva AI para crear y editar piezas visuales con funciones de inteligencia artificial.',
     useCase: 'Diseno',
     price: 'Freemium',
     privacy: 'Media',
     difficulty: 'Baja',
-    bestFor: 'Cuando necesitas publicar una pieza visual decente sin abrir una herramienta profesional de diseno.',
+    bestFor: 'Cuando necesitas publicar una pieza visual decente sin abrir una herramienta profesional de diseño.',
     avoidIf: 'Necesitas control fino de marca, trazabilidad completa o archivos de producción complejos.',
     tags: ['diseno', 'redes', 'presentaciones', 'marca'],
     officialUrl: 'https://www.canva.com/en/pricing/',
@@ -365,11 +365,11 @@ const coreTools: Tool[] = [
     ],
     hasDetailPage: true,
     detail: {
-      verdict: 'Canva AI encaja cuando necesitas producir piezas visuales publicables con rapidez: posts, presentaciones, banners, miniaturas sencillas o materiales de marca. No sustituye a un sistema de diseno profesional cuando el control fino importa.',
+      verdict: 'Canva AI encaja cuando necesitas producir piezas visuales publicables con rapidez: posts, presentaciones, banners, miniaturas sencillas o materiales de marca. No sustituye a un sistema de diseño profesional cuando el control fino importa.',
       idealFor: [
         'Crear piezas de redes, presentaciones y materiales simples de comunicación.',
         'Probar variantes visuales antes de encargar o construir una versión final.',
-        'Editar disenos existentes con ayuda de IA sin entrar en herramientas complejas.',
+        'Editar diseños existentes con ayuda de IA sin entrar en herramientas complejas.',
         'Trabajar con plantillas, marca y formatos frecuentes de marketing.',
       ],
       notFor: [
@@ -391,7 +391,7 @@ const coreTools: Tool[] = [
         'Canva mantiene plan gratuito y planes de pago para funciones Pro, Business o Enterprise.',
         'Las funciones de IA usan allowances o límites según plan; confirma el plan actual antes de depender de volumen.',
       ],
-      alternatives: ['Gamma para decks generados desde texto', 'Adobe Express para piezas visuales rápidas', 'Figma para diseno colaborativo con más control'],
+      alternatives: ['Gamma para decks generados desde texto', 'Adobe Express para piezas visuales rápidas', 'Figma para diseño colaborativo con más control'],
       sources: [
         { label: 'Precios oficiales de Canva', href: 'https://www.canva.com/en/pricing/' },
         { label: 'Canva Business', href: 'https://www.canva.com/newsroom/news/introducing-canva-business/' },
@@ -433,7 +433,7 @@ const coreTools: Tool[] = [
         'Producciones masivas sin calcular créditos, coste por minuto y revisión humana.',
       ],
       workflow: [
-        'Define primero el uso: prueba interna, vídeo publico, doblaje o API.',
+        'Define primero el uso: prueba interna, vídeo público, doblaje o API.',
         'Elige una voz con permisos adecuados y guarda el criterio de selección.',
         'Genera una muestra corta y revisa naturalidad, ritmo y pronunciación.',
         'Antes de escalar, calcula créditos, derechos y proceso de aprobación.',

@@ -1,0 +1,23 @@
+{
+  "tipo": "resumen",
+  "titulo": "¿Dónde acaban tus datos con cada IA?",
+  "filas": [
+    [
+      "DeepSeek",
+      "República Popular China"
+    ],
+    [
+      "Qwen",
+      "Singapur"
+    ],
+    [
+      "Kimi",
+      "Pueden salir de tu país; no dice adónde"
+    ],
+    [
+      "Z.ai (GLM)",
+      "Los trata, por lo general, en Singapur"
+    ]
+  ],
+  "pie": "Según sus políticas (DeepSeek y Kimi: 12-11-2026; Qwen y Z.ai: octubre de 2026)"
+}

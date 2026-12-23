@@ -1,0 +1,23 @@
+{
+  "tipo": "resumen",
+  "titulo": "Qué pasó con Claude Fable 5",
+  "filas": [
+    [
+      "12 de junio de 2026",
+      "Anthropic suspende el acceso a Fable 5 para todos los usuarios tras una directiva de control de exportaciones del Gobierno de EE. UU."
+    ],
+    [
+      "30 de junio de 2026",
+      "Anthropic anuncia que se han levantado esos controles"
+    ],
+    [
+      "1 de julio de 2026",
+      "Fable 5 vuelve en Claude Platform, Claude.ai, Claude Code y Claude Cowork"
+    ],
+    [
+      "Al volver",
+      "Un clasificador bloquea la técnica de jailbreak; las peticiones bloqueadas pasan a Claude Opus 4.8"
+    ]
+  ],
+  "pie": "Fuente: comunicados oficiales de Anthropic (consultados en octubre de 2026)"
+}

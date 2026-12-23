@@ -1,0 +1,31 @@
+{
+  "tipo": "resumen",
+  "titulo": "Odysseus: local no significa aislado",
+  "filas": [
+    [
+      "Motor",
+      "Una API externa procesa la petición fuera de tu equipo"
+    ],
+    [
+      "Autenticación",
+      "Activada por defecto; no expongas el servicio a internet"
+    ],
+    [
+      "Red",
+      "Docker publica en 127.0.0.1; abrirlo a la LAN es decisión tuya"
+    ],
+    [
+      "Socket de Docker",
+      "Acceso de alta confianza: no lo montes sin necesidad"
+    ],
+    [
+      "Secretos y datos",
+      "Fuera del repositorio; revisa conectores, logs y retención"
+    ],
+    [
+      "Actualizaciones",
+      "main es la rama más curada; dev recibe cambios primero"
+    ]
+  ],
+  "pie": "Fuente: documentación oficial de Odysseus en GitHub (consultada en julio de 2026)"
+}

@@ -1,0 +1,13 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo medir si el panel ahorra tiempo",
+  "pasos": [
+    "Elige una tarea que ya forme parte de tu edición",
+    "Guarda una copia del proyecto y define el resultado aceptable",
+    "Hazla con tu método habitual y anota el tiempo total",
+    "Repite desde el mismo punto con el panel de Higgsfield",
+    "Suma generación, espera, correcciones, reintentos y revisión",
+    "Compara calidad, tiempo y número de pasos"
+  ],
+  "pie": "Método de Decodifica; repítelo con tres clips distintos"
+}

@@ -34,7 +34,7 @@ const parejas: [string, string][] = [
     <h1>La IA, explicada fácil.</h1>
     <PalabraFacil parejas={parejas} />
     <a class="cta-primary" href="#lo-ultimo">Ver las guías</a>
-    <img class="foto" src="/img/apps/gemini.webp" width="580" height="1199" alt="Gemini en el móvil: ¿Cada cuánto tengo que regar esta planta?" fetchpriority="high" />
+    <picture><source type="image/avif" srcset="/img/apps/gemini-movil.avif 510w, /img/apps/gemini.avif 580w" sizes="290px" /><img class="foto" src="/img/apps/gemini.webp" width="580" height="1199" alt="Gemini en el móvil: ¿Cada cuánto tengo que regar esta planta?" fetchpriority="high" /></picture>
   </header>
 
   <div class="grid-losas">
@@ -42,7 +42,7 @@ const parejas: [string, string][] = [
       <h2 class="v">Quita la IA de WhatsApp.</h2>
       <p class="sub v">Qué se puede apagar de verdad y qué no.</p>
       <a class="link v" href="/blog/como-quitar-la-ia/" data-track="home_tile_click" data-track-label="como-quitar-la-ia">Leer la guía</a>
-      <img class="pantalla v" src="/img/apps/whatsapp.webp" width="528" height="810" alt="Lista de chats de WhatsApp" loading="lazy" decoding="async" />
+      <picture><source type="image/avif" srcset="/img/apps/whatsapp.avif" /><img class="pantalla v" src="/img/apps/whatsapp.webp" width="528" height="810" alt="Lista de chats de WhatsApp" loading="lazy" decoding="async" /></picture>
     </section>
 
     <section class="losa">
@@ -50,8 +50,8 @@ const parejas: [string, string][] = [
       <p class="sub v">Cuál te conviene según lo que quieras hacer.</p>
       <a class="link v" href="/blog/claude-o-gemini/" data-track="home_tile_click" data-track-label="claude-o-gemini">Comparar</a>
       <div class="par v">
-        <figure><img src="/img/apps/claude.webp" width="480" height="680" alt="La aplicación de Claude, en inglés" loading="lazy" decoding="async" /><figcaption>Claude</figcaption></figure>
-        <figure><img src="/img/apps/gemini-chat.webp" width="480" height="680" alt="La aplicación de Gemini" loading="lazy" decoding="async" /><figcaption>Gemini</figcaption></figure>
+        <figure><picture><source type="image/avif" srcset="/img/apps/claude.avif" /><img src="/img/apps/claude.webp" width="480" height="680" alt="La aplicación de Claude, en inglés" loading="lazy" decoding="async" /></picture><figcaption>Claude</figcaption></figure>
+        <figure><picture><source type="image/avif" srcset="/img/apps/gemini-chat.avif" /><img src="/img/apps/gemini-chat.webp" width="480" height="680" alt="La aplicación de Gemini" loading="lazy" decoding="async" /></picture><figcaption>Gemini</figcaption></figure>
       </div>
     </section>
 
@@ -85,7 +85,7 @@ const parejas: [string, string][] = [
       <h2 class="v">IA sin internet.</h2>
       <p class="sub v">En tu propio móvil, sin que nada salga de él.</p>
       <a class="link v" href="/blog/ia-movil-sin-internet/" data-track="home_tile_click" data-track-label="ia-movil-sin-internet">Cómo se hace</a>
-      <img class="pantalla v" src="/img/apps/locally-ai.webp" width="528" height="789" alt="Locally AI, una aplicación que funciona sin internet: le enseñan una foto y preguntan «¿Qué me puedes decir sobre este edificio?»" loading="lazy" decoding="async" />
+      <picture><source type="image/avif" srcset="/img/apps/locally-ai.avif" /><img class="pantalla v" src="/img/apps/locally-ai.webp" width="528" height="789" alt="Locally AI, una aplicación que funciona sin internet: le enseñan una foto y preguntan «¿Qué me puedes decir sobre este edificio?»" loading="lazy" decoding="async" /></picture>
     </section>
   </div>
   <p class="nota-pantallas">Pantallas de las fichas oficiales de Gemini, WhatsApp, Claude y Locally AI en la App Store.</p>
@@ -204,6 +204,7 @@ const parejas: [string, string][] = [
 <style is:global>
   .hero { display: flex; flex-direction: column; align-items: center; padding: 44px 22px 0; text-align: center; }
   .hero h1 { font-size: clamp(40px, 11vw, 64px); }
+  :is(.hero, .losa) picture { display: contents; }
   .foto { width: 290px; margin: 40px auto 0; }
 
   .grid-losas { display: grid; gap: 12px; max-width: 1480px; margin: 44px auto 0; padding: 0 12px; }

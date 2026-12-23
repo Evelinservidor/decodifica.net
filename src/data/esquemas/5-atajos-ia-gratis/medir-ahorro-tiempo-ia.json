@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Cómo saber si un atajo de IA ahorra tiempo de verdad",
+  "pasos": [
+    [
+      "Usa una tarea que ya ibas a hacer",
+      "Ejecuta el mismo prompt en dos herramientas"
+    ],
+    [
+      "Cronometra el flujo completo",
+      "Incluida la revisión: si corriges diez minutos, el ahorro no es real"
+    ],
+    [
+      "Cuenta los errores",
+      "Datos que has tenido que corregir"
+    ],
+    [
+      "Mira si es repetible",
+      "Facilidad para repetir el proceso la semana siguiente"
+    ],
+    [
+      "Quédate con la que menos corrijas",
+      "La que siga mejor el formato y cite fuentes utilizables"
+    ]
+  ],
+  "pie": "Criterios de este artículo de Decodifica"
+}

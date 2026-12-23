@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Apagar Gemini en Gmail (ordenador)",
+  "pasos": [
+    [
+      "Configuración",
+      "Arriba a la derecha, la rueda › Ver todos los ajustes"
+    ],
+    [
+      "Pestaña General",
+      "Baja hasta «Funciones inteligentes de Google Workspace»"
+    ],
+    [
+      "Gestionar ajustes",
+      "Desactiva «en Google Workspace» y, si quieres, «en otros productos de Google»"
+    ],
+    [
+      "Guardar",
+      "Botón abajo a la derecha"
+    ]
+  ],
+  "pie": "Según la ayuda de Gmail (support.google.com/mail/answer/15604322), consultada el 23-11-2026"
+}

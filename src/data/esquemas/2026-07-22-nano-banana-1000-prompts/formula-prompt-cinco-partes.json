@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Las cinco piezas de un prompt de imagen",
+  "pasos": [
+    [
+      "Estilo",
+      "Fotografía, ilustración, acuarela; realista, retro o abstracto"
+    ],
+    [
+      "Sujeto",
+      "Quién o qué aparece y cómo es"
+    ],
+    [
+      "Escenario",
+      "Dónde está: lugar, época, ambiente"
+    ],
+    [
+      "Acción",
+      "Qué está pasando en la imagen"
+    ],
+    [
+      "Composición",
+      "Encuadre, plano y formato: 1:1, 4:3 o 9:16"
+    ]
+  ],
+  "pie": "Según la guía oficial de prompts de Nano Banana (Google DeepMind, consultada el 2 de noviembre de 2026)"
+}

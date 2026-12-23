@@ -1,0 +1,31 @@
+{
+  "tipo": "pasos",
+  "titulo": "Tu primera presentación con el agente de Gamma",
+  "pasos": [
+    [
+      "Describe lo que quieres",
+      "Audiencia, tono, número de diapositivas; puedes pegar notas o adjuntar archivos"
+    ],
+    [
+      "Elige el modo",
+      "Plan (por defecto), Express o Research (solo Pro o superior)"
+    ],
+    [
+      "Contesta las preguntas",
+      "Objetivo, público y lo que importa; o «Decide for me»"
+    ],
+    [
+      "Aprueba el plan",
+      "Historia, estilo y aspecto: no construye hasta que lo apruebas"
+    ],
+    [
+      "Deja que la construya",
+      "Plan gratis: hasta 10 diapositivas por generación"
+    ],
+    [
+      "Pide los cambios en el chat",
+      "Y exporta a PDF, PNG, PowerPoint o Google Slides"
+    ]
+  ],
+  "pie": "Según la ayuda oficial de Gamma (consultada en noviembre de 2026)"
+}

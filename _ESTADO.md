@@ -16,8 +16,9 @@ Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente ori
   el 23-12, llevada a todas las páginas. Cómo es y dónde se cambia: `docs/rediseno/README.md`.
 - No cambian direcciones, títulos, descripciones, datos estructurados ni textos de los artículos. La portada sí tiene los
   textos de la muestra. Página de error propia: `src/pages/404.astro`.
-- Pendiente: los esquemas de dentro de los artículos (`scripts/imagenes/esquema.py`) y las portadas para redes siguen con los
-  colores de antes.
+- Los esquemas de los artículos y las imágenes para compartir ya llevan el diseño nuevo. Un esquema nuevo se hace igual que
+  antes, con `scripts/imagenes/esquema.py`: guarda también sus datos en `src/data/esquemas/` y la página lo escribe como texto.
+- En `src/data/portadas.json` ya no hay campo `fondo` (todas las imágenes llevan el mismo fondo claro).
 
 ## 07-12-2026
 

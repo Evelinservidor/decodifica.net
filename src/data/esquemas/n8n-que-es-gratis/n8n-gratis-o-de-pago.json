@@ -1,0 +1,30 @@
+{
+  "tipo": "comparativa",
+  "titulo": "¿n8n es gratis? Depende de dónde se ejecute",
+  "columnas": [
+    {
+      "nombre": "Instalado por ti (Community)",
+      "precio": "Gratis",
+      "puntos": [
+        "✓ Sin límite de tiempo",
+        "✓ Casi todas las funciones",
+        "✓ Registro gratis: carpetas, depuración en el editor y datos de ejecución personalizados",
+        "✗ Sin proyectos, SSO, entornos ni control de versiones con Git",
+        "✗ Instalar, mantener y proteger el servidor corre de tu cuenta"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Alojado por n8n (n8n Cloud)",
+      "precio": "Desde 20 €/mes (pago anual)",
+      "puntos": [
+        "✓ Prueba de 14 días sin tarjeta (1.000 ejecuciones)",
+        "✓ Nada que instalar",
+        "✓ Usuarios y flujos ilimitados en todos los planes",
+        "✓ Starter: 2.500 ejecuciones al mes; Pro (50 €/mes): 10.000",
+        "✗ Pagas por ejecuciones: cada flujo completo cuenta como una"
+      ]
+    }
+  ],
+  "pie": "Fuente: página de precios y documentación oficial de n8n (consultadas en octubre de 2026)"
+}

@@ -2,11 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Inter (licencia OFL, public/fonts/OFL.txt), servida desde la propia web: un solo archivo de 40 KB para todos los pesos. */
+/* Inter (licencia OFL, public/fonts/OFL.txt), servida desde la propia web: un solo archivo de 26 KB para todos los pesos. */
 @font-face {
   font-family: 'Inter';
   src: url('/fonts/inter-variable.woff2') format('woff2');
-  font-weight: 400 650;
+  font-weight: 400 600;
   font-style: normal;
   font-display: swap;
 }

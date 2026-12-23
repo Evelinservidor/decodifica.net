@@ -2,7 +2,7 @@
 """Pantallas oficiales de las aplicaciones (portada de la web).
 
 Baja las imágenes de la ficha oficial de cada app en la App Store, recorta la pantalla y la guarda
-comprimida (WebP) en public/img/apps/. No se retoca lo que se ve: solo se recorta y se redondea.
+comprimida (AVIF, y WebP para navegadores antiguos) en public/img/apps/. No se retoca lo que se ve: solo se recorta y se redondea.
 De dónde sale cada una: scripts/imagenes/pantallas/FUENTES.md
 
     python3 scripts/imagenes/pantallas.py            # todas
@@ -26,6 +26,7 @@ PANTALLAS = {
         "recorte": (132, 480, 1156, 2596),
         "formas": [(132, 480, 1109, 2595, 150), (900, 1660, 1153, 1920, 130)],
         "ancho": 580,
+        "movil": 510,  # la que se ve al abrir la portada: una versión justa para móviles normales
     },
     "whatsapp": {
         "origen": "PurpleSource211/v4/2a/88/22/2a8822f1-eb05-5468-14f8-49ad567ecaaf/6.9__Display_1-es_LA.png",
@@ -69,10 +70,16 @@ def main() -> None:
                 ImageDraw.Draw(mascara).rounded_rectangle((x0, y0, x1, y1), radio, fill=255)
             img.putalpha(mascara)
         img = img.crop(p["recorte"])
-        img = img.resize((p["ancho"], round(img.height * p["ancho"] / img.width)), Image.LANCZOS)
-        destino = SALIDA / f"{nombre}.webp"
-        img.save(destino, "WEBP", quality=74, method=6)
-        print(f"{destino.name}: {img.width}x{img.height}, {destino.stat().st_size // 1024} KB")
+        for ancho, sufijo in ((p["ancho"], ""), (p.get("movil"), "-movil")):
+            if not ancho:
+                continue
+            chica = img.resize((ancho, round(img.height * ancho / img.width)), Image.LANCZOS)
+            for formato, opciones in (("avif", {"quality": 42, "speed": 2}), ("webp", {"quality": 74, "method": 6})):
+                if sufijo and formato == "webp":
+                    continue
+                destino = SALIDA / f"{nombre}{sufijo}.{formato}"
+                chica.save(destino, **opciones)
+                print(f"{destino.name}: {chica.width}x{chica.height}, {destino.stat().st_size / 1024:.0f} KB")
 
 
 if __name__ == "__main__":

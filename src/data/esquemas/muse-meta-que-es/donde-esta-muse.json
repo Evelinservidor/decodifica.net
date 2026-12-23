@@ -1,0 +1,35 @@
+{
+  "tipo": "resumen",
+  "titulo": "Dónde está Muse (10-12-2026)",
+  "filas": [
+    [
+      "Estados Unidos",
+      "Desde el 8-9-2026"
+    ],
+    [
+      "México",
+      "Desde el 5-11-2026, en español; el primer país de Latinoamérica"
+    ],
+    [
+      "Reino Unido",
+      "Desde el 23-11-2026"
+    ],
+    [
+      "Unión Europea y España",
+      "Desde el 7-12-2026"
+    ],
+    [
+      "Resto de Latinoamérica",
+      "Sin anuncio oficial de Meta"
+    ],
+    [
+      "Edad mínima",
+      "18 años (o más, si la ley de tu país lo pide)"
+    ],
+    [
+      "Dónde se usa",
+      "App para iPhone y Android, muse.ai y WhatsApp"
+    ]
+  ],
+  "pie": "Fuente: anuncios oficiales de Meta en about.fb.com y condiciones de muse.ai"
+}

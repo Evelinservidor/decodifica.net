@@ -1,0 +1,28 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Claude Design: gratis o de pago",
+  "columnas": [
+    {
+      "nombre": "Plan gratis (Free)",
+      "precio": "0 $",
+      "puntos": [
+        "✓ Crear y retocar diseños",
+        "✓ Descargar en PDF, PowerPoint o HTML",
+        "✗ Compartir el diseño con un enlace",
+        "✗ Guardar tu marca (sistema de diseño)"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Desde Pro",
+      "precio": "20 $ al mes*",
+      "puntos": [
+        "✓ Crear y retocar diseños",
+        "✓ Descargar en PDF, PowerPoint o HTML",
+        "✓ Compartir el diseño con un enlace",
+        "✓ Guardar tu marca (en beta)"
+      ]
+    }
+  ],
+  "pie": "* Precio en EE. UU., sin impuestos; varía según la región. Fuente: ayuda y precios de Claude (22-12-2026)"
+}

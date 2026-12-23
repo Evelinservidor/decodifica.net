@@ -1,0 +1,27 @@
+{
+  "tipo": "pasos",
+  "titulo": "Quitar Gemini del móvil, en orden",
+  "pasos": [
+    [
+      "Borra el historial",
+      "App Gemini › Menú › tu foto › Historial de Gemini › Eliminar"
+    ],
+    [
+      "Apaga «Hey Google»",
+      "App Gemini › Menú › tu foto › Ajustes › Hablar con Gemini con solo usar la voz"
+    ],
+    [
+      "Cambia el asistente",
+      "Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de asistente digital › Ninguna"
+    ],
+    [
+      "Cambia el botón de encendido",
+      "La ruta depende de la marca del móvil"
+    ],
+    [
+      "Desinstala la app",
+      "Al final: borrarla antes no la quita como asistente"
+    ]
+  ],
+  "pie": "Orden de Decodifica; pasos según la ayuda de Google (21-12-2026)"
+}

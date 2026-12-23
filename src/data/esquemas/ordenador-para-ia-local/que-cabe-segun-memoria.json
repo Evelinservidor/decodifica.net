@@ -1,0 +1,35 @@
+{
+  "tipo": "resumen",
+  "titulo": "Qué IA cabe en tu ordenador",
+  "filas": [
+    [
+      "8 GB de RAM",
+      "Qwen 3.5 4B"
+    ],
+    [
+      "16 GB de RAM",
+      "Gemma 4 12B, Qwen 3.5 9B"
+    ],
+    [
+      "24 GB de RAM",
+      "gpt-oss 20B, Gemma 4 31B, Qwen 3.5 27B"
+    ],
+    [
+      "32 GB de RAM",
+      "Qwen 3.5 35B, Gemma 4 31B, Qwen 4 (en LM Studio)"
+    ],
+    [
+      "Gráfica de 8 GB",
+      "Gemma 4 E4B; Qwen 3.5 9B, muy justo"
+    ],
+    [
+      "Gráfica de 16 GB",
+      "gpt-oss 20B, Gemma 4 12B"
+    ],
+    [
+      "Mac con chip M",
+      "Mira la fila de RAM: su memoria es una sola"
+    ]
+  ],
+  "pie": "Cifras de LM Studio y Ollama, 22-12-2026"
+}
