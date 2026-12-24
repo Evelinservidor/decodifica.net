@@ -5,7 +5,7 @@
     {
       "nombre": "Se puede",
       "puntos": [
-        "✓ Usarlo en España y México (llega poco a poco)",
+        "✓ Usarlo en España y México",
         "✓ Hablarle en español con «Hey Google»",
         "✓ Desactivar «Hey Google» en el móvil",
         "✓ Elegir otro asistente o ninguno en el móvil"
@@ -20,5 +20,5 @@
       ]
     }
   ],
-  "pie": "Ayuda de Gemini y de Android Auto (consultada el 30-11-2026)"
+  "pie": "Ayuda de Gemini y de Android Auto (consultada el 24-12-2026)"
 }
