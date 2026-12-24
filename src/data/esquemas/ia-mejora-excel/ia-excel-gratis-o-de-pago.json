@@ -3,25 +3,29 @@
   "titulo": "¿Qué IA para hojas de cálculo tiene plan gratis?",
   "filas": [
     [
-      "Copilot en Excel",
-      "No: Microsoft 365 Personal, Family o Premium, o plan de empresa compatible"
-    ],
-    [
-      "Gemini en Sheets",
-      "No: plan de Google Workspace o Google AI que lo incluya"
-    ],
-    [
       "ChatGPT para Excel",
-      "Sí: uso limitado en los planes Free y Go de ChatGPT"
+      "Sí: uso limitado con la cuenta gratis de ChatGPT"
     ],
     [
       "Quadratic",
       "Sí: plan Personal con IA limitada"
     ],
     [
+      "Copilot en Excel",
+      "No: Microsoft 365 Personal, Familia o Premium, o plan de empresa compatible"
+    ],
+    [
+      "Gemini en Sheets",
+      "No: Google AI Pro o Ultra, o Google Workspace desde Business Standard"
+    ],
+    [
+      "Claude para Excel",
+      "No: desde el plan Pro. Claude Sheets sí es gratis"
+    ],
+    [
       "Equals",
       "No: desde 24.000 dólares al año"
     ]
   ],
-  "pie": "Webs oficiales de cada herramienta, consultadas el 20 de octubre de 2026"
+  "pie": "Webs oficiales de cada herramienta, consultadas el 24 de diciembre de 2026"
 }
