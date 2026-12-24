@@ -3,16 +3,16 @@
   "titulo": "Tu primera columna de fórmulas con Copilot en Excel",
   "pasos": [
     [
-      "Haz una copia de la hoja",
+      "Trabaja sobre una copia",
       "En modo Editar, Copilot cambia el libro directamente"
     ],
     [
-      "Abre Copilot",
-      "Icono de Copilot, abajo a la derecha de Excel"
+      "Ordena los datos",
+      "Nombres claros en la primera fila"
     ],
     [
-      "Elige el modo",
-      "Editar, Planificar o Solo chat"
+      "Abre Copilot y elige el modo",
+      "Icono abajo a la derecha; Editar, Planificar o Solo chat"
     ],
     [
       "Pide la columna",
@@ -21,7 +21,11 @@
     [
       "Revisa la fórmula",
       "Comprueba unas filas a mano antes de fiarte"
+    ],
+    [
+      "Corrige o deshaz",
+      "Pide el cambio en el mismo panel"
     ]
   ],
-  "pie": "Según la ayuda oficial de Microsoft (consultada el 20 de octubre de 2026)"
+  "pie": "El panel, los modos y el ejemplo, según la ayuda de Microsoft (24 de diciembre de 2026); el orden y las comprobaciones, consejo de Decodifica"
 }

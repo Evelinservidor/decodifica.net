@@ -1,0 +1,28 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Claude con Excel: qué es gratis y qué no",
+  "columnas": [
+    {
+      "nombre": "Claude Sheets",
+      "precio": "Gratis, en todos los planes",
+      "puntos": [
+        "✓ Hoja de cálculo dentro del chat",
+        "✓ Importa tu Excel y lo exporta en .xlsx",
+        "✓ Escribe fórmulas y corrige errores",
+        "✗ Sin macros, VBA ni Power Query"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Claude para Excel",
+      "precio": "Desde Pro, 20 $ al mes",
+      "puntos": [
+        "✓ Trabaja dentro de tu libro de Excel",
+        "✓ Excel para la web, Windows y Mac",
+        "✗ No va en Excel 2016 ni 2019, iPad ni Android",
+        "✗ Sin macros ni VBA"
+      ]
+    }
+  ],
+  "pie": "Según la documentación y los precios de Claude, consultados el 24 de diciembre de 2026"
+}
