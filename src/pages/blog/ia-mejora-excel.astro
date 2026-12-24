@@ -7,7 +7,7 @@ import Caja from '../../components/Caja.astro';
 import ReviewMethodology from '../../components/ReviewMethodology.astro';
 
 const title = "IA para Excel gratis: qué opciones hay y cuál elegir";
-const description = "ChatGPT para Excel y Quadratic tienen plan gratis; Copilot, Gemini en Sheets y Claude piden pago. Cuál te encaja, sus precios y tu primera fórmula con IA.";
+const description = "ChatGPT para Excel y Quadratic tienen plan gratis; Copilot, Gemini en Sheets y Claude para Excel piden pago. Cuál te encaja, sus precios y tu primera fórmula con IA.";
 const pubDate = "2026-06-23";
 const modifiedDate = "2026-12-24";
 const tags = ["ia para excel", "ia para excel gratis", "claude para excel", "copilot en excel", "excel ia", "chatgpt para excel", "gemini en sheets", "quadratic"];
@@ -61,15 +61,17 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://www.microsoft.com/es-mx/copilot/pricing/individuals",
     "https://www.microsoft.com/en-us/copilot/pricing/business",
     "https://www.microsoft.com/en-us/copilot/solutions/enterprise",
+    "https://support.microsoft.com/es-es/excel/how-to-avoid-broken-formulas-in-excel",
+    "https://www.microsoft.com/es-es/microsoft-365/free-office-online-for-the-web",
     "https://www.quadratichq.com/pricing",
     "https://equals.com/pricing/",
   ]}
 >
   <Articulo slug="ia-mejora-excel">
 
-    <p><strong>En resumen:</strong> para <strong>crear un Excel desde cero</strong>, pídeselo a Gemini o a Claude con su plan gratis: te dan el archivo .xlsx para descargar. Para <strong>trabajar dentro de Excel sin pagar</strong>, instala ChatGPT para Excel, que funciona con una cuenta gratis y uso limitado. Para <strong>una fórmula suelta</strong> basta un chat, y ChatGPT se puede usar sin cuenta. Copilot en Excel, Gemini en Hojas de cálculo y el complemento Claude para Excel piden un plan de pago.</p>
+    <p><strong>En resumen:</strong> para <strong>crear un Excel desde cero</strong>, pídeselo a Gemini o a Claude con su plan gratis: te dan el archivo .xlsx para descargar. Para <strong>trabajar dentro de Excel sin pagar</strong>, instala ChatGPT para Excel, que funciona con una cuenta gratis y uso limitado. Para <strong>una fórmula suelta</strong> basta un chat: ChatGPT y Gemini se pueden usar sin cuenta. Copilot en Excel, Gemini en Hojas de cálculo y el complemento Claude para Excel piden un plan de pago.</p>
 
-    <p>Los datos salen de las páginas oficiales de cada empresa, consultadas el 24 de diciembre de 2026. Los precios van en dólares de Estados Unidos si no se dice otra cosa.</p>
+    <p>Los datos salen de las páginas oficiales de cada empresa, consultadas el 24 de diciembre de 2026. Los precios van en dólares de Estados Unidos si no se dice otra cosa; en tu país pueden ser distintos.</p>
 
     <h2>Qué IA para Excel gratis usar según lo que quieras hacer</h2>
     <div><table>
@@ -79,7 +81,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <tbody>
         <tr><td><a href="#crear-excel-desde-cero">Crear un Excel desde cero</a></td><td>Gemini o Claude</td><td>Te dan el archivo .xlsx. Hace falta cuenta y el uso es limitado, sin una cifra publicada.</td></tr>
         <tr><td><a href="#analizar-un-excel">Entender un Excel que ya tengo</a></td><td>ChatGPT, Gemini o Claude, subiendo el archivo</td><td>ChatGPT: 3 archivos al día. Gemini: hasta 10 por petición. Claude: hasta 20 por chat.</td></tr>
-        <tr><td><a href="#arreglar-una-formula">Escribir o arreglar una fórmula</a></td><td>Cualquier chat</td><td>ChatGPT, incluso sin cuenta. Copias la fórmula y la pegas tú.</td></tr>
+        <tr><td><a href="#arreglar-una-formula">Escribir o arreglar una fórmula</a></td><td>Cualquier chat</td><td>ChatGPT y Gemini, incluso sin cuenta. Copias la fórmula y la pegas tú.</td></tr>
         <tr><td><a href="#3-chatgpt-para-excel-el-complemento-de-openai">Cambiar la hoja sin salir de Excel</a></td><td>ChatGPT para Excel</td><td>Cuenta gratis de ChatGPT y uso limitado. Sin macros.</td></tr>
         <tr><td>Lo mismo en Google Sheets</td><td>ChatGPT para Google Sheets</td><td>Igual: cuenta gratis y uso limitado.</td></tr>
       </tbody>
@@ -106,30 +108,30 @@ Al terminar, dime qué fórmula has puesto en cada columna y qué tengo que camb
     </ul>
 
     <h2 id="analizar-un-excel">Cómo analizar gratis un Excel que ya tienes</h2>
-    <p>Sube el archivo al chat y pregunta con nombres de columna: «¿qué tres clientes han comprado menos este trimestre que el anterior?» funciona mejor que «analiza esto». OpenAI recomienda preparar antes la hoja, y es un consejo que vale para cualquiera de las tres: nombres de columna en la primera fila, un registro por fila, sin filas vacías en medio y sin varias tablas distintas en la misma hoja.</p>
+    <p>Sube el archivo al chat y pregunta algo concreto, con el nombre de las columnas: «según la columna Ventas, ¿qué tres clientes han comprado menos este trimestre que el anterior?». Microsoft aconseja nombrar las columnas en Copilot porque el resultado es más preciso. OpenAI recomienda preparar antes la hoja, y vale para cualquiera de las tres: nombres de columna en la primera fila, un registro por fila, sin filas vacías en medio y sin varias tablas distintas en la misma hoja.</p>
     <p>Lo que admite cada plan gratis:</p>
     <ul>
-      <li><strong>ChatGPT:</strong> 3 archivos al día. Las hojas de cálculo, hasta unos 50 MB. Hace tablas y gráficos.</li>
+      <li><strong>ChatGPT:</strong> 3 archivos al día, y OpenAI avisa de que puede bajarlo en horas punta. Las hojas de cálculo, hasta unos 50 MB. Hace tablas y gráficos.</li>
       <li><strong>Gemini:</strong> hasta 10 archivos por petición, de 100 MB como mucho cada uno. En la web convierte tus datos en un gráfico que luego puedes retocar.</li>
-      <li><strong>Claude:</strong> hasta 20 archivos por chat. También puedes importar el Excel a Claude Sheets y seguir trabajando allí.</li>
+      <li><strong>Claude:</strong> hasta 20 archivos por chat, de 500 MB como mucho cada uno; si quieres que te devuelva el Excel cambiado, el tope es de 30 MB. También puedes importar el Excel a Claude Sheets y seguir trabajando allí.</li>
     </ul>
     <p>Con un archivo grande, la respuesta puede salir de una parte de los datos y no de todos; OpenAI lo avisa en su ayuda. Pregunta cuántas filas ha leído y compáralo con las que tienes. Si no cuadra, ve hoja por hoja.</p>
-    <Caja tipo="ojo"><p><strong>Antes de subir datos de clientes, nóminas o cuentas,</strong> quita nombres y números que no hagan falta. ChatGPT usa tus chats para entrenar sus modelos si no lo desactivas (en Ajustes, controles de datos; en inglés, «Improve the model for everyone»). Claude lo hace si lo has permitido en sus ajustes de privacidad. Google avisa de que revisores humanos ven parte de las conversaciones de Gemini y pide no incluir información confidencial.</p></Caja>
+    <Caja tipo="ojo"><p><strong>Antes de subir datos de clientes, nóminas o cuentas,</strong> quita nombres y números que no hagan falta. ChatGPT usa tus chats para entrenar sus modelos si no lo desactivas (en Ajustes, controles de datos; en inglés, «Improve the model for everyone»). Claude también puede usarlos: entra en sus ajustes de privacidad y mira si la opción está activada. Google avisa de que revisores humanos ven parte de las conversaciones de Gemini y pide no incluir información confidencial.</p></Caja>
 
     <h2 id="arreglar-una-formula">Escribir o arreglar una fórmula sin pagar</h2>
     <p>Para una fórmula no hace falta que la IA vea tu hoja. Cuéntale qué hay en cada columna y qué resultado esperas:</p>
     <pre class="whitespace-pre-wrap">Uso Excel en español. En la columna A tengo fechas, en la B categorías y en la C importes, desde la fila 2 hasta la 500.
 Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explícame cada parte.</pre>
-    <p>Di siempre en qué idioma tienes Excel, porque las funciones cambian de nombre: SUM en inglés es <a href="https://support.microsoft.com/es-es/excel/functions/sum-function" target="_blank" rel="noopener">SUMA</a> en español. Si Excel rechaza la fórmula, dile al chat qué error sale y pídele que la escriba con punto y coma en lugar de comas.</p>
+    <p>Di siempre en qué idioma tienes Excel, porque las funciones cambian de nombre: SUM en inglés es <a href="https://support.microsoft.com/es-es/excel/functions/sum-function" target="_blank" rel="noopener">SUMA</a> en español. Si Excel rechaza la fórmula, dile al chat qué error sale y pídele que cambie el separador: según la configuración de tu ordenador, Excel espera <a href="https://support.microsoft.com/es-es/excel/how-to-avoid-broken-formulas-in-excel" target="_blank" rel="noopener">coma o punto y coma</a>.</p>
     <p>Si el fallo depende de otras celdas, es más cómodo que la IA vea la hoja. Con <strong>ChatGPT para Excel</strong> puedes preguntar «¿por qué da error la celda B145? Explica la fórmula y propón un arreglo», que es uno de los ejemplos de OpenAI. En <strong>Claude Sheets</strong>, seleccionas la celda que falla y pulsas «Corregir con Claude».</p>
 
     <h2 id="ia-para-excel-gratis-sin-registro">IA para Excel gratis sin registro: hasta dónde llega</h2>
-    <p>Sin crear una cuenta puedes pedir fórmulas y explicaciones, y poco más. ChatGPT se abre en <a href="https://chatgpt.com/" target="_blank" rel="noopener">chatgpt.com</a> sin registrarse en los países admitidos, con una sola conversación a la vez que no se guarda. A veces pide iniciar sesión antes de contestar.</p>
-    <p>Para subir tu archivo, recibir un .xlsx o usar un complemento, cuenta con que te pedirán una cuenta; con la gratis basta. OpenAI no aclara si sin ella se pueden subir archivos. ChatGPT para Excel pide iniciar sesión y Quadratic, crear una cuenta gratuita. Si otra web te ofrece «IA para Excel sin registro» a cambio de subir tu hoja, mira antes quién está detrás y qué dice que hace con los archivos.</p>
+    <p>Sin crear una cuenta puedes pedir fórmulas y explicaciones, y poco más. ChatGPT se abre en <a href="https://chatgpt.com/" target="_blank" rel="noopener">chatgpt.com</a> sin registrarse en los países admitidos, con una sola conversación a la vez que no se guarda. A veces pide iniciar sesión antes de contestar. <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a> también se puede usar sin iniciar sesión, según su centro de privacidad.</p>
+    <p>Para subir tu archivo, recibir un .xlsx o usar un complemento, cuenta con que te pedirán una cuenta; con la gratis basta. Gemini la exige para subir archivos; OpenAI no aclara si en ChatGPT se puede sin ella. ChatGPT para Excel pide iniciar sesión y Quadratic, crear una cuenta gratuita. Si otra web te ofrece «IA para Excel sin registro» a cambio de subir tu hoja, mira antes quién está detrás y qué dice que hace con los archivos.</p>
 
     <h2 id="claude-para-excel">Claude para Excel: precio, cómo se instala y qué hay gratis</h2>
-    <p><strong>El complemento Claude para Excel no es gratis.</strong> Entra en los planes Pro, Max, Team y Enterprise. El más barato es Pro: 20 $ al mes, o 17 $ al mes si pagas el año entero (200 $), sin impuestos. Gasta del mismo límite de uso que el resto de Claude.</p>
-    <p>Lo que sí es gratis es <strong>Claude Sheets</strong>, la hoja de cálculo que Claude abre dentro del chat. Está en todos los planes desde el 17 de diciembre de 2026, importa tu Excel y lo vuelve a exportar en .xlsx o CSV. Se está activando poco a poco: si aún no te sale, pide directamente el archivo de Excel.</p>
+    <p><strong>El complemento Claude para Excel no es gratis.</strong> Entra en los planes de pago: Pro, Max, Ultra, Team y Enterprise. El más barato es Pro: 20 $ al mes, o 17 $ al mes si pagas el año entero (200 $), sin impuestos. Gasta del mismo límite de uso que el resto de Claude.</p>
+    <p>Lo que sí es gratis es <strong>Claude Sheets</strong>, la hoja de cálculo que Claude abre dentro del chat. Está en todos los planes desde el 17 de diciembre de 2026, importa tu Excel y lo vuelve a exportar en .xlsx o CSV. Se está activando poco a poco, y en la mayoría de las empresas con plan Enterprise llega el 6 de enero de 2027. Si aún no te sale, pide directamente el archivo de Excel.</p>
 
     <FiguraArticulo
       src="/img/blog/ia-mejora-excel/claude-excel-gratis-o-de-pago.webp"
@@ -158,7 +160,7 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
         <tr><td>Pagas Microsoft 365 Personal, Familia o Premium</td><td>Copilot en Excel</td><td>Ya va incluido y edita el libro directamente.</td></tr>
         <tr><td>Usas Microsoft 365 en el trabajo</td><td>Copilot en Excel</td><td>Algunos planes de empresa lo traen. Pregunta a quien lleve las licencias antes de pedir otra.</td></tr>
         <tr><td>Trabajas en Google Sheets y pagas Google AI Pro o Workspace</td><td>Gemini en Sheets</td><td>Panel lateral y función <code>=AI()</code> para rellenar columnas.</td></tr>
-        <tr><td>No pagas nada</td><td>ChatGPT para Excel</td><td>Su complemento funciona con la cuenta gratis.</td></tr>
+        <tr><td>No pagas nada</td><td>ChatGPT para Excel</td><td>Su complemento funciona con la cuenta gratis, en Excel de escritorio o web.</td></tr>
         <tr><td>Ya pagas Claude Pro</td><td>Claude para Excel</td><td>Va incluido en tu plan.</td></tr>
         <tr><td>Mezclas hoja de cálculo, Python y SQL</td><td>Quadratic</td><td>Código e IA en la misma cuadrícula, con un plan gratis.</td></tr>
       </tbody>
@@ -190,7 +192,8 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
         <tr><td>Premium</td><td>199,99 $</td><td>219 €</td><td>3.749 MXN</td></tr>
       </tbody>
     </table></div>
-    <p>Son los precios normales, los que se cobran al renovar, sin las ofertas para el primer año. Microsoft anuncia también un mes de prueba; las condiciones cambian según el país. Para empresas, Microsoft 365 Copilot Business cuesta 21 $ por usuario y mes, y la versión para grandes empresas, 30 $, las dos con pago anual y sin contar promociones.</p>
+    <p>Son los precios normales, los que se cobran al renovar, sin las ofertas para el primer año. Microsoft anuncia también un mes de prueba; las condiciones cambian según el país. Por encima está Microsoft 365 Pro, de 99,99 $ al mes, con los límites de uso más altos.</p>
+    <p>Para empresas de hasta 300 personas, el plan que trae Excel y Copilot juntos es Microsoft 365 Business Standard with Copilot: 23,50 $ por usuario y mes. Microsoft 365 Copilot Business cuesta 21 $, pero no incluye las aplicaciones, así que es para quien ya las tiene. La versión para grandes empresas cuesta 30 $ y también pide una licencia previa. Son precios con pago anual y sin contar promociones.</p>
     <Caja tipo="nota"><p><strong>La función <code>=COPILOT()</code> ya no existe.</strong> Era una función de prueba y Microsoft la retiró el 14 de septiembre de 2026. Si una hoja tuya la usaba, los resultados ya calculados siguen ahí, pero la celda dará el error #¿NOMBRE? en cuanto se recalcule. Copia esos resultados como valores antes de tocar nada.</p></Caja>
 
     <h2 id="2-gemini-en-google-sheets">Gemini en Google Sheets</h2>
@@ -206,10 +209,11 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
       <li>Añádelo y ábrelo desde la cinta de opciones.</li>
       <li>Inicia sesión con tu cuenta de ChatGPT. La gratis sirve.</li>
     </ol>
-    <p>En Google Sheets se instala desde el menú Extensiones, y es otro complemento. OpenAI dice que pide permiso antes de cambiar tu hoja. No maneja macros, VBA ni Power Query, y en hojas muy grandes puede quedarse a medias. Está cambiando poco a poco a una versión nueva en la que los chats de Excel quedan guardados en tu historial de ChatGPT.</p>
+    <p>¿No tienes Excel? Microsoft ofrece <a href="https://www.microsoft.com/es-es/microsoft-365/free-office-online-for-the-web" target="_blank" rel="noopener">Excel para la web gratis</a> con una cuenta suya. OpenAI dice que el complemento funciona en la web, pero no aclara si basta con esa versión gratuita.</p>
+    <p>En Google Sheets se instala desde el menú Extensiones, y es otro complemento. OpenAI dice que pide permiso antes de cambiar tu hoja. No maneja macros, VBA, Power Query, validación de datos ni segmentaciones, y en hojas muy grandes puede quedarse a medias. También avisa de que, por las condiciones de la tienda de complementos, Microsoft puede llegar a leer el libro, los adjuntos y lo que escribas. El complemento está cambiando poco a poco a una versión nueva en la que los chats de Excel quedan guardados en tu historial de ChatGPT.</p>
 
     <h2 id="4-quadratic-una-hoja-de-calculo-nueva-con-codigo-e-ia">Quadratic: una hoja de cálculo nueva con código e IA</h2>
-    <p>Quadratic no es un complemento: es otra hoja de cálculo, en el navegador, donde una celda puede llevar Python o SQL y la IA trabaja en la misma cuadrícula. Encaja si ya analizas datos con código. El plan <strong>Personal es gratis</strong>, con uso de IA limitado; <strong>Pro cuesta 18 $</strong> por usuario y mes con pago anual e incluye 20 $ mensuales en créditos de IA, y <strong>Business, 36 $</strong>, con 40 $ en créditos. Si tu equipo depende de macros, cambiarse es un proyecto, no una tarde.</p>
+    <p>Quadratic no es un complemento: es otra hoja de cálculo, en el navegador, donde una celda puede llevar Python o SQL y la IA trabaja en la misma cuadrícula. Encaja si ya analizas datos con código. El plan <strong>Personal es gratis</strong>, con uso de IA limitado; <strong>Pro cuesta 18 $</strong> por usuario y mes con pago anual e incluye 20 $ mensuales en créditos de IA, y <strong>Business, 36 $</strong>, con 40 $ en créditos.</p>
 
     <h2 id="5-equals-solo-para-equipos-de-finanzas">Equals: solo para equipos de finanzas</h2>
     <p>Equals conecta una hoja de cálculo con las bases de datos de la empresa y le añade un asistente de IA. Empieza en 24.000 $ al año. Si has llegado aquí buscando algo gratis, puedes descartarla.</p>
@@ -221,7 +225,7 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
       </thead>
       <tbody>
         <tr><td>Gemini o Claude, desde el chat</td><td>Sí (uso limitado)</td><td>No hace falta</td><td>Te dan el archivo .xlsx</td></tr>
-        <tr><td>ChatGPT para Excel</td><td>Sí (uso limitado)</td><td>ChatGPT Go, 8 $/mes</td><td>Excel; otro complemento para Google Sheets</td></tr>
+        <tr><td>ChatGPT para Excel</td><td>Sí (uso limitado)</td><td>ChatGPT Plus, 20 $/mes (en Go, 8 $, el uso sigue limitado)</td><td>Excel; otro complemento para Google Sheets</td></tr>
         <tr><td>Quadratic</td><td>Sí (IA limitada)</td><td>Pro, 18 $/usuario/mes (anual)</td><td>Su propia hoja, en el navegador</td></tr>
         <tr><td>Copilot en Excel</td><td>No</td><td>Microsoft 365 Personal, 99,99 $/año</td><td>Excel en Windows, Mac, web y móvil</td></tr>
         <tr><td>Claude para Excel</td><td>No</td><td>Claude Pro, 17 $/mes (anual)</td><td>Excel en Windows, Mac y web</td></tr>
@@ -236,9 +240,9 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
 
     <FiguraArticulo
       src="/img/blog/ia-mejora-excel/copilot-panel-excel-pasos.webp"
-      alt="Esquema de cinco pasos para crear una columna de fórmulas con Copilot en Excel: hacer una copia de la hoja, abrir Copilot con el icono de abajo a la derecha, elegir el modo Editar, Planificar o Solo chat, pedir la columna y revisar la fórmula"
+      alt="Esquema de seis pasos para crear una columna de fórmulas con Copilot en Excel: trabajar sobre una copia, ordenar los datos, abrir Copilot con el icono de abajo a la derecha y elegir el modo, pedir la columna, revisar la fórmula y corregir o deshacer"
       width={1200}
-      height={908}
+      height={1024}
     />
 
     <p><strong>Paso 1. Trabaja sobre una copia.</strong> En modo Editar, Copilot cambia el libro sin pedirte permiso en cada paso.</p>
@@ -266,8 +270,8 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
     <ul>
       <li><strong>Se equivocan sin avisar.</strong> Pueden devolver una fórmula o una clasificación que parece correcta y no lo es. Comprueba siempre una muestra a mano.</li>
       <li><strong>Las macros se quedan fuera.</strong> Ni ChatGPT para Excel, ni Claude para Excel, ni Claude Sheets trabajan con macros o VBA.</li>
-      <li><strong>Copilot rinde peor fuera del inglés.</strong> Microsoft admite el español, pero avisa de que se entrenó sobre todo con textos en inglés. Si un resultado sale raro, pídelo de otra forma.</li>
-      <li><strong>Los créditos se acaban.</strong> Microsoft 365 Personal y Familia, y los planes gratis, tienen límites de uso. En hojas grandes se notan antes.</li>
+      <li><strong>Copilot puede rendir peor fuera del inglés.</strong> Admite el español, pero Microsoft avisa de que se entrenó sobre todo con textos en inglés. Si un resultado sale raro, pídelo de otra forma.</li>
+      <li><strong>Los créditos se acaban.</strong> Microsoft 365 Personal y Familia, y los planes gratis, tienen límites de uso. OpenAI avisa de que los libros grandes y los cambios con muchos pasos gastan más.</li>
       <li><strong>Copilot necesita el cálculo automático.</strong> Si tienes las opciones de cálculo en manual, no puede editar. Tampoco funciona en Windows y Mac con archivos de SharePoint que obligan a «desproteger» antes de editar.</li>
     </ul>
 
@@ -284,7 +288,7 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
         },
         {
           q: "¿Hay IA para Excel gratis sin registrarse?",
-          a: "Solo para pedir fórmulas: ChatGPT se puede usar en su web sin cuenta en los países admitidos, y tú copias la fórmula en la celda. Para que cree el archivo o trabaje dentro de Excel hace falta una cuenta, aunque sea la gratis.",
+          a: "Para pedir fórmulas, sí: ChatGPT (en los países admitidos) y Gemini se pueden usar en su web sin iniciar sesión, y tú copias la fórmula en la celda. Para que cree el archivo o trabaje dentro de Excel, cuenta con que te pedirán una cuenta, aunque sea la gratis.",
         },
         {
           q: "¿Claude para Excel es gratis?",
@@ -315,7 +319,8 @@ Dame una fórmula que sume los importes de «Comida» de enero de 2027 y explíc
       <li>Claude: <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" rel="noopener" target="_blank">crear archivos de Excel</a>, <a href="https://support.claude.com/es/articles/18324300-get-started-with-claude-sheets" rel="noopener" target="_blank">Claude Sheets</a> y <a href="https://claude.com/changelog/claude-sheets-is-generally-available" rel="noopener" target="_blank">su llegada a todos los planes</a> (17 de diciembre de 2026), <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" rel="noopener" target="_blank">subir archivos</a>, <a href="https://claude.com/docs/office-agents/excel" rel="noopener" target="_blank">Claude para Excel</a> (planes, instalación, versiones y límites), <a href="https://claude.com/pricing" rel="noopener" target="_blank">precios</a> y <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" rel="noopener" target="_blank">uso de los chats para entrenar</a>.</li>
       <li>ChatGPT: <a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets" rel="noopener" target="_blank">ayuda de ChatGPT para Excel</a> y <a href="https://chatgpt.com/apps/spreadsheets/" rel="noopener" target="_blank">su página</a> (planes, instalación y límites), <a href="https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt" rel="noopener" target="_blank">subir archivos</a>, <a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt" rel="noopener" target="_blank">analizar datos</a>, <a href="https://help.openai.com/en/articles/9125172-the-chatgpt-home-page" rel="noopener" target="_blank">usarlo sin cuenta</a>, <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="noopener" target="_blank">controles de datos</a> y <a href="https://chatgpt.com/pricing/" rel="noopener" target="_blank">precios</a>.</li>
       <li>Copilot en Excel: <a href="https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel" rel="noopener" target="_blank">cómo se abre, modos y dispositivos</a>, <a href="https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel" rel="noopener" target="_blank">columnas de fórmulas y prompts de ejemplo</a>, <a href="https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel" rel="noopener" target="_blank">suscripciones y límites</a>, <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/supported-languages-for-microsoft-365-copilot" rel="noopener" target="_blank">idiomas</a> y <a href="https://support.microsoft.com/en-us/excel/functions/copilot-function" rel="noopener" target="_blank">retirada de la función COPILOT</a>.</li>
-      <li>Precios de Microsoft: planes para casa en <a href="https://www.microsoft.com/en-us/copilot/pricing/individuals" rel="noopener" target="_blank">Estados Unidos</a>, <a href="https://www.microsoft.com/es-es/copilot/pricing/individuals" rel="noopener" target="_blank">España</a> y <a href="https://www.microsoft.com/es-mx/copilot/pricing/individuals" rel="noopener" target="_blank">México</a>; <a href="https://www.microsoft.com/en-us/copilot/pricing/business" rel="noopener" target="_blank">empresas</a> y <a href="https://www.microsoft.com/en-us/copilot/solutions/enterprise" rel="noopener" target="_blank">grandes empresas</a>.</li>
+      <li>Precios de Microsoft: planes para casa en <a href="https://www.microsoft.com/en-us/copilot/pricing/individuals" rel="noopener" target="_blank">Estados Unidos</a>, <a href="https://www.microsoft.com/es-es/copilot/pricing/individuals" rel="noopener" target="_blank">España</a> y <a href="https://www.microsoft.com/es-mx/copilot/pricing/individuals" rel="noopener" target="_blank">México</a>; <a href="https://www.microsoft.com/en-us/copilot/pricing/business" rel="noopener" target="_blank">empresas</a> y <a href="https://www.microsoft.com/en-us/copilot/solutions/enterprise" rel="noopener" target="_blank">grandes empresas</a>; <a href="https://www.microsoft.com/es-es/microsoft-365/free-office-online-for-the-web" rel="noopener" target="_blank">Excel para la web gratis</a>.</li>
+      <li>Fórmulas en Excel: <a href="https://support.microsoft.com/es-es/excel/functions/sum-function" rel="noopener" target="_blank">función SUMA</a> y <a href="https://support.microsoft.com/es-es/excel/how-to-avoid-broken-formulas-in-excel" rel="noopener" target="_blank">separadores y errores</a>.</li>
       <li><a href="https://www.quadratichq.com/pricing" rel="noopener" target="_blank">Precios de Quadratic</a> y <a href="https://equals.com/pricing/" rel="noopener" target="_blank">de Equals</a>.</li>
     </ul>
 
