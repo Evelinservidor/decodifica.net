@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 23 de diciembre de 2026.
+Última actualización: 24 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -9,6 +9,14 @@ Repositorios:
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
+
+## 24-12-2026: repaso del jueves
+
+- DeepSeek (título nuevo: «sin registro»), Gemini en Android Auto (solo descripción y datos) y Gamma vs Canva (título nuevo).
+  Informe: `docs/repaso-jueves/2026-12-24.md`. No tocar sus títulos hasta el 14-01-2027; se miden el 04-01 y el 11-01.
+- Pendiente para el jueves 07-01-2027: «muñequito», «¿por qué me sale?» y el título de `/blog/quitar-muse-whatsapp/`.
+- Pendiente para el próximo repaso de datos: `/blog/quitar-gemini-movil/` (la ayuda 14554984 ya no trae los pasos para volver al
+  Asistente) y la ficha de Kimi (enlaza a kimi.com, que es la web para China continental).
 
 ## 23-12-2026: diseño nuevo en toda la web (publicado)
 
