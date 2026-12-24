@@ -184,26 +184,26 @@ const specs: ExpandedSpec[] = [
     language: 'Interfaz en español: Ajustes → General → Idioma',
     bestFor: 'Cuando quieres comparar un asistente chino con modelos generalistas occidentales.',
     avoidIf: 'Vas a introducir datos sensibles sin revisar proveedor, región, cuenta y política aplicable.',
-    tags: ['china', 'contexto-largo', 'documentos', 'modelos'], officialUrl: 'https://www.kimi.com/',
+    tags: ['china', 'contexto-largo', 'documentos', 'modelos'], officialUrl: 'https://www.kimi.ai/',
     idealFor: ['Documentos extensos.', 'Comparación de modelos.', 'Investigación inicial con material público.'],
     notFor: ['Datos regulados.', 'Uso corporativo sin revisión.', 'Claims sin fuente.'],
     workflow: ['Usa material público.', 'Registra modelo y fecha.', 'Pide estructura y citas.', 'Contrasta con otra herramienta.'],
     alternatives: ['GLM', 'DeepSeek', 'Gemini'],
     sources: [
-      { label: 'Kimi oficial', href: 'https://www.kimi.com/' },
-      { label: 'Planes de Kimi', href: 'https://www.kimi.com/membership/pricing' },
-      { label: 'Kimi: qué puede hacer (centro de ayuda)', href: 'https://www.kimi.com/help/others/capability' },
-      { label: 'Kimi: modelos K2.6 y K3 (centro de ayuda)', href: 'https://www.kimi.com/help/others/model-mode-selection' },
-      { label: 'Kimi: uso de tus datos (centro de ayuda)', href: 'https://www.kimi.com/help/others/data-usage' },
+      { label: 'Kimi oficial (fuera de China)', href: 'https://www.kimi.ai/' },
+      { label: 'Planes de Kimi', href: 'https://www.kimi.ai/membership/pricing' },
+      { label: 'Kimi: qué puede hacer (centro de ayuda)', href: 'https://www.kimi.ai/help/others/capability' },
+      { label: 'Kimi: qué modelo elegir (centro de ayuda)', href: 'https://www.kimi.ai/help/others/model-mode-selection' },
+      { label: 'Kimi para China: uso de los datos (centro de ayuda, kimi.com)', href: 'https://www.kimi.com/help/others/data-usage' },
       { label: 'Kimi fuera de China: política de privacidad (kimi.ai)', href: 'https://www.kimi.ai/user/agreement/userPrivacy?version=v2' },
       { label: 'Kimi fuera de China: condiciones de uso (kimi.ai)', href: 'https://www.kimi.ai/user/agreement/modeluse?version=v2' },
       { label: 'Moonshot AI', href: 'https://www.moonshot.ai/' },
     ],
     priceNotes: [
-      'Planes individuales en dólares (consultado el 20-11-2026): Plus 19 $/mes, Pro 39 $/mes, Max 99 $/mes y Ultra 199 $/mes; con pago anual salen a 15, 31, 79 y 159 $ al mes.',
+      'Planes individuales en dólares (consultado el 24-12-2026): Plus 19 $/mes, Pro 39 $/mes, Max 99 $/mes y Ultra 199 $/mes; con pago anual salen a 15, 31, 79 y 159 $ al mes.',
       'Según su centro de ayuda, las funciones de pago comparten un mismo saldo mensual: si lo gastas en una (por ejemplo, agentes), te queda menos para las demás.',
       'Sin pagar: 1 tarea de agente a la vez, 2 tareas programadas y 2 proyectos (500 MB), según su página de planes.',
-      'Pro y superiores añaden el modelo K3.1 Pro Highspeed y el «Goal mode»; solo Max y Ultra llegan a 1 millón de tokens de contexto.',
+      'Desde el plan Pro se puede activar el modo rápido («High-Speed», que gasta más saldo) y el contexto de hasta 1 millón de tokens, según su centro de ayuda (24-12-2026).',
     ],
     privacyNotes: [
       'Depende de dónde vivas: kimi.com es el servicio para China continental y guarda los datos en China; fuera de China el servicio es kimi.ai, y su política dice que tus datos pueden guardarse fuera de tu país, sin decir dónde.',
@@ -213,15 +213,15 @@ const specs: ExpandedSpec[] = [
     faq: [
       {
         q: '¿Kimi está en español?',
-        a: 'Sí. La interfaz se cambia en Ajustes → General → Idioma, y el español está entre los idiomas disponibles. Sus modelos K2.6 y K3 también conversan, buscan y escriben en otros idiomas además del chino, según su centro de ayuda.',
+        a: 'Sí. La interfaz se cambia en Ajustes → General → Idioma, y el español está entre los idiomas disponibles. Consultado el 24-12-2026 en su centro de ayuda.',
       },
       {
         q: '¿Cuánto cuesta Kimi?',
-        a: 'Los planes individuales cuestan 19 $ al mes (Plus), 39 $ (Pro), 99 $ (Max) y 199 $ (Ultra); pagando el año entero salen a 15, 31, 79 y 159 $ al mes. Todos incluyen agentes, Deep Research, publicar webs y Kimi Code; Pro y superiores añaden K3.1 Pro Highspeed y solo Max y Ultra llegan a 1 millón de tokens de contexto. Sin pagar puedes usarla con límites (1 tarea de agente a la vez). Consultado el 20-11-2026 en su página de planes.',
+        a: 'Los planes individuales cuestan 19 $ al mes (Plus), 39 $ (Pro), 99 $ (Max) y 199 $ (Ultra); pagando el año entero salen a 15, 31, 79 y 159 $ al mes. Todos incluyen agentes, Deep Research, publicar webs y Kimi Code; desde Pro se puede activar el modo rápido y el contexto de hasta 1 millón de tokens. Sin pagar puedes usarla con límites (1 tarea de agente a la vez). Consultado el 24-12-2026 en su página de planes y su centro de ayuda.',
       },
       {
         q: '¿Kimi puede hacer presentaciones?',
-        a: 'Sí. Con el modelo K3 crea de principio a fin archivos editables: presentaciones (.pptx), documentos (.docx), hojas de cálculo (.xlsx) y PDF. Con K2.6, más rápido, solo da el texto (por ejemplo, el guion de la presentación). Si buscas otras opciones, mira la <a href="/blog/ia-crea-presentaciones-completas/">comparativa de IA para hacer presentaciones</a>.',
+        a: 'Sí. En modo Agente, los modelos K3.1 Pro, K3.2 Flash y K3 crean de principio a fin archivos editables: presentaciones (.pptx), documentos (.docx), hojas de cálculo (.xlsx) y PDF. El modo «Instant», el rápido, es para preguntas cortas y contesta con texto (centro de ayuda, 24-12-2026). Si buscas otras opciones, mira la <a href="/blog/ia-crea-presentaciones-completas/">comparativa de IA para hacer presentaciones</a>.',
       },
       {
         q: '¿Kimi usa mis conversaciones para entrenar su IA?',
