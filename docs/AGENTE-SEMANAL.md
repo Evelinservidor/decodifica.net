@@ -168,6 +168,8 @@ Además de los pasos de cada lunes:
 2. **Portadas caducadas:** si un artículo usa la plantilla `novedad` y la función salió hace más de 30 días, cambiarla a `herramienta` y regenerar. Si cambió el logo o la web de una herramienta, volver a descargarlo y regenerar sus portadas.
 3. **Comparar plantillas:** cuando Search Console tenga datos de Discover o de Imágenes (Rendimiento → Discover; tipo de búsqueda «Imagen»), comparar el CTR por plantilla y por tipo de imagen (logo, captura, número) y apuntar el resultado y la decisión en la tabla de `docs/portadas.md` §6. Con pocos datos, decirlo y no sacar conclusiones.
 
+4. **Fichas de herramientas (Jordi, 25-12-2026):** comprobar en las webs oficiales todas las de `src/data/tool-review-ledger.json` que tengan página propia (las que redirigen a una guía, no; están en `src/data/poda-seo.json`): precio, privacidad y si la herramienta sigue activa y con el mismo nombre. Corregir lo que haya cambiado, con su fuente. Van aparte del máximo de 5 artículos. `verifiedAt` se cambia **solo** en las comprobadas de verdad ese día; las que no se hayan podido leer conservan su fecha y se apuntan en `docs/repaso-mensual/AAAA-MM.md`, en «Fichas sin comprobar», con el dato que falta y la dirección. El plazo de todas es de 40 días: no bajarlo, porque se repasan una vez al mes.
+
 ## Si Jordi contesta en la sesión
 
 - «Sí»: fusionar el pull request (método merge) y comprobar que la publicación en GitHub Pages termina bien.
