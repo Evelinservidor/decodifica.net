@@ -72,7 +72,7 @@ const coreTools: Tool[] = [
     bestFor: 'Cuando necesitas pensar, escribir o desbloquear una tarea sin montar un sistema complejo.',
     avoidIf: 'Vas a subir datos sensibles sin revisar ajustes, permisos o plan de empresa.',
     tags: ['escritura', 'productividad', 'código', 'análisis'],
-    officialUrl: 'https://openai.com/chatgpt/pricing/',
+    officialUrl: 'https://chatgpt.com/pricing/',
     relatedLinks: [
       { label: 'ChatGPT vs Claude', href: '/herramientas/chatgpt-vs-claude/' },
       { label: 'ChatGPT vs Gemini', href: '/herramientas/comparativas/chatgpt-vs-gemini/' },
@@ -103,16 +103,17 @@ const coreTools: Tool[] = [
         'Usa una segunda pasada para revisar errores, omisiones y pasos accionables.',
       ],
       privacyNotes: [
-        'Trátalo como una herramienta de terceros: no subas información sensible sin revisar el plan y la configuración de datos.',
+        'En los planes personales (Free, Go, Plus y Pro), tus conversaciones se usan para entrenar sus modelos salvo que lo desactives: la página de planes indica que se puede.',
+        'No subas información sensible sin revisar antes el plan y los ajustes de datos.',
         'Para equipos, conviene separar cuenta personal, cuenta de trabajo y datos de clientes.',
       ],
       priceNotes: [
-        'Tiene plan gratuito y planes de pago por usuario o equipo.',
-        'Los límites, modelos y funciones cambian; confirma siempre el plan actual antes de pagar.',
+        'Plan gratis: chat de texto sin límite fijo (sujeto a un uso razonable) y uso limitado de archivos, imágenes, voz, investigación a fondo y Codex (consultado el 25-12-2026).',
+        'De pago, precios que muestra su web desde España: Go, 8 € al mes (puede llevar anuncios); Plus, 23 €; Pro, desde 103 €. En otros países cambian la moneda y la cifra.',
       ],
       alternatives: ['Claude para escritura larga', 'NotebookLM para fuentes propias', 'DeepSeek para probar modelos alternativos', 'Qwen Code para terminal'],
       sources: [
-        { label: 'Planes oficiales de ChatGPT', href: 'https://openai.com/chatgpt/pricing/' },
+        { label: 'Planes oficiales de ChatGPT', href: 'https://chatgpt.com/pricing/' },
         { label: 'Centro de ayuda de OpenAI', href: 'https://help.openai.com/' },
       ],
     },
@@ -214,12 +215,14 @@ const coreTools: Tool[] = [
         'Usa las citas para volver a la fuente antes de publicar o decidir.',
       ],
       privacyNotes: [
-        'La privacidad depende de la cuenta, configuración y tipo de material subido.',
+        'Google dice que tus datos no se usan para entrenar Gemini Notebook, salvo que envíes comentarios: entonces puede revisar esa conversación entera, con lo que hayas subido.',
+        'Con una cuenta de trabajo o de estudios (Workspace), no lo ven revisores humanos ni se usa para entrenar, aunque valores la respuesta.',
         'Anonimiza documentos cuando el valor está en el contenido y no en los datos personales.',
       ],
       priceNotes: [
-        'Sin plan de pago: hasta 100 cuadernos y 50 fuentes por cuaderno; el uso se renueva cada 5 horas hasta un límite semanal (ayuda de Google, consultada en noviembre de 2026).',
+        'Sin plan de pago: hasta 100 cuadernos y 50 fuentes por cuaderno (ayuda de Google, consultada el 25-12-2026).',
         'Google AI Plus sube a 200 cuadernos y 100 fuentes; AI Pro, a 500 y 300 (solo en los países donde se venden esos planes). Google avisa de que los límites pueden cambiar.',
+        'Las cuotas diarias se renuevan a las 24 horas y las mensuales, a los 30 días.',
       ],
       alternatives: ['Perplexity para investigar en web', 'Claude para redactar con contexto', 'ChatGPT para uso general'],
       sources: [
@@ -272,11 +275,12 @@ const coreTools: Tool[] = [
         'Lleva el material final a una herramienta de escritura o a NotebookLM si vas a trabajar con fuentes propias.',
       ],
       privacyNotes: [
+        'En Free, Pro y Max, tus datos pueden usarse para entrenar la IA y viene activado: se apaga en los ajustes de la cuenta («AI Data Retention»). En los planes Enterprise no se usan.',
         'Funciona como buscador con IA: evita introducir datos privados si la tarea puede resolverse con información publica.',
         'Para investigación sensible, separa búsqueda de contexto público y análisis de documentos internos.',
       ],
       priceNotes: [
-        'Tiene plan gratuito y planes Pro/Max para uso más intensivo.',
+        'Plan gratis con uso semanal limitado. Con pago anual: Pro, 17 $ al mes, y Max, 167 $ al mes (consultado el 25-12-2026).',
         'Los planes de empresa tienen precios por asiento y controles adicionales; revisa la página oficial antes de contratar.',
       ],
       alternatives: ['NotebookLM para fuentes propias', 'ChatGPT para sintetizar y escribir', 'Claude para documentos largos', 'Google para búsqueda manual'],
@@ -284,6 +288,7 @@ const coreTools: Tool[] = [
         { label: 'Planes oficiales de Perplexity', href: 'https://www.perplexity.ai/hub/pricing' },
         { label: 'Perplexity Pro', href: 'https://www.perplexity.ai/pro' },
         { label: 'FAQ de precios Enterprise', href: 'https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions.html' },
+        { label: 'Qué datos recoge Perplexity (centro de ayuda)', href: 'https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity' },
       ],
     },
   },
@@ -329,16 +334,18 @@ const coreTools: Tool[] = [
         'Exporta y revisa manualmente datos, claims y consistencia visual.',
       ],
       privacyNotes: [
+        'Su política de privacidad dice que puede usar datos personales para entrenar sus modelos de IA.',
         'No subas información confidencial de clientes o estrategia sin revisar plan, permisos y políticas.',
         'Para propuestas sensibles, usa datos anonimizados en el borrador y completa detalles fuera de la herramienta.',
       ],
       priceNotes: [
-        'Tiene plan gratuito y planes de pago para más tarjetas por prompt, menos marca y funciones avanzadas.',
+        'Plan gratis: 400 créditos al registrarte y hasta 10 diapositivas por petición. De pago, con pago anual y precios de España: Plus, 8 € al mes (quita la marca de Gamma); Pro, 18 €; Ultra, 77,33 € (consultado el 25-12-2026).',
         'Los límites de generación, exportación y modelos pueden cambiar según el plan.',
       ],
       alternatives: ['Canva AI para piezas visuales y marca', 'PowerPoint o Google Slides para control final', 'ChatGPT o Claude para preparar el guion'],
       sources: [
         { label: 'Precios oficiales de Gamma', href: 'https://gamma.app/pricing' },
+        { label: 'Política de privacidad de Gamma', href: 'https://gamma.app/privacy' },
       ],
     },
   },
@@ -384,17 +391,19 @@ const coreTools: Tool[] = [
         'Comprueba legibilidad en móvil y derechos de los recursos usados.',
       ],
       privacyNotes: [
+        'Canva puede usar tu actividad y lo que subes para entrenar su IA; se controla en los ajustes de privacidad de la cuenta.',
         'Revisa que imágenes, logos y materiales de clientes puedan subirse a Canva.',
         'En equipos, usa espacios y permisos separados para no mezclar marcas o clientes.',
       ],
       priceNotes: [
-        'Canva mantiene plan gratuito y planes de pago para funciones Pro, Business o Enterprise.',
+        'Tiene plan gratis. De pago, precios que muestra su web desde España: Pro, 12 € al mes, y Business, 17 € al mes por persona; Enterprise, a consultar (consultado el 25-12-2026).',
         'Las funciones de IA usan allowances o límites según plan; confirma el plan actual antes de depender de volumen.',
       ],
       alternatives: ['Gamma para decks generados desde texto', 'Adobe Express para piezas visuales rápidas', 'Figma para diseño colaborativo con más control'],
       sources: [
         { label: 'Precios oficiales de Canva', href: 'https://www.canva.com/en/pricing/' },
         { label: 'Canva Business', href: 'https://www.canva.com/newsroom/news/introducing-canva-business/' },
+        { label: 'Política de privacidad de Canva', href: 'https://www.canva.com/policies/privacy-policy/' },
       ],
     },
   },
@@ -405,7 +414,7 @@ const coreTools: Tool[] = [
     metaDescription: 'Ficha práctica de ElevenLabs para voz IA, doblaje, narración y audio sintético: cuándo usarla, privacidad, dificultad, límites y alternativas.',
     useCase: 'Audio y voz',
     price: 'Freemium',
-    privacy: 'Alta',
+    privacy: 'Media',
     difficulty: 'Media',
     bestFor: 'Cuando necesitas probar voces, doblajes o narraciones con calidad suficiente para piezas públicas.',
     avoidIf: 'No tienes claro el permiso de una voz, el uso comercial o la política de datos del proyecto.',
@@ -439,17 +448,20 @@ const coreTools: Tool[] = [
         'Antes de escalar, calcula créditos, derechos y proceso de aprobación.',
       ],
       privacyNotes: [
+        'ElevenLabs usa datos personales, también de voz, para entrenar sus modelos. Se puede desactivar en la cuenta, en «Terms and Privacy» → «Data use», y solo vale desde ese momento.',
         'La voz es dato sensible: no uses voces reales sin consentimiento y documentación.',
         'Evita subir guiones privados o datos personales si no son necesarios para la locución.',
       ],
       priceNotes: [
-        'Tiene plan gratuito y planes de pago basados en créditos incluidos.',
+        'Plan gratis: 10.000 créditos al mes, sin licencia comercial (consultado el 25-12-2026).',
+        'De pago, con pago mensual: Starter 6 $, Creator 22 $, Pro 99 $, Scale 299 $ y Business 990 $, sin impuestos. La licencia comercial empieza en Starter.',
         'El coste real depende del producto usado, modelo, volumen y posibles excedentes.',
       ],
       alternatives: ['OpenAI para voz integrada en flujos propios', 'PlayHT o Resemble AI para comparativas de voz', 'TTS local si priorizas control'],
       sources: [
         { label: 'Precios oficiales de ElevenLabs', href: 'https://elevenlabs.io/pricing' },
         { label: 'Precios API de ElevenLabs', href: 'https://elevenlabs.io/pricing/api' },
+        { label: 'Política de privacidad de ElevenLabs', href: 'https://elevenlabs.io/privacy-policy' },
       ],
     },
   },
@@ -487,7 +499,7 @@ const coreTools: Tool[] = [
         'Proyectos donde no puedes revisar lo que el agente modifica.',
       ],
       workflow: [
-        'Empieza en modo Plan (solo analiza y propone, no edita ni ejecuta) o en Ask Permissions (pide permiso para cada edición y cada orden). Cambias de modo con Shift+Tab (Tab en Windows) o con /approval-mode.',
+        'Qwen Code arranca en modo Auto: una IA decide qué aprobar. Para empezar, cambia a Plan (solo analiza y propone, no edita ni ejecuta) o en Ask Permissions (pide permiso para cada edición y cada orden). Cambias de modo con Shift+Tab (Tab en Windows) o con /approval-mode.',
         'Empieza en una rama limpia o con un diff controlado.',
         'Pide una tarea pequeña y verificable.',
         'Ejecuta tests o build antes de aceptar el resultado.',
@@ -500,7 +512,7 @@ const coreTools: Tool[] = [
       ],
       priceNotes: [
         'El programa es gratuito y de código abierto, pero necesita un modelo detrás: el coste real depende del proveedor o la API que conectes.',
-        'El acceso gratis con cuenta de Qwen (Qwen OAuth) se cerró el 15-04-2026. Hoy se usa con QwenCloud (Token Plan o pago por uso), el Coding Plan de Alibaba Cloud, otro proveedor con clave API o un modelo local (consultado en octubre de 2026).',
+        'El acceso gratis con cuenta de Qwen se cerró el 15-04-2026. Ahora se puede volver a entrar con la cuenta de Qwen, pero con una suscripción Plus o Pro de chat.qwen.ai. También funciona con QwenCloud (Token Plan o pago por uso), el Coding Plan de Alibaba Cloud, otro proveedor con clave API o un modelo local (consultado el 25-12-2026).',
         'Si lo conectas a servicios de pago, controla consumo y límites.',
       ],
       alternatives: ['Cursor para experiencia integrada', 'Codex para flujos agenticos', 'Claude Code si priorizas ecosistema Anthropic'],
@@ -518,7 +530,7 @@ const coreTools: Tool[] = [
     faq: [
       {
         q: '¿Qwen Code es gratis?',
-        a: 'El programa sí: es de código abierto con licencia Apache 2.0 y se instala sin pagar. Lo que puede costar es el modelo que lo hace funcionar. El acceso gratis con cuenta de Qwen (Qwen OAuth) terminó el 15 de abril de 2026; ahora hay que conectar QwenCloud (con Token Plan o pago por uso), el Coding Plan de Alibaba Cloud, otro proveedor con clave API (DeepSeek, Kimi, OpenRouter…) o un modelo que corra en tu ordenador. Consultado en octubre de 2026.',
+        a: 'El programa sí: es de código abierto con licencia Apache 2.0 y se instala sin pagar. Lo que puede costar es el modelo que lo hace funcionar. El acceso gratis con cuenta de Qwen (Qwen OAuth) terminó el 15 de abril de 2026; ahora hay que entrar con una suscripción Plus o Pro de chat.qwen.ai o conectar QwenCloud (con Token Plan o pago por uso), el Coding Plan de Alibaba Cloud, otro proveedor con clave API (DeepSeek, Kimi, OpenRouter…) o un modelo que corra en tu ordenador. Consultado el 25-12-2026.',
       },
       {
         q: '¿Cómo se instala Qwen Code?',
@@ -530,7 +542,7 @@ const coreTools: Tool[] = [
       },
       {
         q: '¿Qué modos de permiso tiene Qwen Code?',
-        a: 'Cinco, según su documentación (consultada el 5 de diciembre de 2026): <strong>Plan</strong> solo analiza y no edita ni ejecuta nada; <strong>Ask Permissions</strong> pide tu aprobación para cada edición y cada orden; <strong>Auto-Edit</strong> edita archivos sin preguntar, pero pide permiso para las órdenes; <strong>Auto</strong> deja que un clasificador con IA decida qué aprobar; y <strong>YOLO</strong> lo aprueba todo. Se cambia con Shift+Tab (Tab en Windows), con <code>/approval-mode</code> o con <code>tools.approvalMode</code> en settings.json. Para empezar, usa Plan o Ask Permissions y revisa cada cambio.',
+        a: 'Cinco, según su documentación (consultada el 25 de diciembre de 2026): <strong>Plan</strong> solo analiza y no edita ni ejecuta nada; <strong>Ask Permissions</strong> pide tu aprobación para cada edición y cada orden; <strong>Auto-Edit</strong> edita archivos sin preguntar, pero pide permiso para las órdenes; <strong>Auto</strong>, el que viene puesto, deja que un clasificador con IA decida qué aprobar; y <strong>YOLO</strong> lo aprueba todo. Se cambia con Shift+Tab (Tab en Windows), con <code>/approval-mode</code> o con <code>tools.approvalMode</code> en settings.json. Para empezar, usa Plan o Ask Permissions y revisa cada cambio.',
       },
       {
         q: '¿Qué son las Skills de Qwen Code?',
@@ -542,7 +554,7 @@ const coreTools: Tool[] = [
       },
       {
         q: '¿Qwen Code o Claude Code?',
-        a: 'Hacen un trabajo parecido (un agente que lee tu proyecto, edita archivos y ejecuta órdenes) y Qwen Code nació de Gemini CLI. Según la tabla de su propio repositorio, lo que le distingue es que el programa y los modelos Qwen son abiertos y que acepta muchos proveedores de modelos, dos cosas que esa misma tabla no marca en Claude Code. Si lo que buscas es solo el mejor resultado sin montar nada, compara ambos con la misma tarea pequeña antes de decidir.',
+        a: 'Hacen un trabajo parecido (un agente que lee tu proyecto, edita archivos y ejecuta órdenes) y Qwen Code nació de Gemini CLI. Su repositorio destaca dos cosas: que el programa y los modelos Qwen son abiertos y que acepta casi cualquier proveedor de modelos, también uno en tu ordenador. Si lo que buscas es solo el mejor resultado sin montar nada, compara ambos con la misma tarea pequeña antes de decidir.',
       },
     ],
   },
@@ -587,21 +599,31 @@ const coreTools: Tool[] = [
         'Contrasta los resultados importantes con fuentes primarias o tests.',
       ],
       privacyNotes: [
-        'Antes de subir datos internos, revisa términos, ubicación, retención y política aplicable.',
-        'Para datos sensibles, considera anonimizar o usar alternativas con controles empresariales claros.',
+        'Su política de privacidad dice que guarda tus datos en China y que los usa para entrenar y mejorar sus modelos.',
+        'No subas datos internos, de clientes ni de salud; para eso, mejor un modelo en tu ordenador.',
       ],
       priceNotes: [
-        'El chat tiene acceso gratuito y la API publica precios por tokens.',
+        'El chat es gratis, en la web y en la app.',
+        'La API se paga por uso y cuesta la mitad fuera de las horas punta: con DeepSeek V4.1 Flash, 0,15 $ por millón de tokens de entrada y 0,60 $ de salida; en hora punta, el doble (consultado el 25-12-2026).',
         'Los precios y modelos pueden cambiar; revisa la página oficial antes de integrar.',
       ],
       alternatives: ['ChatGPT para uso general', 'Claude para texto largo', 'Qwen Code para terminal', 'Modelos locales si priorizas control'],
       sources: [
         { label: 'Web oficial de DeepSeek', href: 'https://www.deepseek.com/en/' },
         { label: 'Precios oficiales de la API DeepSeek', href: 'https://api-docs.deepseek.com/quick_start/pricing' },
+        { label: 'Política de privacidad de DeepSeek', href: 'https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' },
       ],
     },
   },
 ];
+
+// Cómo se enseña «status» a quien lee (el valor interno se queda en inglés: lo usa /api/tools-catalog.json).
+export const statusLabels: Record<NonNullable<Tool['status']>, string> = {
+  active: 'activo',
+  changed: 'activo, con cambios importantes',
+  review: 'en revisión',
+  archived: 'ya no disponible',
+};
 
 const defaultReviewedFields = ['status', 'officialUrl', 'price', 'privacy', 'platforms', 'bestFor', 'avoidIf'];
 

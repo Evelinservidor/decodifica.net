@@ -24,6 +24,7 @@ type ExpandedSpec = {
   priceNotes?: string[];
   privacyNotes?: string[];
   faq?: ToolFaq[];
+  status?: Tool['status'];
 };
 
 const specs: ExpandedSpec[] = [
@@ -38,18 +39,34 @@ const specs: ExpandedSpec[] = [
     workflow: ['Define la tarea y el resultado.', 'Adjunta solo el contexto necesario.', 'Pide fuentes o supuestos.', 'Contrasta y corrige antes de reutilizar.'],
     alternatives: ['ChatGPT', 'Claude', 'Microsoft Copilot'],
     sources: [{ label: 'Gemini oficial', href: 'https://gemini.google.com/' }, { label: 'Planes Google AI', href: 'https://one.google.com/about/google-ai-plans/' }],
+    priceNotes: [
+      'Plan gratis con cuenta de Google: chat, imágenes, Deep Research, Gemini Live y Canvas, con límites de uso (consultado el 25-12-2026).',
+      'De pago, precios de España: Google AI Plus, 4,99 € al mes (el doble de uso que gratis), y Google AI Pro, 21,99 € al mes (cuatro veces más). Por encima está Google AI Ultra.',
+    ],
+    privacyNotes: [
+      'Hay revisores humanos que leen parte de las conversaciones, y se usan para mejorar la IA de Google. Se controla en el historial de Gemini; lo ya revisado se conserva hasta tres años aunque borres el historial.',
+      'No escribas nada confidencial: lo pide la propia ayuda de Google.',
+    ],
   },
   {
     slug: 'microsoft-copilot', name: 'Microsoft Copilot', useCase: 'Productividad de oficina',
     summary: 'Asistente de Microsoft para buscar, redactar y trabajar dentro del ecosistema Microsoft 365.',
     bestFor: 'Cuando Outlook, Word, Excel, PowerPoint y Teams ya forman parte de tu trabajo diario.',
     avoidIf: 'Solo buscas un chat general o no tienes claro qué permisos y datos puede consultar la cuenta.',
-    tags: ['microsoft', 'office', 'excel', 'productividad'], officialUrl: 'https://www.microsoft.com/microsoft-copilot',
+    tags: ['microsoft', 'office', 'excel', 'productividad'], officialUrl: 'https://www.microsoft.com/es-es/copilot',
     idealFor: ['Borradores apoyados en documentos de Microsoft 365.', 'Resumen de reuniones y comunicaciones.', 'Ayuda contextual en hojas y presentaciones.'],
     notFor: ['Equipos sin gobierno de permisos.', 'Tareas fuera del ecosistema Microsoft.', 'Resultados financieros sin verificación manual.'],
     workflow: ['Revisa permisos del espacio.', 'Empieza con un documento no sensible.', 'Pide una salida verificable.', 'Contrasta con el archivo original.'],
     alternatives: ['Gemini Workspace', 'ChatGPT', 'Claude'],
-    sources: [{ label: 'Microsoft Copilot', href: 'https://www.microsoft.com/microsoft-copilot' }, { label: 'Microsoft 365 Copilot', href: 'https://www.microsoft.com/microsoft-365-copilot' }],
+    sources: [{ label: 'Microsoft Copilot', href: 'https://www.microsoft.com/es-es/copilot' }, { label: 'Copilot para particulares: planes y precios', href: 'https://www.microsoft.com/es-es/copilot/solutions/individuals' }, { label: 'Privacidad en Microsoft Copilot (preguntas frecuentes)', href: 'https://support.microsoft.com/es-es/microsoft-copilot/privacy-faq-for-microsoft-copilot' }],
+    priceNotes: [
+      'Copilot se puede usar gratis, con menos uso que en los planes de pago (consultado el 25-12-2026).',
+      'Para particulares viene dentro de Microsoft 365. Precios de España al mes: Personal, 10 €; Familia, 13 €; Premium, 22 €. Hay un mes de prueba.',
+    ],
+    privacyNotes: [
+      'En la versión personal, Microsoft puede usar tus conversaciones para entrenar su IA; se puede desactivar. Las guarda 18 meses por defecto y puedes borrarlas.',
+      'Las conversaciones de Microsoft 365 Copilot, el de empresa, no se usan para entrenar los modelos.',
+    ],
   },
   {
     slug: 'mistral-le-chat', name: 'Mistral Vibe (antes Le Chat)', useCase: 'Asistente general',
@@ -77,9 +94,10 @@ const specs: ExpandedSpec[] = [
       { label: 'Política de privacidad de DeepSeek (datos en China)', href: 'https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' },
     ],
     priceNotes: [
-      'Plan Free (consultado el 12-11-2026): chat con sus últimos modelos, mensajes y búsquedas web limitados, sesiones de código limitadas, generación y edición básica de imágenes y más de 100 conectores. Mistral no publica cuántos mensajes da exactamente.',
-      'Pro: 14,99 $ al mes sin impuestos, sujeto a un límite de uso razonable (la página de precios muestra el precio en euros solo para los países de la Unión Europea y el Reino Unido; desde Latinoamérica, toma la cifra en dólares y súmale los impuestos de tu país). Hasta 6 veces más mensajes y 5 veces más búsquedas web que Free, hasta 40 veces más imágenes, código «todo el día» y creación de hojas de cálculo y presentaciones. Estudiantes verificados de educación superior: 5,99 $ al mes durante un máximo de 12 meses, si no han usado antes Vibe ni Le Chat.',
-      'Team: 24,99 $ por usuario al mes, con límites más altos y hasta 30 GB de almacenamiento por usuario. Enterprise: precio a medida.',
+      'Plan Free (consultado el 25-12-2026): chat, mensajes y búsquedas web limitados, sesiones de código limitadas, generación y edición básica de imágenes y más de 100 conectores. Mistral no publica cuántos mensajes da exactamente.',
+      'Pro: 14,99 $ al mes sin impuestos, sujeto a un límite de uso razonable (la página de precios muestra el precio en euros solo para los países de la Unión Europea y el Reino Unido; desde Latinoamérica, toma la cifra en dólares y súmale los impuestos de tu país). Hasta 6 veces más mensajes y 5 veces más búsquedas web que Free, hasta 40 veces más imágenes, código «todo el día» y creación de hojas de cálculo y presentaciones.',
+      'Max: 74,99 $ al mes sin impuestos, con cinco veces más uso que Pro.',
+      'Team: 24,99 $ por usuario al mes, con límites más altos y hasta 30 GB de almacenamiento por usuario.',
     ],
     privacyNotes: [
       'Por defecto, tus datos se alojan en la Unión Europea. Según la función que uses, pueden salir temporalmente de la UE hacia los proveedores que Mistral lista en su Trust Center.',
@@ -93,7 +111,7 @@ const specs: ExpandedSpec[] = [
       },
       {
         q: '¿Mistral Vibe es gratis?',
-        a: 'Sí, tiene plan Free: chat con sus últimos modelos, búsqueda web, imágenes básicas y sesiones de código, con límites que Mistral no detalla en cifras. Pro cuesta 14,99 $ al mes sin impuestos (5,99 $ para estudiantes verificados de educación superior, durante un máximo de 12 meses) y da hasta 6 veces más mensajes. Precios de su web, consultados el 12-11-2026.',
+        a: 'Sí, tiene plan Free: chat, búsqueda web, imágenes básicas y sesiones de código, con límites que Mistral no detalla en cifras. Pro cuesta 14,99 $ al mes sin impuestos y da hasta 6 veces más mensajes. Precios de su web, consultados el 25-12-2026.',
       },
       {
         q: '¿Mistral Vibe funciona en español?',
@@ -125,19 +143,35 @@ const specs: ExpandedSpec[] = [
     workflow: ['Selecciona un modelo.', 'Usa una tarea verificable.', 'Registra modelo y fecha.', 'Compara antes de decidir.'],
     alternatives: ['Ollama local', 'Mistral Vibe', 'DeepSeek'],
     sources: [{ label: 'HuggingChat', href: 'https://huggingface.co/chat/' }, { label: 'Créditos de Inference Providers (gratis y PRO)', href: 'https://huggingface.co/docs/inference-providers/pricing' }, { label: 'Planes de Hugging Face', href: 'https://huggingface.co/pricing' }],
+    priceNotes: [
+      'Las cuentas gratis no traen créditos: hay que comprarlos. Hugging Face PRO cuesta 9 $ al mes e incluye 2 $ de créditos cada mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Hugging Face dice que no guarda lo que preguntas ni la respuesta al pasarlo al proveedor del modelo, ni lo usa para entrenar. Conserva registros técnicos hasta 30 días.',
+      'La respuesta la da un proveedor externo, con sus propias condiciones: no metas datos confidenciales.',
+    ],
   },
   {
-    slug: 'cursor', name: 'Cursor', useCase: 'Código',
-    summary: 'Editor de código con IA para comprender repositorios, proponer cambios y trabajar con agentes supervisados. Desde agosto de 2026 es de SpaceX; su plan Plus solo da modelos Grok.',
+    slug: 'cursor', name: 'Cursor (ahora Grok Build)', status: 'changed', useCase: 'Código',
+    summary: 'Editor de código con IA para comprender repositorios, proponer cambios y trabajar con agentes supervisados. Desde el 30 de noviembre de 2026 se llama Grok Build: SpaceX compró Cursor en agosto y lo ha unido a su marca Grok.',
     platforms: ['macOS', 'Windows', 'Linux', 'Terminal (CLI)', 'Web'],
     bestFor: 'Cuando quieres IA dentro del editor y puedes revisar diffs, ejecutar tests y controlar permisos.',
     avoidIf: 'No utilizas control de versiones o vas a aceptar cambios amplios sin revisión.',
-    tags: ['código', 'editor', 'agentes', 'repositorios'], officialUrl: 'https://www.cursor.com/', difficulty: 'Media',
+    tags: ['código', 'editor', 'agentes', 'repositorios'], officialUrl: 'https://grok.com/product/build', difficulty: 'Media',
     idealFor: ['Cambios multarchivo revisables.', 'Preguntas sobre un repositorio.', 'Refactors acompañados de tests.'],
     notFor: ['Producción sin rama.', 'Secretos dentro del prompt.', 'Cambios automáticos sin diff.'],
     workflow: ['Crea una rama.', 'Limita archivos y objetivo.', 'Revisa el plan y el diff.', 'Ejecuta tests antes de aceptar.'],
     alternatives: ['GitHub Copilot', 'Qwen Code', 'Claude Code'],
-    sources: [{ label: 'Cursor oficial', href: 'https://www.cursor.com/' }, { label: 'Precios de Cursor', href: 'https://www.cursor.com/pricing' }, { label: 'Cursor pasa a ser parte de SpaceX (blog de Cursor)', href: 'https://cursor.com/blog/joining-spacex' }, { label: 'Descargar Cursor', href: 'https://cursor.com/download' }],
+    sources: [{ label: 'Grok Build oficial (antes Cursor)', href: 'https://grok.com/product/build' }, { label: 'Cursor pasa a llamarse Grok Build (30-11-2026)', href: 'https://grok.com/news/cursor-is-now-grok-build' }, { label: 'Precios', href: 'https://grok.com/pricing' }, { label: 'Qué modelos incluye cada plan', href: 'https://docs.grok.com/build/agents-window/models-and-pricing' }, { label: 'Seguridad y Privacy Mode', href: 'https://cursor.com/security' }, { label: 'Cursor pasa a ser parte de SpaceX (blog de Cursor)', href: 'https://cursor.com/blog/joining-spacex' }, { label: 'Descargar Cursor', href: 'https://cursor.com/download' }],
+    priceNotes: [
+      'Gratis con uso limitado. De pago, al mes y sin impuestos: Plus 8 $, Premium 30 $, Super 100 $ y Ultra 200 $; es la misma suscripción que Grok y X (consultado el 25-12-2026).',
+      'Gratis y Plus solo dan los modelos propios. Los de otras marcas (Claude, GPT, Gemini) se pueden usar desde Premium y se pagan aparte.',
+      'Los planes antiguos de Cursor (Pro, Pro+, Ultra) siguen funcionando para quien ya los tenía.',
+    ],
+    privacyNotes: [
+      'Tiene un «Privacy Mode» en los ajustes: con él activado, dicen que no entrenan con tu código. Está también en el plan gratis.',
+      'No pegues claves ni contraseñas en el chat y revisa qué carpetas puede leer.',
+    ],
   },
   {
     slug: 'github-copilot', name: 'GitHub Copilot', useCase: 'Código',
@@ -151,6 +185,13 @@ const specs: ExpandedSpec[] = [
     workflow: ['Define el issue.', 'Trabaja en una rama.', 'Revisa cada diff.', 'Pasa tests y seguridad.'],
     alternatives: ['Cursor', 'Qwen Code', 'ChatGPT'],
     sources: [{ label: 'GitHub Copilot', href: 'https://github.com/features/copilot' }, { label: 'Planes de Copilot', href: 'https://github.com/features/copilot/plans' }],
+    priceNotes: [
+      'Plan gratis con 2.000 sugerencias de código al mes. De pago: Pro 10 $, Pro+ 39 $ y Max 100 $ al mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'En los planes personales (Free, Pro, Pro+ y Max), GitHub puede usar lo que escribes y el código que te sugiere para entrenar su IA. Se desactiva en los ajustes de Copilot: «Allow GitHub to use my data for AI model training».',
+      'Con Copilot Business y Enterprise no se entrena con los datos del cliente.',
+    ],
   },
   {
     slug: 'emergent', name: 'Emergent', useCase: 'Creación de aplicaciones',
@@ -163,6 +204,9 @@ const specs: ExpandedSpec[] = [
     workflow: ['Describe usuario y resultado.', 'Limita el primer alcance.', 'Prueba cada pantalla.', 'Revisa código, datos y despliegue.'],
     alternatives: ['Replit', 'Lovable', 'Cursor'],
     sources: [{ label: 'Emergent oficial', href: 'https://emergent.sh/' }, { label: 'Precios de Emergent', href: 'https://emergent.sh/pricing' }],
+    priceNotes: [
+      'Plan gratis con 10 créditos. De pago: Standard, 20 $ al mes con 100 créditos, y Pro, 200 $ al mes con 750; con pago anual bajan a 17 y 167 $ al mes (consultado el 25-12-2026).',
+    ],
   },
   {
     slug: 'manus', name: 'Manus', useCase: 'Agentes',
@@ -175,6 +219,10 @@ const specs: ExpandedSpec[] = [
     workflow: ['Define entregable y límites.', 'Revisa el plan.', 'Concede el mínimo acceso.', 'Verifica fuentes y acciones.'],
     alternatives: ['ChatGPT Apps', 'Claude con MCP', 'Gemini Workspace'],
     sources: [{ label: 'Manus oficial', href: 'https://manus.im/' }, { label: 'Planes de Manus', href: 'https://manus.im/pricing' }],
+    priceNotes: [
+      'Plan gratis con 300 créditos al día (1.500 al mes como máximo) y el modelo Manus 2.0 Lite. Pro da 4.000 créditos al mes y Max, 40.000 (consultado el 25-12-2026).',
+      'Mira el precio de Pro y Max en su página de planes antes de pagar.',
+    ],
   },
   {
     slug: 'kimi', name: 'Kimi', useCase: 'Asistente general',
@@ -231,7 +279,7 @@ const specs: ExpandedSpec[] = [
   },
   {
     slug: 'glm', name: 'GLM', useCase: 'Asistente general',
-    summary: 'Familia de modelos y asistente de Z.ai para razonamiento, código, documentos y agentes. El último es GLM-5.3 (agosto de 2026); el chat usa GLM-5.3-Flash.',
+    summary: 'Familia de modelos y asistente de Z.ai para razonamiento, código, documentos y agentes. El más nuevo es GLM-5.4; el chat usa GLM-5.3-Flash.',
     bestFor: 'Cuando quieres una segunda opinión de modelos chinos y una tarea fácil de verificar.',
     avoidIf: 'Necesitas garantías empresariales que no hayas confirmado en la documentación vigente.',
     tags: ['china', 'modelos', 'código', 'agentes'], officialUrl: 'https://chat.z.ai/',
@@ -239,7 +287,14 @@ const specs: ExpandedSpec[] = [
     notFor: ['Datos sensibles.', 'Producción sin pruebas.', 'Comparaciones sin mismo input.'],
     workflow: ['Define un benchmark propio.', 'Usa el mismo input.', 'Mide errores y edición.', 'Documenta la versión.'],
     alternatives: ['Kimi', 'DeepSeek', 'Qwen'],
-    sources: [{ label: 'Chat de Z.ai', href: 'https://chat.z.ai/' }, { label: 'Novedades de Z.ai (GLM-5.3)', href: 'https://docs.z.ai/release-notes/new-released' }, { label: 'GLM-5.2 (licencia MIT)', href: 'https://z.ai/blog/glm-5.2' }],
+    sources: [{ label: 'Chat de Z.ai', href: 'https://chat.z.ai/' }, { label: 'GLM-5.4 (documentación de Z.ai)', href: 'https://docs.z.ai/guides/llm/glm-5.4' }, { label: 'Política de privacidad de Z.ai', href: 'https://docs.z.ai/legal-agreement/privacy-policy' }, { label: 'GLM-5.2 (licencia MIT)', href: 'https://z.ai/blog/glm-5.2' }],
+    priceNotes: [
+      'El chat se puede usar como invitado, sin cuenta ni pago. Para programar, el GLM Coding Plan empieza en 18 $ al mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'En el chat, Z.ai puede usar lo que escribes y los archivos que subes para entrenar sus modelos, después de quitar datos que te identifiquen. Se desactiva en los ajustes o escribiendo a user_feedback@z.ai.',
+      'La empresa responsable está en Singapur. No subas datos de clientes ni de salud.',
+    ],
   },
   {
     slug: 'hermes-agent', name: 'Hermes Agent', useCase: 'Agentes abiertos',
@@ -264,42 +319,71 @@ const specs: ExpandedSpec[] = [
     workflow: ['Trabaja con una copia.', 'Importa un conjunto pequeño.', 'Contrasta resultados conocidos.', 'Documenta fórmulas y código.'],
     alternatives: ['Excel Copilot', 'Gemini Sheets', 'Equals'],
     sources: [{ label: 'Quadratic oficial', href: 'https://www.quadratichq.com/' }, { label: 'Precios de Quadratic', href: 'https://www.quadratichq.com/pricing' }],
+    priceNotes: [
+      'Plan gratis con uso limitado de la IA. Con pago anual: Pro 18 $ y Business 36 $ por usuario al mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Su web dice que los modelos de IA no guardan tus datos ni entrenan con ellos.',
+      'Aun así, no subas datos personales o de clientes sin permiso de tu organización.',
+    ],
   },
   {
     slug: 'beautiful-ai', name: 'Beautiful.ai', useCase: 'Presentaciones',
     summary: 'Editor de presentaciones con diseño automático basado en reglas y plantillas.',
     bestFor: 'Cuando ya tienes el contenido y quieres mantener alineación y jerarquía visual.',
     avoidIf: 'Necesitas control de diseño muy fino o generar toda la narrativa desde cero.',
-    tags: ['presentaciones', 'diseño', 'plantillas', 'equipos'], officialUrl: 'https://www.beautiful.ai/',
+    tags: ['presentaciones', 'diseño', 'plantillas', 'equipos'], officialUrl: 'https://www.beautiful.ai/', price: 'De pago',
     idealFor: ['Ordenar slides existentes.', 'Mantener consistencia visual.', 'Presentaciones de equipo.'],
     notFor: ['Diseño totalmente libre.', 'Datos sin verificar.', 'Contenido confidencial sin revisión.'],
     workflow: ['Cierra el guion.', 'Elige una plantilla.', 'Ajusta cada slide.', 'Revisa datos y exportación.'],
     alternatives: ['Gamma', 'Canva AI', 'PowerPoint'],
     sources: [{ label: 'Beautiful.ai', href: 'https://www.beautiful.ai/' }, { label: 'Precios de Beautiful.ai', href: 'https://www.beautiful.ai/pricing' }],
+    priceNotes: [
+      'Sin plan gratis: prueba de 14 días. También puedes probar 50 diapositivas gratis si lo usas desde ChatGPT o Claude (consultado el 25-12-2026).',
+      'Pro, 14,50 $ al mes con pago anual. Team, 40 $ por usuario al mes con pago anual o 50 $ mes a mes.',
+    ],
+    privacyNotes: [
+      'Su web dice que los proveedores de IA que usa tienen prohibido entrenar con los datos de los clientes.',
+      'No subas material confidencial sin revisar antes su política de privacidad.',
+    ],
   },
   {
     slug: 'slidesai', name: 'SlidesAI', useCase: 'Presentaciones',
-    summary: 'Complemento para convertir texto en diapositivas dentro de Google Slides.',
+    summary: 'Herramienta para convertir texto en diapositivas dentro de Google Slides o PowerPoint, desde ChatGPT o en su propia web.',
     bestFor: 'Cuando quieres seguir trabajando en Google Slides y acelerar el primer borrador.',
     avoidIf: 'Esperas una presentación final sin edición o necesitas una identidad visual compleja.',
-    tags: ['presentaciones', 'google-slides', 'add-on', 'texto'], officialUrl: 'https://www.slidesai.io/',
+    tags: ['presentaciones', 'google-slides', 'add-on', 'texto'], officialUrl: 'https://www.slidesai.io/', platforms: ['Web', 'Google Slides', 'PowerPoint', 'ChatGPT'],
     idealFor: ['Esquemas a diapositivas.', 'Equipos de Google Workspace.', 'Primer borrador rápido.'],
     notFor: ['Decks finales sin revisión.', 'Datos sensibles.', 'Narrativas sin estructura previa.'],
     workflow: ['Prepara un esquema.', 'Genera pocas diapositivas.', 'Edita títulos y datos.', 'Comprueba el resultado en Slides.'],
     alternatives: ['Plus AI', 'Gamma', 'Canva AI'],
     sources: [{ label: 'SlidesAI', href: 'https://www.slidesai.io/' }, { label: 'Precios de SlidesAI', href: 'https://www.slidesai.io/pricing' }],
+    priceNotes: [
+      'Plan gratis (Basic) con 200 créditos de IA al mes. Con pago anual: Pro 10 $ y Premium 20,83 $ por usuario al mes, sin impuestos (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Su política dice que lo que recoge a través de su integración no se vende ni se usa para entrenar modelos de IA.',
+      'No subas datos sensibles en el guion o los documentos.',
+    ],
   },
   {
     slug: 'plus-ai', name: 'Plus AI', useCase: 'Presentaciones',
     summary: 'Complemento de IA para crear y editar presentaciones en Google Slides y PowerPoint.',
     bestFor: 'Cuando necesitas conservar el formato de oficina y editar el deck después de generarlo.',
     avoidIf: 'No trabajas en Slides o PowerPoint o solo buscas una pieza visual rápida para compartir.',
-    tags: ['presentaciones', 'powerpoint', 'google-slides', 'add-on'], officialUrl: 'https://www.plusdocs.com/',
+    tags: ['presentaciones', 'powerpoint', 'google-slides', 'add-on'], officialUrl: 'https://plusai.com/', price: 'De pago', platforms: ['Google Slides', 'PowerPoint'],
     idealFor: ['Presentaciones editables.', 'Reescritura de slides.', 'Flujos de empresa.'],
     notFor: ['Diseño libre.', 'Contenido sin revisar.', 'Información sensible sin política.'],
     workflow: ['Define audiencia y decisión.', 'Genera un esquema corto.', 'Edita dentro del deck.', 'Valida datos y exportación.'],
     alternatives: ['SlidesAI', 'Gamma', 'Beautiful.ai'],
-    sources: [{ label: 'Plus AI', href: 'https://www.plusdocs.com/' }, { label: 'Precios de Plus AI', href: 'https://www.plusdocs.com/pricing' }],
+    sources: [{ label: 'Plus AI', href: 'https://plusai.com/' }, { label: 'Precios de Plus AI', href: 'https://plusai.com/pricing' }],
+    priceNotes: [
+      'Sin plan gratis: prueba de 7 días. Con pago anual, por usuario y mes: Basic 10 $, Pro 20 $ y Team 30 $; mes a mes, 15, 25 y 40 $ (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Dice que no usa los datos de Google Workspace para entrenar modelos de IA generales.',
+      'No subas información sensible sin que tu organización lo permita.',
+    ],
   },
   {
     slug: 'notion-ai', name: 'Notion AI', useCase: 'Organización',
@@ -312,6 +396,13 @@ const specs: ExpandedSpec[] = [
     workflow: ['Ordena el espacio.', 'Revisa permisos.', 'Pregunta por una fuente concreta.', 'Contrasta con las páginas originales.'],
     alternatives: ['ChatGPT', 'Microsoft Copilot', 'Gemini Workspace'],
     sources: [{ label: 'Notion AI', href: 'https://www.notion.com/product/ai' }, { label: 'Precios de Notion', href: 'https://www.notion.com/pricing' }],
+    priceNotes: [
+      'Notion tiene plan gratis, pero la IA solo viene a prueba en Free y Plus (9,50 € por persona al mes). Completa, desde Business: 19,50 € (precios que muestra su web en euros, consultados el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Notion dice que ni ella ni sus proveedores de IA usan tus datos para entrenar modelos, por defecto.',
+      'La IA lee lo que tu cuenta puede ver: revisa los permisos del espacio antes de activarla.',
+    ],
   },
   {
     slug: 'reclaim', name: 'Reclaim', useCase: 'Planificación',
@@ -324,10 +415,17 @@ const specs: ExpandedSpec[] = [
     workflow: ['Conecta un calendario de prueba.', 'Añade pocas prioridades.', 'Observa una semana.', 'Ajusta reglas antes de ampliar.'],
     alternatives: ['Motion', 'Google Calendar', 'Sunsama'],
     sources: [{ label: 'Reclaim', href: 'https://reclaim.ai/' }, { label: 'Precios de Reclaim', href: 'https://reclaim.ai/pricing' }],
+    priceNotes: [
+      'Plan gratis para siempre (Lite), para una persona y con una semana de planificación. De pago, desde 10 $ por persona al mes (Starter). Hay prueba de 14 días (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Su política dice que no usa tu calendario ni tus datos para entrenar IA generativa sin tu permiso expreso.',
+      'Le das acceso a tu calendario entero: revisa qué ve antes de conectar el del trabajo.',
+    ],
   },
   {
     slug: 'motion', name: 'Motion', useCase: 'Planificación',
-    summary: 'Gestor de tareas y calendario que reorganiza automáticamente el trabajo pendiente. Es de pago (desde 19 $ al mes), con prueba gratis.',
+    summary: 'Gestor de tareas y calendario que reorganiza automáticamente el trabajo pendiente. Es de pago (desde 19 $ al mes con pago anual), con prueba gratis.',
     price: 'De pago', platforms: ['Web', 'Ordenador', 'iPhone', 'Android'],
     bestFor: 'Cuando tienes muchas tareas con fecha y quieres que el calendario proponga un orden.',
     avoidIf: 'Tu trabajo cambia de forma difícil de expresar o no quieres que una herramienta reprograme bloques.',
@@ -337,6 +435,13 @@ const specs: ExpandedSpec[] = [
     workflow: ['Importa un calendario.', 'Añade una semana de tareas.', 'Revisa conflictos.', 'Compara con tu planificación manual.'],
     alternatives: ['Reclaim', 'Sunsama', 'Notion'],
     sources: [{ label: 'Motion', href: 'https://www.usemotion.com/' }, { label: 'Precios de Motion', href: 'https://www.usemotion.com/pricing' }],
+    priceNotes: [
+      'Pro AI: 19 $ al mes por persona con pago anual o 29 $ mes a mes. Business AI: 29 $ y 49 $. Sin plan gratis: solo prueba (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Motion dice que no entrena IA con tus datos y que sus proveedores tampoco.',
+      'Le das acceso a tu calendario y tus tareas: revisa qué conectas.',
+    ],
   },
   {
     slug: 'granola', name: 'Granola', useCase: 'Reuniones',
@@ -360,7 +465,7 @@ const specs: ExpandedSpec[] = [
       { label: 'Granola: modelos y entrenamiento (centro de ayuda)', href: 'https://docs.granola.ai/help-center/consent-security-privacy/model-training' },
     ],
     priceNotes: [
-      'Planes en dólares, por persona y mes (consultado el 05-11-2026): Basic gratis, Business 14 $ y Enterprise 35 $.',
+      'Planes en dólares, por persona y mes (consultado el 25-12-2026): Basic gratis, Business 14 $ y Enterprise 35 $.',
       'El plan gratis (Basic) incluye notas con IA, el chat sobre tus reuniones, plantillas y transcripción en varios idiomas, pero solo deja ver el historial de reuniones de los últimos 30 días.',
       'Business quita ese límite (historial ilimitado), deja elegir el modelo en el chat y añade integraciones con Notion, HubSpot o Zapier, resúmenes antes de la reunión y correos de seguimiento.',
     ],
@@ -372,7 +477,7 @@ const specs: ExpandedSpec[] = [
     faq: [
       {
         q: '¿Granola es gratis?',
-        a: 'Tiene un plan gratis (Basic) con notas con IA, chat sobre tus reuniones y plantillas, pero solo deja ver el historial de los últimos 30 días. Para tener el historial completo hay que pasar a Business, que cuesta 14 $ por persona y mes. Precios de su web, consultados el 05-11-2026.',
+        a: 'Tiene un plan gratis (Basic) con notas con IA, chat sobre tus reuniones y plantillas, pero solo deja ver el historial de los últimos 30 días. Para tener el historial completo hay que pasar a Business, que cuesta 14 $ por persona y mes. Precios de su web, consultados el 25-12-2026.',
       },
       {
         q: '¿Granola funciona en español?',
@@ -414,9 +519,9 @@ const specs: ExpandedSpec[] = [
       { label: 'Fathom: seguridad y uso de datos (centro de ayuda)', href: 'https://help.fathom.video/en/articles/296512' },
     ],
     priceNotes: [
-      'Plan gratis para siempre: grabaciones, almacenamiento y transcripciones ilimitadas, con resúmenes avanzados en las 5 primeras llamadas de cada mes (después, el resumen general).',
-      'Premium (una persona): 20 $ al mes, o 16 $ al mes pagando el año. Añade resúmenes avanzados sin límite, tareas sacadas por la IA, correos de seguimiento y «Ask Fathom».',
-      'Para equipos (mínimo 2 personas), por persona y mes: Team 19 $ (15 $ con pago anual), Business 34 $ (25 $ con pago anual) y Enterprise 35 $ (solo anual). Precios en dólares consultados el 05-11-2026.',
+      'Plan gratis para siempre: grabaciones, almacenamiento y transcripciones ilimitadas, con resúmenes avanzados y preguntas sobre la llamada («Ask Fathom») en las 5 primeras de cada mes (después, el resumen general).',
+      'Premium (una persona): 20 $ al mes, o 16 $ al mes pagando el año. Añade resúmenes avanzados sin límite, tareas sacadas por la IA, correos de seguimiento y «Ask Fathom» sin límite.',
+      'Para equipos (mínimo 2 personas), por persona y mes: Team 19 $ (15 $ con pago anual), Business 34 $ (25 $ con pago anual) y Enterprise 35 $ (solo anual). Precios en dólares consultados el 25-12-2026.',
     ],
     privacyNotes: [
       'Según su centro de ayuda, guarda los datos en Estados Unidos y cumple el RGPD; para la UE ofrece firmar un acuerdo de tratamiento de datos.',
@@ -427,7 +532,7 @@ const specs: ExpandedSpec[] = [
     faq: [
       {
         q: '¿Fathom es gratis?',
-        a: 'Sí, tiene un plan gratis sin fecha de caducidad con grabaciones, almacenamiento y transcripciones ilimitadas. Lo que limita son los resúmenes avanzados: 5 llamadas al mes; después te da el resumen general. Las tareas sacadas por la IA, los correos de seguimiento y «Ask Fathom» son de Premium (20 $ al mes, o 16 $ al mes pagando el año). Precios consultados el 05-11-2026.',
+        a: 'Sí, tiene un plan gratis sin fecha de caducidad con grabaciones, almacenamiento y transcripciones ilimitadas. Lo que limita son los resúmenes avanzados: 5 llamadas al mes; después te da el resumen general. Preguntar a la IA por una llamada («Ask Fathom») también se limita a esas 5; buscar en todas tus llamadas no tiene límite. Las tareas sacadas por la IA y los correos de seguimiento son de Premium (20 $ al mes, o 16 $ al mes pagando el año). Precios consultados el 25-12-2026.',
       },
       {
         q: '¿Fathom funciona en español?',
@@ -458,6 +563,13 @@ const specs: ExpandedSpec[] = [
     workflow: ['Dibuja el proceso.', 'Empieza con modo de prueba.', 'Limita permisos.', 'Añade logs y revisión humana.'],
     alternatives: ['Make', 'n8n', 'Manus'],
     sources: [{ label: 'Zapier AI', href: 'https://zapier.com/ai' }, { label: 'Precios de Zapier', href: 'https://zapier.com/pricing' }],
+    priceNotes: [
+      'Plan gratis con 100 tareas al mes y automatizaciones de dos pasos. Con pago anual: Professional desde 19,99 $ y Team desde 69 $ al mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Zapier puede usar datos de sus clientes para entrenar IA: en Enterprise viene desactivado y en los demás planes hay que pedirlo con un formulario.',
+      'Conecta solo las aplicaciones que necesites y con los permisos mínimos.',
+    ],
   },
   {
     slug: 'ollama', name: 'Ollama', useCase: 'Modelos locales',
@@ -521,7 +633,7 @@ export const expandedTools: Tool[] = specs.map((spec) => ({
   ],
   hasDetailPage: true,
   verifiedAt: '2026-07-14',
-  status: 'active',
+  status: spec.status ?? 'active',
   evidenceLevel: 'official',
   platforms: spec.platforms ?? ['Web'],
   language: spec.language ?? 'Comprobar disponibilidad en español en la cuenta y región',
