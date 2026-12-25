@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
-import { detailedTools, tools } from '~/data/tools';
+import { detailedTools, statusLabels, tools } from '~/data/tools';
 import { siteConfig } from '~/lib/site-config';
 import { enlace, estaRedirigida } from '~/lib/poda-seo';
 import { afiliadoDe } from '~/data/afiliados';
@@ -75,7 +75,7 @@ const softwareLd = {
           <span class="rounded-lg border border-dark-600 bg-dark-800 px-3 py-1 text-xs text-dark-200">Próxima {tool.nextReviewAt}</span>
           <span class:list={['rounded-lg border px-3 py-1 text-xs font-semibold', tool.freshnessStatus === 'review-due' ? 'border-red-300/40 bg-red-300/10 text-red-200' : tool.freshnessStatus === 'due-soon' ? 'border-amber-300/40 bg-amber-300/10 text-amber-100' : 'border-emerald-300/30 bg-emerald-300/10 text-emerald-200']}>{freshnessLabel}</span>
         </div>
-        <p class="mt-4 text-xs leading-5 text-dark-400">Evidencia: {tool.evidenceLevel === 'decodifica-test' ? 'prueba documentada de Decodifica' : tool.evidenceLevel === 'controlled-test' ? 'prueba controlada' : 'fuentes oficiales; sin afirmar prueba propia'} · Cadencia: {tool.reviewCadenceDays} días · Estado del producto: {tool.status}</p>
+        <p class="mt-4 text-xs leading-5 text-dark-400">Evidencia: {tool.evidenceLevel === 'decodifica-test' ? 'prueba documentada de Decodifica' : tool.evidenceLevel === 'controlled-test' ? 'prueba controlada' : 'fuentes oficiales; sin afirmar prueba propia'} · Cadencia: {tool.reviewCadenceDays} días · Estado del producto: {statusLabels[tool.status ?? 'active']}</p>
       </div>
 
       <aside class="surface-panel rounded-xl border border-dark-600 bg-dark-800 p-5">
