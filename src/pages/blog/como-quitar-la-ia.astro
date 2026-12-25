@@ -11,7 +11,7 @@ import type { Donde, Veredicto } from '../../data/ia-en-aplicaciones';
 const title = "Cómo quitar la IA de WhatsApp, Google y Gmail";
 const description = "Busca tu aplicación y mira si su IA se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre España y Latinoamérica.";
 const pubDate = "2026-11-23";
-const modifiedDate = "2026-12-22";
+const modifiedDate = "2026-12-25";
 const readingTime = "16 min";
 const tema = "oficina";
 const tags = ["quitar la ia", "como quitar la ia de whatsapp", "desactivar meta ai whatsapp", "quitar muse de whatsapp", "desactivar ia de google", "quitar gemini de gmail", "quitar gemini de chrome", "quitar ia de las aplicaciones", "desactivar apple intelligence", "desactivar galaxy ai", "desactivar copilot"];
@@ -76,7 +76,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 
     <p><strong>En resumen:</strong> depende de la aplicación. <strong>Se puede apagar</strong> Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; <strong>solo una parte</strong> en el iPhone, en los Samsung, en Word y Excel o en Chrome; y <strong>no hay ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. <strong>Muse</strong>, si lo activaste, se desconecta de WhatsApp, pero su icono se queda. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.</p>
 
-    {c.total > 0 && <p class="cifra"><strong class="cifra-numero">{c.si} de {c.total}</strong> <span>De {c.total} funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo {c.si} tienen un ajuste oficial para apagarlas o quitarlas. Otras {c.aMedias} se quedan a medias, {c.no} no se pueden quitar y {c.sinConfirmar} están sin confirmar ({revisada}). <a href="#como-lo-comprobamos">Cómo lo contamos</a>.</span></p>}
+    {c.total > 0 && <p class="cifra"><strong class="cifra-numero">{c.si} de {c.total}</strong> <span>De {c.total} funciones de IA que hemos revisado en aplicaciones y aparatos de uso diario, solo {c.si} tienen un ajuste oficial para apagarlas o quitarlas. Otras {c.aMedias} se quedan a medias, {c.no} no se pueden quitar y {c.sinConfirmar} están sin confirmar (última fila comprobada: {revisada}). <a href="#como-lo-comprobamos">Cómo lo contamos</a>.</span></p>}
 
     <h2>¿Qué IA se puede quitar? La tabla</h2>
 
@@ -276,6 +276,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 
     <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
     <ul class="cambios">
+      <li><strong>25-12-2026:</strong> entran <a href="#photoshop">Photoshop</a> y <a href="#lightroom">Lightroom</a>. Adobe estrenó el 16 de diciembre una casilla que apaga la IA generativa de estos programas.</li>
       <li><strong>22-12-2026:</strong> la guía pasa de 10 a 59 filas, todas comprobadas ese día. Muse en WhatsApp baja a «a medias», porque la ayuda no deja esconder su icono, y Gemini en Chrome también, porque lo que se quita es el botón. Instagram pasa a «no»: su ayuda no da ningún ajuste.</li>
       <li><strong>7-12-2026:</strong> Muse llega a WhatsApp en España. El mismo día, Brave estrena un buscador sin IA, noai.search.brave.com.</li>
       <li><strong>5-11-2026:</strong> Muse llega a México, el primer país de Latinoamérica.</li>
