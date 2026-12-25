@@ -5,10 +5,10 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 
 const title = "Gemini en Google Maps: cómo usarlo en Android e iPhone";
-const description = "Cómo activar Gemini en Google Maps en Android e iPhone, en coche, andando o en moto: qué pedirle, cómo añadir paradas y por qué en CarPlay todavía no está.";
-const modifiedDate = "2026-12-17";
+const description = "Cómo activar Gemini en Google Maps en Android e iPhone, en coche, andando o en moto: qué pedirle, cómo añadir paradas y qué pasa con CarPlay.";
+const modifiedDate = "2026-12-25";
 const pubDate = "2026-07-29";
-const readingTime = "4 min";
+const readingTime = "7 min";
 const tema = "oficina";
 const tags = ["Google Maps", "Gemini", "Gemini en Google Maps", "Gemini Google Maps iPhone", "Gemini CarPlay", "activar Gemini en Google Maps", "añadir parada", "paradas en ruta", "navegación con IA", "Google Maps Gemini", "rutas Google Maps"];
 const pillar = "apps-web";
@@ -28,14 +28,20 @@ const pillarLabel = "Pilar 1: Apps web";
     "https://support.google.com/maps/answer/6041199?hl=es-419",
     "https://support.google.com/maps/answer/6041199?hl=es-419&co=GENIE.Platform%3DiOS",
     "https://support.google.com/gemini/answer/14579026?hl=es",
+    "https://support.google.com/gemini/answer/16735982?hl=es",
     "https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens/",
     "https://support.google.com/maps/answer/144339?hl=es",
+    "https://blog.google/products-and-platforms/products/maps/gemini-navigation-biking-walking/",
+    "https://x.com/googlemaps/status/2112922760083071204",
+    "https://x.com/Google/status/2112963255924674955",
+    "https://www.androidauthority.com/gemini-navigation-google-maps-carplay-3725752/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
   ]}
 >
   <Articulo slug="2026-07-31-google-maps-gemini-paradas-ruta">
 
 
-    <p><strong>En resumen:</strong> durante la navegación de Google Maps, di «Hey Google» o toca el icono de Gemini y pídele lo que necesites: «Añadir parada», «Evitar peajes» o «Búscame una cafetería cerca de mi destino». Funciona en Android y en iPhone allí donde está disponible Gemini, y sirve en coche, andando o en moto. En CarPlay, de momento, no está. Antes de aceptar la parada, mira cuánto tiempo añade y si el sitio está abierto. Sin Gemini, también puedes añadir paradas a mano: hasta nueve, contando el destino final.</p>
+    <p><strong>En resumen:</strong> durante la navegación de Google Maps, di «Hey Google» o toca el icono de Gemini y pídele lo que necesites: «Añadir parada», «Evitar peajes» o «Búscame una cafetería cerca de mi destino». Funciona en Android y en iPhone allí donde está disponible Gemini, y sirve en coche, andando, en bici o en moto. En <strong>CarPlay</strong>, Google anunció el 21 de octubre de 2026 que empezaba a llegar: si lo tienes, verás el icono de Gemini en el mapa del coche. Cuando añadas una parada, mira cuánto tiempo suma y si el sitio está abierto. Sin Gemini, también puedes añadir paradas a mano: hasta nueve, contando el destino final.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión rápida</h2>
     <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
@@ -56,17 +62,16 @@ const pillarLabel = "Pilar 1: Apps web";
       </div>
     </div>
 
-    <p>Gemini en Google Maps no cambia el destino por ti. Sirve en un momento concreto: cuando ya estás siguiendo una ruta y necesitas encontrar un sitio por el camino, acotar la opción y añadirla como parada sin empezar otra búsqueda desde cero.</p>
-    <p>La ayuda oficial de Google documenta esa secuencia: durante la navegación puedes pedir que busque algo en la ruta o cerca de tu destino, acotar los resultados y añadir paradas. Su ejemplo es «Búscame una cafetería cerca de mi destino que sirva tiramisú».</p>
+    <p>Gemini en Google Maps trabaja mientras sigues una ruta. Donde más ayuda es en encontrar un sitio por el camino, acotar la opción y añadirla como parada sin empezar otra búsqueda desde cero. También puede cambiar la ruta o llevarte a otro sitio si se lo pides.</p>
+    <p>La ayuda oficial de Google documenta esa secuencia: durante la navegación puedes pedir que busque algo en la ruta o cerca de tu destino, acotar los resultados y añadir paradas. Su ejemplo, en la versión para España, es «Búscame una cafetería cerca de mi destino que sirva tiramisú».</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué puedes pedir durante una ruta</h2>
     <p>La petición útil combina tres piezas: el tipo de lugar, una condición y el límite que no quieres superar. Por ejemplo: buscar una cafetería tranquila que esté abierta y quede cerca de la ruta. Después puedes pedir que afine el resultado y añadir la opción elegida.</p>
     <p>En su blog, Google presenta Gemini en Maps como una experiencia conversacional y manos libres que permite encadenar preguntas, por ejemplo pedir un restaurante económico con opciones veganas a pocos kilómetros de la ruta y después preguntar cómo está el aparcamiento. Así puedes corregir la búsqueda sin volver al inicio.</p>
-    <p>No conviene convertirlo en una promesa absoluta. Una respuesta depende de los datos disponibles sobre cada lugar, de la ubicación y de la disponibilidad de la función en la cuenta, el idioma y el país.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">La petición que reduce pasos de verdad</h2>
+    <h2 id="la-peticion-que-reduce-pasos-de-verdad" class="font-display text-3xl font-bold mt-12 mb-6">Qué decirle: lugar, condición y límite</h2>
     <p>Una frase vaga como «busca algo para comer» deja casi toda la decisión abierta. Una petición más útil incluye lo que realmente cambia la ruta:</p>
     <ol>
       <li><strong>Lugar:</strong> cafetería, gasolinera, supermercado o restaurante.</li>
-      <li><strong>Condición:</strong> abierto ahora, con aparcamiento, una valoración mínima o un tipo de comida.</li>
+      <li><strong>Condición:</strong> abierto ahora, con aparcamiento, barato o con un tipo de comida.</li>
       <li><strong>Límite:</strong> cerca del trayecto o con poco desvío.</li>
       <li><strong>Acción:</strong> mostrar opciones primero y añadir solo la elegida.</li>
     </ol>
@@ -77,19 +82,26 @@ const pillarLabel = "Pilar 1: Apps web";
       height={511}
     />
 
-    <p>Ese orden importa. Gemini puede ayudarte a buscar y refinar, pero la confirmación final debe seguir en tus manos.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo usarlo sin perder el control</h2>
-    <p>Separa la conversación en cuatro pasos breves:</p>
+    <p>Separa la conversación en cuatro pasos breves. Lo de mirar la pantalla, con el coche parado o que lo haga quien te acompaña:</p>
     <ol>
       <li>Pide una categoría y una condición concreta.</li>
-      <li>Revisa las opciones y cuánto se apartan de la ruta.</li>
+      <li>Escucha las opciones y pregúntale lo que te falte, por ejemplo si hay aparcamiento.</li>
       <li>Comprueba el horario y que el destino sea exactamente el que esperas.</li>
-      <li>Añade la parada solo después de confirmar el cambio de trayecto.</li>
+      <li>Dile que añada la parada y mira en el mapa cómo queda la ruta.</li>
     </ol>
-    <p>Durante la navegación, Gemini se activa diciendo «Hey Google» o tocando el icono de Gemini. Si la activación por voz no responde, la ayuda de Google indica que hay que comprobar que «Hey Google» y Voice Match estén activados.</p>
-    <p><strong>En iPhone o iPad</strong> los pasos son los mismos: abre Google Maps, empieza a navegar y di «Hey Google» o toca Gemini. Para hablarle sin tocar la pantalla, la ayuda de Google pide activar «Deja tus manos libres y solo di "Hey Google"» en la configuración de navegación de Maps. Con CarPlay no podrás usar Gemini: la ayuda dice que «por el momento» no está disponible para CarPlay.</p>
+    <p>Durante la navegación, Gemini se activa diciendo «Hey Google» o tocando el icono de Gemini. En Android, si nunca has usado Gemini, la ayuda pide empezar antes por su app para móviles; y, si la voz no responde, comprobar que «Hey Google» y Voice Match estén activados.</p>
+    <p><strong>En iPhone o iPad</strong> los pasos son los mismos: abre Google Maps, empieza a navegar y di «Hey Google» o toca Gemini. Para hablarle sin tocar la pantalla, activa «Di "Hey Google" para no tener que usar las manos» en los ajustes de navegación de Maps (así lo llama la ayuda para España; en la de Latinoamérica es «Deja tus manos libres y solo di "Hey Google"»).</p>
+    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Gemini en CarPlay: dentro de Maps y en su propia app</h2>
+    <p>En la pantalla del coche, con un iPhone, puedes encontrarte dos cosas distintas que se llaman Gemini:</p>
+    <ul>
+      <li><strong>Gemini dentro de Google Maps.</strong> Para preguntar por sitios, cambiar la ruta o avisar de un incidente de tráfico. Se abre con el icono de Gemini del mapa, mientras Maps te guía. Google lo anunció el 21 de octubre de 2026.</li>
+      <li><strong>La app Gemini.</strong> Para conversar con Gemini Live: tu agenda, los correos sin leer, ideas o sitios a los que ir. Se abre con su propio icono en la pantalla del coche. Llega desde el 11 de noviembre de 2026, poco a poco y en todo el mundo. Antes hay que actualizar la app, darle permiso de micrófono y haber usado Gemini Live en el iPhone al menos una vez.</li>
+    </ul>
+    <p><strong>¿Está ya dentro de Maps en España o México?</strong> No lo hemos podido confirmar, porque lo que publica Google no cuadra. En X, su cuenta de Google Maps escribió que llegaba a todos los sitios donde está disponible Gemini, y ahí entran España y México. Según Android Authority, en Estados Unidos ya se podía usar ese día y en los demás países iba llegando; no hay fechas por país. Pero la ayuda de Maps para iPhone, leída el 25 de diciembre de 2026, sigue diciendo que Gemini no está disponible para CarPlay.</p>
+    <p>Para saber si lo tienes, actualiza Google Maps en el iPhone, conéctalo al coche y, antes de arrancar, empieza una ruta y busca el icono de Gemini en el mapa. Si no sale, puede que aún no te haya llegado.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué comprobar antes de aceptar la parada</h2>
-    <p>Una recomendación conversacional puede sonar correcta y seguir siendo una mala elección para ese viaje. Antes de confirmar, mira cuatro datos:</p>
+    <p>Una recomendación conversacional puede sonar correcta y seguir siendo una mala elección para ese viaje. Antes de seguir la ruta nueva, mira cuatro datos:</p>
     <ul class="space-y-2">
       <li>el tiempo que añade al trayecto;</li>
       <li>el horario actual del lugar;</li>
@@ -103,32 +115,35 @@ const pillarLabel = "Pilar 1: Apps web";
       height={529}
     />
 
-    <p>Si alguno no está claro, vuelve a la búsqueda manual. La IA sirve para reducir fricción, no para sustituir una comprobación que afecta al trayecto.</p>
+    <p>Si alguno no está claro, añade la parada a mano. En el móvil, según la ayuda de Google Maps: busca el destino, toca «Cómo llegar», después «Más» (arriba a la derecha) y «Editar paradas», elige el sitio que quieres añadir y termina con «Hecho».</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo aporta más que los filtros manuales</h2>
     <p>Gemini tiene más sentido cuando la necesidad contiene varias condiciones y quieres ajustarlas sobre la marcha. Si solo buscas la gasolinera más cercana, el filtro tradicional puede ser más rápido y predecible.</p>
     <p>La diferencia aparece cuando la petición necesita contexto: «una cafetería abierta, con buenas reseñas y sin alejarme demasiado». Ahí una conversación puede evitar entrar y salir de categorías, revisar varias fichas y reconstruir la ruta.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Disponibilidad, cuenta e idioma</h2>
     <p>Según la ayuda de Google, Gemini está disponible en muchos países e idiomas, pero no en todos. Maps usa las preferencias de idioma y voz de Gemini de la cuenta con la que hayas iniciado sesión, las respuestas se basan en tu ubicación precisa y las aplicaciones conectadas deben estar vinculadas a la misma cuenta que usas en Maps. Por eso la pantalla y las acciones pueden no ser iguales para todo el mundo.</p>
-    <p>Si la función no está disponible o no entiende bien una condición, el flujo manual sigue siendo el respaldo correcto. El objetivo no es forzar la IA, sino ahorrar pasos cuando realmente los ahorra.</p>
+    <p>El español admite «Hey Google». El catalán, el gallego y el euskera, no: en la lista de idiomas de la app para Android llevan el asterisco de los que no lo admiten.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>Lo útil es poder encadenar búsqueda, refinado y acción dentro de una ruta sin salir de la navegación. Para una parada con condiciones puede reducir bastante la fricción; para una búsqueda simple, los filtros de siempre siguen siendo suficientes.</p>
-    <p>Usa una petición concreta y haz tú la última comprobación: desvío, horario, dirección y ruta final.</p>
+    <p>Úsalo cuando la parada tenga condiciones (abierta, con aparcamiento, cerca de la ruta). Para una búsqueda simple bastan los filtros de siempre.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
     <FaqSection items={[
-      { q: "¿Cómo se activa Gemini en Google Maps?", a: "Abre Google Maps, empieza a navegar y di «Hey Google» o toca el icono de Gemini. Después pide lo que necesites. Si la voz no responde, comprueba que «Hey Google» y Voice Match están activados en el teléfono. Maps usa el idioma y la voz que tengas configurados en Gemini con la misma cuenta de Google." },
-      { q: "¿Qué le puedo pedir mientras conduzco?", a: "La ayuda de Google pone estos ejemplos: «Añadir parada», «Evitar peajes», «Mostrar rutas alternativas», «¿Cuándo llego?», «¿Qué tiempo hace en mi destino?», avisar de tráfico u obras, buscar un sitio en la ruta, llamar a alguien o poner música." },
-      { q: "¿Funciona en iPhone y en España o México?", a: "Sí en iPhone y iPad: se activa igual, con «Hey Google» o tocando Gemini mientras navegas. Google anunció Gemini en la navegación de Maps para Android e iOS «everywhere Gemini is available» (noviembre de 2025), y la ayuda de Maps remite a la lista de países de la app móvil de Gemini, donde están España, México, Argentina, Chile, Colombia y Perú, entre otros. Si en tu teléfono no aparece el icono de Gemini al navegar, todavía no lo tienes en tu cuenta." },
-      { q: "¿Gemini en Google Maps funciona con CarPlay o Android Auto?", a: "Con CarPlay, no: la ayuda de Google Maps para iPhone dice que «por el momento, Gemini no está disponible para CarPlay». Con Android Auto, Gemini llega por otra vía, como asistente del coche: lo explicamos en <a href=\"/blog/gemini-android-auto/\">Gemini en Android Auto: cómo activarlo y si se puede quitar</a>." },
-      { q: "¿Sirve si voy andando o en moto?", a: "Sí. Según la ayuda de Google Maps, Gemini te ayuda mientras conduces, caminas o vas en un vehículo motorizado de dos ruedas, siempre en el modo de navegación." },
-      { q: "¿Cómo añado una parada en Google Maps sin Gemini?", a: "En el ordenador: abre Google Maps, pulsa «Cómo llegar», pon el punto de partida y el destino, y haz clic en «Añadir destino» debajo de ellos. Puedes añadir hasta nueve paradas, incluido el destino final, y arrastrarlas para cambiar el orden. No funciona con transporte público ni con vuelos." },
+      { q: "¿Cómo se activa Gemini en Google Maps?", a: "Abre Google Maps, empieza a navegar y di «Hey Google» o toca el icono de Gemini. Después pide lo que necesites. En Android, si nunca has usado Gemini, empieza antes por su app y, si la voz no responde, comprueba que «Hey Google» y Voice Match están activados. En iPhone, para hablarle sin tocar la pantalla, activa «Hey Google» en los ajustes de navegación de Maps. Maps usa el idioma y la voz que tengas configurados en Gemini con la misma cuenta de Google." },
+      { q: "¿Qué le puedo pedir mientras conduzco?", a: "La ayuda de Google pone estos ejemplos: «Añadir parada», «Evitar peajes», «Mostrar rutas alternativas», «¿Cuándo llego?», «¿Qué tiempo hace en mi destino?», avisar de tráfico u obras y buscar un sitio en la ruta. La ayuda para Android añade llamar a alguien y poner música; la de iPhone no los menciona." },
+      { q: "¿Funciona en iPhone y en España o México?", a: "Sí en iPhone y iPad: se activa igual, con «Hey Google» o tocando Gemini mientras navegas. Google anunció en noviembre de 2025 que Gemini llegaría a la navegación de Maps, en Android y iPhone, a todos los sitios donde está Gemini, y la ayuda de Maps remite a la lista de países de la app móvil de Gemini, donde están España, México, Argentina, Chile, Colombia y Perú, entre otros. Si no ves el icono de Gemini al navegar, prueba a actualizar Maps; en Android, la ayuda pide además haber empezado a usar la app Gemini." },
+      { q: "¿Gemini en Google Maps funciona con CarPlay o Android Auto?", a: "Con Android Auto, sí, si Gemini es el asistente de tu móvil. Con CarPlay, solo si ya te ha llegado: Google anunció el 21 de octubre de 2026 que empezaba a activarlo dentro de Maps, sin fechas por país, y su ayuda para iPhone todavía dice que no está disponible. Aparte está la app Gemini para CarPlay, anunciada el 11 de noviembre de 2026. Los pasos para Android Auto están en <a href=\"/blog/gemini-android-auto/\">Gemini en Android Auto: cómo activarlo y si se puede quitar</a>." },
+      { q: "¿Sirve si voy andando, en bici o en moto?", a: "Sí. La ayuda de Google Maps dice que Gemini te ayuda mientras conduces, caminas o vas en moto o bicicleta, siempre en el modo de navegación. Para ir andando y en bici, Google lo anunció el 29 de enero de 2026, en Android y en iPhone, allí donde está disponible Gemini." },
+      { q: "¿Cómo añado una parada en Google Maps sin Gemini?", a: "En el móvil: busca el destino, toca «Cómo llegar», después «Más» (arriba a la derecha) y «Editar paradas», elige el sitio que quieres añadir y termina con «Hecho». En el ordenador: pulsa «Cómo llegar», pon el punto de partida y el destino, y haz clic en «Añadir destino» debajo de ellos. Puedes añadir hasta nueve paradas, incluido el destino final, y arrastrarlas para cambiar el orden. No funciona con transporte público ni con vuelos." },
     ]} />
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
     <ul class="space-y-2">
-      <li><a href="https://support.google.com/maps/answer/6041199?hl=es-419" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Google Maps: usar Gemini durante la navegación</a> (Android) y <a href="https://support.google.com/maps/answer/6041199?hl=es-419&co=GENIE.Platform%3DiOS" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">la misma ayuda para iPhone y iPad</a> (manos libres y CarPlay); consultadas el 17-12-2026</li>
-      <li><a href="https://support.google.com/gemini/answer/14579026?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Gemini: disponibilidad de la aplicación móvil</a> (países; consultada el 17-12-2026)</li>
-      <li><a href="https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Blog de Google: nuevas funciones de Gemini en la navegación de Maps</a> (5 de noviembre de 2025)</li>
-      <li><a href="https://support.google.com/maps/answer/144339?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Google Maps: añadir varios destinos</a> (consultada el 17-12-2026)</li>
+      <li><a href="https://support.google.com/maps/answer/6041199?hl=es-419" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Google Maps: usar Gemini durante la navegación</a> (Android; también <a href="https://support.google.com/maps/answer/6041199?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">en la versión para España</a>, de donde salen las frases de ejemplo) y <a href="https://support.google.com/maps/answer/6041199?hl=es-419&co=GENIE.Platform%3DiOS" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">la misma ayuda para iPhone y iPad</a> (manos libres; aún dice que no está en CarPlay); consultadas el 25-12-2026</li>
+      <li><a href="https://support.google.com/gemini/answer/14579026?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Gemini: disponibilidad de la aplicación móvil</a> (países e idiomas; consultada el 25-12-2026)</li>
+      <li><a href="https://support.google.com/gemini/answer/16735982?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Gemini: habla con Gemini en el coche</a> (Android Auto; consultada el 25-12-2026)</li>
+      <li><a href="https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Blog de Google: nuevas funciones de Gemini en la navegación de Maps</a> (en inglés, 5 de noviembre de 2025)</li>
+      <li><a href="https://blog.google/products-and-platforms/products/maps/gemini-navigation-biking-walking/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Blog de Google: Gemini en la navegación andando y en bici</a> (en inglés, 29 de enero de 2026)</li>
+      <li>Gemini en Google Maps con CarPlay: mensajes de <a href="https://x.com/googlemaps/status/2112922760083071204" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Google Maps</a> y de <a href="https://x.com/Google/status/2112963255924674955" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Google</a> en X (en inglés, 21 de octubre de 2026) y <a href="https://www.androidauthority.com/gemini-navigation-google-maps-carplay-3725752/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Android Authority</a> (en inglés; primero en Estados Unidos)</li>
+      <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Blog de Google: la app Gemini, en CarPlay</a> (en inglés, 11 de noviembre de 2026)</li>
+      <li><a href="https://support.google.com/maps/answer/144339?hl=es" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Ayuda de Google Maps: añadir varios destinos</a> (consultada el 25-12-2026)</li>
     </ul>
 
 

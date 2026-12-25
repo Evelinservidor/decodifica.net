@@ -99,7 +99,7 @@ const coreTools: Tool[] = [
       workflow: [
         'Define la tarea en una frase y el resultado esperado.',
         'Pide una primera versión corta, no una respuesta definitiva.',
-        'Anade contexto, restricciones y ejemplos reales.',
+        'Añade contexto, restricciones y ejemplos reales.',
         'Usa una segunda pasada para revisar errores, omisiones y pasos accionables.',
       ],
       privacyNotes: [
@@ -347,7 +347,7 @@ const coreTools: Tool[] = [
     name: 'Canva AI',
     summary: 'Suite visual con funciones de IA para crear piezas gráficas, editar diseños y producir materiales de comunicación.',
     metaDescription: 'Ficha de Canva AI para crear y editar piezas visuales con funciones de inteligencia artificial.',
-    useCase: 'Diseno',
+    useCase: 'Diseño',
     price: 'Freemium',
     privacy: 'Media',
     difficulty: 'Baja',
