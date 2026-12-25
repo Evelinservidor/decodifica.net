@@ -499,7 +499,7 @@ const coreTools: Tool[] = [
         'Proyectos donde no puedes revisar lo que el agente modifica.',
       ],
       workflow: [
-        'Qwen Code arranca en modo Auto: una IA decide qué aprobar. Para empezar, cambia a Plan (solo analiza y propone, no edita ni ejecuta) o en Ask Permissions (pide permiso para cada edición y cada orden). Cambias de modo con Shift+Tab (Tab en Windows) o con /approval-mode.',
+        'Qwen Code arranca en modo Auto: una IA decide qué aprobar. Para empezar, cambia a Plan (solo analiza y propone, no edita ni ejecuta) o a Ask Permissions (pide permiso para cada edición y cada orden). Cambias de modo con Shift+Tab (Tab en Windows) o con /approval-mode.',
         'Empieza en una rama limpia o con un diff controlado.',
         'Pide una tarea pequeña y verificable.',
         'Ejecuta tests o build antes de aceptar el resultado.',
