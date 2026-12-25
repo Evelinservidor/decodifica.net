@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 24 de diciembre de 2026.
+Última actualización: 25 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -564,3 +564,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   del ordenador, con fuentes. Cuentas, título y descripción, sin tocar. Una frase puesta al día en cuatro guías del grupo B.
   Pendiente: `qwen-4-en-tu-ordenador` da 21,5 GB como descarga de LM Studio y es la memoria mínima (el archivo pesa 36 GB).
   Informe: `docs/informes/miercoles-2026-12-23.md`. **El miércoles 30-12 toca B.**
+- **25-12-2026 (novedades):** rama `agente/novedad-2026-12-25`, pull request propio (espera a Jordi). Susto: «Gemini puede leer la
+  pantalla del móvil». Apartado nuevo en `/blog/quitar-gemini-movil/` (título y descripción, sin tocar) y enlace desde
+  `/blog/como-quitar-la-ia/`. Para vigilar: Gemini buscando en Mensajes de Google (hoy, solo EE. UU. según la prensa) y el interruptor
+  de Adobe para apagar la IA (sin comprobar). Datos en `docs/novedades/2026-12-25.md`.

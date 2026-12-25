@@ -1,0 +1,23 @@
+{
+  "tipo": "comparativa",
+  "titulo": "¿Cuándo ve Gemini tu pantalla?",
+  "columnas": [
+    {
+      "nombre": "Puede verla",
+      "puntos": [
+        "Si lo abres encima de otra app (puede usarla, y la carga al tocar una sugerencia)",
+        "Si compartes la pantalla en Gemini Live",
+        "Por su cuenta, solo si usas Gemini en inglés"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "No la ve",
+      "puntos": [
+        "Si la app marca esa pantalla como segura",
+        "Si apagas en Android: Ajustes › Contexto en pantalla (para Live, basta con no compartirla)"
+      ]
+    }
+  ],
+  "pie": "Según la ayuda de Gemini y la documentación de Android (consultadas el 25-12-2026)"
+}

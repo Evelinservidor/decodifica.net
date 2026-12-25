@@ -8,10 +8,10 @@ import Caja from '../../components/Caja.astro';
 const title = "Cómo quitar Gemini del móvil Android, paso a paso";
 const description = "Desactivar Gemini como asistente, sacarlo del botón de encendido, apagar «Hey Google» y borrar la app, con lo que cambia en Samsung, Xiaomi y Motorola.";
 const pubDate = "2026-12-21";
-const modifiedDate = "2026-12-21";
-const readingTime = "8 min";
+const modifiedDate = "2026-12-25";
+const readingTime = "10 min";
 const tema = "oficina";
-const tags = ["quitar gemini del móvil", "desactivar gemini", "como desactivar gemini", "desinstalar gemini", "desactivar gemini xiaomi", "quitar gemini samsung", "quitar gemini del botón de apagado"];
+const tags = ["quitar gemini del móvil", "desactivar gemini", "como desactivar gemini", "desinstalar gemini", "desactivar gemini xiaomi", "quitar gemini samsung", "quitar gemini del botón de apagado", "gemini lee la pantalla"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -29,6 +29,11 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://support.google.com/gemini/answer/16938321?hl=es",
     "https://support.google.com/gemini/thread/396052272/?hl=en",
     "https://support.google.com/gemini/answer/14554984?hl=es",
+    "https://support.google.com/gemini/answer/15850607?hl=es",
+    "https://support.google.com/gemini/answer/15274899?hl=es&co=GENIE.Platform%3DAndroid",
+    "https://support.google.com/gemini/answer/16940971?hl=es",
+    "https://developer.android.com/training/articles/assistant",
+    "https://www.androidpolice.com/gemini-exposed-five-pieces-of-sensitive-data-on-my-phone/",
     "https://support.google.com/gemini/answer/14579631?hl=es",
     "https://support.google.com/gemini/answer/14579026?hl=es",
     "https://support.google.com/gemini/answer/13278892?hl=es&co=GENIE.Platform%3DAndroid",
@@ -64,6 +69,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
           <tr><td>Que Gemini deje de ser el asistente</td><td>Aplicación de asistente digital › Ninguna</td><td>La app Gemini, si la tienes instalada</td></tr>
           <tr><td>Que no salte con el botón de encendido</td><td>Los ajustes del botón (cambian con la marca)</td><td>«Hey Google» y la app</td></tr>
           <tr><td>Que no responda a «Hey Google»</td><td>App Gemini › Ajustes</td><td>El botón y la app</td></tr>
+          <tr><td>Que no pueda leer tu pantalla</td><td>App Gemini › Ajustes › Contexto en pantalla</td><td>Compartir pantalla en Gemini Live, si lo activas tú</td></tr>
           <tr><td>Quitar el icono y la app</td><td>Google Play › Desinstalar</td><td>Gemini como asistente, si no lo cambiaste antes</td></tr>
           <tr><td>Quitarlo de Mensajes de Google</td><td>Ajustes de Mensajes › Gemini en Mensajes</td><td>Lo demás, igual</td></tr>
           <tr><td>Borrar lo que le has contado</td><td>Historial de Gemini › Eliminar</td><td>Las conversaciones que ya revisó una persona, hasta 3 años</td></tr>
@@ -120,6 +126,34 @@ const pillarLabel = "Pilar 2: Tips productividad";
     </ul>
     <p>Para borrar también el modelo de tu voz que se creó al configurarlo, ve a Menú › tu foto › Gestionar tu cuenta de Google › Datos y privacidad › <strong>Voice Match › Eliminar modelo de Voice Match</strong>.</p>
 
+    <h2 id="gemini-lee-la-pantalla">¿Gemini puede leer tu pantalla?</h2>
+    <p><strong>Sí, si lo abres encima de otra aplicación, y se puede apagar.</strong> Estos días se ha publicado que Gemini «lee» el PIN, los chats de WhatsApp y el saldo del banco. Tiene una parte de verdad, pero la ayuda de Google no describe una vigilancia continua, sino momentos concretos (consultada el 25 de diciembre de 2026).</p>
+    <p><strong>De dónde sale.</strong> El 19 de diciembre, la web Android Police (en inglés) contó una prueba con un Samsung Galaxy S22+: su redactor llamó a Gemini con el botón de encendido en nueve pantallas privadas, y en cinco leyó datos. Entre ellos, un código y un PIN inventados en un chat de WhatsApp, y el saldo y los cuatro últimos números de la tarjeta en la portada de dos aplicaciones de banco. Una tercera, la de United Bank for Africa, lo dejó ver todo, hasta la pantalla de la contraseña. No pudo con el Gestor de contraseñas de Google, Google Authenticator ni el modo incógnito de Chrome. Es un solo móvil, con aplicaciones de banco que quizá no uses.</p>
+
+    <h3>Cuándo ve Gemini lo que tienes delante</h3>
+    <ul>
+      <li><strong>Cuando lo abres encima de otra aplicación.</strong> Google dice que entonces «puede que Gemini utilice lo que hay en tu pantalla» para proponerte sugerencias, unos botones como «Preguntar sobre…». Al tocar uno, carga lo que hay en la pantalla. Todos menos «Preguntar sobre…» lo envían en el acto.</li>
+      <li><strong>Cuando compartes la pantalla en Gemini Live.</strong> La empiezas a compartir tú, y Gemini ve la pantalla completa hasta que la paras, pones Live en pausa o se bloquea el móvil.</li>
+      <li><strong>Por su cuenta, si lo usas en inglés.</strong> Con el «Contexto en pantalla inteligente», Gemini deduce cuándo le conviene mirar la pantalla para responderte. La ayuda avisa de que esa función «solo está disponible cuando usas Gemini en inglés».</li>
+    </ul>
+    <p>En Estados Unidos hay un caso más: en algunos móviles, Gemini puede manejar aplicaciones por ti y hace capturas mientras trabaja. No está en España ni en Latinoamérica.</p>
+    <p>Las aplicaciones también pueden cerrarle la puerta: si marcan una pantalla como segura, Android no se la enseña al asistente. Lo decide cada aplicación, pantalla a pantalla. Por eso, en la prueba, dos bancos tapaban los datos completos de la tarjeta y dejaban ver el saldo.</p>
+
+    <h3>Cómo apagarlo en Android</h3>
+    <ol>
+      <li>Abre la app <strong>Gemini</strong> y toca <strong>Menú › tu foto › Ajustes › Contexto en pantalla</strong> (en Latinoamérica, «Configuración» en lugar de «Ajustes»).</li>
+      <li>Desactiva <strong>«Usar texto de la pantalla»</strong> y <strong>«Usar captura de pantalla»</strong>.</li>
+    </ol>
+    <p>A cambio, ya no podrás preguntarle por lo que tienes delante. Si solo quieres evitar un envío por error, mantén pulsada una sugerencia y toca <strong>«Desactivar el envío automático»</strong>.</p>
+
+    <h3>¿Y en el iPhone?</h3>
+    <p>La ayuda de Google solo da ese ajuste para Android. En el iPhone, lo que sí explica es compartir la pantalla en Gemini Live, y eso lo activas tú. Para cortarlo, desliza hacia abajo desde la parte de arriba y, en la tarjeta «Compartir pantalla», toca <strong>«Dejar de compartir»</strong>.</p>
+
+    <FiguraArticulo src="/img/blog/quitar-gemini-movil/gemini-ve-tu-pantalla.webp" alt="Esquema en dos columnas. Gemini puede ver tu pantalla si lo abres encima de otra app, si compartes la pantalla en Gemini Live o por su cuenta solo si lo usas en inglés. No la ve si la app marca esa pantalla como segura o si apagas Contexto en pantalla en Android" width={1200} height={683} caption="Resumen de la ayuda de Gemini y de la documentación de Android, consultadas el 25 de diciembre de 2026." />
+
+    <h3>Qué hace Google con esa pantalla</h3>
+    <p>La trata como cualquier otra cosa que le envías: con el historial activado, se guarda en él. Las pantallas sobre las que preguntas también sirven para entrenar su IA si está marcado «Contenido de la conversación», que es como viene para los mayores de 18 años. En Gemini Live, la pantalla compartida, el vídeo y el audio no se usan para mejorar sus servicios si no lo activas o envías comentarios; la transcripción de lo que habláis y los archivos que adjuntes, sí, con el historial activado. Google pide no incluir información confidencial que no quieras que vea un revisor. Si le has enseñado algo delicado, bórralo: los pasos están en <a href="#que-guarda-google-y-como-borrarlo">qué guarda Google</a>.</p>
+
     <h2>Desinstalar la app Gemini</h2>
     <p>Cambia antes el asistente. Google lo advierte: si eliminas la app, «no se quitará automáticamente Gemini como asistente digital predeterminado». Su Centro de Privacidad explica que Gemini se aloja en la app de Google, incluso si descargas la app Gemini.</p>
     <FiguraArticulo src="/img/blog/quitar-gemini-movil/ayuda-google-asistente.webp" alt="Captura de la ayuda de Gemini: si eliminas la aplicación móvil Gemini, no se quitará automáticamente como asistente digital predeterminado; y ya no puedes cambiar al Asistente de Google en teléfonos y tablets" width={770} height={569} caption="Los dos avisos de la ayuda de Gemini: borrar la app no basta y no se vuelve al Asistente (consultada el 21 de diciembre de 2026)." />
@@ -150,7 +184,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
 
     <h2>Lo que no tiene vuelta atrás: el Asistente de Google</h2>
     <p>Google anunció que, desde el <strong>4 de septiembre de 2026</strong>, la mayoría de usuarios ya no puede usar el Asistente de Google en su teléfono o tablet, ni volver a él. La página para gestionar Gemini lo confirma: «Ya no puedes cambiar al Asistente de Google en teléfonos y tablets».</p>
-    <p>Verás guías que dicen lo contrario, y no solo de terceros: otra página de la ayuda de Google, «Qué puedes hacer con la aplicación móvil Gemini», todavía dice en español que puedes cambiar al Asistente (en inglés ya quitó esa frase; comprobado el 24 de diciembre de 2026), y una de Xiaomi da los pasos. Como el anuncio habla de «la mayoría» de usuarios, puedes mirar si te sale «Cambiar al Asistente de Google» en la app Gemini (Menú › tu foto). Si no aparece, lo que vale es el aviso de Google: ya no se puede. Los demás ajustes de esta guía sí se pueden deshacer; las conversaciones que borres, no.</p>
+    <p>Verás guías que dicen lo contrario, y no solo de terceros: otra página de la ayuda de Google, «Qué puedes hacer con la aplicación móvil Gemini», todavía dice en español que puedes cambiar al Asistente (comprobado el 25 de diciembre de 2026), y una de Xiaomi da los pasos. Como el anuncio habla de «la mayoría» de usuarios, puedes mirar si te sale la opción de cambiar al Asistente de Google en la app Gemini (Menú › tu foto). Si no aparece, lo que vale es el aviso de Google: ya no se puede. Los demás ajustes de esta guía sí se pueden deshacer; las conversaciones que borres, no.</p>
 
     <h2>Qué guarda Google y cómo borrarlo</h2>
     <p>Quitar la app no borra tus conversaciones: el historial se guarda en tu cuenta de Google. Si tienes 18 años o más, viene <strong>activado</strong>, y lo que pasa de 18 meses se elimina solo (se puede cambiar a 3 o 36 meses, o a nunca).</p>
@@ -174,6 +208,10 @@ const pillarLabel = "Pilar 2: Tips productividad";
           <tr><td>Aplicación de asistente digital</td><td>App de asistente digital</td></tr>
           <tr><td>Mantener pulsado el botón de encendido</td><td>Mantener presionado el botón de encendido</td></tr>
           <tr><td>Eliminar › Desde siempre</td><td>Borrar › Todo el período</td></tr>
+          <tr><td>Hablar con Gemini con solo usar la voz</td><td>Habla con Gemini sin usar las manos</td></tr>
+          <tr><td>Usar texto de la pantalla</td><td>Usar el texto de la pantalla</td></tr>
+          <tr><td>Desactivar el envío automático</td><td>Desactiva el envío automático</td></tr>
+          <tr><td>Contenido de la conversación, incluidos el texto y las subidas</td><td>Contenido del chat, incluidos el texto y las cargas</td></tr>
           <tr><td>Rodea para buscar</td><td>Busca con un círculo</td></tr>
         </tbody>
       </table>
@@ -195,6 +233,10 @@ const pillarLabel = "Pilar 2: Tips productividad";
           a: "Porque la pulsación larga del Botón Función viene puesta para abrir Gemini. Cámbiala al menú de encendido en Ajustes › Funciones avanzadas › Botón Función › Pulsación larga. Mientras tanto, mantén pulsados Botón Función y bajar volumen para apagarlo.",
         },
         {
+          q: "¿Gemini puede ver mi PIN o mis chats de WhatsApp?",
+          a: "Puede usar lo que haya en la pantalla si lo abres encima de otra aplicación, y lo carga cuando tocas una sugerencia o compartes la pantalla en Gemini Live. Algunas aplicaciones lo bloquean. Que mire por su cuenta solo está disponible con Gemini en inglés, según la ayuda de Google (25-12-2026). Se apaga en Android en la app Gemini › Menú › tu foto › Ajustes › Contexto en pantalla.",
+        },
+        {
           q: "¿Puedo volver al Asistente de Google?",
           a: "No, según la ayuda de Gemini consultada el 21-12-2026: ya no se puede cambiar al Asistente de Google en teléfonos y tablets. Google anunció el cambio para la mayoría de usuarios desde el 4 de septiembre de 2026. Alguna página de ayuda en español aún dice lo contrario.",
         },
@@ -210,11 +252,16 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <ul>
       <li><a href="https://support.google.com/gemini/answer/16938321?hl=es" target="_blank" rel="noopener">Google: Gestionar la aplicación Gemini en un dispositivo Android o eliminarla</a> (y su <a href="https://support.google.com/gemini/answer/16938321?hl=es-419" target="_blank" rel="noopener">versión para Latinoamérica</a>)</li>
       <li><a href="https://support.google.com/gemini/thread/396052272/?hl=en" target="_blank" rel="noopener">Google: anuncio del fin del Asistente en móviles (comunidad de Gemini, en inglés, editado el 5-8-2026)</a></li>
-      <li><a href="https://support.google.com/gemini/answer/14554984?hl=es" target="_blank" rel="noopener">Google: Empezar a usar la aplicación móvil Gemini</a> (consultada de nuevo el 24 de diciembre: ya no trae los pasos para volver al Asistente)</li>
-      <li><a href="https://support.google.com/gemini/answer/14579631?hl=es" target="_blank" rel="noopener">Google: Qué puedes hacer con la aplicación móvil Gemini</a> (Voice Match; en español aún dice que se puede cambiar al Asistente; consultada de nuevo el 24 de diciembre)</li>
+      <li><a href="https://support.google.com/gemini/answer/14554984?hl=es" target="_blank" rel="noopener">Google: Empezar a usar la aplicación móvil Gemini</a> (cuándo usa lo que hay en tu pantalla y el ajuste «Contexto en pantalla»; consultada de nuevo el 25 de diciembre)</li>
+      <li><a href="https://support.google.com/gemini/answer/15850607?hl=es" target="_blank" rel="noopener">Google: Usar acciones en pantalla para chatear con la aplicación móvil de Gemini</a> (sugerencias, envío automático y la función solo en inglés; consultada el 25 de diciembre)</li>
+      <li><a href="https://support.google.com/gemini/answer/15274899?hl=es&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Google: Hablar con naturalidad con Gemini Live</a> (compartir la pantalla, en Android y en <a href="https://support.google.com/gemini/answer/15274899?hl=es&co=GENIE.Platform%3DiOS" target="_blank" rel="noopener">iPhone</a>; consultada el 25 de diciembre)</li>
+      <li><a href="https://support.google.com/gemini/answer/16940971?hl=es" target="_blank" rel="noopener">Google: tareas de varios pasos en aplicaciones Android</a> (países y capturas; consultada el 25 de diciembre)</li>
+      <li><a href="https://developer.android.com/training/articles/assistant" target="_blank" rel="noopener">Android: cómo excluyen las aplicaciones una pantalla del asistente</a> (documentación para programadores; consultada el 25 de diciembre)</li>
+      <li><a href="https://www.androidpolice.com/gemini-exposed-five-pieces-of-sensitive-data-on-my-phone/" target="_blank" rel="noopener">Android Police: la prueba de las nueve pantallas</a> (prensa, en inglés, 19-12-2026)</li>
+      <li><a href="https://support.google.com/gemini/answer/14579631?hl=es" target="_blank" rel="noopener">Google: Qué puedes hacer con la aplicación móvil Gemini</a> (Voice Match; en español aún dice que se puede cambiar al Asistente; consultada de nuevo el 25 de diciembre)</li>
       <li><a href="https://support.google.com/gemini/answer/14579026?hl=es" target="_blank" rel="noopener">Google: Disponibilidad de la aplicación móvil de Gemini</a></li>
       <li><a href="https://support.google.com/gemini/answer/13278892?hl=es&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Google: Gestionar y eliminar tu historial en las aplicaciones de Gemini</a> (y su <a href="https://support.google.com/gemini/answer/13278892?hl=es-419&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">versión para Latinoamérica</a>)</li>
-      <li><a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Google: Centro de Privacidad de las Aplicaciones de Gemini</a></li>
+      <li><a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Google: Centro de Privacidad de las Aplicaciones de Gemini</a> (consultado de nuevo el 25 de diciembre)</li>
       <li><a href="https://support.google.com/messages/answer/14599070?hl=es" target="_blank" rel="noopener">Google: Usar Gemini en Mensajes de Google</a></li>
       <li><a href="https://support.google.com/android/answer/14508957?hl=es" target="_blank" rel="noopener">Google: Rodea para buscar</a> (en Latinoamérica, <a href="https://support.google.com/android/answer/14508957?hl=es-419" target="_blank" rel="noopener">Busca con un círculo</a>)</li>
       <li><a href="https://support.google.com/googleplay/answer/13627402?hl=es" target="_blank" rel="noopener">Google: Eliminar aplicaciones de un dispositivo Android</a> e <a href="https://support.google.com/googleplay/answer/13627571?hl=es" target="_blank" rel="noopener">inhabilitar las que venían incluidas</a></li>
