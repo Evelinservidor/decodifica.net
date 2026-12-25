@@ -203,9 +203,14 @@ const specs: ExpandedSpec[] = [
     notFor: ['Sistemas críticos.', 'Bases de datos reales sin controles.', 'Aceptar seguridad generada por defecto.'],
     workflow: ['Describe usuario y resultado.', 'Limita el primer alcance.', 'Prueba cada pantalla.', 'Revisa código, datos y despliegue.'],
     alternatives: ['Replit', 'Lovable', 'Cursor'],
-    sources: [{ label: 'Emergent oficial', href: 'https://emergent.sh/' }, { label: 'Precios de Emergent', href: 'https://emergent.sh/pricing' }],
+    sources: [{ label: 'Emergent oficial', href: 'https://emergent.sh/' }, { label: 'Precios de Emergent', href: 'https://emergent.sh/pricing' }, { label: 'Privacidad de Emergent', href: 'https://app.emergent.sh/privacy-policy' }, { label: 'Emergent y el entrenamiento de IA', href: 'https://help.emergent.sh/ai-model-training' }],
     priceNotes: [
       'Plan gratis con 10 créditos. De pago: Standard, 20 $ al mes con 100 créditos, y Pro, 200 $ al mes con 750; con pago anual bajan a 17 y 167 $ al mes (consultado el 25-12-2026).',
+    ],
+    privacyNotes: [
+      'Emergent dice que no usa lo que escribes, tu código ni lo que subes para entrenar modelos de IA generales sin tu permiso. Sí revisa una parte, a veces con personas, para mejorar la plataforma; para quedarte fuera hay que escribir a privacy@emergent.sh.',
+      'Los datos sobre cómo se usa el servicio sí pueden servir para entrenar o ajustar los modelos que lo hacen funcionar, y eso no se puede desactivar.',
+      'Guarda tus proyectos hasta que los borres o cierres la cuenta. Al cerrarla, dice que borra o anonimiza tus datos en 45 días y las copias de seguridad en otros 90, salvo lo que deba conservar por ley, fraude o reclamaciones.',
     ],
   },
   {
@@ -218,10 +223,10 @@ const specs: ExpandedSpec[] = [
     notFor: ['Credenciales innecesarias.', 'Acciones irreversibles.', 'Decisiones sin trazabilidad.'],
     workflow: ['Define entregable y límites.', 'Revisa el plan.', 'Concede el mínimo acceso.', 'Verifica fuentes y acciones.'],
     alternatives: ['ChatGPT Apps', 'Claude con MCP', 'Gemini Workspace'],
-    sources: [{ label: 'Manus oficial', href: 'https://manus.im/' }, { label: 'Planes de Manus', href: 'https://manus.im/pricing' }],
+    sources: [{ label: 'Manus oficial', href: 'https://manus.im/' }, { label: 'Planes de Manus', href: 'https://manus.im/pricing' }, { label: 'Créditos de Manus', href: 'https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them' }],
     priceNotes: [
-      'Plan gratis con 300 créditos al día (1.500 al mes como máximo) y el modelo Manus 2.0 Lite. Pro da 4.000 créditos al mes y Max, 40.000 (consultado el 25-12-2026).',
-      'Mira el precio de Pro y Max en su página de planes antes de pagar.',
+      'Plan gratis con 300 créditos al día (1.500 al mes como máximo) y el modelo Manus 2.0 Lite. Pro cuesta desde 20 $ al mes, con 4.000 créditos, y Max desde 200 $, con 40.000; con pago anual bajan a 17 y 167 $ al mes (consultado el 25-12-2026).',
+      'Pro y Max tienen niveles más caros con más créditos: mira cuál tienes elegido antes de pagar.',
     ],
   },
   {
