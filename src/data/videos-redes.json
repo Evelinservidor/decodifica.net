@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-25",
+    "titulo": "¿Te salió Gemini en Chrome? Quitar el botón no basta: mira estos permisos",
+    "serie": "corto",
+    "numero_serie": 27,
+    "resumen": "¿Te salió Gemini en Chrome? Quitar el botón no basta: mira estos permisos",
+    "fuentes": [],
+    "guia": "/blog/como-quitar-la-ia/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/1551211793731337",
+      "instagram": "https://www.instagram.com/reel/DhXy10Cq9a5/",
+      "tiktok": null,
+      "bluesky": "https://bsky.app/profile/jc-ia.bsky.social/post/3n5immj4irs2o"
+    }
+  },
+  {
     "fecha": "2026-12-24",
     "titulo": "¿Gemini te resume los correos en Gmail? Se apaga con tres ajustes (ojo con el tercero)",
     "serie": "corto",
