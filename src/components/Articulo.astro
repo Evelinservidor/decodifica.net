@@ -5,12 +5,13 @@
 //   - el primer párrafo que empieza por «En resumen:» → recuadro «Respuesta rápida»;
 //   - los <h2> reciben un id y forman el índice (solo si hay 5 o más);
 //   - en las guías de la lista de CompartirWhatsApp.astro, el botón tras la respuesta rápida y antes de «Fuentes».
-// Al final: recursos para seguir, autor y tres artículos relacionados con portada.
+// Al final: recursos para seguir, autor y «Sigue con esto», con tres guías elegidas a mano (src/data/relacionados.ts).
 import CompartirWhatsApp from './CompartirWhatsApp.astro';
 import ConversionBand from './ConversionBand.astro';
 import PortadaArticulo from './PortadaArticulo.astro';
 import TarjetaArticulo from './TarjetaArticulo.astro';
 import { blogPostIndex } from '~/lib/blog-post-index';
+import { relacionadosDe } from '~/lib/relacionados';
 import { siteConfig } from '~/lib/site-config';
 import { nombreTema, esTema } from '~/lib/temas';
 
@@ -86,9 +87,8 @@ const inicioFuentes = html.search(/<h2[^>]*\sid="fuentes"/);
 const antesFuentes = inicioFuentes === -1 ? html.length : inicioFuentes;
 const trozos = [html.slice(0, trasResumen), html.slice(trasResumen, antesFuentes), html.slice(antesFuentes)];
 
-// 4. Relacionados: mismo tema primero, luego los más recientes.
-const otros = blogPostIndex.filter((p) => p.slug !== slug);
-const relacionados = [...otros.filter((p) => p.tema && p.tema === post.tema), ...otros.filter((p) => !p.tema || p.tema !== post.tema)].slice(0, 3);
+// 4. «Sigue con esto»: tres guías elegidas a mano en src/data/relacionados.ts.
+const relacionados = relacionadosDe(post);
 ---
 
 <div class="contenedor articulo">
