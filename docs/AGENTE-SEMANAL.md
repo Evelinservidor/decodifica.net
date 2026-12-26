@@ -151,7 +151,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
 </BaseLayout>
 ```
 
-- **Tema** (`const tema`): obligatorio. Decide en qué filtro de `/blog/` y en qué bloque de la portada sale, y qué artículos relacionados se muestran. Si ninguno encaja, `oficina`. Un tema nuevo se añade en `src/lib/temas.ts` (con uno de los colores de las portadas) solo si lo decide Jordi.
+- **Tema** (`const tema`): obligatorio. Decide en qué filtro de `/blog/` y en qué bloque de la portada sale. Si ninguno encaja, `oficina`. Un tema nuevo se añade en `src/lib/temas.ts` (con uno de los colores de las portadas) solo si lo decide Jordi.
+- **«Sigue con esto»** (las tres guías del final): se eligen a mano en `src/data/relacionados.ts`. Al publicar una guía, añadir su línea y ponerla en 1-2 guías donde sea el paso siguiente. Si no está en la lista, salen las más nuevas de su tema.
 - **Títulos de apartado:** `<h2>` sencillos, escritos como tarea o pregunta («Cómo instalarlo», «¿Es gratis?»). La plantilla les pone el id y, si hay 5 o más, crea el índice («En esta guía»). El apartado de fuentes, con `id="fuentes"`: el boletín se coloca justo antes.
 - **Cajas:** `<Caja tipo="consejo">…</Caja>` (verde), `<Caja tipo="ojo">…</Caja>` (ámbar, para límites, riesgos o cosas que cuestan dinero) y `<Caja tipo="nota">…</Caja>` (azul). Una o dos por artículo, cuando de verdad ayuden; no para repetir el texto.
 - **Tablas:** `<div><table>…</table></div>` normal, con `<thead>`. En el móvil se deslizan solas y avisan de que hay más columnas.
