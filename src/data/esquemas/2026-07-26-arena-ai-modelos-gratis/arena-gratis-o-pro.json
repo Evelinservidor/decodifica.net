@@ -1,0 +1,28 @@
+{
+  "tipo": "comparativa",
+  "titulo": "Arena AI: gratis o Arena Pro",
+  "columnas": [
+    {
+      "nombre": "Gratis",
+      "precio": "Sin suscripción",
+      "puntos": [
+        "✓ Battle, también con los modelos más avanzados",
+        "✓ Un saldo de uso que se renueva cada 24 horas",
+        "✓ Vídeos, imágenes, webs y modo Agent",
+        "✗ En Direct y Side by Side, solo una selección de modelos"
+      ],
+      "destacar": true
+    },
+    {
+      "nombre": "Arena Pro",
+      "precio": "De pago, cada mes; precio no publicado",
+      "puntos": [
+        "✓ Más uso cuando se acaba el saldo gratis",
+        "✓ Los modelos más avanzados en Direct y Side by Side",
+        "✓ Elegir el modelo en Agent",
+        "✗ En pruebas: no le sale a todo el mundo"
+      ]
+    }
+  ],
+  "pie": "Según la ayuda de Arena, consultada el 27 de diciembre de 2026"
+}

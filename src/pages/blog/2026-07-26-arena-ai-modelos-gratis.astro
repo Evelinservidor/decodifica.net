@@ -3,14 +3,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
 
 const title = "¿Arena AI es gratis? Qué es y cómo comparar modelos";
-const description = "Arena (antes LMArena) es gratis: envía tu pregunta a dos IA anónimas y vota la mejor. Cómo funciona su ranking, sus créditos diarios y qué datos no subir.";
-const modifiedDate = "2026-10-29";
+const description = "Arena (antes LMArena) es gratis: envía tu pregunta a dos IA anónimas y vota la mejor. Su límite diario, qué añade el plan Pro y qué datos no subir.";
+const modifiedDate = "2026-12-27";
 const pubDate = "2026-07-25";
-const readingTime = "4 min";
+const readingTime = "9 min";
 const tema = "chatbots";
-const tags = ["Arena AI", "LMArena", "Arena AI gratis", "ranking de IA", "Battle Mode", "comparar modelos IA", "modelos IA gratis", "elegir modelo IA", "privacidad IA", "ChatGPT", "Claude"];
+const tags = ["Arena AI", "LMArena", "Arena AI gratis", "Arena Pro", "Arena AI vídeo", "ranking de IA", "Battle Mode", "comparar modelos IA", "modelos IA gratis", "elegir modelo IA", "privacidad IA", "ChatGPT", "Claude"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -27,118 +28,196 @@ const pillarLabel = "Pilar 2: Tips productividad";
   citations={[
     "https://arena.ai/",
     "https://arena.ai/how-it-works",
-    "https://help.arena.ai/articles/5629909088-terms-of-use",
     "https://arena.ai/faq",
-    "https://help.arena.ai/articles/5476762589-credit-sytem",
+    "https://arena.ai/company/about",
+    "https://arena.ai/company/product-changelog",
+    "https://help.arena.ai/es/articles/5476762589-credit-sytem",
+    "https://help.arena.ai/articles/3295820808-arena-troubleshooting-daily-usage-limits",
+    "https://help.arena.ai/articles/1761803627-arena-experiments-the-pro-plan",
+    "https://help.arena.ai/es/articles/4489017547-how-to-use-battle-mode",
+    "https://help.arena.ai/es/articles/1544829667-how-to-create-videos-with-video-arena",
+    "https://help.arena.ai/articles/1626988163-arena-how-to-use-image-generation",
+    "https://help.arena.ai/articles/5595418316-arena-how-to-file-upload",
+    "https://help.arena.ai/articles/5701270322-arena-how-to-code-arena",
+    "https://help.arena.ai/articles/5432423882-how-to-use-agent-mode",
+    "https://help.arena.ai/articles/6934758149-connect-your-apps-to-arena",
+    "https://help.arena.ai/articles/7258407731-arena-how-to-create-an-account",
+    "https://help.arena.ai/articles/2669202654-lmarena-how-to",
     "https://help.arena.ai/articles/9130232616-how-to-delete-your-chat-sessions-and-data-from-arena",
+    "https://help.arena.ai/articles/9441325417-how-to-see-ai-rankings-in-factuality-leaderboards",
+    "https://help.arena.ai/articles/5629909088-terms-of-use",
+    "https://help.arena.ai/articles/3765052346-privacy-policy",
+    "https://apps.apple.com/es/app/lmarena-ai-ai-video-generator/id6761612743",
+    "https://play.google.com/store/apps/details?id=com.arenaai.image.generator&hl=es",
   ]}
 >
   <Articulo slug="2026-07-26-arena-ai-modelos-gratis">
 
+    <p><strong>En resumen:</strong> <strong>Arena AI es gratis para empezar y no pide suscripción, pero no es ilimitado:</strong> cada día tienes un saldo de uso y, cuando se acaba, toca esperar a que se renueve. Hay además un plan de pago opcional, Arena Pro, todavía en pruebas. Lo que la distingue es el modo Battle: dos IA anónimas contestan a lo mismo y votas la mejor antes de saber cuáles eran. No le des datos personales, porque lo que escribes llega a las empresas de los modelos y puede hacerse público.</p>
 
-    <p><strong>En resumen:</strong> Arena (arena.ai, antes LMArena) es una web gratuita para comparar modelos de IA: escribes una pregunta, dos modelos anónimos responden y votas la mejor antes de saber cuáles eran. Hay un saldo diario de uso gratis, pero el modo Battle de texto y de código no lo gasta. Úsalo con tareas pequeñas y sin datos sensibles: lo que escribes puede compartirse con las empresas de los modelos. Si buscas un asistente gratis para el día a día, mira <a href="/herramientas/planes-gratis-ia/">qué da gratis cada asistente</a>.</p>
+    <p>Arena (arena.ai) es la web que antes se llamaba LMArena y Chatbot Arena. Nació para comparar modelos y hoy también hace imágenes, vídeos, webs y encargos de varios pasos. Si lo que buscas es un asistente para el día a día, mira antes <a href="/herramientas/planes-gratis-ia/">qué da gratis cada uno</a>. Los datos de esta guía salen de la web, la ayuda y las condiciones de Arena, consultadas el 27 de diciembre de 2026.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión rápida</h2>
-    <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Úsalo si</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Quieres comparar antes de pagar</h3>
-        <p class="mt-2 text-sm text-dark-200">Ocultar las marcas durante la prueba ayuda a elegir por salida, no por familiaridad.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Pruébalo con</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Una tarea inocua y medible</h3>
-        <p class="mt-2 text-sm text-dark-200">Define formato, calidad y tiempo de revisión antes de ver las dos respuestas.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">No subas</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Documentos ni datos sensibles</h3>
-        <p class="mt-2 text-sm text-dark-200">Los inputs pueden pasar por servicios de IA de terceros y las respuestas pueden ser inexactas.</p>
-      </div>
-    </div>
+    <h2 id="que-puedes-hacer-gratis">¿Arena AI es gratis? Qué puedes hacer sin pagar</h2>
+    <div id="decision-rapida"><table>
+      <thead>
+        <tr><th>Quiero…</th><th>Dónde y hasta dónde llega gratis</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Preguntar algo y comparar dos IA</td><td><strong><a href="#que-es-battle-mode">Battle</a>.</strong> También con los modelos más avanzados, pero no eliges cuáles te tocan.</td></tr>
+        <tr><td>Hablar con una IA que elijo yo</td><td><strong><a href="https://arena.ai/direct" target="_blank" rel="noopener noreferrer">Direct</a></strong> (una) o <strong><a href="https://arena.ai/side-by-side" target="_blank" rel="noopener noreferrer">Side by Side</a></strong> (dos). Una selección de modelos, normalmente más antiguos o más baratos. Los más avanzados, solo con Arena Pro.</td></tr>
+        <tr><td><a href="#videos-e-imagenes">Crear un vídeo</a></td><td><strong>Solo en Battle</strong> y con la sesión iniciada. Vídeos de 5 a 8 segundos, sin elegir modelo.</td></tr>
+        <tr><td><a href="#videos-e-imagenes">Crear o retocar una imagen</a></td><td><strong>En Battle, eligiendo «Image».</strong> Es el camino que explica la ayuda: dos versiones de cada petición, para que votes.</td></tr>
+        <tr><td><a href="#webs-agentes-y-aplicaciones">Hacer una web o una aplicación</a></td><td><strong>«Code», en el menú «Auto».</strong> Dos versiones, con vista previa y enlace para enseñarlas.</td></tr>
+        <tr><td><a href="#webs-agentes-y-aplicaciones">Encargar una tarea de varios pasos</a></td><td><strong>Agent.</strong> Arena elige el modelo y no te dice cuál es. Para elegirlo tú hace falta Pro.</td></tr>
+      </tbody>
+    </table></div>
 
-    <p>Arena AI no es una tarifa plana con todas las inteligencias artificiales gratis. Su función más útil es mucho más concreta: enviar la misma tarea a dos modelos anónimos, comparar sus respuestas y votar antes de saber cuál ha generado cada una.</p>
-    <p>Ese orden cambia la decisión. En vez de elegir por marca, precio o ranking, puedes comprobar qué salida te sirve mejor para una tarea pequeña. El límite es igual de importante: según sus condiciones de uso, Arena puede compartir lo que escribes con los servicios de IA que generan las respuestas, que no están obligados a mantenerlo confidencial, y advierte de que las respuestas pueden ser inexactas.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es Battle Mode</h2>
-    <p>Battle Mode coloca dos respuestas lado a lado. Los nombres de los modelos permanecen ocultos durante la comparación y se revelan después del voto. Así reduces, al menos durante la prueba, el sesgo de preferir ChatGPT, Claude, Gemini u otro modelo por familiaridad.</p>
+    <h3>Cuánto se puede usar al día</h3>
+    <p>Tienes un saldo de uso diario. Arena está rehaciendo el sistema y dice que la idea es que lo gastes en lo que quieras. Empieza a contar con tu primer mensaje y se renueva a las 24 horas. Al acercarte al límite aparece un aviso en la barra donde escribes; al llegar, una cuenta atrás te dice cuándo puedes seguir.</p>
+    <p>Arena no publica cuántos mensajes son. Sí explica de qué depende: del modelo, de lo larga que sea la conversación y del tamaño de los archivos. Un chat nuevo para cada tarea y archivos pequeños hacen que dure más.</p>
+    <p>Si has leído que el modo Battle no gasta ese saldo, no cuentes con ello: la ayuda actual no lo dice.</p>
 
-    <FiguraArticulo
-      src="/img/blog/2026-07-26-arena-ai-modelos-gratis/arena-ai-selector-battle.webp"
-      alt="Portada de arena.ai con el cuadro Ask anything y el selector Battle activado para comparar dos modelos anónimos"
-      width={720}
-      height={544}
-      caption="Portada de arena.ai con el modo Battle seleccionado (captura de octubre de 2026)."
-    />
-    <p>La comparación no demuestra qué modelo es mejor en general. Solo responde una pregunta útil: cuál ha resuelto mejor este encargo, con este prompt y bajo este criterio.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo hacer una comparación que sirva</h2>
-    <p>Empieza con una tarea breve, inocua y verificable. Por ejemplo: convertir unas notas ficticias en una tabla, proponer tres asuntos para un correo no confidencial o crear la estructura de una landing de prueba.</p>
-    <p>Antes de enviar el prompt, define tus criterios; por ejemplo, cumplimiento de instrucciones, calidad de la salida y tiempo de revisión. Si esperas a ver las respuestas para decidir qué importa, es fácil justificar como ganadora la que simplemente suena más convincente.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Un método de cinco pasos</h2>
-    <ol>
-      <li>Escribe una tarea que puedas revisar en pocos minutos.</li>
-      <li>Elimina nombres, correos, contratos, claves y cualquier dato sensible.</li>
-      <li>Ejecuta la misma entrada en Battle Mode sin cambiar el objetivo.</li>
-      <li>Puntúa ambas salidas con los criterios definidos antes de empezar.</li>
-      <li>Vota, revela los modelos y guarda solo la conclusión que puedas repetir.</li>
-    </ol>
+    <h3 id="arena-pro">Qué añade Arena Pro, el plan de pago</h3>
+    <p>Arena lo presenta como un experimento que va llegando poco a poco, así que puede que no lo veas en tu cuenta. El uso gratis diario sigue igual lo contrates o no, y se gasta siempre antes que el de pago.</p>
 
     <FiguraArticulo
-      src="/img/blog/2026-07-26-arena-ai-modelos-gratis/metodo-cinco-pasos-battle-mode.webp"
-      alt="Esquema de cinco pasos para comparar modelos en Battle Mode: tarea revisable, quitar datos sensibles, misma entrada, puntuar con criterios previos y votar"
+      src="/img/blog/2026-07-26-arena-ai-modelos-gratis/arena-gratis-o-pro.webp"
+      alt="Comparativa entre Arena gratis y Arena Pro: gratis incluye Battle con los modelos más avanzados, un saldo diario y el modo Agent sin elegir modelo; Pro añade más uso, los modelos más avanzados en Direct y Side by Side y elegir modelo en Agent"
       width={1200}
-      height={659}
+      height={738}
     />
-    <p>Haz dos o tres rondas con tareas diferentes. Un modelo puede ganar redactando y perder al seguir un formato cerrado o razonar sobre una tabla.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Lo que no deberías subir</h2>
-    <p>No uses Arena con documentos reales de clientes, información médica, contratos, credenciales, código privado, historiales internos ni contenido que identifique a una persona o empresa. Sus condiciones de uso prohíben enviar información personal sensible (financiera, médica o números de documentos de identidad) y conceden a Arena una licencia amplia y perpetua sobre el contenido que envías.</p>
-    <p>Borrar los nombres visibles tampoco vuelve seguro un documento. Fechas, importes, referencias internas o combinaciones de detalles pueden seguir identificando el caso. Si la información no debe salir de tu equipo, la decisión correcta puede ser no enviarla.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo leer el resultado</h2>
-    <p>Una respuesta más larga no es necesariamente mejor. Comprueba si respeta el formato, mantiene las cifras, evita inventar datos y reduce el trabajo que tendrás que hacer después.</p>
-    <p>Según Arena, los votos alimentan sus rankings públicos con el sistema Bradley-Terry (parecido al Elo del ajedrez) y parte de esa valoración se comparte con los desarrolladores de los modelos. Solo cuentan los votos dados mientras los modelos son anónimos: en el modo lado a lado, donde eliges tú los modelos, el voto no entra en el ranking. Tu decisión práctica, en cambio, debe quedarse en la tarea. El ganador de una ronda no se convierte automáticamente en el modelo que debes pagar o usar para todo.</p>
+
+    <p>Antes de pagar, ten en cuenta cuatro cosas:</p>
+    <ul>
+      <li><strong>El precio no está a la vista.</strong> Ni la ayuda ni las condiciones lo dicen. Hay varios niveles y se eligen dentro de la cuenta, en «Get more usage». Puede salir sin impuestos; Arena los enseña antes de pagar.</li>
+      <li><strong>Se renueva solo cada mes.</strong> Para que no te cobren el siguiente, cancela al menos 24 horas antes: pulsa tu correo, abajo a la izquierda, y entra en «Your usage plan», «Downgrade to Free» y «Cancel Plan».</li>
+      <li><strong>No hay prueba gratis ni, en general, devoluciones</strong>, salvo que la ley de tu país te dé ese derecho. Lo que no uses en el mes se pierde.</li>
+      <li><strong>Tampoco es ilimitado</strong>, y ni la ayuda ni las condiciones dicen que pagar cambie lo que se hace con tus datos.</li>
+    </ul>
+    <p>Si siempre vas a usar la misma IA, compáralo antes con el plan de esa empresa: <a href="/herramientas/me-compensa-pagar/">¿Me compensa pagar por la IA?</a> hace las cuentas.</p>
+
+    <h2>Qué es Battle Mode</h2>
+    <p>Es el modo para comparar a ciegas: escribes una sola vez y contestan dos modelos, sin decirte cuáles son. Así juzgas la respuesta y no la marca: es fácil dar por mejor la de ChatGPT, Claude o Gemini solo porque la conoces.</p>
+    <ol>
+      <li><strong>Entra en <a href="https://arena.ai/" target="_blank" rel="noopener noreferrer">arena.ai</a></strong>, elige «Chat» y escribe tu petición en el cuadro.</li>
+      <li><strong>Lee las dos respuestas</strong>, que salen una al lado de la otra.</li>
+      <li><strong>Vota la que te sirva más.</strong> Al votar aparecen los nombres.</li>
+      <li><strong>Sigue preguntando si quieres.</strong> Después de cada voto se sortean otros dos modelos, aunque sigas en el mismo chat.</li>
+    </ol>
+    <p>A veces verás un nombre en clave en lugar de uno conocido. Son modelos que una empresa está probando antes de publicarlos.</p>
 
     <FiguraArticulo
       src="/img/blog/2026-07-26-arena-ai-modelos-gratis/como-funciona-arena-battle-mode.webp"
       alt="Página How It Works de arena.ai: escribir el prompt, comparar las respuestas de dos modelos anónimos en battle mode y votar la mejor para los rankings públicos"
       width={1200}
       height={791}
-      caption="Página How It Works de arena.ai (captura de octubre de 2026)."
+      caption="Página How It Works de arena.ai (captura de diciembre de 2026)."
     />
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo sí merece la pena</h2>
-    <p>Arena tiene sentido si estás valorando una suscripción, quieres descubrir alternativas o necesitas comparar modelos sin abrir varias cuentas y copiar el prompt manualmente. También sirve como banco de pruebas rápido antes de elegir qué herramienta evaluar con más profundidad.</p>
-    <p>Tiene menos sentido si necesitas privacidad contractual, controles empresariales, resultados deterministas o una integración estable para producción. Battle Mode ayuda a explorar; no sustituye una prueba controlada en tu propio entorno.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Decisión Decodifica</h2>
-    <p>Arena AI sirve para elegir por resultado y no por marca, siempre con tareas pequeñas y datos inocuos: fija un criterio, compara el tiempo de revisión de cada respuesta y repite la prueba con otra tarea.</p>
-    <p>Si un modelo gana varias tareas que de verdad haces, entonces merece una prueba directa. Si solo gana una demo llamativa, todavía no hay motivo para pagar ni mover tu flujo.</p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
+
+    <h2 id="videos-e-imagenes">Vídeos e imágenes gratis con Arena AI</h2>
+    <p>Todo sale del mismo sitio: en el cuadro de texto, pulsa «Auto» y se abre un menú con «Video», «Image», «Web Search», «Code», «Text» y «Auto». Así era en la portada de Arena el 27 de diciembre de 2026, sin iniciar sesión; con tu cuenta abierta, alguno puede cambiar de sitio.</p>
+    <h3>Cómo hacer un vídeo</h3>
+    <ol>
+      <li><strong>Inicia sesión.</strong> Sin cuenta no se pueden generar vídeos.</li>
+      <li><strong>Pulsa «Auto» y elige «Video»</strong>, el que lleva el triángulo de reproducir.</li>
+      <li><strong>Describe la escena</strong> o sube una imagen de partida: una por petición y de 10 MB como mucho.</li>
+      <li><strong>Espera.</strong> Puede tardar hasta 10 minutos; cuando está, te avisa.</li>
+      <li><strong>Mira los dos vídeos y vota.</strong> Hasta que no ves ambos, no deja votar.</li>
+    </ol>
+    <p>Suelen durar entre 5 y 8 segundos. No puedes elegir el modelo, y como no todos hacen audio, unos salen con sonido y otros no.</p>
+    <h3>Cómo hacer o retocar una imagen</h3>
+    <p>Pulsa «Auto» y elige «Image». Recibes dos versiones y votas. Para retocar una tuya, súbela y describe el cambio. Ten en cuenta que, al subir una imagen, Arena pasa sola al modo de imagen: si solo querías preguntar por ella, sal de ese modo.</p>
+    <Caja tipo="ojo" titulo="Antes de usarlos para vender o anunciarte">
+      <p>Arena dice que lo que generas es tuyo, pero sus condiciones limitan el servicio a un uso personal o interno de tu empresa, y prohíben vender, distribuir o explotar comercialmente lo que genera. También prohíben subir contenido donde se reconozca a una persona sin su permiso.</p>
+    </Caja>
+
+    <h2 id="webs-agentes-y-aplicaciones">Crear webs, usar agentes y conectar tus aplicaciones</h2>
+    <p><strong>Code</strong> (en el menú «Auto», con el símbolo «&lt;/&gt;») construye una web o una aplicación a partir de tu descripción, incluso con base de datos si la pides. Da dos versiones y tienes que abrir las dos antes de votar.</p>
+    <p><strong>Agent</strong> es para encargos largos, como una investigación o una web completa. Hace un plan y trabaja por pasos: busca en internet, crea imágenes, escribe archivos y te pregunta si duda. Admite PDF (hasta 10 MB), imágenes, CSV y texto; en la lista de la ayuda no están Word ni Excel. Al acabar descargas los archivos en un ZIP o, si has conectado un repositorio de GitHub, los cambios se guardan allí.</p>
+    <p>Agent también se conecta a tus cuentas: a GitHub desde el 26 de agosto de 2026, y a otras, como Gmail y Google Drive, desde el 27 de octubre. La ayuda nombra además Notion y Dropbox. Algunas no están en todas las regiones, y Arena no publica en cuáles.</p>
+    <Caja tipo="ojo" titulo="Piénsalo antes de conectar tu correo">
+      <p>Las condiciones de Arena tratan lo que llega de esas cuentas como contenido tuyo dentro del servicio, con el mismo permiso amplio de uso que lo que escribes. De lo que viene de Google, su política de privacidad añade que respeta las normas de uso limitado de Google. Si es el correo o el Drive del trabajo, mejor no conectarlo.</p>
+    </Caja>
+
+    <h2>Cómo hacer una comparación que sirva</h2>
+    <p>Decide qué vas a mirar antes de leer las respuestas. Si lo piensas después, es fácil dar por buena la que suena más convincente. Con una tarea que puedas comprobar en un minuto basta. Por ejemplo, copia esto:</p>
+    <pre class="whitespace-pre-wrap">Convierte estas notas en una tabla con tres columnas: tarea, responsable y fecha.
+No inventes nada: si falta un dato, escribe «falta».
+Notas: Ana llama al proveedor el martes. Hay que revisar el presupuesto antes del día 15. Luis prepara las fotos. Queda pendiente reservar la sala.</pre>
+    <p>Y mira solo tres cosas: si están las cuatro tareas, si pone «falta» donde no hay dato (al presupuesto le falta el responsable; a Luis, la fecha; a la sala, las dos cosas) y si no ha añadido nada suyo. Quien falle en eso te dará trabajo, por bien que escriba.</p>
+
+    <h2>Un método de cinco pasos</h2>
+    <p>Para hacerlo con tus propias tareas, sigue siempre el mismo orden. Los nombres del ejemplo son inventados; si tus notas llevan nombres de verdad, cámbialos antes.</p>
+    <FiguraArticulo
+      src="/img/blog/2026-07-26-arena-ai-modelos-gratis/metodo-cinco-pasos-battle-mode.webp"
+      alt="Esquema de cinco pasos para comparar modelos en Battle Mode: tarea revisable, quitar datos sensibles, misma entrada, puntuar con criterios previos y votar"
+      width={1200}
+      height={780}
+    />
+
+    <h2 id="lo-que-no-deberias-subir">¿Es seguro? Lo que no deberías subir</h2>
+    <p>La propia portada lo avisa: tus conversaciones se comparten con las empresas de los modelos y pueden hacerse públicas para apoyar a su comunidad y la investigación. Esto es lo que dicen sus documentos:</p>
+    <ul>
+      <li><strong>Quién lo recibe.</strong> Las empresas que hacen los modelos, que pueden usarlo para evaluarlos y mejorarlos, y que puede que no estén obligadas a mantenerlo en secreto.</li>
+      <li><strong>Qué se publica.</strong> Una parte de las conversaciones acaba en bases de datos abiertas para investigar. Arena dice que antes les quita lo que te identifica; aun así, su política de privacidad se reserva publicar preguntas y respuestas.</li>
+      <li><strong>Qué está prohibido enviar.</strong> Datos personales. Las condiciones ponen como ejemplo los económicos, los médicos y los números del carné o del pasaporte.</li>
+      <li><strong>Qué permiso das.</strong> El contenido es tuyo, pero les das una licencia mundial, para siempre y que no se puede retirar.</li>
+      <li><strong>Edad.</strong> El servicio no está pensado para menores de 18 años.</li>
+    </ul>
+    <p>Por eso, nada de documentos de clientes, contratos, informes médicos, contraseñas ni código privado. Quitar los nombres no siempre basta: una fecha, un importe o una referencia pueden señalar a alguien. Para esos casos está la <a href="/blog/ia-local-sin-internet/">IA que funciona en tu ordenador, sin internet</a>.</p>
+    <h3 id="borrar-conversaciones">Cómo borrar tus conversaciones o tu cuenta</h3>
+    <p>Para borrar un chat, pulsa los tres puntos junto a su título y «Archive Chat». Luego búscalo en el buscador, en «Archived», y pulsa «Delete». Para borrar la cuenta entera, pulsa tu nombre, abajo a la izquierda, y «Delete Account». Arena dice que el borrado suele terminar en 30 días. No dice que eso retire lo que ya se hubiera compartido o publicado.</p>
+
+    <h2>Cómo leer el resultado</h2>
+    <p>Tu voto dice qué respuesta te ha servido más en esa tarea, no qué modelo es mejor en todo. Con votos como el tuyo, Arena hace <a href="https://arena.ai/leaderboard" target="_blank" rel="noopener noreferrer">clasificaciones públicas</a>, con un sistema parecido al Elo del ajedrez. Solo cuentan los votos dados antes de ver los nombres: en Side by Side, donde eliges tú los modelos, el voto no puntúa. La de Agent va aparte: no sale de estos votos.</p>
+    <p>Las que salen de los votos miden lo que gusta, no lo que es cierto. Para tener en cuenta también los errores, en las de texto y búsqueda pulsa «Show Filters», «Corrections» y «Factuality»: el acierto pasa a pesar un 25 % de la nota.</p>
+
+    <h2>Cuándo sí merece la pena</h2>
+    <ul>
+      <li><strong>Sí:</strong> si quieres conocer modelos de varias empresas sin abrir una cuenta en cada una, o necesitas una imagen o un vídeo corto de vez en cuando.</li>
+      <li><strong>No:</strong> si trabajas con datos de otras personas, quieres vídeos largos o dudas entre dos suscripciones concretas: gratis no puedes poner frente a frente los modelos más avanzados que tú elijas.</li>
+    </ul>
+    <p id="decision-decodifica">Si un modelo gana en varias tareas que haces de verdad, pruébalo en su propia web antes de pagar. Si solo ha ganado una vez, repite con otra tarea: puede ganar redactando y fallar al rellenar una tabla.</p>
+
+    <h2>Preguntas frecuentes</h2>
     <FaqSection items={[
-      { q: "¿Arena AI es gratis o de pago?", a: "Es gratis. Sus condiciones de uso dicen que el servicio se ofrece «free of charge» por ahora, aunque se reservan el derecho a cobrar en el futuro. Cada día tienes un saldo de créditos gratis que empieza a contar con tu primer mensaje y se renueva a las 24 horas; el modo Battle de texto y de código no lo gasta. Arena se financia vendiendo evaluaciones de modelos a empresas y laboratorios." },
-      { q: "¿Arena es lo mismo que LMArena?", a: "Sí. La dirección lmarena.ai lleva ahora a arena.ai. Es el mismo proyecto que antes se llamaba LMArena." },
-      { q: "¿Cómo se hace el ranking de Arena?", a: "Con los votos de la gente en el modo Battle. Arena usa el sistema Bradley-Terry, parecido al Elo, y solo cuenta los votos dados antes de ver el nombre de los modelos. Hay rankings separados para texto, código (WebDev), imágenes, vídeo, visión, documentos y búsqueda." },
-      { q: "¿Necesito una cuenta?", a: "Para algunas funciones, sí: sus condiciones dicen que sin cuenta «certain features of the Service may not be available». Puedes empezar a preguntar desde la portada y registrarte cuando lo pida." },
-      { q: "¿Puedo borrar mis conversaciones?", a: "Sí, una a una: archiva el chat desde los tres puntos junto a su título, búscalo en «Archived» y pulsa «Delete». Arena dice que se borra de sus sistemas normalmente en 30 días, pero lo que ya se haya compartido de forma anónima en sus datos de investigación no queda cubierto por ese borrado." },
+      { q: "¿Arena AI es gratis o de pago?", a: "Las dos cosas. Se usa gratis, sin suscripción y con un saldo que se renueva cada 24 horas. Arena Pro, el plan de pago, es opcional y está en pruebas: da más uso y deja elegir los modelos más avanzados. Arena no publica su precio fuera de la cuenta." },
+      { q: "¿Es ilimitado?", a: "No, ni gratis ni con Arena Pro. Las condiciones dicen que todos los planes tienen límites de uso, y la ayuda confirma que no hay un plan Pro ilimitado. Las preguntas frecuentes de Arena aún animan a enviar todos los mensajes que quieras, pero no te fíes de esa frase: el límite diario existe." },
+      { q: "¿Está en español?", a: "Puedes escribir en español, pero los menús de la web y las condiciones están en inglés; si te cuesta, usa el traductor del navegador. La ayuda sí tiene algunas páginas en español, aunque no siempre dicen lo mismo que las inglesas: la de borrar chats, por ejemplo, da otros pasos. En esos casos, esta guía sigue la inglesa." },
+      { q: "¿Hay app de Arena AI para el móvil?", a: "Arena no enlaza ninguna en su web ni en su ayuda, y sus condiciones solo hablan de la web y de un bot de Discord. En las tiendas hay aplicaciones con ese nombre, como «LMArena AI-AI Video Generator» (App Store) o «Arena AI» (Google Play), pero las firman otros desarrolladores. Antes de instalar una, mira quién la firma: la empresa de Arena se llama Arena Intelligence. En el móvil, entra en arena.ai con el navegador." },
+      { q: "¿Necesito una cuenta?", a: "Para crear vídeos, sí. Para lo demás, las condiciones avisan de que sin cuenta puede haber funciones que no estén disponibles. Es gratis y se crea con Google o con un correo; los correos temporales no sirven." },
+      { q: "¿Se puede usar en cualquier país?", a: "No. Las condiciones dejan fuera a los países sancionados por Estados Unidos y nombran a Cuba, Irán, Corea del Norte y Siria, además de tres zonas de Ucrania: Crimea, Donetsk y Lugansk. Al usar Arena declaras que no estás en ninguno de esos lugares." },
+      { q: "¿Arena es lo mismo que LMArena?", a: "Sí. Antes se llamó LMArena y, al principio, Chatbot Arena. Lo crearon investigadores de la Universidad de California en Berkeley, y si tenías cuenta en LMArena, te sirve la misma." },
     ]} />
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <ul class="space-y-2">
-      <li>Arena — <a href="https://arena.ai/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">portada de arena.ai</a> (modos Battle y Auto)</li>
-      <li>Arena — <a href="https://arena.ai/how-it-works" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">How It Works</a> (cómo se vota y qué se recoge)</li>
-      <li>Arena — <a href="https://arena.ai/faq" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">preguntas frecuentes</a> (sistema Bradley-Terry, modos, uso de las conversaciones, financiación)</li>
-      <li>Arena — <a href="https://help.arena.ai/articles/5476762589-credit-sytem" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sistema de créditos</a> (saldo diario gratis)</li>
-      <li>Arena — <a href="https://help.arena.ai/articles/9130232616-how-to-delete-your-chat-sessions-and-data-from-arena" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">cómo borrar tus conversaciones</a></li>
-      <li>Arena — <a href="https://help.arena.ai/articles/5629909088-terms-of-use" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">condiciones de uso</a> (actualizadas el 23-02-2026; consultadas el 29-10-2026)</li>
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 27 de diciembre de 2026. La web de Arena está en inglés. Su ayuda tiene varias páginas también en español, pero estas solo están en inglés: el límite de cada día, el plan Pro, Agent, conectar aplicaciones, la clasificación por aciertos, las condiciones y la política de privacidad.</p>
+    <ul>
+      <li>Arena: <a href="https://arena.ai/" target="_blank" rel="noopener noreferrer">portada</a>, <a href="https://arena.ai/how-it-works" target="_blank" rel="noopener noreferrer">cómo funciona</a>, <a href="https://arena.ai/faq" target="_blank" rel="noopener noreferrer">preguntas frecuentes</a>, <a href="https://arena.ai/company/about" target="_blank" rel="noopener noreferrer">quiénes son</a> y <a href="https://arena.ai/company/product-changelog" target="_blank" rel="noopener noreferrer">novedades del producto</a></li>
+      <li>Ayuda de Arena: <a href="https://help.arena.ai/es/articles/5476762589-credit-sytem" target="_blank" rel="noopener noreferrer">el saldo diario</a>, <a href="https://help.arena.ai/articles/3295820808-arena-troubleshooting-daily-usage-limits" target="_blank" rel="noopener noreferrer">el límite de cada día</a> y <a href="https://help.arena.ai/articles/1761803627-arena-experiments-the-pro-plan" target="_blank" rel="noopener noreferrer">el plan Pro</a></li>
+      <li>Ayuda de Arena: <a href="https://help.arena.ai/es/articles/4489017547-how-to-use-battle-mode" target="_blank" rel="noopener noreferrer">Battle</a>, <a href="https://help.arena.ai/es/articles/1544829667-how-to-create-videos-with-video-arena" target="_blank" rel="noopener noreferrer">vídeos</a>, <a href="https://help.arena.ai/articles/1626988163-arena-how-to-use-image-generation" target="_blank" rel="noopener noreferrer">imágenes</a>, <a href="https://help.arena.ai/articles/5595418316-arena-how-to-file-upload" target="_blank" rel="noopener noreferrer">archivos</a>, <a href="https://help.arena.ai/articles/5701270322-arena-how-to-code-arena" target="_blank" rel="noopener noreferrer">Code</a>, <a href="https://help.arena.ai/articles/5432423882-how-to-use-agent-mode" target="_blank" rel="noopener noreferrer">Agent</a> y <a href="https://help.arena.ai/articles/6934758149-connect-your-apps-to-arena" target="_blank" rel="noopener noreferrer">conectar aplicaciones</a></li>
+      <li>Ayuda de Arena: <a href="https://help.arena.ai/articles/7258407731-arena-how-to-create-an-account" target="_blank" rel="noopener noreferrer">crear una cuenta</a>, <a href="https://help.arena.ai/articles/2669202654-lmarena-how-to" target="_blank" rel="noopener noreferrer">recuperar chats de LMArena</a>, <a href="https://help.arena.ai/articles/9130232616-how-to-delete-your-chat-sessions-and-data-from-arena" target="_blank" rel="noopener noreferrer">borrar chats o la cuenta</a> y <a href="https://help.arena.ai/articles/9441325417-how-to-see-ai-rankings-in-factuality-leaderboards" target="_blank" rel="noopener noreferrer">clasificación por aciertos</a></li>
+      <li>Arena: <a href="https://help.arena.ai/articles/5629909088-terms-of-use" target="_blank" rel="noopener noreferrer">condiciones de uso</a> (del 10 de diciembre de 2026) y <a href="https://help.arena.ai/articles/3765052346-privacy-policy" target="_blank" rel="noopener noreferrer">política de privacidad</a> (del 16 de diciembre de 2025)</li>
+      <li>Aplicaciones de otros desarrolladores: <a href="https://apps.apple.com/es/app/lmarena-ai-ai-video-generator/id6761612743" target="_blank" rel="noopener noreferrer nofollow">ficha en la App Store</a> y <a href="https://play.google.com/store/apps/details?id=com.arenaai.image.generator&hl=es" target="_blank" rel="noopener noreferrer nofollow">ficha en Google Play</a></li>
     </ul>
 
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
-    <ul class="space-y-2">
-      <li><a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">Planes gratis de IA: qué te dan hoy</a>, para comparar opciones antes de pagar o instalar nada.</li>
-      <li><a href="/herramientas/chatgpt-vs-claude/" class="text-brand-400 hover:text-brand-300">ChatGPT vs Claude: cuál elegir</a>, si tu duda es entre esos dos.</li>
-      <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-400 hover:text-brand-300">NotebookLM vs Perplexity</a>, si lo que quieres comparar es para investigar con fuentes.</li>
-      <li><a href="/herramientas/qwen-code/" class="text-brand-400 hover:text-brand-300">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, si te interesa la parte más práctica de agentes y modelos chinos.</li>
-      <li><a href="/recursos/" class="text-brand-400 hover:text-brand-300">Recursos gratuitos de Decodifica</a>, para prompts, workflows y plantillas que puedes aplicar después de leer.</li>
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/herramientas/planes-gratis-ia/">Planes gratis de IA: qué te dan hoy</a>, para comparar opciones antes de pagar o instalar nada.</li>
+      <li><a href="/blog/claude-o-gemini/">Claude o Gemini</a> y <a href="/herramientas/chatgpt-vs-claude/">ChatGPT vs Claude</a>, si tu duda es entre dos en concreto.</li>
+      <li><a href="/herramientas/notebooklm-vs-perplexity/">NotebookLM vs Perplexity</a>, si lo que quieres comparar es para investigar con fuentes.</li>
+      <li><a href="/herramientas/qwen-code/">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, si programas.</li>
+      <li><a href="/recursos/">Recursos gratuitos de Decodifica</a>: prompts, plantillas y mapas.</li>
     </ul>
-
 
   </Articulo>
 
 </BaseLayout>
+
+<style is:global>
+  /* La tabla de «gratis» tiene dos columnas: cabe en el móvil sin deslizar. */
+  @media (max-width: 699px) {
+    #decision-rapida table { min-width: 0; }
+    #decision-rapida::before { display: none; }
+  }
+</style>
