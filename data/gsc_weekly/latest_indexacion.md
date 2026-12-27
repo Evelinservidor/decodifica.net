@@ -1,20 +1,20 @@
-# Páginas en Google — 2026-12-21
+# Páginas en Google — 2026-12-27
 
-Del sitemap: 72 páginas. En Google (verdict PASS): 69.
+Del sitemap: 82 páginas. En Google (verdict PASS): 80.
 
 | Estado en Search Console | Páginas |
 |---|---|
-| Enviada e indexada | 69 |
-| Rastreada: actualmente sin indexar | 3 |
+| Enviada e indexada | 80 |
+| Excluida por una etiqueta "noindex" | 1 |
+| Rastreada: actualmente sin indexar | 1 |
 
 ## Sitemaps enviados a Search Console
 
-- https://decodifica.net/sitemap-index.xml: enviado 2026-12-21T11:44:02.846Z, leído por Google 2026-12-21T11:44:03.868Z, errores 0
+- https://decodifica.net/sitemap-index.xml: enviado 2026-12-27T13:45:50.279Z, leído por Google 2026-12-27T13:45:51.335Z, errores 0
 
 ## Las que no están en Google
 
 | Página | Estado | Último rastreo |
 |---|---|---|
+| https://decodifica.net/blog/notebooklm-guia-2026/ | Excluida por una etiqueta "noindex" | 2026-12-17T00:11:42Z |
 | https://decodifica.net/herramientas/chatgpt-vs-claude/ | Rastreada: actualmente sin indexar | 2026-09-06T18:47:08Z |
-| https://decodifica.net/herramientas/notebooklm-vs-perplexity/ | Rastreada: actualmente sin indexar | 2026-12-17T00:11:42Z |
-| https://decodifica.net/herramientas/qwen-code/ | Rastreada: actualmente sin indexar | 2026-12-11T21:16:13Z |
