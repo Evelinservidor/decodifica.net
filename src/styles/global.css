@@ -233,12 +233,15 @@ button.bg-brand-500 {
 .cabecera-visual:has(.ic:nth-child(3)) .ic img { width: 50px; height: 50px; }
 .cabecera-visual:has(.ic:nth-child(3)) { gap: 14px; }
 .cabecera-visual.muchos { flex-wrap: wrap; }
-.cabecera-visual.con-captura { align-items: flex-end; padding: 30px 30px 0; overflow: hidden; }
-.cabecera-visual .captura { width: 100%; max-width: 560px; border-radius: 14px 14px 0 0; box-shadow: 0 18px 50px rgb(30 40 70 / 0.18); aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
-.cabecera-visual.con-captura .ic { position: absolute; left: 18px; bottom: 18px; width: 68px; height: 68px; border-radius: 18px; }
-.cabecera-visual.con-captura .ic img { width: 42px; height: 42px; }
+/* La captura llena el recuadro entero, como las imágenes de dentro del artículo */
+.cabecera-visual.con-captura { min-height: 0; padding: 0; border-radius: 16px; overflow: hidden; }
+.cabecera-visual .captura { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+.cabecera-visual.con-captura .ic { position: absolute; left: 10px; bottom: 10px; width: 44px; height: 44px; border-radius: 12px; }
+.cabecera-visual.con-captura .ic img { width: 28px; height: 28px; }
 @media (min-width: 700px) {
   .cabecera-visual { min-height: 330px; }
+  .cabecera-visual.con-captura .ic { left: 18px; bottom: 18px; width: 68px; height: 68px; border-radius: 18px; }
+  .cabecera-visual.con-captura .ic img { width: 42px; height: 42px; }
   .cabecera-visual .ic { width: 140px; height: 140px; border-radius: 34px; }
   .cabecera-visual .ic img { width: 80px; height: 80px; }
   .cabecera-visual:has(.ic:nth-child(3)) .ic { width: 108px; height: 108px; border-radius: 27px; }
