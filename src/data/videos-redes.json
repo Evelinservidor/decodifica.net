@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-28",
+    "titulo": "¿Gemini lee tu pantalla? A veces sí: se apaga con dos interruptores",
+    "serie": "corto",
+    "numero_serie": 28,
+    "resumen": "¿Gemini lee tu pantalla? A veces sí: se apaga con dos interruptores",
+    "fuentes": [],
+    "guia": "/blog/quitar-gemini-movil/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/2972365043132605",
+      "instagram": "https://www.instagram.com/reel/Dhff1d7BEBq/",
+      "tiktok": null,
+      "bluesky": "https://bsky.app/profile/jc-ia.bsky.social/post/3n5q5ehprlu27"
+    }
+  },
+  {
     "fecha": "2026-12-25",
     "titulo": "¿Te salió Gemini en Chrome? Quitar el botón no basta: mira estos permisos",
     "serie": "corto",
