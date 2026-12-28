@@ -139,7 +139,7 @@ export const planes: Plan[] = [
     empresa: 'Microsoft',
     web: 'https://www.microsoft.com/es-es/copilot/pricing/individuals',
     resumen:
-      'Chat con respuestas basadas en búsquedas en internet, crear imágenes, subir archivos y voz con la sesión iniciada, con límites. Desde la app nueva (18-08-2026) ya no tiene Deep Research. Puede mostrar anuncios si no pagas Microsoft 365.',
+      'Chat con respuestas basadas en búsquedas en internet, crear imágenes, subir archivos y voz con la sesión iniciada, con límites. Desde la app nueva (18-08-2026) ya no tiene Deep Research. Puede mostrar anuncios si no pagas Microsoft 365. Ojo si usabas la versión anterior con tu cuenta personal: entra en la nueva antes del 31-12-2026, porque Microsoft avisa de que los chats que no se hayan pasado para entonces ya no se podrán pasar. Los chats de grupo no se pasan (consultado el 28-12-2026).',
     limite: 'No publica cifras: «sujeta a la capacidad disponible y a ciertos límites». Al llegar al límite, toca pagar o volver más tarde.',
     cuenta:
       'Hace falta cuenta Microsoft según sus condiciones (desde el 18-08-2026), aunque una página de ayuda antigua aún dice que no. Desde 13 años, o más según el país.',
@@ -153,6 +153,7 @@ export const planes: Plan[] = [
     fuentes: [
       { nombre: 'Microsoft: precios de Copilot (España)', url: 'https://www.microsoft.com/es-es/copilot/pricing/individuals' },
       { nombre: 'Microsoft: cambios en la app de Copilot', url: 'https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app' },
+      { nombre: 'Microsoft: aviso del 31 de diciembre sobre los chats de Copilot (en español)', url: 'https://support.microsoft.com/es-es/microsoft-365-copilot/learning/changes-microsoft-copilot-app' },
       { nombre: 'Microsoft: Copilot gratis y Copilot en Microsoft 365', url: 'https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365' },
       { nombre: 'Microsoft: condiciones de Copilot', url: 'https://www.microsoft.com/en-us/copilot/termsofuse' },
       { nombre: 'Microsoft: historial de actividad de Copilot', url: 'https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history' },
