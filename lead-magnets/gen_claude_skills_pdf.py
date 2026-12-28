@@ -1,6 +1,6 @@
 """
 Lead Magnet Decodifica #2 - Claude Skills desde cero
-Contenido resumido de /blog/claude-skills-1000-gratis/ (fuentes oficiales consultadas el 06-10-2026).
+Contenido resumido de /blog/claude-skills-1000-gratis/ (fuentes oficiales consultadas el 28-12-2026).
 Regenerar: python lead-magnets/gen_claude_skills_pdf.py
 Reutiliza el mismo template visual que 50-prompts-ia.pdf (A4, dark mode, paleta cyan/white/green).
 """
@@ -81,16 +81,16 @@ SECTIONS = [
     },
     {
         'title': '2. Dónde funcionan y qué plan necesitas',
-        'intro': 'Claude.ai (web y apps), Claude Code y la API admiten Skills, pero no se sincronizan entre sí: hay que instalarlas en cada sitio donde las quieras usar.',
+        'intro': 'Claude.ai (web y aplicación de escritorio), Claude Code y la API admiten Skills. Las que activas en tu cuenta de Claude se cargan también en Claude Code; al revés no, y con la API no se comparten.',
         'items': [
             ('Claude.ai',
-             'Incluye las Skills de Anthropic para Word, Excel, PowerPoint y PDF. Las propias se suben en un ZIP y son solo para tu usuario. Requiere activar "Code execution and file creation".'),
+             'Incluye las Skills de Anthropic para Word, Excel, PowerPoint y PDF. Las propias se suben en un ZIP o se añaden desde el directorio, y quedan en tu cuenta. Requiere activar «Ejecución de código y creación de archivos».'),
             ('Claude Code',
-             'Las de documentos no vienen incluidas, pero se pueden instalar desde el repositorio oficial. Las propias van como carpetas en tu equipo o mediante plugins.'),
+             'Si entras con tu cuenta de Claude, carga las que tengas activadas en ella (versión 2.1.273 o posterior). Además puedes tener carpetas en tu equipo o plugins.'),
             ('API',
              'Las de Anthropic se usan con los identificadores pptx, xlsx, docx y pdf; las propias se suben con los endpoints /v1/skills y se comparten con todo el espacio de trabajo.'),
             ('Planes',
-             'El centro de ayuda de Anthropic indica Free, Pro, Max, Team y Enterprise, con la ejecución de código activada. La documentación para desarrolladores menciona solo Pro, Max, Team y Enterprise para subir Skills propias en Claude.ai. Si en el plan gratuito no ves la opción de subir, esa es la razón probable.'),
+             'La página de precios y el centro de ayuda las incluyen en todos los planes, también en el gratuito, con la ejecución de código activada. La documentación para desarrolladores solo nombra los de pago para subir Skills propias. Si en el plan gratuito no ves la opción de subir, puede ser por eso.'),
         ],
     },
     {
@@ -98,9 +98,11 @@ SECTIONS = [
         'intro': 'Empieza por el repositorio oficial. Las colecciones de la comunidad sirven para buscar ideas, no para instalar sin revisar.',
         'items': [
             ('github.com/anthropics/skills',
-             'Mantenido por Anthropic. A 6 de octubre de 2026 contiene 19 Skills, entre ellas docx, xlsx, pptx, pdf y skill-creator (ayuda a crear Skills nuevas). La mayoría tienen licencia Apache 2.0; las de documentos son source-available. El propio repositorio avisa de que son ejemplos con fines de demostración y educativos.'),
+             'Mantenido por Anthropic. A 28 de diciembre de 2026 contiene 19 Skills, entre ellas docx, xlsx, pptx, pdf y skill-creator (ayuda a crear Skills nuevas); la lista entera, con lo que hace cada una, está en la versión web. 18 llevan la licencia Apache 2.0; la carpeta de doc-coauthoring no trae archivo de licencia. El propio repositorio avisa de que son ejemplos solo con fines de demostración y educativos.'),
+            ('Directorio de Claude',
+             'Dentro de Claude puedes añadir Skills con un botón. También hay plugins, que son paquetes con varias: los de Marketing (8 Skills) y Design (7) los publica Anthropic.'),
             ('Colecciones de la comunidad',
-             'sickn33/antigravity-awesome-skills (licencia MIT) declara más de 2.658 Skills para varias herramientas; SkillsMP es un buscador que afirma indexar más de 3.000.000. Son cifras que declaran sus responsables, sin relación con Anthropic, e incluyen duplicados y Skills abandonadas.'),
+             'sickn33/agentic-awesome-skills reúne Skills para varias herramientas; SkillsMP es un buscador de Skills publicadas en GitHub. No tienen relación con Anthropic: sirven para buscar ideas.'),
         ],
     },
     {
@@ -108,7 +110,7 @@ SECTIONS = [
         'intro': 'No hace falta invocarla: Claude la usa cuando la petición encaja con su descripción.',
         'items': [
             ('En Claude.ai',
-             'Settings > Capabilities: activa "Code execution and file creation". Después Customize > Skills: activa o desactiva cada una, o pulsa + > Create skill > Upload a skill y sube un ZIP. El ZIP debe contener la carpeta de la Skill, con el mismo nombre que la Skill. En Team y Enterprise, un administrador debe habilitarlo antes.'),
+             'En Configuración > Capacidades, activa «Ejecución de código y creación de archivos». Después abre Complementos (claude.ai/plugins) o, en el menú anterior, Personalizar > Habilidades: ahí activas o desactivas cada una. Para subir la tuya, Agregar > Cargar habilidad (si no sale, Cargar complemento) y elige el ZIP. Debe contener la carpeta de la Skill, con el mismo nombre que la Skill. En Enterprise, un propietario debe permitirlo antes.'),
             ('En Claude Code',
              'Personales: ~/.claude/skills/nombre-de-la-skill/SKILL.md. Compartidas en un repositorio: .claude/skills/nombre-de-la-skill/. Las oficiales como plugin: /plugin marketplace add anthropics/skills y después /plugin install document-skills@anthropic-agent-skills. También puedes llamarla escribiendo /nombre-de-la-skill.'),
         ],
@@ -118,7 +120,7 @@ SECTIONS = [
         'intro': 'Merece la pena cuando repites la misma tarea con el mismo formato de salida. Lo único obligatorio es el archivo SKILL.md.',
         'items': [
             ('El encabezado',
-             'name: máximo 64 caracteres, solo minúsculas, números y guiones, sin las palabras "anthropic" ni "claude". description: qué hace y cuándo usarla; es lo que Claude compara con tu petición. La API admite 1.024 caracteres, pero Claude.ai fija 200: no pases de 200.'),
+             'name: máximo 64 caracteres, solo minúsculas, números y guiones, sin las palabras "anthropic" ni "claude". description: qué hace y cuándo usarla; es lo que Claude compara con tu petición. Admite hasta 1.024 caracteres.'),
             ('Plantilla mínima (email-triage/SKILL.md)',
              """---
 name: email-triage
@@ -135,7 +137,7 @@ urgencia (baja/media/alta) y siguiente acción.
 - Si es ambiguo, propone una pregunta de aclaración.
 - Responde en español claro y directo."""),
             ('Si no se activa o falla',
-             'Casi siempre es la description: di qué hace y en qué situación usarla. Si el formato es inestable, añade un ejemplo de entrada y salida. La guía de Claude Code recomienda que SKILL.md no pase de 500 líneas. La Skill skill-creator del repositorio oficial ayuda a redactar una nueva.'),
+             'Comprueba que está activada y revisa la description: di qué hace y en qué situación usarla. Si el formato es inestable, añade un ejemplo de entrada y salida. La guía de Claude Code recomienda que SKILL.md no pase de 500 líneas. La Skill skill-creator del repositorio oficial ayuda a redactar una nueva.'),
         ],
     },
     {
@@ -152,11 +154,12 @@ urgencia (baja/media/alta) y siguiente acción.
 
 SOURCES = [
     'platform.claude.com/docs/en/agents-and-tools/agent-skills/overview',
-    'support.claude.com: "Using Skills in Claude", "Creating custom Skills", "What are Skills?"',
+    'support.claude.com: "Usar habilidades en Claude", "How to create custom skills", "What are skills?"',
+    'claude.com/docs/skills · claude.com/pricing · claude.com/marketplace/plugins',
     'code.claude.com/docs/en/skills',
     'github.com/anthropics/skills',
     'anthropic.com/engineering (anuncio de Agent Skills, 16-10-2025)',
-    'github.com/sickn33/antigravity-awesome-skills · skillsmp.com',
+    'github.com/sickn33/agentic-awesome-skills · skillsmp.com (leídas en octubre y noviembre de 2026)',
 ]
 
 doc = SimpleDocTemplate(
@@ -168,7 +171,7 @@ doc = SimpleDocTemplate(
 story = [Spacer(1, 6*cm), Paragraph('Claude Skills', cover_h), Paragraph('desde cero', cover_h), Spacer(1, 0.5*cm),
          Paragraph('Qué son, dónde conseguirlas gratis y cómo crear la tuya', cover_sub), Spacer(1, 1*cm),
          Paragraph('Una guía práctica de Decodifica · decodifica.net', cover_desc), Spacer(1, 0.5*cm),
-         Paragraph('Por Jordi Castañeira · Datos consultados el 6 de octubre de 2026', cover_desc), PageBreak()]
+         Paragraph('Por Jordi Castañeira · Datos consultados el 28 de diciembre de 2026', cover_desc), PageBreak()]
 story.append(Paragraph('Antes de empezar', h1))
 story.append(Paragraph('Esta guía resume la versión web, que se mantiene actualizada en decodifica.net/blog/claude-skills-1000-gratis/. Todos los datos salen de la documentación oficial de Anthropic y de los repositorios citados al final. Las funciones de Claude cambian a menudo: si algo no coincide con lo que ves en tu cuenta, manda la documentación oficial.', intro))
 for sec in SECTIONS:
