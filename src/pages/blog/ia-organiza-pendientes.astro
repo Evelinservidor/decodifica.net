@@ -2,13 +2,15 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
 import ReviewMethodology from '../../components/ReviewMethodology.astro';
 
-const title = "Mejor IA para organizar tareas y correos: 5 comparadas";
-const description = "Gemini, Copilot, ChatGPT, Claude y Manus comparadas para organizar correos, reuniones y tareas. Qué conecta cada una, qué permisos dar y cómo empezar.";
+const title = "IA para organizar tareas gratis: 5 opciones comparadas";
+const description = "Gemini apunta tareas en Google Tasks sin pagar y Claude gestiona tu Google Calendar. Qué hacen gratis ChatGPT, Manus y Copilot, sus topes y prompts para copiar.";
 const pubDate = "2026-06-26";
-const modifiedDate = "2026-11-20";
-const tags = ["ia organiza pendientes", "ia para gestión de tareas", "conectores ia", "manus ai", "chatgpt apps", "claude mcp", "gemini workspace", "microsoft copilot"];
+const modifiedDate = "2026-12-28";
+const tags = ["ia para organizar tareas", "ia para organizar tareas gratis", "ia para organizar correos", "gemini google tasks", "claude google calendar", "tareas programadas chatgpt", "manus", "copilot"];
 const readingTime = "11 min";
 const tema = "oficina";
 const pillar = "tips-productividad";
@@ -24,394 +26,188 @@ const pillarLabel = "Pilar 2: Tips productividad";
   section={pillarLabel}
   keywords={tags}
   citations={[
-    "https://manus.im/",
+    "https://support.google.com/gemini/answer/15230285?hl=es",
+    "https://support.google.com/gemini/answer/15305236?hl=es",
+    "https://support.google.com/gemini/answer/15229592?hl=es",
+    "https://support.google.com/gemini/answer/16316416?hl=es",
+    "https://support.google.com/gemini/table/17434654?hl=es",
+    "https://support.google.com/gemini/answer/13594961?hl=es",
+    "https://support.google.com/gemini/answer/13278892?hl=es",
+    "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+    "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+    "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+    "https://claude.com/es/pricing",
+    "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+    "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+    "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq",
+    "https://help.openai.com/en/articles/12532955-notion-app-and-setup-in-chatgpt",
+    "https://chatgpt.com/es-ES/pricing/",
     "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus",
     "https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them",
     "https://manus.im/docs/integrations/connectors",
-    "https://manus.im/blog/manus-resumes-independent-operations",
-    "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
-    "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
-    "https://claude.com/pricing",
-    "https://workspace.google.com/intl/es/pricing",
-    "https://support.google.com/gemini/answer/15229592",
-    "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
-    "https://chatgpt.com/features/apps/",
-    "https://help.openai.com/en/articles/11487775-connectors-in-chatgpt",
-    "https://help.openai.com/en/articles/6825453",
-    "https://help.openai.com/en/articles/11391654",
-    "https://help.openai.com/en/articles/20001495",
-    "https://help.openai.com/en/articles/12532955",
-    "https://help.openai.com/en/articles/12584461",
-    "https://help.openai.com/en/articles/6950777",
-    "https://www.notion.com/help/notion-mcp",
-    "https://www.anthropic.com/news/model-context-protocol",
-    "https://workspace.google.com/solutions/ai/",
-    "https://www.microsoft.com/en-us/microsoft-365-copilot",
-    "https://decodifica.net/contacto/",
+    "https://manus.im/download",
+    "https://support.microsoft.com/es-es/microsoft-copilot/connecting-microsoft-copilot-to-other-services",
+    "https://support.microsoft.com/es-es/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+    "https://www.microsoft.com/es-es/copilot/pricing/business",
   ]}
 >
   <Articulo slug="ia-organiza-pendientes">
 
-    <ReviewMethodology reviewed="20 de noviembre de 2026" task="convertir correos y reuniones en tareas sin conceder permisos innecesarios" />
+    <p><strong>En resumen:</strong> si usas Gmail, empieza por <strong>Gemini</strong>: con una cuenta de Google personal y sin pagar, lee tus correos, apunta tareas en Google Tasks y crea eventos en Google Calendar. <strong>Claude</strong> también se conecta gratis a Gmail y a Google Calendar, y no entrena directamente con esos datos. <strong>ChatGPT</strong> sirve gratis si usas iCloud; con Gmail, OpenAI solo lo confirma desde Plus (20 dólares al mes). <strong>Manus</strong> reparte créditos diarios, y <strong>Copilot</strong> tiene sentido si ya pagas Microsoft 365.</p>
 
+    <p>La comparación sale de las páginas oficiales de cada empresa, consultadas el 28 de diciembre de 2026, no de una prueba de uso. Cambian a menudo: míralas antes de pagar.</p>
 
-    <section class="respuesta-rapida" aria-label="Respuesta rápida">
-      <p class="respuesta-rapida-titulo">Respuesta rápida · En resumen</p>
-      <ul>
-        <li><strong>Manus</strong>: un agente con conectores oficiales a Gmail, Calendar y Notion. Le puedes pedir algo como "revisa mis últimos doce correos, detecta reuniones, créalas en el calendario y deja el resumen en Notion"; revisa lo que haga antes de darlo por bueno. Plan gratis con créditos diarios; de pago desde 20 $ al mes.</li>
-        <li><strong>ChatGPT apps</strong>: si ya pagas ChatGPT Plus, conecta con Gmail, Google Calendar, Google Drive, Notion, GitHub y más desde Configuración → Plugins. Leer está claro; crear eventos o páginas depende del plan y de la app (ver el ejemplo de flujo).</li>
-        <li><strong>Claude</strong>: conectores oficiales de Gmail, Google Calendar y Google Drive en todos los planes, también el gratis, y además MCP, el estándar abierto de Anthropic para conectar cualquier otra herramienta.</li>
-        <li><strong>Gemini en Google Workspace</strong>: si vives en Gmail, Calendar, Drive y Docs, Gemini ya está ahí. Sin dar acceso a servicios externos.</li>
-        <li><strong>Microsoft 365 Copilot</strong>: si tu empresa paga Microsoft 365, Copilot vive en Outlook, Teams, Word, Excel y PowerPoint. Copilot Chat viene sin coste extra; el Copilot completo cuesta desde 21 $ por usuario al mes en pymes.</li>
-      </ul>
-    </section>
+    <h2 id="que-hace-gratis-cada-ia">Qué hace gratis cada IA para organizar tareas</h2>
+    <div><table>
+      <thead>
+        <tr><th>IA</th><th>Lee tu correo y tu calendario</th><th>Apunta tareas o eventos</th><th>Se repite sola</th><th>Tope del plan gratis</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="#gemini-google-tasks">Gemini</a></td><td>Sí: Gmail y Google Calendar</td><td>Sí: Google Tasks, Google Keep y Google Calendar</td><td>Sí, hasta 10 programaciones activas. Llega poco a poco a las cuentas personales</td><td>Límite de uso, y tiene que estar activado el Historial</td></tr>
+        <tr><td><a href="#claude">Claude</a></td><td>Sí: Gmail y Google Calendar</td><td>Eventos de Google Calendar, sí. Su ayuda no nombra Google Tasks</td><td>No: desde Pro</td><td>Uso limitado cada 5 horas y cada semana</td></tr>
+        <tr><td><a href="#chatgpt">ChatGPT</a></td><td>iCloud, sí. Gmail y Google Calendar: OpenAI no aclara si entran gratis</td><td>Eventos del calendario de iCloud</td><td>Sí, según su ayuda, una vez al día como mucho</td><td>3 tareas programadas a la vez</td></tr>
+        <tr><td><a href="#manus">Manus</a></td><td>Sí, con sus conectores, si aparecen en tu cuenta</td><td>Sí, por ejemplo en Google Calendar o Notion</td><td>Sí: 2 automatizaciones</td><td>300 créditos al día y 1.500 al mes</td></tr>
+        <tr><td><a href="#copilot">Copilot</a></td><td>No está claro sin Microsoft 365</td><td>No está claro sin Microsoft 365</td><td>Solo con Microsoft 365 Premium o Pro</td><td>El chat es gratis, con límites</td></tr>
+      </tbody>
+    </table></div>
+    <p>Las cinco sirven también <strong>sin conectar nada</strong>: escribes tus pendientes en el chat y pides que los ordene. Para una lista de diez cosas es lo más rápido, y no das permisos a nadie.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué IA elegir para organizar tu semana</h2>
-    <p>
-      La decisión no depende de cuál tenga más conectores en la página de marketing. Depende de dónde vive ya tu trabajo y de cuánta confianza quieres darle a la IA:
-    </p>
+    <h2 id="sin-conectar-nada">La forma más sencilla: pega tu lista y pide un orden</h2>
+    <p>Si solo escribes «organízame la semana», la IA no sabe qué tienes pendiente ni cuándo vence. Dale las tareas, las fechas y el tiempo que tienes. Copia esto y cambia lo que va entre corchetes:</p>
+    <pre class="whitespace-pre-wrap">Hoy es [día y fecha]. Estas son mis tareas:
+[pega la lista, con la fecha límite si la hay]
 
-    <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Todo en Google</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Gemini Workspace</h3>
-        <p class="mt-2 text-sm text-dark-200">La opción más limpia si Gmail, Calendar, Drive y Docs ya son tu oficina real.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Todo en Microsoft</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Copilot 365</h3>
-        <p class="mt-2 text-sm text-dark-200">Tiene sentido si Outlook, Teams y OneDrive son obligatorios en tu empresa.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Varias apps mezcladas</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Manus</h3>
-        <p class="mt-2 text-sm text-dark-200">Más interesante si trabajas entre Gmail, Calendar, Notion y herramientas sueltas.</p>
-      </div>
-      <div class="rounded-2xl border border-dark-600 bg-dark-800 p-5">
-        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">Control técnico</p>
-        <h3 class="mt-2 font-display text-xl font-bold text-white">Claude MCP</h3>
-        <p class="mt-2 text-sm text-dark-200">La vía flexible si quieres elegir conectores, permisos y flujo con más precisión.</p>
-      </div>
-    </div>
+Tengo [2 horas] al día. Haz una tabla con: tarea, fecha límite, cuánto puede llevar y primer paso.
+Sepárala en tres grupos: hoy, esta semana y puede esperar.
+No te inventes fechas. Si falta un dato que cambie el orden, pregúntamelo antes.</pre>
+    <p>La duración que ponga es una estimación suya, no un dato. Corrige las que veas mal y pide la tabla otra vez.</p>
 
-    <p>
-      Una regla práctica: empieza por la IA que ya estás pagando y limita permisos al mínimo. Si con eso resuelves lo principal, no necesitas montar un sistema más complejo.
-    </p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Por qué conectar la IA a tus apps</h2>
-    <p>
-      La mayoría de profesionales tiene su información repartida entre cinco o seis aplicaciones. Los correos en Gmail, los documentos en Drive, las reuniones en Calendar, las tareas en Notion o en otra app de gestión, los mensajes del equipo en Slack o Teams. El problema es que, hasta hace poco, ninguna inteligencia artificial podía leer de todas esas fuentes a la vez. Tú tenías que copiar, pegar y reescribir cada dato a mano para que la IA pudiera trabajar con él.
-    </p>
-    <p>
-      Con los conectores, la IA se vincula a tus herramientas: lee de allí y, según la app y tu plan, también puede escribir de vuelta (crear un evento, redactar un correo, actualizar una página).
-    </p>
-    <p>
-      En este artículo encontrarás cinco opciones, una tabla comparativa con lo que cada una cubre y un proceso de permisos para probar una automatización pequeña antes de darle acceso a más datos.
-    </p>
-
-    <FiguraArticulo
-      src="/img/blog/ia-organiza-pendientes/que-conecta-cada-ia.webp"
-      alt="Cuadro resumen de con qué apps conecta cada IA: Manus, ChatGPT, Claude, Gemini en Workspace y Microsoft 365 Copilot"
-      width={1200}
-      height={700}
-    />
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Las cinco IAs que de verdad se enchufan a tu trabajo</h2>
-
-    <p>
-      Lo que sigue sale de la documentación oficial de cada una; ninguna es la mejor para todos los flujos.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">1. Manus — un agente con cientos de conectores</h3>
-    <p>
-      Manus es un agente IA. Meta lo compró el 29 de diciembre de 2025, pero el 1 de septiembre de 2026 Manus anunció que vuelve a funcionar como empresa independiente. Su diferencia frente al resto es que <strong>no espera a que tú le pegues la información, se conecta a tus herramientas y trabaja con datos reales</strong>. Los conectores oficiales de Manus se vinculan a Gmail, Google Calendar, Notion, Slack y cientos de aplicaciones más (su lista pasa de 400 conectores, aunque avisa de que no todos aparecen en todas las cuentas y planes). Es, en la práctica, un agente que vive dentro de tu sistema de trabajo.
-    </p>
-    <p>
-      El caso de uso ideal es el que más tiempo te ahorra: el domingo de preparación de semana. Le pides a Manus algo como "revisa mis últimos doce correos, detecta cuáles son reuniones pendientes, crea los eventos necesarios en el calendario y deja un resumen organizado en Notion", y Manus empieza a trabajar. La propia Manus aconseja pedirle un paso de revisión antes de cambiar nada en tus apps: que te enseñe los eventos y la nota antes de crearlos.
-    </p>
-    <p>
-      La diferencia clave respecto al resto: Manus no es un chat esperando tu input, es un agente conectado a tu sistema. Puede leer contexto de varias apps a la vez, mantener la coherencia entre ellas y actualizar el estado en cada una. Encaja sobre todo con freelancers, pequeños equipos y profesionales que trabajan a diario con cinco o seis aplicaciones.
-    </p>
-    <p>
-      Precio: el plan gratis da 300 créditos al día (con un tope de 1.500 al mes) y solo el modelo Manus 2.0 Lite. Los planes de pago empiezan en <strong>20 dólares al mes</strong> (4.000 créditos; un 17 % menos pagando el año) y hay otro de 40 dólares con 8.000 créditos. Consultado en noviembre de 2026 en la ayuda de Manus.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">2. ChatGPT apps — si ya pagas ChatGPT Plus, ya lo tienes</h3>
-    <p>
-      OpenAI llamó primero «conectores» a esta función, luego «apps», y hoy se gestiona en <strong>Configuración → Plugins</strong> (su ayuda la llama «apps conectadas»). Entre las oficiales están Gmail, Google Calendar, Google Contacts, Google Drive, SharePoint, GitHub, HubSpot y Notion. OpenAI avisa de que lo que puedes hacer con cada una depende de la app, de tu plan, de tu país, de tu espacio de trabajo y de la versión de ChatGPT que uses.
-    </p>
-    <p>
-      El caso de uso ideal: vives en ChatGPT para redactar, analizar y pensar, y quieres que esa misma conversación pueda tirar de tus archivos en Drive, de tus tickets en HubSpot o de tu código en GitHub sin tener que copiar y pegar. La ventaja principal es que ChatGPT apps vive donde tú ya trabajas. No aprendes una herramienta nueva, simplemente le dices a ChatGPT "usa mi último informe en Drive sobre las ventas del Q2" y la app lo trae, lo lee y lo resume.
-    </p>
-    <p>
-      Precio: OpenAI dice que algunos plugins están en todos los planes, también el gratis (Free) y Go, su plan barato; pero Gmail, Google Calendar y Google Contacts solo los confirma en <strong>Plus, Pro, Business y Enterprise</strong>, en todo el mundo. ChatGPT Plus cuesta <strong>20 dólares al mes</strong> (consultado en octubre de 2026).
-    </p>
-    <p>
-      La pega: si la app que necesitas no está en su lista oficial, en los planes personales no podrás añadirla con escritura (el MCP completo es de Business, Enterprise y Edu).
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">3. Claude con MCP — el estándar abierto que cualquier app puede implementar</h3>
-    <p>
-      Para Gmail, Google Calendar y Google Drive ya no hace falta MCP: Claude tiene <strong>conectores oficiales en todos los planes</strong>, también el gratis. Puede buscar y leer correos, redactarlos y enviarlos, y crear, cambiar o borrar eventos del calendario; fuera del modo automático, pide tu aprobación antes de enviar un correo. Para el resto de apps está MCP: Anthropic presentó el Model Context Protocol (MCP) en noviembre de 2024 como un estándar abierto para que cualquier modelo de lenguaje pueda conectarse con herramientas externas. La idea es sencilla: en lugar de que cada IA implemente conectores a mano para cada aplicación, cualquier herramienta puede publicar un servidor MCP y Claude puede conectarse a él automáticamente. Hoy hay servidores MCP oficiales y no oficiales para Notion, Gmail, HubSpot, Slack, GitHub, Google Drive y cientos de aplicaciones más.
-    </p>
-    <p>
-      El caso de uso ideal: necesitas flexibilidad máxima y te gusta la tecnología. Si la app con la que trabajas tiene un servidor MCP (público o interno de tu empresa), Claude se conecta sin que tengas que configurar nada raro. MCP es un estándar abierto: cualquier app puede publicar su servidor.
-    </p>
-    <p>
-      Precio: los conectores están en <strong>todas las cuentas de Claude, incluido el plan gratis</strong> (en el gratis solo puedes añadir un conector MCP propio). Pro cuesta 20 dólares al mes (17 pagando el año) y Team, 25 dólares por usuario al mes (20 pagando el año). Consultado en noviembre de 2026.
-    </p>
-    <p>
-      Anthropic tiene además Claude Duet, una aplicación que te resume cada mañana el correo y el calendario y hace encargos pidiendo permiso antes de enviar o pagar. Desde el 10 de diciembre de 2026 va incluida en Pro, Max, Ultra y Team, sin lista de espera, en México y casi toda Latinoamérica, pero todavía no en España ni en el resto de la UE, el Reino Unido o Suiza: qué hace y en qué países está, en <a href="/blog/claude-ia-que-es-gratis/#claude-duet-que-es-y-si-se-puede-usar-en-espana" class="text-brand-400 hover:text-brand-300">la guía de Claude en español</a>.
-    </p>
-    <p>
-      La pega: configurar un servidor MCP no oficial requiere ciertos conocimientos técnicos. Si no te apetece tocar archivos de configuración, esta no es tu opción. Si te interesa el detalle, hay guías paso a paso en la documentación oficial de Anthropic.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">4. Gemini en Google Workspace — si vives en Google, ya está ahí</h3>
-    <p>
-      Si pagas Google Workspace, Gemini ya viene integrado con Gmail, Calendar, Drive, Docs, Sheets y Slides. No necesitas instalar nada ni aprender una herramienta nueva. La ventaja principal es que todo se queda dentro de tu ecosistema de Google, sin dar acceso a servicios externos ni a tus datos personales fuera de Workspace. Google lo dice en su página de IA de Workspace: tus datos «no se usan para entrenar modelos de Gemini ni para segmentar anuncios».
-    </p>
-    <p>
-      El caso de uso ideal: vives en Gmail, Calendar, Drive y Docs. Gemini puede leer tus correos, encontrar documentos relevantes, crear entradas de calendario, resumir hilos de Docs y moverte información entre las apps de Google. La integración es nativa y rápida, sin intermediarios.
-    </p>
-    <p>
-      Precio: Business Starter ya trae el asistente de Gemini en Gmail; desde <strong>Business Standard</strong> está también en Docs, Sheets, Slides, Drive, Meet y Chat. Google muestra el precio según tu país; míralo en su página de precios. Con una cuenta personal, la app de Gemini también puede conectarse a tu Gmail, Calendar, Drive, Tasks y Keep. Consultado en noviembre de 2026.
-    </p>
-    <p>
-      La pega: Gemini está optimizado para el ecosistema Google. Si trabajas con Notion, Slack o Trello, la integración es limitada o nula. Para esos casos, Manus o Claude con MCP cubren mejor el hueco.
-    </p>
-
-    <h3 class="font-display text-xl font-bold mt-6 mb-3">5. Microsoft Copilot 365 — la opción natural para empresas con Microsoft</h3>
-    <p>
-      Si tu empresa paga Microsoft 365, Copilot está integrado en Word, Excel, PowerPoint, Outlook y Teams. Es la opción más natural para empresas que ya tienen todo su trabajo en el ecosistema Microsoft. Puede leer correos, agendar reuniones, resumir hilos de Teams y editar documentos de Word o Excel sin que tengas que salir de la app en la que ya estás.
-    </p>
-    <p>
-      El caso de uso ideal: trabajas en una empresa grande, todo el flujo está en Microsoft, y necesitas una IA que no te obligue a cambiar de ecosistema. Microsoft dice que está «diseñado para ser seguro y privado» y construido sobre Microsoft 365; antes de activarlo, que el responsable de informática revise qué datos podrá ver.
-    </p>
-    <p>
-      Precio: <strong>Copilot Chat</strong> viene sin coste extra con una suscripción de Microsoft 365 compatible. El Copilot completo cuesta <strong>30 dólares por usuario al mes</strong> (pago anual) en empresas grandes y <strong>21 dólares</strong> en pymes con Microsoft 365 Copilot Business (18 dólares en promoción hasta el 31-12-2026, el primer año). Microsoft avisa de que algunas funciones de IA se cobran aparte por uso. Precios de la página de Estados Unidos, consultados en noviembre de 2026: en tu país pueden cambiar o no estar disponibles.
-    </p>
-    <p>
-      La pega: el Copilot completo se paga aparte por cada usuario, encima de Microsoft 365. Si estás solo o tu equipo no usa Microsoft a diario, ChatGPT, Claude o Gemini te salen más a cuenta.
-    </p>
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Tabla comparativa honesta</h2>
-    <p>
-      Las cinco herramientas tienen cosas en común y diferencias importantes. Esta tabla resume lo que dice la documentación oficial de cada una:
-    </p>
-    <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-        <thead>
-          <tr class="border-b border-dark-600">
-            <th class="text-left p-2 text-white">Herramienta</th>
-            <th class="text-left p-2 text-white">Conecta con</th>
-            <th class="text-left p-2 text-white">Plan gratis</th>
-            <th class="text-left p-2 text-white">Ideal para</th>
-            <th class="text-left p-2 text-white">Límite honesto</th>
-          </tr>
-        </thead>
-        <tbody class="text-dark-200">
-          <tr class="border-b border-dark-700"><td class="p-2">Manus</td><td class="p-2">Gmail, Calendar, Notion, Slack, + apps con conector</td><td class="p-2">Sí (300 créditos al día, tope de 1.500 al mes)</td><td class="p-2">Agente que trabaja solo, freelance, multi-app</td><td class="p-2">Depende de la calidad de los conectores disponibles</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">ChatGPT apps</td><td class="p-2">Gmail, Calendar, Drive, Notion, SharePoint, GitHub, HubSpot</td><td class="p-2">Algunos plugins sí; Gmail y Calendar, confirmados desde Plus</td><td class="p-2">Usuarios de ChatGPT Plus que ya viven ahí</td><td class="p-2">Crear eventos o páginas no está confirmado en todos los planes</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">Claude</td><td class="p-2">Gmail, Calendar y Drive (oficiales) + cualquier app con servidor MCP</td><td class="p-2">Sí (con límites; un solo conector MCP propio)</td><td class="p-2">Flexibilidad máxima, devs, equipos técnicos</td><td class="p-2">Configurar MCP propio requiere algo de pericia</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">Gemini Workspace</td><td class="p-2">Gmail, Calendar, Drive, Docs, Sheets, Slides</td><td class="p-2">Con cuenta personal, la app de Gemini conecta con Gmail y Calendar; en empresa, Workspace de pago</td><td class="p-2">Empresas y profesionales en ecosistema Google</td><td class="p-2">Solo funciona bien con apps de Google</td></tr>
-          <tr><td class="p-2">Microsoft 365 Copilot</td><td class="p-2">Outlook, Teams, Word, Excel, PowerPoint</td><td class="p-2">Copilot Chat sin coste extra con Microsoft 365</td><td class="p-2">Empresas con Microsoft 365</td><td class="p-2">Completo: 21-30 USD/usuario/mes aparte</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="text-sm text-dark-300 mt-2">Precios y disponibilidad consultados en las páginas oficiales de cada proveedor en noviembre de 2026 (ChatGPT, en octubre). Los planes cambian: consulta la web antes de comprar.</p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Matriz rápida: privacidad, dificultad y utilidad</h2>
-    <p>
-      Para elegir sin liarte, miraría estas tres variables antes que el número total de integraciones:
-    </p>
-    <div class="overflow-x-auto">
-      <table class="w-full text-sm">
-        <thead>
-          <tr class="border-b border-dark-600">
-            <th class="text-left p-2 text-white">Herramienta</th>
-            <th class="text-left p-2 text-white">Privacidad</th>
-            <th class="text-left p-2 text-white">Dificultad</th>
-            <th class="text-left p-2 text-white">Utilidad real</th>
-          </tr>
-        </thead>
-        <tbody class="text-dark-200">
-          <tr class="border-b border-dark-700"><td class="p-2">Gemini Workspace</td><td class="p-2">Alta si ya estás en Google</td><td class="p-2">Baja</td><td class="p-2">Correo, documentos y calendario sin salir del ecosistema</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">Microsoft Copilot</td><td class="p-2">Alta en empresas Microsoft</td><td class="p-2">Baja-media</td><td class="p-2">Outlook, Teams, reuniones y documentos internos</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">ChatGPT apps</td><td class="p-2">Media, depende de cada app conectada</td><td class="p-2">Baja</td><td class="p-2">Buen punto de partida si ya usas ChatGPT Plus</td></tr>
-          <tr class="border-b border-dark-700"><td class="p-2">Manus</td><td class="p-2">Media, exige revisar permisos</td><td class="p-2">Media</td><td class="p-2">Potente cuando tu semana vive entre varias apps</td></tr>
-          <tr><td class="p-2">Claude MCP</td><td class="p-2">Variable según servidor MCP</td><td class="p-2">Media-alta</td><td class="p-2">Muy flexible si tienes criterio técnico o equipo interno</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Checklist de domingo en 15 minutos</h2>
-    <p>
-      Si quieres probar esto sin entregar toda tu vida digital a una IA, empieza con un flujo pequeño:
-    </p>
+    <h2 id="gemini-google-tasks">Gemini: de tus correos a Google Tasks, sin pagar</h2>
+    <p>Es la opción gratuita más completa de las cinco si ya usas Google. Según la ayuda de Gemini, su conexión con Gmail, Calendar, Tasks y Keep vale para cuentas personales, de trabajo y de centros educativos, desde los 13 años, y en todos los países e idiomas donde funcionan Gemini y esos servicios. En una cuenta de trabajo la tiene que activar antes el administrador.</p>
     <ol>
-      <li><strong>Elige una sola fuente:</strong> Gmail, Outlook o Calendar. No conectes cinco apps el primer día.</li>
-      <li><strong>Limita la ventana:</strong> pide sólo los últimos siete días o la semana que entra.</li>
-      <li><strong>Pide una propuesta, no ejecución directa:</strong> primero resumen, luego aprobación.</li>
-      <li><strong>Convierte en tareas:</strong> reuniones, respuestas pendientes y documentos que preparar.</li>
-      <li><strong>Revoca lo que no uses:</strong> si una app no aporta nada, quítale permiso esa misma semana.</li>
+      <li><strong>Conecta Google Workspace.</strong> Se llama así aunque tu cuenta sea personal. Entra en <a href="https://gemini.google.com/" target="_blank" rel="noopener">gemini.google.com</a> con la cuenta de tu Gmail y pregunta «¿qué tengo hoy en mi calendario?». Si falta la conexión, te ofrecerá hacerla.</li>
+      <li><strong>Pide una lista, no cambios.</strong> Usa el prompt de abajo y revisa la tabla.</li>
+      <li><strong>Di qué filas quieres guardar:</strong> «añade a @Google Tasks las filas 1, 3 y 4, con su fecha».</li>
+      <li><strong>Comprueba lo que ha creado.</strong> La respuesta trae un enlace a la lista, y la confirmación, un botón para deshacer.</li>
     </ol>
-    <p>
-      Este enfoque es menos espectacular que decir "organízame la vida", pero mantienes el control de cada cambio.
-    </p>
+    <pre class="whitespace-pre-wrap">Busca en Gmail los correos de los últimos 7 días que esperan algo de mí.
+Haz una tabla con: quién escribe, qué pide y la fecha límite, solo si el correo la dice.
+Deja fuera boletines y publicidad. No crees ninguna tarea todavía.</pre>
 
     <FiguraArticulo
-      src="/img/blog/ia-organiza-pendientes/checklist-domingo.webp"
-      alt="Esquema de cinco pasos para organizar la semana con IA: una sola fuente, ventana corta, pedir una propuesta, convertirla en tareas y quitar permisos"
+      src="/img/blog/ia-organiza-pendientes/correos-a-tareas-gemini.webp"
+      alt="Esquema de cuatro pasos para pasar correos a tareas con Gemini: conectar Google Workspace, pedir una tabla de los últimos 7 días, elegir qué filas van a Google Tasks y comprobar o deshacer"
       width={1200}
-      height={699}
+      height={696}
     />
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Ejemplo de flujo: preparar la semana un domingo</h2>
-    <p>
-      Para que veas cómo se monta, este es un flujo de ejemplo con ChatGPT apps, preparado a partir de su documentación oficial (enlazada al final; revisada el 20 de octubre de 2026). Necesitas: ChatGPT Plus, Pro, Business o Enterprise, tu Gmail y tu Google Calendar, y un rato tranquilo del domingo. Ojo con una cosa antes de empezar: <strong>leer</strong> correos y calendario está confirmado en esos planes, pero <strong>crear</strong> eventos o tareas no lo está en todos (lo explicamos en los pasos 5 y 6).
-    </p>
-    <p><strong>Paso 1. Prepara el contexto.</strong> Antes de pedirle nada a la IA, dedícale dos minutos a tener claro qué quieres esta semana. Por ejemplo: "preparar la semana entrante, detectar reuniones pendientes, bloquear tiempo de trabajo profundo y dejar una lista de tareas derivada en Notion agrupada por proyecto".</p>
-    <p><strong>Paso 2. Conecta Gmail y Google Calendar.</strong> En ChatGPT, ve a Configuración → Plugins, elige Gmail y pulsa Conectar; repite con Google Calendar. Google te pedirá permiso para tu cuenta. Después, en los permisos de la app, elige <em>Permitir acciones de lectura</em>: así ChatGPT lee sin preguntar (con <em>Preguntar siempre</em> pide permiso también para leer), pero te pide aprobación antes de cambiar nada.</p>
-    <p><strong>Paso 3. Pídele el trabajo a la IA.</strong> Escribe en ChatGPT: "Revisa mis correos de esta semana. Identifica las reuniones que tengo pendientes. Para cada una, dime fecha, hora, asistentes, enlace de la reunión si aparece y contexto. No incluyas nada a lo que ya haya dicho que no voy".</p>
-    <p><strong>Paso 4. Revisa la lista.</strong> Lee cada reunión propuesta y quita lo que sobre: por ejemplo, la invitación a un webinar al que no piensas ir o una cita que ya tenías en el calendario.</p>
-    <p><strong>Paso 5. Pasa las reuniones a Google Calendar.</strong> Pídele "crea estos eventos en mi Google Calendar". Lo que pase depende de tu plan. Para Google Calendar, OpenAI confirma por escrito que ChatGPT puede organizar reuniones en el plan <strong>Business</strong>, donde las acciones de escritura vienen desactivadas hasta que el administrador las activa (<a href="https://help.openai.com/en/articles/11391654" rel="noopener" target="_blank">notas de versión de Business, marzo de 2026</a>). En Plus y Pro no hemos encontrado una confirmación oficial de que pueda crear eventos: si ChatGPT te muestra una tarjeta de aprobación con el evento, revísala y apruébala; si no puede, pídele la lista con fecha, hora y enlace y créalos tú en Calendar en un par de minutos.</p>
-    <p><strong>Paso 6. Las tareas en Notion.</strong> Conecta Notion igual (Configuración → Plugins → Notion → Conectar) y pídele "agrupa las reuniones por proyecto y crea una tarea en mi base de Notion 'Pendientes semana' para cada preparación". OpenAI dice que ChatGPT <em>puede</em> crear o actualizar páginas de Notion según la app, los permisos de tu cuenta, la configuración del espacio de trabajo y las aprobaciones necesarias, sin dar una lista de planes (<a href="https://help.openai.com/en/articles/12532955" rel="noopener" target="_blank">ayuda de la app de Notion</a>). Notion, por su parte, explica que su servidor MCP permite a ChatGPT leer y escribir en tus páginas (<a href="https://www.notion.com/help/notion-mcp" rel="noopener" target="_blank">Notion MCP</a>), pero en ChatGPT el MCP completo (con escritura) solo está en Business, Enterprise y Edu; en Pro, un servidor MCP propio solo puede leer. Si en tu cuenta no te deja crear la página, pídele las tareas en una lista y pégalas en Notion.</p>
-    <p><strong>Paso 7. Revisa y bloquea tiempo profundo.</strong> Mira tu semana montada. Identifica los huecos de dos o tres horas y bloquéate tiempo de trabajo profundo en Calendar. Etiquétalo como "Foco". Esa es la parte que la IA no puede hacer por ti, pero la haces en tres minutos con todo organizado delante.</p>
-    <p>
-      Cuánto tardes depende de cuántos correos tengas y de cuánto haya que corregir. Lo que cambia es el reparto del trabajo: la IA prepara el borrador de la semana y tú revisas y apruebas, con calma el domingo en vez de con prisa el lunes a primera hora.
-    </p>
+    <h3 id="resumen-diario">Un resumen de tus tareas cada mañana</h3>
+    <p>Google pone como ejemplo de sus programaciones un resumen diario del calendario, la lista de tareas y los correos. Se pide en el propio chat, con la hora y la frecuencia:</p>
+    <pre class="whitespace-pre-wrap">De lunes a viernes a las 8:00, resume en menos de 10 líneas:
+mis tareas de Google Tasks para hoy, los eventos de Google Calendar y los correos de ayer que esperan respuesta.
+Empieza por lo que vence hoy.</pre>
+    <p>Puedes tener hasta 10 a la vez y pararlas en la página «Programadas». Gemini prepara la respuesta durante la hora anterior, así que un correo de última hora puede quedarse fuera. Google está activando esta función poco a poco en las cuentas personales: si no te sale, tendrás que pedir el resumen a mano.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Permisos: qué conceder y qué no</h2>
-    <p>
-      Lo que hace que estos conectores funcionen bien es también lo que puede salirte mal si no gestionas los permisos con cabeza. Estas cinco reglas son las que recomendamos a cualquier persona que vaya a usar una IA conectada a su trabajo por primera vez.
-    </p>
+    <Caja tipo="ojo"><p><strong>Antes de conectar Gmail, mira este ajuste.</strong> Gemini necesita que tengas activado el Historial. Si eres mayor de edad, viene marcada además una casilla que permite a Google entrenar sus modelos con tus conversaciones, y ahí pueden entrar datos de las aplicaciones que conectes. Se quita sin apagar el Historial: en gemini.google.com, <strong>Ajustes → Historial de Gemini</strong>, desmarca <strong>«Contenido de la conversación»</strong>. Aun así, revisores humanos ven una parte de las conversaciones. Si en tu correo hay datos de clientes o de salud, no lo conectes.</p></Caja>
+
+    <p>Otras dos cosas que conviene saber. Para la conexión, Gmail necesita las «funciones inteligentes en otros productos de Google»; si las apagaste para <a href="/blog/como-quitar-la-ia/">quitar la IA de Gmail</a>, tendrás que elegir. Y hay pocas aplicaciones de tareas de otras empresas que sirvan en español. En la lista de Google, <strong>Todoist</strong> solo está en Estados Unidos y en inglés, <strong>Any.do</strong> solo en inglés, y Notion y Trello no aparecen. <strong>Samsung Reminder</strong> sí funciona en español, en los Galaxy S25 o posteriores y en algunos Samsung con One UI 7.</p>
+
+    <h2 id="claude">Claude: Gmail y Google Calendar, también gratis</h2>
+    <p>Los conectores de Gmail, Google Calendar y Google Drive están disponibles para todos los usuarios de Claude. Con ellos puede buscar y resumir correos, redactar respuestas, crear, cambiar o borrar eventos y buscar un hueco común entre varias personas. Se activan con el botón «+» del chat, en «Conectores».</p>
+    <p>Anthropic dice que no entrena sus modelos con los datos que llegan por esos conectores. Hay una excepción: si tienes permitido el uso de tus chats para entrenar, puede usar lo que copies y pegues de un correo y las respuestas de Claude que incluyan datos de esos correos. Se cambia en los ajustes de privacidad.</p>
+    <p>Por defecto, Claude pide permiso antes de enviar un correo o cambiar el calendario. En el modo automático puede hacerlo sin preguntar, así que para esto usa el manual.</p>
+    <p>Límites del plan gratis: no programa tareas, y solo deja añadir un conector propio, de los que se configuran con la dirección de un servidor MCP. Si te quedas corto, Pro cuesta 20 $ al mes, o 17 $ al mes pagando el año, sin impuestos. Desde Pro también hay <a href="/blog/claude-ia-que-es-gratis/#claude-duet-que-es-y-si-se-puede-usar-en-espana">Claude Duet</a>, que cada mañana te manda un resumen del día y sigue tus correos. Cuenta el país en el que pagas el plan: está en México y en casi toda Latinoamérica (no en Cuba ni en Venezuela); en España, todavía no.</p>
+
+    <h2 id="chatgpt">ChatGPT: gratis con iCloud; con Gmail, no está claro</h2>
+    <p>Con una cuenta gratis puedes tener <strong>3 tareas programadas</strong> activas. Cada una se repite como mucho una vez al día y no eliges la hora exacta, solo una franja: mañana, tarde o noche. Vale para algo como «cada mañana, recuérdame estas tres cosas y pregúntame cuál he terminado». En la web se crean en «Programadas» (<em>Scheduled</em>, en inglés) o pidiéndolo en el chat. Lo dice la ayuda de OpenAI, pero su tabla de precios marca que el plan gratis no las incluye: comprueba si te salen antes de contar con ellas.</p>
+    <p>Para tu correo depende de cuál uses:</p>
     <ul>
-      <li><strong>Empieza con el mínimo indispensable.</strong> Si solo quieres que la IA te organice el correo, no le des acceso a tu calendario ni a tus documentos personales. Empieza con un solo conector, pruébalo durante una semana, y añade el siguiente cuando confíes en el resultado.</li>
-      <li><strong>Lee cada app antes de aprobar el OAuth.</strong> Cuando conectas Gmail, Drive, Notion o cualquier otra app, la pantalla de OAuth te dice exactamente qué permisos estás dando. Léelo. Si ves "leer, escribir y borrar", pregúntate por qué necesita borrar. Si ves "acceso completo a tu cuenta", casi nunca es necesario.</li>
-      <li><strong>Revisa qué apps tienen acceso cada mes.</strong> Igual que revisas los dispositivos conectados a tu banco, revisa una vez al mes qué IA tiene acceso a qué herramientas. ChatGPT, Claude y Gemini tienen una página de "Apps conectadas" o "Connected apps" donde puedes ver y revocar permisos uno a uno.</li>
-      <li><strong>No conectes datos sensibles por defecto.</strong> Si tu cuenta de correo es personal y contiene contraseñas, datos bancarios o correos médicos, considera tener una cuenta secundaria solo para conectar con la IA. Es una capa extra de seguridad que cuesta diez minutos configurar y te ahorra disgustos.</li>
-      <li><strong>Audita los resultados durante las primeras semanas.</strong> Las primeras veces, no te fíes del output sin revisarlo. La IA puede confundir reuniones con invitaciones, citas con notificaciones de calendario, o tareas con mensajes informativos. Hasta que veas que acierta de forma constante, revisa cada movimiento antes de aprobarlo.</li>
+      <li><strong>iCloud:</strong> OpenAI anunció en octubre de 2026 la conexión con Mail y Calendar para todos los planes, también el gratis, en la web, el ordenador y el iPhone (no nombra Android). Consulta correos y cambia eventos. Pide crear en Apple una contraseña específica para la aplicación. Antes, revisa en los ajustes «Mejorar el modelo para todos»: si está activado, OpenAI puede entrenar con los datos de las aplicaciones que no son de Google.</li>
+      <li><strong>Gmail y Google Calendar:</strong> OpenAI los confirma en Plus, Pro, Business y Enterprise. Del plan gratis y de Go (8 dólares al mes) no dice ni que sí ni que no: mira si te aparecen en «Plugins» antes de pagar.</li>
+      <li><strong>Recordatorios del iPhone:</strong> desde diciembre de 2026, en Plus y Pro, ChatGPT puede crear y cambiar los de la app de Apple.</li>
+      <li><strong>Notion:</strong> puede leer tus páginas y, según tu plan y tus permisos, crearlas o cambiarlas. OpenAI no da una lista de planes.</li>
     </ul>
-    <p>
-      La inteligencia artificial conectada a tu trabajo es una de las herramientas más potentes que han aparecido en los últimos años. Como toda herramienta potente, requiere que seas responsable con cómo la usas. Aunque los permisos estén bien puestos, revisa lo que la IA cambia.
-    </p>
+    <p>Plus cuesta 20 dólares al mes. Sube a 5 las tareas programadas, deja poner la hora y repetirlas hasta una vez por hora, y puede lanzar una tarea cuando te llega un correo nuevo a Gmail.</p>
+    <p>Las conexiones están en Configuración → Plugins (<em>Settings → Plugins</em>; puede que en español salga «Complementos»). Ahí, en los permisos, elige la opción que permite solo leer: ChatGPT consultará sin preguntar y pedirá tu visto bueno antes de cambiar algo.</p>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Limitaciones que conviene saber</h2>
-    <p>
-      Tras repasar la documentación oficial de las cinco herramientas, esto es lo que los vendedores callan y que te interesa saber antes de comprometerte con una de ellas:
-    </p>
+    <h2 id="manus">Manus: si trabajas con muchas aplicaciones distintas</h2>
+    <p>Manus es un agente: le das un encargo y va haciendo los pasos por su cuenta. Su catálogo pasa de 400 conectores, entre ellos Gmail, Google Calendar, Google Drive y Notion, y puede usar varios en el mismo encargo. Avisa de que algunos no aparecen en todas las cuentas ni en todos los planes.</p>
+    <p>El plan gratis da 300 créditos al día, con un tope de 1.500 al mes, y solo valen para el modelo Manus 2.0 Lite. Cada encargo gasta según lo largo y difícil que sea, y Manus no dice cuánto cuesta uno normal: haz primero uno pequeño y mira cuánto te ha gastado. Pro empieza en 20 dólares al mes, con 4.000 créditos.</p>
+    <p>La propia Manus aconseja añadir al encargo que te enseñe los cambios antes de aplicarlos. Sobre tus datos, su página de precios solo menciona la opción de no entrenar con ellos en el plan de equipo.</p>
+
+    <h2 id="copilot">Copilot: si ya pagas Microsoft 365</h2>
+    <p>El chat de Copilot es gratis y te ordena una lista que pegues. Lo que no está claro es la conexión con tu correo. La ayuda dice que Copilot busca en Outlook.com, Gmail y los calendarios de los dos, pero avisa de que la página se aplica a Microsoft 365 Personal, Familia, Premium y Pro. No confirma si también vale sin suscripción. Para que lleve tu calendario o repita un encargo cada cierto tiempo está <strong>Cowork</strong>, una función en versión preliminar para Microsoft 365 Premium y Pro. Microsoft sí dice que no entrena a Copilot con los datos de esos servicios.</p>
+    <p>En una empresa, Copilot trabaja dentro de Outlook, Teams, Word y Excel. En España, el precio normal de Microsoft 365 Copilot para empresas es de 18,20 € por usuario al mes con pago anual y sin IVA, aparte de Microsoft 365. Algunas funciones avanzadas se cobran además por uso. Si tu empresa tiene Microsoft 365 pero no esa licencia, entra con tu cuenta de trabajo en Copilot Chat.</p>
+
+    <h2 id="cual-elegir">Cuál elegir según dónde tengas tus cosas</h2>
+    <FiguraArticulo
+      src="/img/blog/ia-organiza-pendientes/que-ia-elegir-segun-tu-correo.webp"
+      alt="Cuadro para elegir IA: con Gmail y Google Tasks, Gemini; con Gmail y cuidando la privacidad, Claude; con iCloud, ChatGPT; con Notion y muchas aplicaciones, Manus o ChatGPT; con Outlook y Teams en el trabajo, Copilot"
+      width={1200}
+      height={724}
+      caption="Elección nuestra, según lo que incluye cada plan en su página oficial (28-12-2026). No es una nota de calidad."
+    />
+    <p>Si ya pagas una, prueba primero con esa. Pagar por organizar tareas compensa cuando necesitas que algo se haga solo varias veces al día o cuando el tope gratis se te queda corto; para ordenar una lista cada mañana, no. Los límites de cada plan están en <a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>.</p>
+
+    <h2 id="permisos">Antes de conectar tu correo</h2>
     <ul>
-      <li><strong>Los precios cambian cada pocas semanas.</strong> Manus, ChatGPT, Claude y Copilot actualizan sus planes con frecuencia. El precio que veas hoy puede no ser el de la semana que viene. Antes de pagar, mira la página de precios oficial y guarda una captura por si acaso.</li>
-      <li><strong>La integración depende del conector, no de la IA.</strong> Si la app a la que te quieres conectar tiene un conector oficial bien mantenido, la integración es fluida. Si el conector es no oficial o está abandonado, prepárate para fallos puntuales. Antes de elegir una IA por su lista de apps, busca experiencias recientes de usuarios en Reddit o en foros.</li>
-      <li><strong>El idioma importa más de lo que parece.</strong> Antes de elegir, comprueba en la documentación de cada herramienta qué idiomas admite y haz una prueba pequeña con tus propios correos. Si todo tu trabajo es en castellano, prioriza la que mejor lo maneje en esa prueba.</li>
-      <li><strong>No esperes magia con tareas ambiguas.</strong> "Organízame la semana" no funciona. "Revisa estos doce correos, identifica reuniones, créalas en Calendar con estos datos concretos y agrupa las tareas por proyecto" sí funciona. La calidad del resultado depende directamente de la calidad del prompt, como en cualquier IA generativa.</li>
-      <li><strong>Mejor poco y reciente.</strong> Cuantos más correos le pidas revisar de golpe, más cosas tendrás que comprobar tú después. Mejor pídele ventanas cortas: "esta semana", "los últimos siete días", "los correos desde el lunes".</li>
-      <li><strong>Las IAs no se hablan entre sí.</strong> Si usas Manus para organizar Gmail y Calendar pero quieres pasar los resúmenes a Claude para un análisis más profundo, vas a tener que copiar y pegar manualmente. Cada IA vive en su ecosistema, no hay un estándar universal que permita que el output de una sea input directo de otra (todavía).</li>
-    </ul>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuál elegir según tu caso</h2>
-    <p>
-      Si quieres un agente versátil que conecte con casi cualquier app y mueva información entre todas, <strong>mira Manus</strong> (su lista pasa de 400 conectores). Si ya pagas ChatGPT Plus, sus apps son lo más cómodo. Si quieres Gmail y Calendar sin pagar, o flexibilidad con MCP, <strong>Claude</strong>. Si vives en Google, <strong>Gemini en Workspace es lo natural</strong>. Y si vives en Microsoft, <strong>Copilot es la opción</strong>.
-    </p>
-    <p>
-      Nuestra recomendación: empieza por la IA que ya estés pagando. Si ya tienes ChatGPT Plus, prueba ChatGPT apps antes de pagar otra cosa. Si ya pagas Workspace, prueba Gemini antes de añadir coste. Solo si ninguna de esas cubre lo que necesitas, sal a buscar Manus o Claude con MCP como solución complementaria.
-    </p>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Preguntas frecuentes</h2>
-
-    <div itemscope itemtype="https://schema.org/FAQPage">
-      <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <h3 class="font-display text-xl font-bold mt-6 mb-3" itemprop="name">¿Estas IAs leen mis correos privados y mis documentos?</h3>
-        <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">
-            Sí, acceden al contenido de las apps a las que las conectas, pero solo dentro del alcance de los permisos que tú apruebas. Ojo con los planes personales: en ChatGPT Free, Go, Plus y Pro, OpenAI puede usar lo que lea de tus apps para entrenar sus modelos si tienes activada la opción «Mejorar el modelo para todos»; revisa ese ajuste. Aun así, lo prudente es empezar con permisos mínimos, leer cada pantalla de OAuth antes de aprobar y revisar periódicamente qué apps tienen acceso. Para datos muy sensibles, considera una cuenta secundaria solo para conectar con la IA.
-          </p>
-        </div>
-      </div>
-
-      <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <h3 class="font-display text-xl font-bold mt-6 mb-3" itemprop="name">¿Cuál de las cinco me recomiendas si solo puedo elegir una?</h3>
-        <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">
-            Si quieres máxima versatilidad y conectar con apps variadas, Manus. Si ya pagas ChatGPT Plus, sus apps son lo más cómodo y no añaden coste. Si vives en Google Workspace, Gemini está incluido y es la opción más fluida. Si tu empresa usa Microsoft 365, Copilot es la elección natural. Y si te gusta la tecnología y quieres la opción más flexible a largo plazo, Claude con MCP. La elección depende menos del marketing y más de qué herramientas pagas ya y qué apps usas a diario.
-          </p>
-        </div>
-      </div>
-
-      <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <h3 class="font-display text-xl font-bold mt-6 mb-3" itemprop="name">¿Funcionan en español?</h3>
-        <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">
-            Puedes escribirles en español. Consejo: pide los prompts en español pero revisa los nombres de eventos generados, sobre todo cuando incluyan personas o proyectos con caracteres especiales.
-          </p>
-        </div>
-      </div>
-
-      <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <h3 class="font-display text-xl font-bold mt-6 mb-3" itemprop="name">¿Y si la IA comete un error al crear eventos o tareas?</h3>
-        <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">
-            Ninguna IA es perfecta al cien por cien. Lo habitual es que confunda reuniones con simples invitaciones, que meta en Calendar eventos a los que no ibas a asistir, o que asigne tareas al proyecto equivocado. Por eso la regla de oro es revisar el resumen que la IA te muestra antes de aprobar la ejecución. Si la IA está mal configurada o el prompt es vago, los errores se multiplican. Con prompts más específicos, los errores bajan.
-          </p>
-        </div>
-      </div>
-
-      <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <h3 class="font-display text-xl font-bold mt-6 mb-3" itemprop="name">¿Necesito conocimientos técnicos para configurar MCP en Claude?</h3>
-        <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">
-            Para los conectores oficiales (en Claude, Gmail, Calendar y Drive; y servidores MCP como el de Notion), la configuración es guiada y no requiere tocar archivos. Claude te lleva paso a paso por la pantalla de OAuth de cada app. Para servidores MCP no oficiales o internos de tu empresa, sí necesitas conocimientos básicos de terminal y de cómo editar archivos de configuración JSON. Si no te apetece esa parte, quédate con Manus, ChatGPT apps, Gemini o Copilot, que tienen la integración ya hecha.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Fuentes verificadas</h2>
-    <p>
-      Todos los datos de planes, funciones, precios y disponibilidad están extraídos de las páginas oficiales de cada producto, consultadas el 20 de noviembre de 2026; lo de ChatGPT, el 20 de octubre de 2026:
-    </p>
-    <ul>
-      <li><strong>Manus</strong> — <a href="https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus" class="text-brand-400 hover:text-brand-300">planes y precios</a>, <a href="https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them" class="text-brand-400 hover:text-brand-300">tope de créditos gratis</a>, <a href="https://manus.im/docs/integrations/connectors" class="text-brand-400 hover:text-brand-300">conectores</a>, <a href="https://manus.im/blog/a-note-to-our-users" class="text-brand-400 hover:text-brand-300">compra por Meta y separación</a> y <a href="https://manus.im/blog/manus-resumes-independent-operations" class="text-brand-400 hover:text-brand-300">vuelta a empresa independiente</a></li>
-      <li><strong>ChatGPT apps</strong> (consultado el 20 de octubre de 2026) — apps conectadas y menú Plugins: <a href="https://help.openai.com/en/articles/11487775-connectors-in-chatgpt" class="text-brand-400 hover:text-brand-300">help.openai.com</a>; Gmail, Calendar y Contacts en Plus y Pro: <a href="https://help.openai.com/en/articles/6825453" class="text-brand-400 hover:text-brand-300">notas de versión</a>; escritura en calendarios en Business, Enterprise y Edu: <a href="https://help.openai.com/en/articles/11391654" class="text-brand-400 hover:text-brand-300">notas de Business</a>; tarjetas de aprobación y permisos: <a href="https://help.openai.com/en/articles/20001495" class="text-brand-400 hover:text-brand-300">help.openai.com</a>; Notion: <a href="https://help.openai.com/en/articles/12532955" class="text-brand-400 hover:text-brand-300">help.openai.com</a>; servidores MCP propios: <a href="https://help.openai.com/en/articles/12584461" class="text-brand-400 hover:text-brand-300">help.openai.com</a>; precio de Plus: <a href="https://help.openai.com/en/articles/6950777" class="text-brand-400 hover:text-brand-300">help.openai.com</a></li>
-      <li><strong>Notion MCP</strong> — ChatGPT puede leer y escribir en páginas de Notion a través de MCP: <a href="https://www.notion.com/help/notion-mcp" class="text-brand-400 hover:text-brand-300">notion.com/help/notion-mcp</a></li>
-      <li><strong>Claude</strong> — conectores de Gmail, Calendar y Drive: <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" class="text-brand-400 hover:text-brand-300">support.claude.com</a>; conectores MCP propios: <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" class="text-brand-400 hover:text-brand-300">support.claude.com</a>; precios: <a href="https://claude.com/pricing" class="text-brand-400 hover:text-brand-300">claude.com/pricing</a>; Claude Duet: <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" class="text-brand-400 hover:text-brand-300">support.claude.com</a>; anuncio del Model Context Protocol: <a href="https://www.anthropic.com/news/model-context-protocol" class="text-brand-400 hover:text-brand-300">anthropic.com</a></li>
-      <li><strong>Gemini en Google Workspace</strong> — funciones de IA en Gmail, Calendar, Drive, Docs, Sheets y Slides: <a href="https://workspace.google.com/solutions/ai/" class="text-brand-400 hover:text-brand-300">workspace.google.com/solutions/ai</a>; planes: <a href="https://workspace.google.com/intl/es/pricing" class="text-brand-400 hover:text-brand-300">precios de Workspace</a>; Gemini con tu cuenta personal: <a href="https://support.google.com/gemini/answer/15229592" class="text-brand-400 hover:text-brand-300">ayuda de Gemini</a></li>
-      <li><strong>Microsoft 365 Copilot</strong> — funciones y Copilot Chat: <a href="https://www.microsoft.com/en-us/microsoft-365-copilot/enterprise" class="text-brand-400 hover:text-brand-300">microsoft.com</a>; precios: <a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing" class="text-brand-400 hover:text-brand-300">microsoft.com/microsoft-365-copilot/pricing</a></li>
+      <li><strong>Conecta una sola cosa.</strong> Empieza por el calendario, que suele tener menos datos delicados que el correo, y añade lo demás si te sirve.</li>
+      <li><strong>Deja los cambios con aprobación.</strong> Un evento borrado o una invitación enviada también los ven otros. Google avisa de que el correo que llega a los invitados cuando cambias un evento no se puede deshacer.</li>
+      <li><strong>Compara con el original.</strong> Google advierte de que Gemini puede inventarse cosas o basarse en un correo antiguo aunque haya otro más nuevo. Abre el correo antes de fiarte de una fecha.</li>
+      <li><strong>Quita lo que no uses.</strong> En tu cuenta de Google, <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">esta página</a> enseña qué aplicaciones tienen acceso y permite borrarlas.</li>
+      <li><strong>No conectes la cuenta del trabajo por tu cuenta.</strong> Pregunta antes al responsable de informática.</li>
     </ul>
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Conclusión</h2>
-    <p>
-      La IA aplicada a la gestión personal y profesional en 2026 ya no es una promesa: es una herramienta más en tu flujo, igual que el calendario o el gestor de correo. Lo que cambia con los conectores es que la IA por fin puede trabajar con la información real, no con la versión que tú le pegas en el chat.
-    </p>
-    <p>
-      La idea de fondo: la IA no te hace mejor profesional, te hace más rápido. La parte difícil sigue siendo decidir qué quieres esta semana, qué proyectos priorizar y qué compromisos mantener. Si no tienes claro eso, ninguna herramienta te va a salvar. Si lo tienes claro, te ahorras las tardes de domingo.
-    </p>
-    <p>
-      Si quieres profundizar más, hay un PDF gratuito con 50 prompts y trucos de IA para el día a día: cubre productividad, escritura, código y aprendizaje. Lo tienes en <a href="/recursos/" class="text-brand-400 hover:text-brand-300">/recursos</a>.
-    </p>
-    <p>
-      Y si antes de meterte con conectores quieres comparar las IAs de texto gratuitas que mejor funcionan en 2026, échale un vistazo a <a href="/herramientas/planes-gratis-ia/" class="text-brand-400 hover:text-brand-300">lo que da hoy el plan gratis de cada IA</a>, o al <a href="/blog/claude-emails-sonar-humanos/" class="text-brand-400 hover:text-brand-300">setup de Claude para emails que suenan humanos</a> si quieres empezar por la parte de comunicación.
-    </p>
+    <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Cuál es la mejor IA para organizar tareas gratis?",
+          a: "Si usas Gmail, Gemini: lee tus correos y apunta las tareas en Google Tasks sin pagar. Si te importa más la privacidad, Claude: se conecta gratis a Gmail y a Google Calendar, y Anthropic dice que no entrena directamente con esos datos. Es una elección por lo que incluye cada plan (consultado el 28 de diciembre de 2026), no una nota de calidad.",
+        },
+        {
+          q: "¿Hay una app de IA para organizar tareas?",
+          a: "Gemini, Claude, ChatGPT, Manus y Copilot tienen aplicación para iPhone y Android. También hay aplicaciones que colocan las tareas en los huecos de tu calendario, como <a href=\"/herramientas/comparativas/reclaim-vs-motion/\">Reclaim y Motion</a>.",
+        },
+        {
+          q: "¿ChatGPT puede organizar mis tareas gratis?",
+          a: "Sí: ordena la lista que le pegues y se conecta a iCloud. Su ayuda dice que el plan gratis permite tres tareas programadas, aunque su tabla de precios dice que no. Para leer Gmail o Google Calendar, OpenAI solo lo confirma desde Plus (20 dólares al mes).",
+        },
+        {
+          q: "¿Usan mis correos para entrenar la IA?",
+          a: "Depende de la empresa y de tus ajustes. Anthropic y OpenAI dicen que no entrenan directamente con lo que llega de las aplicaciones de Google, pero sí pueden usar lo que pegues tú y las respuestas que incluyan esos datos, si tienes permitido el uso de tus chats. Con otras aplicaciones, como iCloud o Notion, OpenAI puede usar los datos si ese ajuste está activado. En Gemini depende de la casilla «Contenido de la conversación», que viene marcada si eres mayor de edad. Microsoft dice que no entrena a Copilot con los servicios conectados.",
+        },
+        {
+          q: "¿Puede la IA crear eventos en mi calendario?",
+          a: "Gemini y Claude, sí, en Google Calendar y sin pagar. ChatGPT lo hace gratis en el calendario de iCloud. Revisa el día, la hora y los invitados antes de aprobar.",
+        },
+      ]}
+    />
 
-    <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué leer después</h2>
-    <p>
-      Si quieres convertir esto en un sistema de productividad más completo, iría por aquí:
-    </p>
+    <ReviewMethodology reviewed="28 de diciembre de 2026" task="convertir correos y listas en tareas sin pagar ni dar permisos de más" />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Todas consultadas el 28 de diciembre de 2026.</p>
     <ul>
-      <li><a href="/blog/ia-mejora-excel/" class="text-brand-400 hover:text-brand-300">IAs para Excel</a>, si tus pendientes nacen de hojas de cálculo, reporting o datos semanales.</li>
-      <li><a href="/blog/ia-crea-presentaciones-completas/" class="text-brand-400 hover:text-brand-300">IAs para presentaciones</a>, si el objetivo final de organizar la semana es preparar un deck o una reunión.</li>
-      <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-400 hover:text-brand-300">NotebookLM</a>, si necesitas resumir documentos largos antes de decidir qué tareas salen de ellos.</li>
-      <li><a href="/blog/n8n-que-es-gratis/" class="text-brand-400 hover:text-brand-300">n8n: qué es, si es gratis y cómo empezar</a>, si quieres que un paso repetido de tu semana se haga solo (por ejemplo, cada lunes a las 9:00).</li>
-      <li><a href="/recursos/" class="text-brand-400 hover:text-brand-300">Recursos gratuitos de Decodifica</a>, para prompts y workflows copiables.</li>
+      <li>Gemini: <a href="https://support.google.com/gemini/answer/15230285?hl=es" rel="noopener" target="_blank">tareas y recordatorios</a>, <a href="https://support.google.com/gemini/answer/15305236?hl=es" rel="noopener" target="_blank">calendario</a>, <a href="https://support.google.com/gemini/answer/15229592?hl=es" rel="noopener" target="_blank">conexión con Gmail y Google Workspace</a>, <a href="https://support.google.com/gemini/answer/16316416?hl=es" rel="noopener" target="_blank">programaciones</a>, <a href="https://support.google.com/gemini/table/17434654?hl=es" rel="noopener" target="_blank">aplicaciones por país e idioma</a>, <a href="https://support.google.com/gemini/answer/13594961?hl=es" rel="noopener" target="_blank">privacidad</a> y <a href="https://support.google.com/gemini/answer/13278892?hl=es" rel="noopener" target="_blank">ajustes del Historial</a>.</li>
+      <li>Claude: <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" rel="noopener" target="_blank">conectores de Gmail, Calendar y Drive</a>, <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" rel="noopener" target="_blank">conectores propios</a>, <a href="https://claude.com/es/pricing" rel="noopener" target="_blank">planes y precios</a> y <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" rel="noopener" target="_blank">Claude Duet y sus países</a>.</li>
+      <li>ChatGPT: <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt" rel="noopener" target="_blank">tareas programadas</a>, <a href="https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt" rel="noopener" target="_blank">aplicaciones conectadas</a>, <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener" target="_blank">novedades</a> (Gmail, 28 de agosto; iCloud, 27 de octubre; Recordatorios, diciembre de 2026), <a href="https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt" rel="noopener" target="_blank">conectar cuentas</a>, <a href="https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt" rel="noopener" target="_blank">permisos</a>, <a href="https://help.openai.com/en/articles/12532955-notion-app-and-setup-in-chatgpt" rel="noopener" target="_blank">Notion</a>, <a href="https://help.openai.com/en/articles/10408842-google-app-data-controls-faq" rel="noopener" target="_blank">datos de las aplicaciones de Google</a> y <a href="https://chatgpt.com/es-ES/pricing/" rel="noopener" target="_blank">precios</a>.</li>
+      <li>Manus: <a href="https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus" rel="noopener" target="_blank">planes</a>, <a href="https://help.manus.im/en/articles/11711097-what-are-the-rules-for-credits-consumption-and-how-can-i-obtain-them" rel="noopener" target="_blank">créditos</a>, <a href="https://manus.im/docs/integrations/connectors" rel="noopener" target="_blank">conectores</a> y <a href="https://manus.im/download" rel="noopener" target="_blank">aplicaciones</a>.</li>
+      <li>Copilot: <a href="https://support.microsoft.com/es-es/microsoft-copilot/connecting-microsoft-copilot-to-other-services" rel="noopener" target="_blank">conectores</a>, <a href="https://support.microsoft.com/es-es/microsoft-365-copilot/learning/changes-microsoft-copilot-app" rel="noopener" target="_blank">qué es gratis en la aplicación y qué es Cowork</a> y <a href="https://www.microsoft.com/es-es/copilot/pricing/business" rel="noopener" target="_blank">precios para empresas en España</a>.</li>
     </ul>
-    <p>
-      ¿Quieres más detalle de alguna de las cinco herramientas o un tutorial de Claude con MCP paso a paso? Escribe a Decodifica desde <a href="/contacto/" class="text-brand-400 hover:text-brand-300">contacto</a>.
-    </p>
-    <p>
-      — Jordi
-    </p>
 
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/ia-resumir-reuniones-tareas-revisables/">Resumir reuniones con IA y sacar tareas</a>, si tus pendientes salen de las reuniones y no del correo.</li>
+      <li><a href="/blog/claude-cowork-que-es/">Claude Cowork</a>, si quieres encargar trabajos enteros y programarlos.</li>
+      <li><a href="/blog/n8n-que-es-gratis/">n8n: qué es y si es gratis</a>, para automatizar un paso que siempre es igual.</li>
+      <li><a href="/blog/ia-mejora-excel/">IA para Excel gratis</a>, si tu lista vive en una hoja de cálculo.</li>
+      <li><a href="/blog/claude-emails-sonar-humanos/">Claude para emails</a>, si lo que te cuesta es contestar los correos.</li>
+      <li><a href="/recursos/">Recursos gratuitos de Decodifica</a>, con prompts para copiar.</li>
+    </ul>
 
   </Articulo>
-
 </BaseLayout>

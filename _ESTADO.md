@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 25 de diciembre de 2026.
+Última actualización: 28 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -563,8 +563,25 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   opciones NVIDIA y AMD, `src/data/graficas.ts`), tabla de gráficas por memoria, aviso de los portátiles y cómo ver la memoria
   del ordenador, con fuentes. Cuentas, título y descripción, sin tocar. Una frase puesta al día en cuatro guías del grupo B.
   Pendiente: `qwen-4-en-tu-ordenador` da 21,5 GB como descarga de LM Studio y es la memoria mínima (el archivo pesa 36 GB).
+  (Hecho el 28-12.)
   Informe: `docs/informes/miercoles-2026-12-23.md`. **El miércoles 30-12 toca B.**
 - **25-12-2026 (novedades):** rama `agente/novedad-2026-12-25`, pull request propio (espera a Jordi). Susto: «Gemini puede leer la
   pantalla del móvil». Apartado nuevo en `/blog/quitar-gemini-movil/` (título y descripción, sin tocar) y enlace desde
   `/blog/como-quitar-la-ia/`. Para vigilar: Gemini buscando en Mensajes de Google (hoy, solo EE. UU. según la prensa) y el interruptor
   de Adobe para apagar la IA (sin comprobar). Datos en `docs/novedades/2026-12-25.md`.
+- **28-12-2026 (semana 11 del plan SEO, sin página nueva):** rama `agente/2026-12-28`, pull request #163 (espera a Jordi). El vigía
+  no encontró ninguna pregunta que cumpliera la regla del 27-12 («sin guías generales nuevas»). Google, con datos hasta el 25-12: 274
+  clics y 35.640 apariciones en 28 días; 80 de 82 páginas (fuera: `notebooklm-guia-2026` y `chatgpt-vs-claude`). La semana baja a 6.052
+  y 61 (la anterior, 14.526 y 117): coincide con el final de la actualización de Google (18-12) y con Navidad; causa sin demostrar.
+  - **Mejora:** `ia-organiza-pendientes` reescrita (pieza 14 del plan de ampliación). Título nuevo: «IA para organizar tareas gratis: 5
+    opciones comparadas». Corregido: Gemini apunta tareas gratis, y ChatGPT no entrena directamente con los datos de las aplicaciones de
+    Google. Medir hacia el 25-01 (meta: más de 8 clics en 28 días). No tocar ese título antes.
+  - **Artículo antiguo:** `qwen-4-en-tu-ordenador`: la descarga pesa unos 37 GB en los dos programas; los 21,5 GB de LM Studio son la
+    memoria, y Ollama no publica la suya. Con nota de corrección en la página. **Pendiente (agente de los miércoles):** la calculadora y
+    `ordenador-para-ia-local` cuentan 37 GB de memoria para Ollama; es la regla prudente declarada, pero conviene matizarlo.
+  - **Grupos (28 contra 28 días):** A 4.726 apariciones y 26 clics (antes 1.898 y 20); B 9.342 y 78 (3.473 y 17); C 450 y 6 (130 y 3);
+    E 14.525 y 110; Gemini al volante 1.391 y 25.
+  - **Para Jordi:** pedir a mano la indexación de `notebooklm-guia-2026`; esperar al informe del 11-01 para decidir «IA al volante».
+  - **Miércoles 30-12:** la pieza 7 del plan de ampliación (LM Studio) no se hace; en su lugar, la 10.
+  - **Semana que viene (04-01):** solo el directorio «quitar la IA» en `/blog/como-quitar-la-ia/`, y quitar la caja de Navidad de la
+    guía de Claude. Informe: `docs/informes/2026-12-28.md`.

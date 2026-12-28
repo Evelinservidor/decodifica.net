@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "De tus correos a Google Tasks, con Gemini",
+  "pasos": [
+    [
+      "Conecta Google Workspace",
+      "Con la cuenta de tu Gmail"
+    ],
+    [
+      "Pide una tabla",
+      "Correos de los últimos 7 días que esperan algo de ti"
+    ],
+    [
+      "Elige las filas",
+      "Solo esas pasan a Google Tasks"
+    ],
+    [
+      "Comprueba",
+      "Abre la lista y deshaz lo que sobre"
+    ]
+  ],
+  "pie": "Según la ayuda de Gemini (28-12-2026)"
+}

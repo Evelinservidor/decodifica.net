@@ -97,7 +97,7 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
   ✔ `/blog/ollama-o-lm-studio/` (09-11-2026; revisada el 21-12-2026) ·
   ✔ `/blog/transcribir-audio-sin-internet/` (21-12-2026) ·
   ✔ `/blog/2026-07-25-ia-local-oculta-datos/` (reescrito el 21-12-2026) · ✔ `/blog/2026-08-01-qwen3-asr-transcribe-espanol/` (reescrito el 23-11-2026) ·
-  ✔ `/blog/qwen-4-en-tu-ordenador/` (novedad, 08-12-2026) · ✔ `/blog/anythingllm-chatear-con-pdf/` (09-12-2026) ·
+  ✔ `/blog/qwen-4-en-tu-ordenador/` (novedad, 08-12-2026; corregidas la descarga y la memoria el 28-12-2026) · ✔ `/blog/anythingllm-chatear-con-pdf/` (09-12-2026) ·
   ✔ `/blog/odysseus-pewdiepie-ia-gratis/` (reescrito el 30-11-2026) · ✔ `/blog/2026-07-17-hermes-agent-chino/` (revisado el 26-10-2026)
 - **Cola:**
   - [x] ✔ (26-10-2026) Pilar: «IA local en español» → `/blog/ia-local-sin-internet/` (la ficha `/herramientas/anythingllm/` se puso al día el mismo día: título, datos y preguntas)
@@ -212,6 +212,8 @@ la propuesta del 18-10-2026 (Search Console, planificador de Google Ads y 28 bú
 
 ## Fuera de los grupos (no se escribe nada nuevo)
 - Oficina (Excel, presentaciones, reuniones, pendientes): ganan los que venden. Solo lo cuida el agente de los jueves.
+  - ✔ (28-12-2026) `/blog/ia-organiza-pendientes/` reescrita por el agente del lunes, que esa semana no tenía página nueva (título nuevo;
+    medir hacia el 25-01-2027).
 - IA china, «IA gratis», crear apps, novedades sueltas: caducan en semanas. Se cuida lo que ya tiene apariciones.
 - Emergent: Google lo sacó de su índice (informe del 26-10-2026). Jordi decide el 26-10-2026: noindex al artículo
   `/blog/crear-app-web-ias-chinas-open-source/` (también en `src/data/poda-seo.json`).

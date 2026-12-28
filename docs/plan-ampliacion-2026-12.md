@@ -270,7 +270,7 @@ piezas 4 y 5, que se hacen al final, el **08-02** (del 09-01 al 05-02). Siempre 
 - `python3 scripts/datos_caducan.py --top 25`: que ninguna se pase. Sin `--top 25` solo mira diez páginas.
 - **Funciona si:** nada en la web promete algo que ya acabó.
 
-### Pieza 14 · Reserva · Organizar tareas con IA
+### Pieza 14 · Reserva · Organizar tareas con IA · ✔ HECHA (28-12-2026, agente del lunes)
 
 - **Página:** `/blog/ia-organiza-pendientes/`. **Fichero:** `src/pages/blog/ia-organiza-pendientes.astro`.
 - **El dato:** de 13 a 118 apariciones por semana en un mes. El autocompletado pide «gratis» y «app». La respuesta gratis está
