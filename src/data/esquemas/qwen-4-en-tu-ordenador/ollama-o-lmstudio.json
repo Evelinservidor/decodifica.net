@@ -4,25 +4,25 @@
   "columnas": [
     {
       "nombre": "LM Studio",
-      "precio": "21,5 GB",
+      "precio": "37 GB de descarga",
       "puntos": [
-        "✓ Pide al menos 22 GB de memoria",
+        "✓ Memoria: al menos 22 GB",
+        "✓ Equipo de 32 GB: cabe",
         "✓ Con ventana y chat, sin terminal",
-        "✓ Lee imágenes",
-        "✓ Equipo de 32 GB: cabe"
+        "✓ Lee imágenes"
       ],
       "destacar": true
     },
     {
       "nombre": "Ollama",
-      "precio": "36-37 GB",
+      "precio": "37 GB de descarga",
       "puntos": [
+        "✗ No dice cuánta memoria pide",
         "✓ Orden: ollama run qwen4",
         "✓ Se conecta a Claude Code y otros",
-        "✓ Lee imágenes",
-        "✗ Equipo de 32 GB: no cabe"
+        "✓ Lee imágenes"
       ]
     }
   ],
-  "pie": "Biblioteca de Ollama y ficha de LM Studio, consultadas el 8 de diciembre de 2026. «Cabe» deja 4 GB al sistema (regla de Decodifica, no oficial)."
+  "pie": "Páginas de Ollama y LM Studio, consultadas el 28 de diciembre de 2026. «Cabe» deja 4 GB al sistema (regla de Decodifica, no oficial)."
 }

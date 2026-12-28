@@ -1,0 +1,27 @@
+{
+  "tipo": "resumen",
+  "titulo": "Qué IA elegir según lo que uses",
+  "filas": [
+    [
+      "Gmail y Google Tasks",
+      "Gemini, gratis"
+    ],
+    [
+      "Gmail, cuidando la privacidad",
+      "Claude, gratis"
+    ],
+    [
+      "Correo de iCloud",
+      "ChatGPT, gratis"
+    ],
+    [
+      "Notion y muchas aplicaciones",
+      "Manus o ChatGPT"
+    ],
+    [
+      "Outlook y Teams en el trabajo",
+      "Copilot, con licencia de empresa"
+    ]
+  ],
+  "pie": "Según las páginas oficiales de cada empresa (28-12-2026)"
+}
