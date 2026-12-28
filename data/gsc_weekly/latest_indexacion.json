@@ -5,8 +5,8 @@
   "sitemaps_en_search_console": [
     {
       "path": "https://decodifica.net/sitemap-index.xml",
-      "lastSubmitted": "2026-12-28T09:22:32.667Z",
-      "lastDownloaded": "2026-12-28T09:22:33.520Z",
+      "lastSubmitted": "2026-12-28T12:37:21.776Z",
+      "lastDownloaded": "2026-12-28T12:37:23.085Z",
       "isPending": false,
       "errors": "0",
       "warnings": "0",
@@ -247,7 +247,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-22T20:28:50Z",
+      "lastCrawlTime": "2026-12-28T12:14:48Z",
       "googleCanonical": "https://decodifica.net/blog/claude-skills-1000-gratis/",
       "userCanonical": "https://decodifica.net/blog/claude-skills-1000-gratis/"
     },
