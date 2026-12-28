@@ -3,14 +3,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Articulo from '../../components/Articulo.astro';
 import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
 
 const title = "Claude Skills gratis: qué son, cómo descargarlas y crearlas";
 const description = "Dónde descargar Skills de Claude gratis (repositorio oficial y directorio), qué son, en qué planes funcionan, cómo instalarlas y cómo crear la tuya.";
 const pubDate = "2026-07-09";
-const modifiedDate = "2026-12-07";
-const readingTime = "10 min";
+const modifiedDate = "2026-12-28";
+const readingTime = "14 min";
 const tema = "automatizar";
-const tags = ["claude skills", "agent skills", "descargar skills claude", "claude code", "anthropic", "skill.md", "agentic ai foundation"];
+const tags = ["claude skills", "agent skills", "descargar skills claude", "claude skills github", "claude skills marketing", "claude code", "anthropic", "skill.md", "agentic ai foundation"];
 const pillar = "apps-web";
 const pillarLabel = "Pilar 1: Apps web";
 ---
@@ -25,16 +26,27 @@ const pillarLabel = "Pilar 1: Apps web";
   section={pillarLabel}
   keywords={tags}
   citations={[
-    "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
-    "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-    "https://agentskills.io",
     "https://support.claude.com/es/articles/12512180-usar-habilidades-en-claude",
-    "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
-    "https://support.claude.com/en/articles/12512198-creating-custom-skills",
+    "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
     "https://support.claude.com/en/articles/12512176-what-are-skills",
+    "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+    "https://support.claude.com/es/articles/14328846-explora-habilidades-conectores-y-complementos-en-un-directorio",
+    "https://support.claude.com/es/articles/17740565-gestiona-plugins-skills-y-conectores-desde-una-pagina-de-plugins",
+    "https://claude.com/docs/skills/overview",
+    "https://claude.com/docs/skills/how-to",
+    "https://claude.com/docs/plugins/overview",
+    "https://claude.com/pricing",
+    "https://claude.com/marketplace/plugins",
+    "https://claude.com/marketplace/plugins/marketing",
+    "https://claude.com/marketplace/plugins/design",
     "https://code.claude.com/docs/en/skills",
+    "https://code.claude.com/docs/en/desktop",
+    "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
     "https://github.com/anthropics/skills",
+    "https://docs.github.com/es/repositories/working-with-files/using-files/downloading-source-code-archives",
+    "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+    "https://agentskills.io",
     "https://github.com/sickn33/agentic-awesome-skills",
     "https://skillsmp.com/",
   ]}
@@ -42,14 +54,12 @@ const pillarLabel = "Pilar 1: Apps web";
   <Articulo slug="claude-skills-1000-gratis">
 
 
-    <p><strong>En resumen:</strong> una Skill es una carpeta con un archivo <code>SKILL.md</code> (y, si hace falta, scripts y documentos de apoyo) que Claude carga solo cuando tu petición encaja con su descripción. Anthropic incluye cuatro Skills propias (Word, Excel, PowerPoint y PDF), publica más de forma gratuita en el repositorio <code>anthropics/skills</code> de GitHub y en un directorio dentro de Claude, y te deja subir las tuyas en Claude.ai, Claude Code y la API. El formato es un estándar abierto que desde el 22 de octubre de 2026 gestiona la Agentic AI Foundation. Como una Skill puede ejecutar código, las de terceros hay que revisarlas antes de activarlas, igual que cualquier programa que instalas.</p>
-    <p>Esta guía forma parte de nuestra <a href="/blog/claude-ia-que-es-gratis/" class="text-brand-400 hover:text-brand-300">guía de Claude en español</a>: qué es, si es gratis y cuánto cuesta.</p>
-
-    <p>Todos los datos de esta guía salen de la documentación oficial de Anthropic y de los repositorios citados, consultados el 6 de octubre de 2026 y revisados el 2 de noviembre de 2026. Esta función cambia a menudo: si algo no coincide con lo que ves en tu cuenta, manda la página oficial enlazada en <a href="#fuentes" class="text-brand-400 hover:text-brand-300">Fuentes</a>.</p>
+    <p><strong>En resumen:</strong> <strong>sí, las Skills de Claude son gratis y funcionan también en el plan gratuito.</strong> Una Skill es una carpeta con instrucciones (un archivo <code>SKILL.md</code>) que Claude usa sola cuando tu petición encaja con ella. Las de Word, Excel, PowerPoint y PDF ya vienen en Claude. Anthropic publica <a href="#skills-oficiales">19 en su repositorio de GitHub</a>, contando esas cuatro, y hay más en el directorio de Claude. Una Skill puede ejecutar código: si no es tuya ni de Anthropic, revísala antes de activarla.</p>
+    <p>Esta guía forma parte de nuestra <a href="/blog/claude-ia-que-es-gratis/" class="text-brand-400 hover:text-brand-300">guía de Claude en español</a>. Los datos salen de la ayuda, la documentación y el repositorio de Anthropic, consultados el 28 de diciembre de 2026. Los menús cambian a menudo: si algo no coincide con lo que ves, manda la página oficial enlazada en <a href="#fuentes" class="text-brand-400 hover:text-brand-300">Fuentes</a>.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Qué es una Skill de Claude</h2>
     <p>Anthropic las llama <strong>Agent Skills</strong> y las define como "carpetas organizadas de instrucciones, scripts y recursos que los agentes pueden descubrir y cargar de forma dinámica" para hacer mejor una tarea concreta. Las presentó en su blog de ingeniería el 16 de octubre de 2025 y en diciembre de 2025 publicó el formato como estándar abierto en agentskills.io.</p>
-    <p>El 22 de octubre de 2026 Anthropic <strong>cedió ese estándar a la Agentic AI Foundation (AAIF)</strong>, la fundación de la Linux Foundation que creó con Block y OpenAI y a la que ya había cedido MCP. Según el anuncio, más de 70 plataformas de agentes lo han integrado, entre ellas ChatGPT, Cursor, GitHub Copilot y VS Code, y ya hay 1 millón de Skills publicadas y casi 280 millones de instalaciones. Lo mantendrán ingenieros de Anthropic, Google, OpenAI y otras empresas. Para quien usa Skills no cambia nada: el estándar se puede seguir usando sin unirse a la fundación, y una Skill no queda atada a Claude: el mismo formato sirve en las herramientas que adoptan el estándar.</p>
+    <p>Desde el 22 de octubre de 2026 ese estándar lo gestiona la <strong>Agentic AI Foundation</strong>, de la Linux Foundation. Según Anthropic, más de 70 plataformas lo han integrado, entre ellas ChatGPT, Cursor, GitHub Copilot y VS Code. Para ti significa que una Skill no queda atada a Claude: el mismo formato sirve en las herramientas que adoptan el estándar.</p>
     <p>Lo que las distingue de un prompt largo es cómo se cargan. La documentación lo llama <em>progressive disclosure</em> (carga progresiva) y lo divide en tres niveles:</p>
     <ul class="space-y-2">
       <li><strong>Metadatos (siempre cargados):</strong> solo el <code>name</code> y la <code>description</code> del encabezado de <code>SKILL.md</code>, unos 100 tokens por Skill. Por eso puedes tener muchas instaladas sin llenar el contexto.</li>
@@ -77,14 +87,14 @@ const pillarLabel = "Pilar 1: Apps web";
         </thead>
         <tbody>
           <tr class="border-b border-dark-700">
-            <td class="py-3 pr-4 font-semibold text-white">Claude.ai (web y apps)</td>
+            <td class="py-3 pr-4 font-semibold text-white">Claude.ai (web y aplicación de escritorio)</td>
             <td class="py-3 pr-4">Sí, se usan solas al crear documentos.</td>
-            <td class="py-3 pr-4">Sí, subiendo un ZIP. Solo para tu usuario.</td>
+            <td class="py-3 pr-4">Sí. Las subes tú o las añades desde el directorio. Quedan en tu cuenta.</td>
           </tr>
           <tr class="border-b border-dark-700">
             <td class="py-3 pr-4 font-semibold text-white">Claude Code</td>
-            <td class="py-3 pr-4">No vienen incluidas (sí se pueden instalar desde el repositorio oficial).</td>
-            <td class="py-3 pr-4">Sí, como carpetas en tu equipo o mediante plugins.</td>
+            <td class="py-3 pr-4">Sí, si entras con tu cuenta de Claude: se cargan desde ella (versión 2.1.273 o posterior).</td>
+            <td class="py-3 pr-4">Sí: las que tengas activadas en tu cuenta, carpetas en tu equipo o plugins.</td>
           </tr>
           <tr>
             <td class="py-3 pr-4 font-semibold text-white">API de Claude</td>
@@ -94,17 +104,24 @@ const pillarLabel = "Pilar 1: Apps web";
         </tbody>
       </table>
     </div>
-    <p><strong>Planes:</strong> el artículo de ayuda «Usar habilidades en Claude» indica que las Skills están disponibles en los planes Free, Pro, Max, Ultra, Team y Enterprise, siempre que esté activada la ejecución de código («Ejecución de código y creación de archivos»). La documentación para desarrolladores, en cambio, menciona solo Pro, Max, Ultra, Team y Enterprise para subir Skills personalizadas en Claude.ai (revisado el 2 de noviembre de 2026). Si usas el plan gratuito y no ves la opción de subir una Skill, esa es la razón probable. Para precios actuales, consulta la <a href="https://claude.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de precios de Claude</a>.</p>
-    <p><strong>No se sincronizan:</strong> una Skill subida a Claude.ai no aparece en la API ni en Claude Code, y al revés. Hay que instalarla en cada sitio donde la quieras usar.</p>
+    <p><strong>Planes:</strong> la <a href="https://claude.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">página de precios</a> y el centro de ayuda las incluyen en todos, también en el gratuito, con la ejecución de código activada. La ayuda dice además que en el plan Free puedes subir las tuyas. Hay una contradicción: la documentación para desarrolladores solo nombra Pro, Max, Ultra, Team y Enterprise para subir Skills propias. Si en el plan gratis no te aparece la opción, puede ser por eso.</p>
+    <p><strong>¿Se pasan solas de un sitio a otro?</strong> De tu cuenta de Claude a Claude Code, sí. Al revés, no: lo que guardas en una carpeta de tu equipo no sube a tu cuenta. Con la API tampoco se comparten, y si entras en Claude Code con una clave de API no se cargan. Lo explican la ayuda y la documentación de Claude Code; la de desarrolladores todavía dice que no se pasan de un sitio a otro. Las que tengas activadas sirven también en los complementos de Claude para Excel, PowerPoint, Word y Outlook (cómo se instala el de Excel, en <a href="/blog/ia-mejora-excel/#claude-para-excel" class="text-brand-400 hover:text-brand-300">IA para Excel</a>).</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Dónde conseguir Skills gratis</h2>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">1. El repositorio oficial: anthropics/skills</h3>
-    <p>Es el punto de partida más seguro porque lo mantiene Anthropic. A 2 de noviembre de 2026 la carpeta <code>skills/</code> contiene 19 Skills, entre ellas <code>docx</code>, <code>xlsx</code>, <code>pptx</code>, <code>pdf</code>, <code>skill-creator</code> (ayuda a crear Skills nuevas), <code>mcp-builder</code>, <code>webapp-testing</code>, <code>frontend-design</code>, <code>brand-guidelines</code> y <code>claude-api</code>.</p>
+    <p>Lo mantiene Anthropic en <a href="https://github.com/anthropics/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">github.com/anthropics/skills</a>. El 28 de diciembre de 2026 su carpeta <code>skills/</code> tiene 19; <a href="#skills-oficiales" class="text-brand-400 hover:text-brand-300">más abajo está la lista con lo que hace cada una</a>.</p>
+    <p><strong>Antes de descargar nada, mira en tu cuenta.</strong> Las de documentos ya vienen, y la ayuda dice que las de ejemplo se pueden activar desde tu lista de Skills en cualquier plan (el repositorio, en cambio, solo las da por disponibles en los de pago). Si no está la que buscas:</p>
+    <ol class="space-y-2">
+      <li>En la página del repositorio pulsa <strong>Code</strong> y después <strong>Download ZIP</strong>.</li>
+      <li>Descomprime el archivo y abre la carpeta <code>skills</code>. Dentro hay una carpeta por cada Skill.</li>
+      <li>Comprime en un ZIP nuevo <strong>solo la carpeta que quieres</strong>. El de GitHub no sirve tal cual: trae todo el repositorio y Claude espera una sola Skill.</li>
+      <li>Súbelo a Claude con los pasos de <a href="#como-instalar-o-activar-una-skill-paso-a-paso" class="text-brand-400 hover:text-brand-300">Cómo instalar o activar una Skill</a>.</li>
+    </ol>
     <p>Dos detalles que conviene saber:</p>
     <ul class="space-y-2">
-      <li><strong>Licencia:</strong> son de código abierto, Apache 2.0 (puedes reutilizarlas y modificarlas). Ahora también lo son las de documentos (<code>docx</code>, <code>pdf</code>, <code>pptx</code> y <code>xlsx</code>), que antes solo se podían leer como referencia (comprobado en el repositorio el 7 de diciembre de 2026); Anthropic las comparte como ejemplo de Skills más complejas.</li>
-      <li><strong>Son ejemplos:</strong> el propio repositorio avisa de que se ofrecen "con fines de demostración y educativos" y de que conviene probarlas antes de usarlas en tareas críticas.</li>
+      <li><strong>Licencia:</strong> 18 de las 19 llevan dentro la Apache 2.0, que permite usarlas y modificarlas. La carpeta de <code>doc-coauthoring</code> no trae archivo de licencia.</li>
+      <li><strong>Son ejemplos:</strong> el propio repositorio avisa de que se ofrecen «solo con fines de demostración y educativos» y de que hay que probarlas antes de usarlas en tareas críticas.</li>
     </ul>
 
     <FiguraArticulo
@@ -116,40 +133,118 @@ const pillarLabel = "Pilar 1: Apps web";
     />
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">2. El directorio de Skills dentro de Claude</h3>
-    <p>En Claude.ai, en <strong>Personalizar › Habilidades</strong>, el botón <strong>+</strong> abre también un directorio para explorar Skills («Browse skills» en la ayuda en inglés). Además de las de Anthropic, incluye Skills hechas por empresas como Notion, Figma o Atlassian, pensadas para funcionar con el conector de su servicio, así que solo te sirven si usas ese servicio.</p>
+    <p>Es lo más cómodo si no quieres tocar archivos: eliges una, pulsas <strong>Añadir</strong> y queda activada. Además de las de Anthropic hay Skills de empresas como Notion, Figma o Atlassian, pensadas para funcionar con el conector de su servicio, así que solo te sirven si lo usas. Las del directorio no se pueden editar; para cambiar una, descarga una copia y súbela como tuya.</p>
+    <p>Muchas vienen dentro de un <strong>plugin</strong> («complemento» en parte de la ayuda en español): un paquete con varias Skills y, a veces, conectores. Los plugins están en todos los planes. El <a href="https://claude.com/marketplace/plugins" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">catálogo público</a> se puede mirar sin entrar en la cuenta y el 28 de diciembre de 2026 contaba 951 plugins con Skills. Anthropic pasa a los de su directorio una revisión automática y un análisis de seguridad en cada versión. La etiqueta «Verificado» indica que Anthropic ha comprobado la identidad de quien lo publica.</p>
 
-    <h3 class="font-display text-2xl font-bold mt-8 mb-3">3. Colecciones de la comunidad con más de mil Skills</h3>
-    <p>La cifra de "+1.000 Skills gratis" que circula en vídeos y listas no viene de Anthropic, sino de recopilaciones de la comunidad. Las dos más citadas:</p>
+    <h3 id="skills-de-marketing-y-diseno" class="font-display text-2xl font-bold mt-8 mb-3">3. Skills de marketing y de diseño</h3>
+    <p>Entre las 19 del repositorio no hay ninguna de marketing. Están en dos plugins que también publica Anthropic:</p>
     <ul class="space-y-2">
-      <li><strong><a href="https://github.com/sickn33/agentic-awesome-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sickn33/agentic-awesome-skills</a></strong> (antes «antigravity-awesome-skills»; la dirección antigua redirige a la nueva): repositorio con licencia MIT que en su README declara más de 2.900 Skills instalables para Claude Code, Codex CLI, Cursor, Gemini CLI y otras herramientas. Es un proyecto independiente, sin relación con Anthropic, y el propio README advierte de que su validación no certifica que una Skill sea segura de aplicar.</li>
-      <li><strong><a href="https://skillsmp.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">SkillsMP</a>:</strong> un buscador que indexa Skills publicadas en repositorios públicos de GitHub. En octubre de 2026 su portada afirmaba tener más de 3.000.000; el 2 de noviembre no dejó abrirla a nuestro navegador automático, así que no hemos podido confirmar la cifra actual. No indica quién lo gestiona ni tiene relación declarada con Anthropic. Funciona como un buscador, no como una tienda revisada.</li>
+      <li><strong><a href="https://claude.com/marketplace/plugins/marketing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Marketing</a>, 8 Skills:</strong> redactar contenidos (dos), planificar una campaña, revisar un texto con el tono de tu marca, analizar el SEO de una web, preparar una serie de correos, compararte con la competencia y hacer el informe de resultados.</li>
+      <li><strong><a href="https://claude.com/marketplace/plugins/design" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Design</a>, 7 Skills:</strong> criticar un diseño, revisar su accesibilidad, escribir los textos de botones y errores, ordenar un sistema de diseño, preparar la entrega a programación y dos para investigar con usuarios.</li>
     </ul>
-    <p>Las cifras de ambas son las que declaran sus responsables; no hemos podido contarlas de forma independiente, y una cifra alta incluye duplicados, versiones abandonadas y Skills pensadas para otras herramientas. Para encontrar ideas o un punto de partida sirven. Para instalar sin revisar, no (ver la sección de seguridad).</p>
+    <p>Los dos ofrecen conectores (Figma y Gmail, por ejemplo) que pueden pedir cuenta propia o un plan de pago en ese servicio. No confundas el plugin Design con <a href="/blog/claude-design-que-es/" class="text-brand-400 hover:text-brand-300">Claude Design</a>, que es otra herramienta.</p>
+
+    <h3 class="font-display text-2xl font-bold mt-8 mb-3">4. Colecciones de la comunidad con más de mil Skills</h3>
+    <p>El repositorio de Anthropic tiene 19, no mil. Las listas con miles de Skills son recopilaciones de la comunidad, como estas dos:</p>
+    <ul class="space-y-2">
+      <li><strong><a href="https://github.com/sickn33/agentic-awesome-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sickn33/agentic-awesome-skills</a>:</strong> un repositorio independiente que reúne Skills para Claude Code, Codex CLI, Cursor, Gemini CLI y otras herramientas. Su propia presentación avisa de que la validación que hace no certifica que una Skill sea segura.</li>
+      <li><strong><a href="https://skillsmp.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">SkillsMP</a>:</strong> un buscador de Skills publicadas en GitHub. No es una tienda revisada ni declara relación con Anthropic.</li>
+    </ul>
+    <p>La información de estas dos es de octubre y noviembre de 2026. Sirven para buscar ideas. Para instalar sin revisar, no (mira <a href="#riesgos-de-instalar-skills-de-terceros" class="text-brand-400 hover:text-brand-300">los riesgos</a>).</p>
+
+    <h2 id="skills-oficiales">Las 19 Skills oficiales: qué hace cada una</h2>
+    <p>Son las que hay en el repositorio de Anthropic el 28 de diciembre de 2026, explicadas a partir del <code>SKILL.md</code> de cada una. Están escritas en inglés. Si al pedir algo en español no se activa la que quieres, escribe <strong>/</strong> en el cuadro de mensaje y elígela tú.</p>
+
+    <h3 id="skills-de-documentos">Documentos: Word, Excel, PowerPoint y PDF</h3>
+    <p>En Claude ya vienen puestas y se activan solas al pedir un documento. Prueba a pedir: «Convierte estas notas en un documento de Word con índice y números de página».</p>
+    <div class="tabla-skills"><table>
+      <thead>
+        <tr><th>Skill</th><th>Qué hace y para quién</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/docx" target="_blank" rel="noopener noreferrer"><code>docx</code></a></td><td>Crea, lee y edita documentos de Word, con índice, numeración, membrete, comentarios y control de cambios. <strong>Para:</strong> informes, cartas y plantillas.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/xlsx" target="_blank" rel="noopener noreferrer"><code>xlsx</code></a></td><td>Crea y arregla hojas de cálculo (<code>.xlsx</code>, <code>.csv</code> y parecidas): fórmulas, formato, gráficos y datos desordenados. <strong>Para:</strong> quien entrega el resultado en un archivo de Excel. No está pensada para conectarse a Google Sheets.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pptx" target="_blank" rel="noopener noreferrer"><code>pptx</code></a></td><td>Crea y edita presentaciones, une o separa archivos, trabaja con plantillas y notas, y saca el texto de una que ya tienes. <strong>Para:</strong> clases, reuniones y propuestas.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/pdf" target="_blank" rel="noopener noreferrer"><code>pdf</code></a></td><td>Extrae texto y tablas, une y separa archivos, gira páginas, pone marcas de agua, rellena formularios y reconoce el texto de un escaneado. <strong>Para:</strong> papeleo y documentos que te llegan cerrados.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 id="skills-de-diseno">Diseño e imagen</h3>
+    <p>Prueba a pedir: «Haz un cartel en PDF para la fiesta del barrio, sábado a las 20:00».</p>
+    <div class="tabla-skills"><table>
+      <thead>
+        <tr><th>Skill</th><th>Qué hace y para quién</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/canvas-design" target="_blank" rel="noopener noreferrer"><code>canvas-design</code></a></td><td>Hace carteles y otras piezas fijas en PNG o PDF, con diseños originales. <strong>Para:</strong> un cartel o una portada.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/frontend-design" target="_blank" rel="noopener noreferrer"><code>frontend-design</code></a></td><td>Orienta a Claude en letra, color y composición para que una web no parezca una plantilla. <strong>Para:</strong> quien le pide páginas web.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/theme-factory" target="_blank" rel="noopener noreferrer"><code>theme-factory</code></a></td><td>Trae 10 temas de colores y letras para aplicar a presentaciones, documentos o páginas. También puede crear uno nuevo. <strong>Para:</strong> dar el mismo aspecto a todo.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/brand-guidelines" target="_blank" rel="noopener noreferrer"><code>brand-guidelines</code></a></td><td>Aplica los colores y las letras <strong>de Anthropic</strong>, no los tuyos. <strong>Para:</strong> usarla de modelo y hacer la de tu marca.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/algorithmic-art" target="_blank" rel="noopener noreferrer"><code>algorithmic-art</code></a></td><td>Crea arte con código (p5.js), con controles para ir cambiándolo. <strong>Para:</strong> quien quiere jugar con arte generativo.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator" target="_blank" rel="noopener noreferrer"><code>slack-gif-creator</code></a></td><td>Hace GIF animados con las medidas que recomienda para Slack. <strong>Para:</strong> equipos que usan Slack.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 id="skills-para-escribir">Escribir, revisar y aprender</h3>
+    <p>Prueba a pedir: «Ayúdame a escribir una propuesta para el ayuntamiento. Pregúntame lo que te falte antes de empezar».</p>
+    <div class="tabla-skills"><table>
+      <thead>
+        <tr><th>Skill</th><th>Qué hace y para quién</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring" target="_blank" rel="noopener noreferrer"><code>doc-coauthoring</code></a></td><td>Te acompaña en tres fases: reunir el contexto, escribir por partes y probar el texto con un Claude que no sabe nada del tema. <strong>Para:</strong> propuestas y documentos largos.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/internal-comms" target="_blank" rel="noopener noreferrer"><code>internal-comms</code></a></td><td>Da formato a comunicaciones de empresa: informes de estado, boletines, preguntas frecuentes e incidentes. <strong>Para:</strong> quien escribe a su equipo.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/discernment-nudge" target="_blank" rel="noopener noreferrer"><code>discernment-nudge</code></a></td><td>Tras una respuesta importante añade dos o tres preguntas para que compruebes datos y supuestos. Una vez por conversación, como mucho. <strong>Para:</strong> quien decide con lo que le contesta la IA.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/academy-guide" target="_blank" rel="noopener noreferrer"><code>academy-guide</code></a></td><td>Si preguntas cómo se usa Claude, te recomienda un curso o tutorial de Claude Academy que encaje. <strong>Para:</strong> quien está aprendiendo.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 id="skills-de-programacion">Crear Skills y programar</h3>
+    <p>La primera le sirve a cualquiera. Prueba a pedir: «Quiero una Skill que convierta mis notas de reunión en una lista de tareas».</p>
+    <div class="tabla-skills"><table>
+      <thead>
+        <tr><th>Skill</th><th>Qué hace y para quién</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator" target="_blank" rel="noopener noreferrer"><code>skill-creator</code></a></td><td>Crea Skills nuevas, mejora las que tienes y las pone a prueba. <strong>Para:</strong> cualquiera que quiera una propia sin escribirla desde cero.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder" target="_blank" rel="noopener noreferrer"><code>web-artifacts-builder</code></a></td><td>Monta artefactos complejos con React, Tailwind CSS y shadcn/ui. Para uno sencillo no hace falta. <strong>Para:</strong> quien crea pequeñas aplicaciones en Claude.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/webapp-testing" target="_blank" rel="noopener noreferrer"><code>webapp-testing</code></a></td><td>Abre una web que tienes en tu equipo con Playwright, la prueba, hace capturas y lee los registros del navegador. <strong>Para:</strong> quien programa webs.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/mcp-builder" target="_blank" rel="noopener noreferrer"><code>mcp-builder</code></a></td><td>Guía para crear servidores MCP, que conectan una IA con otros servicios, en Python o Node/TypeScript. <strong>Para:</strong> desarrolladores.</td></tr>
+        <tr><td><a href="https://github.com/anthropics/skills/tree/main/skills/claude-api" target="_blank" rel="noopener noreferrer"><code>claude-api</code></a></td><td>Da a Claude la documentación de su propia API: modelos, precios, herramientas y cambios de versión. Claude Code ya la trae. No cuentes con subirla a Claude.ai: su descripción pasa de los 1.024 caracteres que admite. <strong>Para:</strong> quien crea aplicaciones con Claude.</td></tr>
+      </tbody>
+    </table></div>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cómo instalar o activar una Skill, paso a paso</h2>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">En Claude.ai</h3>
     <ol class="space-y-2">
-      <li>Ve a <strong>Configuración › Capacidades</strong> y comprueba que está activado <strong>Ejecución de código y creación de archivos</strong> (en el diseño nuevo de Configuración se llama «Crear y editar archivos»). Sin eso, las Skills no funcionan.</li>
-      <li>Abre <strong>Personalizar › Habilidades</strong>. Ahí verás las Skills de Anthropic y podrás activarlas o desactivarlas una por una.</li>
-      <li>Para añadir una propia o descargada: pulsa <strong>+</strong>, luego <strong>+ Crear habilidad</strong> y <strong>Cargar una habilidad</strong>, y sube un archivo ZIP.</li>
-      <li>El ZIP debe contener la carpeta de la Skill (no los archivos sueltos en la raíz), y el nombre de la carpeta debe coincidir con el de la Skill.</li>
-      <li>Actívala y prueba con varias peticiones. No hace falta invocarla: Claude la usa cuando la petición encaja con su descripción.</li>
+      <li>Ve a <strong>Configuración › Capacidades</strong> y comprueba que está activado <strong>Ejecución de código y creación de archivos</strong> (puede llamarse «Crear y editar archivos»). Sin eso, las Skills no funcionan.</li>
+      <li>Abre <strong>Complementos</strong> en la barra lateral, o entra en <a href="https://claude.ai/plugins" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">claude.ai/plugins</a>. Ahí están tus Skills, para activarlas o desactivarlas, y las que puedes añadir.</li>
+      <li>Para subir una tuya o descargada, pulsa <strong>Agregar</strong> y <strong>Cargar habilidad</strong> (en inglés, <em>Upload skill</em>). Si esa opción no sale, elige <strong>Cargar complemento</strong>.</li>
+      <li>Elige el ZIP. Tiene que contener la carpeta de la Skill, no los archivos sueltos, y la carpeta debe llamarse igual que la Skill. Si la Skill es un solo archivo, vale con subir su <code>.md</code>.</li>
+      <li>Actívala y pruébala con varias peticiones. Claude la usa sola cuando encaja; para elegirla tú, escribe <strong>/</strong> en el cuadro de mensaje.</li>
     </ol>
-    <p>Los nombres de los menús son los del centro de ayuda en español; en inglés son <em>Settings › Capabilities</em>, <em>Customize › Skills</em> y <em>Upload a skill</em>. En el plan Enterprise, un propietario tiene que habilitar antes la ejecución de código y las Skills en <strong>Configuración de la organización › Complementos y habilidades</strong>, pestaña «Política»; en Team vienen activadas.</p>
+    <Caja tipo="nota" titulo="¿Ves «Personalizar» en vez de «Complementos»?">
+      <p>Es el menú anterior: entra en <strong>Personalizar › Habilidades</strong>, pulsa <strong>+</strong>, luego <strong>+ Crear habilidad</strong> y <strong>Cargar una habilidad</strong>. Los planes Free, Pro, Max y Ultra ya tienen el nuevo; en Team empezó a llegar el 30 de noviembre de 2026 y después va Enterprise. La ayuda en español lo llama a veces «Complementos» y a veces «Plugins»: es lo mismo.</p>
+    </Caja>
+    <p>En el plan Enterprise, un propietario tiene que comprobar antes que la ejecución de código y las Skills están permitidas en <strong>Configuración de la organización › Complementos y habilidades</strong>, pestaña «Política»; en Team vienen activadas.</p>
+
+    <h3 id="error-al-subir-una-skill">Si no se deja subir</h3>
+    <p>La ayuda señala cuatro causas: el ZIP pesa demasiado, la carpeta no se llama igual que la Skill, falta <code>SKILL.md</code> o hay caracteres no válidos en el nombre o la descripción. Hay una quinta en la documentación de Claude Code: el encabezado lleva algún campo que solo existe ahí. Al subirla a Claude solo se admiten <code>name</code>, <code>description</code>, <code>license</code>, <code>compatibility</code>, <code>metadata</code> y <code>allowed-tools</code>.</p>
 
     <FiguraArticulo
       src="/img/blog/claude-skills-1000-gratis/instalar-skill-claude-ai.webp"
-      alt="Esquema de cuatro pasos para instalar una Skill en Claude.ai: activar la ejecución de código en Configuración, abrir Personalizar › Habilidades, subir el ZIP y probarla"
+      alt="Esquema de cuatro pasos para instalar una Skill en Claude.ai: activar la ejecución de código en Configuración, abrir Complementos, añadir una del directorio o subir la tuya, y probarla"
       width={1200}
-      height={675}
+      height={842}
     />
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">En Claude Code</h3>
     <ol class="space-y-2">
+      <li>Si entras con tu cuenta de Claude, las Skills que tengas activadas en ella se cargan solas (versión 2.1.273 o posterior). Escribe <code>/skills</code> para verlas, en el grupo «claude.ai sync».</li>
       <li>Para tus Skills personales (disponibles en todos tus proyectos), crea la carpeta en <code>~/.claude/skills/nombre-de-la-skill/</code> con su <code>SKILL.md</code> dentro.</li>
       <li>Para compartirla con quien trabaje en un repositorio, ponla en <code>.claude/skills/nombre-de-la-skill/</code> dentro del proyecto.</li>
-      <li>Para instalar las del repositorio oficial como plugin, ejecuta <code>/plugin marketplace add anthropics/skills</code> y después <code>/plugin install document-skills@anthropic-agent-skills</code> o <code>/plugin install example-skills@anthropic-agent-skills</code>.</li>
+      <li>Para instalar las del repositorio oficial desde la terminal, ejecuta <code>/plugin marketplace add anthropics/skills</code> y luego el paquete que quieras: <code>/plugin install document-skills@anthropic-agent-skills</code> (las 4 de documentos) o <code>/plugin install example-skills@anthropic-agent-skills</code> (otras 12). Las tres que faltan van sueltas: cambia el nombre del paquete por <code>academy-guide</code>, <code>discernment-nudge</code> o <code>claude-api</code>. En la aplicación de escritorio no hace falta escribir comandos: los plugins se añaden con el botón <strong>+</strong> que hay junto al cuadro de mensaje.</li>
       <li>Claude Code la carga sola cuando encaja, o puedes llamarla escribiendo <code>/nombre-de-la-skill</code>.</li>
     </ol>
     <p>Si nunca has usado Claude Code, empieza por <a href="/blog/claude-code-sin-saber-programar/" class="text-brand-400 hover:text-brand-300">Claude Code sin saber programar</a>: se usa desde la aplicación de escritorio de Claude, sin terminal.</p>
@@ -174,9 +269,9 @@ const pillarLabel = "Pilar 1: Apps web";
     <p><code>SKILL.md</code> empieza con un bloque YAML entre dos líneas <code>---</code>. Los dos campos que importan:</p>
     <ul class="space-y-2">
       <li><strong><code>name</code>:</strong> máximo 64 caracteres, solo minúsculas, números y guiones, y no puede contener las palabras "anthropic" ni "claude".</li>
-      <li><strong><code>description</code>:</strong> qué hace la Skill y cuándo debe usarse. Es lo que Claude compara con tu petición para decidir si la carga. La documentación de la API admite hasta 1.024 caracteres, pero el centro de ayuda de Claude.ai fija 200. Si quieres que funcione en todas partes, no pases de 200.</li>
+      <li><strong><code>description</code>:</strong> qué hace la Skill y cuándo debe usarse. Es lo que Claude compara con tu petición para decidir si la carga. Admite hasta 1.024 caracteres. Si has leído que en Claude.ai el máximo eran 200, la ayuda ya no lo dice.</li>
     </ul>
-    <p>En Claude Code ambos campos son técnicamente opcionales (si falta <code>name</code>, usa el nombre de la carpeta), pero la <code>description</code> se recomienda siempre. Claude Code admite además campos propios, como <code>disable-model-invocation: true</code> para que una Skill solo se ejecute cuando tú la llamas.</p>
+    <p>En Claude Code ambos campos son técnicamente opcionales (si falta <code>name</code>, usa el nombre de la carpeta), pero la <code>description</code> se recomienda siempre. Claude Code admite además campos propios, como <code>disable-model-invocation: true</code> para que una Skill solo se ejecute cuando tú la llamas. Quítalos si vas a subirla a Claude.ai, porque la rechaza.</p>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">Plantilla mínima de SKILL.md</h3>
     <p>Un ejemplo que analiza correos pegados en el chat. Cópialo, cambia las reglas a las tuyas y guárdalo como <code>email-triage/SKILL.md</code>:</p>
@@ -205,17 +300,17 @@ Cuando recibas un email, devuelve siempre una tabla con:
 - Si el email es ambiguo, propone una pregunta de aclaración.
 - Responde en español claro y directo.</pre>
     </div>
-    <p>Para subirla a Claude.ai, comprime la carpeta <code>email-triage</code> entera en un ZIP. En Claude Code basta con dejarla en <code>~/.claude/skills/</code>.</p>
+    <p>Para subirla a Claude.ai, comprime la carpeta <code>email-triage</code> entera en un ZIP o, como es un solo archivo, sube directamente el <code>SKILL.md</code>. En Claude Code basta con dejar la carpeta en <code>~/.claude/skills/</code>.</p>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">Añadir scripts y recursos</h3>
     <p>Si una parte de la tarea debe dar siempre el mismo resultado (validar un formato, convertir un archivo), es mejor un script que pedirle a Claude que escriba el código cada vez. Lo guardas en <code>scripts/</code> y lo mencionas en <code>SKILL.md</code> ("para validar, ejecuta <code>scripts/limpiar.py</code>"). Claude lo ejecuta en su entorno de código y solo recibe la salida. Dónde corre depende de la superficie: en la API, en un contenedor aislado sin internet; en Claude.ai, en el entorno de ejecución de código, con acceso a la red según la configuración; en Claude Code, en tu propio equipo, con el mismo acceso a la red que cualquier programa.</p>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">Probar y ajustar</h3>
     <ul class="space-y-2">
-      <li><strong>No se activa:</strong> casi siempre es la <code>description</code>. "Procesa emails" es demasiado vaga; di qué hace y en qué situación usarla.</li>
+      <li><strong>No se activa:</strong> mira primero que esté activada y después la <code>description</code>. «Procesa emails» es demasiado vaga; di qué hace y en qué situación usarla.</li>
       <li><strong>Formato inestable:</strong> añade un ejemplo de entrada y salida esperada.</li>
       <li><strong>Demasiado larga:</strong> la guía de Claude Code recomienda que <code>SKILL.md</code> no pase de 500 líneas; mueve el material de consulta a archivos aparte y enlázalos.</li>
-      <li><strong>Sin escribir desde cero:</strong> la Skill <code>skill-creator</code> del repositorio oficial está pensada para ayudarte a redactar una nueva.</li>
+      <li><strong>Sin escribir desde cero:</strong> pide a Claude que use <code>skill-creator</code>. Redacta la Skill contigo y después la prueba con peticiones de ejemplo para ver si funciona.</li>
     </ul>
 
     <h3 class="font-display text-2xl font-bold mt-8 mb-3">Sin escribirla: grabar la tarea</h3>
@@ -231,7 +326,7 @@ Cuando recibas un email, devuelve siempre una tabla con:
       <li><strong>Prueba con datos poco sensibles</strong> antes de usarla con documentos de trabajo o clientes.</li>
       <li><strong>En Claude Code ten especial cuidado:</strong> ahí el código corre en tu equipo, con tus archivos y tu red.</li>
     </ol>
-    <p>Las organizaciones con Claude Enterprise pueden activar el análisis automático de Skills subidas en Claude.ai. Ese análisis no cubre las Skills subidas por la API. Y un dato más para empresas: las Skills no están cubiertas por los acuerdos de retención cero de datos (ZDR) de la API.</p>
+    <p>La revisión que Anthropic hace en su directorio no cubre lo que subes tú ni los plugins que añades desde la dirección de un repositorio. Las organizaciones con Claude Enterprise pueden activar el análisis automático de Skills subidas en Claude.ai. Ese análisis no cubre las Skills subidas por la API. Y un dato más para empresas: las Skills no están cubiertas por los acuerdos de retención cero de datos (ZDR) de la API.</p>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Cuándo no merece la pena</h2>
     <ul class="space-y-2">
@@ -250,39 +345,50 @@ Cuando recibas un email, devuelve siempre una tabla con:
       items={[
   {
     "q": "¿Las Skills de Claude son gratis?",
-    "a": "El centro de ayuda de Claude las incluye en todos los planes, también en el gratuito, con la ejecución de código activada. Las del repositorio oficial anthropics/skills se descargan gratis de GitHub. La documentación para desarrolladores dice, en cambio, que subir Skills propias en Claude.ai es de Pro en adelante: si en el plan gratis no ves la opción, esa es la razón probable."
+    "a": "Sí. La página de precios y el centro de ayuda de Claude las incluyen en todos los planes, también en el gratuito, con la ejecución de código activada, y las del repositorio oficial se descargan gratis de GitHub. La documentación para desarrolladores dice, en cambio, que subir Skills propias es de Pro en adelante: si en el plan gratis no ves la opción, puede ser por eso."
   },
   {
     "q": "¿Las Skills funcionan con ChatGPT o Gemini?",
     "a": "El formato es un estándar abierto (agentskills.io) que desde octubre de 2026 gestiona la Agentic AI Foundation. Según Anthropic, más de 70 plataformas lo han integrado, entre ellas ChatGPT, Cursor, GitHub Copilot y VS Code, y colecciones como agentic-awesome-skills las instalan también en Gemini CLI o Codex CLI. Que una Skill concreta funcione igual en otra herramienta depende de esa herramienta."
   },
   {
+    "q": "¿Tengo que volver a instalar mis Skills en Claude Code?",
+    "a": "No, si entras con la misma cuenta de Claude y tienes la versión 2.1.273 o posterior: las que tengas activadas se descargan al empezar la sesión. Va en un solo sentido, así que lo que cambies en Claude Code no vuelve a tu cuenta. Con una clave de API, o a través de Amazon Bedrock y similares, no se cargan."
+  },
+  {
     "q": "¿Puedo compartir una Skill con mi equipo en Claude.ai?",
-    "a": "Según el centro de ayuda (noviembre de 2026), en los planes Team y Enterprise sí: desde Personalizar › Habilidades, menú de tres puntos y Compartir, con personas concretas (y con grupos en Enterprise), si el propietario de la organización lo permite. Quien la recibe puede usarla pero no editarla. En la API se comparten con todo el espacio de trabajo, y en Claude Code basta con guardarlas en <code>.claude/skills/</code> dentro del repositorio."
+    "a": "En los planes Team y Enterprise, sí: en tu lista de Skills, menú de tres puntos y Compartir, con personas concretas (y con grupos en Enterprise), si el propietario de la organización lo permite. Quien la recibe puede usarla, pero no editarla. En la API se comparten con todo el espacio de trabajo, y en Claude Code basta con guardarlas en <code>.claude/skills/</code> dentro del repositorio."
   }
 ]}
     />
 
     <h2 id="fuentes" class="font-display text-3xl font-bold mt-12 mb-6">Fuentes</h2>
-    <p>Consultadas el 6 de octubre de 2026 y revisadas el 2 de noviembre de 2026.</p>
+    <p>Consultadas el 28 de diciembre de 2026, salvo las dos últimas.</p>
     <ul class="space-y-2">
-      <li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Agent Skills: overview (documentación de Anthropic)</a>: niveles de carga, superficies, límites de <code>name</code> y <code>description</code>, seguridad, entornos de ejecución y sincronización.</li>
-      <li><a href="https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Donating Agent Skills to the Agentic AI Foundation (Anthropic, 22-10-2026)</a>: cesión del estándar, plataformas que lo usan y cifras de Skills publicadas e instaladas.</li>
-      <li><a href="https://agentskills.io" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">agentskills.io</a>: especificación del estándar abierto.</li>
-      <li><a href="https://support.claude.com/es/articles/12512180-usar-habilidades-en-claude" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Usar habilidades en Claude (centro de ayuda, en español)</a> y <a href="https://support.claude.com/en/articles/12512180-using-skills-in-claude" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">su versión en inglés</a>: planes, activación, subida y cómo compartirlas en Team y Enterprise.</li>
-      <li><a href="https://support.claude.com/en/articles/12512198-creating-custom-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">How to create custom Skills (centro de ayuda)</a>: estructura del ZIP, límite de 200 caracteres en la descripción y cómo grabar una Skill en Cowork.</li>
-      <li><a href="https://support.claude.com/en/articles/12512176-what-are-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">What are Skills? (centro de ayuda)</a>: diferencias con Proyectos, instrucciones personalizadas y MCP, y el directorio de Skills.</li>
-      <li><a href="https://code.claude.com/docs/en/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Use Skills in Claude Code</a>: rutas de instalación, invocación con <code>/</code>, campos opcionales y recomendación de 500 líneas.</li>
-      <li><a href="https://github.com/anthropics/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">github.com/anthropics/skills</a>: lista de Skills, licencias, aviso de uso educativo y comandos de instalación como plugin.</li>
-      <li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Equipping agents for the real world with Agent Skills (blog de ingeniería de Anthropic)</a>: definición, fecha de lanzamiento y estándar abierto.</li>
-      <li><a href="https://github.com/sickn33/agentic-awesome-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sickn33/agentic-awesome-skills</a>: cifra declarada de Skills, licencia y herramientas compatibles.</li>
-      <li><a href="https://skillsmp.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">SkillsMP</a>: cifra declarada de Skills indexadas (consultada el 6 de octubre de 2026; el 2 de noviembre no se pudo abrir).</li>
+      <li><a href="https://support.claude.com/es/articles/12512180-usar-habilidades-en-claude" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Usar habilidades en Claude (centro de ayuda, en español)</a> y <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">su versión en inglés</a>: planes, activación, subida, errores, uso en Claude Code y en Microsoft 365, y cómo compartirlas.</li>
+      <li><a href="https://support.claude.com/en/articles/12512176-what-are-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">What are skills? (centro de ayuda)</a>: tipos de Skills y diferencias con Proyectos, instrucciones personalizadas y MCP.</li>
+      <li><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">How to create custom skills (centro de ayuda)</a>: estructura del ZIP, límite de la descripción y cómo grabar una Skill en Cowork.</li>
+      <li><a href="https://support.claude.com/es/articles/14328846-explora-habilidades-conectores-y-complementos-en-un-directorio" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Explora habilidades, conectores y complementos en un directorio (centro de ayuda)</a>: cómo añadir una del directorio y por qué no se puede editar.</li>
+      <li><a href="https://support.claude.com/es/articles/17740565-gestiona-plugins-skills-y-conectores-desde-una-pagina-de-plugins" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Gestiona plugins, skills y conectores desde una página de Plugins (centro de ayuda)</a>: el menú nuevo y qué planes lo tienen.</li>
+      <li>Documentación de Claude: <a href="https://claude.com/docs/skills/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Skills overview</a>, <a href="https://claude.com/docs/skills/how-to" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Create custom skills</a> y <a href="https://claude.com/docs/plugins/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Plugins</a>: archivos que se pueden subir, uso con / y revisión de los plugins del directorio.</li>
+      <li><a href="https://claude.com/pricing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Precios de Claude</a>: Skills incluidas en cada plan.</li>
+      <li>Catálogo de plugins de Claude: <a href="https://claude.com/marketplace/plugins" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">portada</a>, <a href="https://claude.com/marketplace/plugins/marketing" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Marketing</a> y <a href="https://claude.com/marketplace/plugins/design" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Design</a>: cuántos hay con Skills y qué incluye cada uno.</li>
+      <li><a href="https://github.com/anthropics/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">github.com/anthropics/skills</a>: el <code>SKILL.md</code> de las 19, licencias, aviso de uso educativo y paquetes para Claude Code.</li>
+      <li><a href="https://docs.github.com/es/repositories/working-with-files/using-files/downloading-source-code-archives" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Descarga de archivos de código fuente (GitHub)</a>: cómo bajar un repositorio en ZIP.</li>
+      <li><a href="https://code.claude.com/docs/en/skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Use Skills in Claude Code</a>: carpetas, Skills que llegan desde tu cuenta, campos admitidos y recomendación de 500 líneas.</li>
+      <li><a href="https://code.claude.com/docs/en/desktop" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Claude Code en la aplicación de escritorio</a>: cómo añadir plugins sin terminal.</li>
+      <li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Agent Skills: overview (documentación para desarrolladores)</a>: niveles de carga, API, límites de <code>name</code> y <code>description</code>, y seguridad.</li>
+      <li><a href="https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Donating Agent Skills to the Agentic AI Foundation (Anthropic, 22-10-2026)</a>: cesión del estándar y plataformas que lo usan.</li>
+      <li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">Equipping agents for the real world with Agent Skills (Anthropic, 16-10-2025)</a>: definición, fecha de lanzamiento y estándar abierto.</li>
+      <li><a href="https://agentskills.io" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">agentskills.io</a>: la web del estándar abierto.</li>
+      <li><a href="https://github.com/sickn33/agentic-awesome-skills" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">sickn33/agentic-awesome-skills</a>: herramientas compatibles y aviso sobre su validación (leído el 2 de noviembre de 2026).</li>
+      <li><a href="https://skillsmp.com/" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">SkillsMP</a>: qué es (leído el 6 de octubre de 2026; desde entonces no nos deja abrirla).</li>
     </ul>
 
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Sigue leyendo</h2>
     <ul class="space-y-2">
       <li><a href="/blog/claude-ia-que-es-gratis/" class="text-brand-400 hover:text-brand-300">Claude en español: guía completa</a>, si aún no tienes claro qué plan necesitas.</li>
-      <li><a href="/blog/prompts-para-claude/" class="text-brand-400 hover:text-brand-300">Prompts para Claude</a>: seis ejemplos para copiar y cuándo usar instrucciones, un Proyecto o una Skill.</li>
+      <li><a href="/blog/prompts-para-claude/" class="text-brand-400 hover:text-brand-300">Prompts para Claude</a>: ejemplos para copiar y cuándo usar instrucciones, un Proyecto o una Skill.</li>
       <li><a href="/herramientas/chatgpt-vs-claude/" class="text-brand-400 hover:text-brand-300">ChatGPT vs Claude</a>, si dudas entre los dos asistentes.</li>
       <li><a href="/blog/claude-emails-sonar-humanos/" class="text-brand-400 hover:text-brand-300">Claude para escribir emails que suenen humanos</a>, que encaja con la Skill de ejemplo de esta guía.</li>
       <li><a href="/herramientas/qwen-code/" class="text-brand-400 hover:text-brand-300">Qwen Code: qué es, si es gratis y cómo instalarlo</a>, si te interesa comparar con otros agentes de programación.</li>
@@ -294,3 +400,16 @@ Cuando recibas un email, devuelve siempre una tabla con:
   </Articulo>
 
 </BaseLayout>
+
+<style is:global>
+  /* Tablas de las 19 Skills: nombre sin partir en ordenador y, en el móvil, sin deslizar. */
+  .prosa .tabla-skills :is(th, td):first-child { width: 230px; }
+  .prosa .tabla-skills td:first-child code { white-space: nowrap; }
+  @media (max-width: 699px) {
+    .prosa .tabla-skills table { min-width: 0; }
+    .prosa .tabla-skills::before { display: none; }
+    .prosa .tabla-skills :is(th, td) { padding: 12px 10px !important; }
+    .prosa .tabla-skills :is(th, td):first-child { width: 36%; }
+    .prosa .tabla-skills td:first-child code { font-size: 13px; white-space: normal; }
+  }
+</style>

@@ -4,20 +4,20 @@
   "pasos": [
     [
       "Configuración › Capacidades",
-      "Activa «Ejecución de código y creación de archivos» («Crear y editar archivos» en el diseño nuevo)"
+      "Activa «Ejecución de código y creación de archivos» (o «Crear y editar archivos»)"
     ],
     [
-      "Personalizar › Habilidades",
-      "Activa o desactiva las de Anthropic, o explora el directorio con «+»"
+      "Abre Complementos",
+      "En la barra lateral o en claude.ai/plugins. En el menú anterior: Personalizar › Habilidades"
     ],
     [
-      "+ › Crear habilidad › Cargar una habilidad",
-      "Sube el ZIP con la carpeta de la Skill"
+      "Añade una o sube la tuya",
+      "Del directorio, con «Añadir». Tuya: Agregar › Cargar habilidad, con el ZIP de su carpeta"
     ],
     [
       "Actívala y pruébala",
-      "Claude la usa sola cuando la petición encaja"
+      "Claude la usa sola cuando encaja, o la eliges tú escribiendo /"
     ]
   ],
-  "pie": "Fuente: centro de ayuda de Claude, «Usar habilidades en Claude» (consultado el 2 de noviembre de 2026)"
+  "pie": "Fuente: centro de ayuda y documentación de Claude (consultados el 28 de diciembre de 2026)"
 }
