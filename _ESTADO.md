@@ -569,7 +569,7 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   pantalla del móvil». Apartado nuevo en `/blog/quitar-gemini-movil/` (título y descripción, sin tocar) y enlace desde
   `/blog/como-quitar-la-ia/`. Para vigilar: Gemini buscando en Mensajes de Google (hoy, solo EE. UU. según la prensa) y el interruptor
   de Adobe para apagar la IA (sin comprobar). Datos en `docs/novedades/2026-12-25.md`.
-- **28-12-2026 (semana 11 del plan SEO, sin página nueva):** rama `agente/2026-12-28`, pull request propio (espera a Jordi). El vigía
+- **28-12-2026 (semana 11 del plan SEO, sin página nueva):** rama `agente/2026-12-28`, pull request #163 (espera a Jordi). El vigía
   no encontró ninguna pregunta que cumpliera la regla del 27-12 («sin guías generales nuevas»). Google, con datos hasta el 25-12: 274
   clics y 35.640 apariciones en 28 días; 80 de 82 páginas (fuera: `notebooklm-guia-2026` y `chatgpt-vs-claude`). La semana baja a 6.052
   y 61 (la anterior, 14.526 y 117): coincide con el final de la actualización de Google (18-12) y con Navidad; causa sin demostrar.
