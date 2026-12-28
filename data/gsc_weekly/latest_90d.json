@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "days": 90,
   "sites_requested": [
     "sc-domain:decodifica.net"
@@ -13,45 +13,45 @@
       "site": "sc-domain:decodifica.net",
       "period": {
         "current": {
-          "start": "2026-09-26",
-          "end": "2026-12-24"
+          "start": "2026-09-27",
+          "end": "2026-12-25"
         },
         "previous": {
-          "start": "2026-06-28",
-          "end": "2026-09-25"
+          "start": "2026-06-29",
+          "end": "2026-09-26"
         }
       },
       "totals": {
         "current": {
-          "clicks": 344,
-          "impressions": 44535,
-          "position_impressions_sum": 411423.0
+          "clicks": 350,
+          "impressions": 44954,
+          "position_impressions_sum": 417115.0
         },
         "previous": {
           "clicks": 14,
-          "impressions": 2206,
-          "position_impressions_sum": 19521.0
+          "impressions": 2234,
+          "position_impressions_sum": 19588.0
         },
-        "ctr_current": 0.7724261816548782,
-        "ctr_previous": 0.6346328195829556,
-        "avg_position_current": 9.238194678342877,
-        "avg_position_previous": 8.849048050770625
+        "ctr_current": 0.7785736530675802,
+        "ctr_previous": 0.6266786034019696,
+        "avg_position_current": 9.278707122836677,
+        "avg_position_previous": 8.768128916741272
       },
       "queries": {
         "current": [
           {
             "query": "lm studio",
             "clicks": 14,
-            "impressions": 3424,
-            "ctr": 0.0040887850467289715,
-            "position": 7.203563084112149
+            "impressions": 3428,
+            "ctr": 0.004084014002333722,
+            "position": 7.214994165694282
           },
           {
             "query": "decodifica",
             "clicks": 5,
-            "impressions": 737,
-            "ctr": 0.0067842605156037995,
-            "position": 6.590230664857531
+            "impressions": 735,
+            "ctr": 0.006802721088435374,
+            "position": 6.570068027210884
           },
           {
             "query": "ia offline para pc",
@@ -63,9 +63,9 @@
           {
             "query": "ollama",
             "clicks": 4,
-            "impressions": 497,
-            "ctr": 0.008048289738430584,
-            "position": 13.378269617706238
+            "impressions": 499,
+            "ctr": 0.008016032064128256,
+            "position": 13.575150300601202
           },
           {
             "query": "deepseek en español sin registro",
@@ -75,11 +75,18 @@
             "position": 9.344827586206897
           },
           {
+            "query": "muse",
+            "clicks": 2,
+            "impressions": 7,
+            "ctr": 0.2857142857142857,
+            "position": 12.142857142857142
+          },
+          {
             "query": "arena ai es gratis",
             "clicks": 1,
-            "impressions": 345,
-            "ctr": 0.002898550724637681,
-            "position": 6.973913043478261
+            "impressions": 352,
+            "ctr": 0.002840909090909091,
+            "position": 7.017045454545454
           },
           {
             "query": "block muse on whatsapp",
@@ -175,9 +182,9 @@
           {
             "query": "cómo desactivar muse",
             "clicks": 1,
-            "impressions": 35,
-            "ctr": 0.02857142857142857,
-            "position": 10.2
+            "impressions": 36,
+            "ctr": 0.027777777777777776,
+            "position": 10.444444444444445
           },
           {
             "query": "cómo eliminar el muñequito que aparece en whatsapp",
@@ -203,9 +210,9 @@
           {
             "query": "desactivar muse",
             "clicks": 1,
-            "impressions": 78,
-            "ctr": 0.01282051282051282,
-            "position": 11.102564102564102
+            "impressions": 81,
+            "ctr": 0.012345679012345678,
+            "position": 11.308641975308642
           },
           {
             "query": "desactivar muse meta",
@@ -224,9 +231,9 @@
           {
             "query": "desconectar muse",
             "clicks": 1,
-            "impressions": 42,
-            "ctr": 0.023809523809523808,
-            "position": 9.928571428571429
+            "impressions": 43,
+            "ctr": 0.023255813953488372,
+            "position": 9.930232558139535
           },
           {
             "query": "dime como hacerlo",
@@ -238,9 +245,23 @@
           {
             "query": "eliminar muse",
             "clicks": 1,
-            "impressions": 53,
-            "ctr": 0.018867924528301886,
-            "position": 9.452830188679245
+            "impressions": 56,
+            "ctr": 0.017857142857142856,
+            "position": 9.660714285714286
+          },
+          {
+            "query": "emprendedor imbatible en muse de whatsapp",
+            "clicks": 1,
+            "impressions": 1,
+            "ctr": 1,
+            "position": 16
+          },
+          {
+            "query": "emprendedor imbatible muse whatsapp",
+            "clicks": 1,
+            "impressions": 11,
+            "ctr": 0.09090909090909091,
+            "position": 23.545454545454547
           },
           {
             "query": "es gratis ?",
@@ -266,9 +287,9 @@
           {
             "query": "ia para hacer presentaciones",
             "clicks": 1,
-            "impressions": 17,
-            "ctr": 0.058823529411764705,
-            "position": 44.11764705882353
+            "impressions": 19,
+            "ctr": 0.05263157894736842,
+            "position": 46.21052631578947
           },
           {
             "query": "kl tutors como quitarlo de mi whatsapp",
@@ -325,13 +346,6 @@
             "impressions": 3,
             "ctr": 0.3333333333333333,
             "position": 4.333333333333334
-          },
-          {
-            "query": "muse",
-            "clicks": 1,
-            "impressions": 5,
-            "ctr": 0.2,
-            "position": 11.4
           },
           {
             "query": "muse ai como quitar",
@@ -413,9 +427,9 @@
           {
             "query": "precios muse",
             "clicks": 1,
-            "impressions": 2,
-            "ctr": 0.5,
-            "position": 4
+            "impressions": 3,
+            "ctr": 0.3333333333333333,
+            "position": 3
           },
           {
             "query": "que es lm studio",
@@ -441,9 +455,9 @@
           {
             "query": "quitar muse de whatsapp",
             "clicks": 1,
-            "impressions": 16,
-            "ctr": 0.0625,
-            "position": 9.5625
+            "impressions": 17,
+            "ctr": 0.058823529411764705,
+            "position": 10.117647058823529
           },
           {
             "query": "quitar muse y meta ai de whatsapp",
@@ -486,6 +500,13 @@
             "impressions": 1,
             "ctr": 0,
             "position": 42
+          },
+          {
+            "query": "+lm",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 1
           },
           {
             "query": ".claude/skills",
@@ -1006,6 +1027,13 @@
             "position": 10
           },
           {
+            "query": "can you remove muse from whatsapp",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 11
+          },
+          {
             "query": "can you use claude skills for free",
             "clicks": 0,
             "impressions": 1,
@@ -1057,9 +1085,9 @@
           {
             "query": "chat.deepseek.com español",
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 2,
             "ctr": 0,
-            "position": 8
+            "position": 5.5
           },
           {
             "query": "chatdeepseek.com",
@@ -1141,9 +1169,9 @@
           {
             "query": "claude ai español gratis",
             "clicks": 0,
-            "impressions": 5,
+            "impressions": 9,
             "ctr": 0,
-            "position": 28.6
+            "position": 30.444444444444443
           },
           {
             "query": "claude ai español gratis para que sirve",
@@ -1193,6 +1221,13 @@
             "impressions": 2,
             "ctr": 0,
             "position": 36
+          },
+          {
+            "query": "claude apps",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 41
           },
           {
             "query": "claude box ai",
@@ -1277,6 +1312,13 @@
             "impressions": 1,
             "ctr": 0,
             "position": 58
+          },
+          {
+            "query": "claude design",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 50.5
           },
           {
             "query": "claude desin",
@@ -1433,6 +1475,13 @@
             "position": 90
           },
           {
+            "query": "claude free web",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 52
+          },
+          {
             "query": "claude gartis",
             "clicks": 0,
             "impressions": 1,
@@ -1442,9 +1491,9 @@
           {
             "query": "claude gratis",
             "clicks": 0,
-            "impressions": 22,
+            "impressions": 24,
             "ctr": 0,
-            "position": 44.59090909090909
+            "position": 45.166666666666664
           },
           {
             "query": "claude gratis en español",
@@ -1795,6 +1844,13 @@
             "impressions": 1,
             "ctr": 0,
             "position": 11
+          },
+          {
+            "query": "cloude design",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 49
           },
           {
             "query": "cloude en español",
@@ -2357,6 +2413,20 @@
             "position": 11
           },
           {
+            "query": "como desactivar gemini",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 31
+          },
+          {
+            "query": "como desactivar gemini en samsung",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 27
+          },
+          {
             "query": "como desactivar ia",
             "clicks": 0,
             "impressions": 10,
@@ -2646,9 +2716,9 @@
           {
             "query": "como desactivar muse de meta",
             "clicks": 0,
-            "impressions": 27,
+            "impressions": 28,
             "ctr": 0,
-            "position": 9.37037037037037
+            "position": 9.357142857142858
           },
           {
             "query": "como desactivar muse de whatsapp",
@@ -3146,6 +3216,13 @@
             "impressions": 1,
             "ctr": 0,
             "position": 11
+          },
+          {
+            "query": "como eliminar gemini de android",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 30
           },
           {
             "query": "como eliminar ia",
@@ -4333,9 +4410,9 @@
           {
             "query": "como quitar muse de mi whatsapp",
             "clicks": 0,
-            "impressions": 186,
+            "impressions": 187,
             "ctr": 0,
-            "position": 10.53763440860215
+            "position": 10.540106951871659
           },
           {
             "query": "como quitar muse de mi whatsapp android",
@@ -4361,9 +4438,9 @@
           {
             "query": "como quitar muse de whatsapp",
             "clicks": 0,
-            "impressions": 11,
+            "impressions": 12,
             "ctr": 0,
-            "position": 11.545454545454545
+            "position": 11.416666666666666
           },
           {
             "query": "como quitar muse de whatsapp iphone",
@@ -5082,9 +5159,9 @@
           {
             "query": "constructor de prompts",
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "position": 8.666666666666668
+            "position": 8.375
           },
           {
             "query": "copilot vs gemini para empresas",
@@ -5229,9 +5306,9 @@
           {
             "query": "crear diapositivas con ia",
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 5,
             "ctr": 0,
-            "position": 10
+            "position": 11
           },
           {
             "query": "crear excel con ia",
@@ -5257,9 +5334,9 @@
           {
             "query": "crear prompt",
             "clicks": 0,
-            "impressions": 11,
+            "impressions": 12,
             "ctr": 0,
-            "position": 16.18181818181818
+            "position": 19.583333333333332
           },
           {
             "query": "crear prompt para claude",
@@ -5292,9 +5369,9 @@
           {
             "query": "crear un prompt",
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 3,
             "ctr": 0,
-            "position": 9.5
+            "position": 19.666666666666668
           },
           {
             "query": "crear una app con claude",
@@ -5381,6 +5458,13 @@
             "position": 1
           },
           {
+            "query": "cual?",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
             "query": "cuanto cuesta",
             "clicks": 0,
             "impressions": 1,
@@ -5411,9 +5495,9 @@
           {
             "query": "cuanto cuesta museo de meta",
             "clicks": 0,
-            "impressions": 15,
+            "impressions": 16,
             "ctr": 0,
-            "position": 7.8
+            "position": 7.9375
           },
           {
             "query": "cuanto cuesta n8n",
@@ -5547,6 +5631,13 @@
             "impressions": 1,
             "ctr": 0,
             "position": 2
+          },
+          {
+            "query": "cómo desactivar gemini",
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 35.5
           },
           {
             "query": "cómo desactivar ia",
@@ -6424,6 +6515,13 @@
             "position": 14
           },
           {
+            "query": "cómo quitar muse en mi whatsapp",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          },
+          {
             "query": "cómo quitar muse en whatsapp",
             "clicks": 0,
             "impressions": 4,
@@ -6599,6 +6697,13 @@
             "position": 9.866666666666667
           },
           {
+            "query": "deep seek español",
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 30
+          },
+          {
             "query": "deepseek",
             "clicks": 0,
             "impressions": 1,
@@ -6636,9 +6741,9 @@
           {
             "query": "deepseek en español",
             "clicks": 0,
-            "impressions": 10,
+            "impressions": 11,
             "ctr": 0,
-            "position": 22
+            "position": 22.90909090909091
           },
           {
             "query": "deepseek en español gratis para pc",
@@ -6664,16 +6769,16 @@
           {
             "query": "deepseek español",
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 21,
             "ctr": 0,
-            "position": 24.35
+            "position": 23.61904761904762
           },
           {
             "query": "deepseek español gratis",
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 5,
             "ctr": 0,
-            "position": 24
+            "position": 24.6
           },
           {
             "query": "deepseek español gratis sin registro",
@@ -6692,9 +6797,9 @@
           {
             "query": "deepseek español sin registro",
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 5,
             "ctr": 0,
-            "position": 9.75
+            "position": 9.6
           },
           {
             "query": "deepseek esta en español",
@@ -6933,120 +7038,15 @@
             "impressions": 3,
             "ctr": 0,
             "position": 14
-          },
-          {
-            "query": "desactivar mouse whatsapp",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 9
-          },
-          {
-            "query": "desactivar muse de meta",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 8
-          },
-          {
-            "query": "desactivar muse del whatsapp",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 24
-          },
-          {
-            "query": "desactivar muse en iphone",
-            "clicks": 0,
-            "impressions": 6,
-            "ctr": 0,
-            "position": 12
-          },
-          {
-            "query": "desactivar muse en whatsapp",
-            "clicks": 0,
-            "impressions": 15,
-            "ctr": 0,
-            "position": 9.8
-          },
-          {
-            "query": "desactivar muse en whatsapp android",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 7.5
-          },
-          {
-            "query": "desactivar muse en whatsapp iphone",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 9
-          },
-          {
-            "query": "desactivar muse whatsapp",
-            "clicks": 0,
-            "impressions": 60,
-            "ctr": 0,
-            "position": 12.033333333333333
-          },
-          {
-            "query": "desactivar muse whatsapp iphone",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 6
-          },
-          {
-            "query": "desactivar respuestas de ia en whatsapp",
-            "clicks": 0,
-            "impressions": 4,
-            "ctr": 0,
-            "position": 9.25
-          },
-          {
-            "query": "desativar muse",
-            "clicks": 0,
-            "impressions": 2,
-            "ctr": 0,
-            "position": 6.5
-          },
-          {
-            "query": "desativar muse ai",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 8
-          },
-          {
-            "query": "desativar muse ia",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 11
-          },
-          {
-            "query": "desativar muse whatsapp",
-            "clicks": 0,
-            "impressions": 3,
-            "ctr": 0,
-            "position": 6.666666666666667
-          },
-          {
-            "query": "descargado",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 3
           }
         ],
         "previous": [
           {
             "query": "decodifica",
             "clicks": 1,
-            "impressions": 309,
-            "ctr": 0.003236245954692557,
-            "position": 9.275080906148867
+            "impressions": 310,
+            "ctr": 0.0032258064516129032,
+            "position": 9.083870967741936
           },
           {
             "query": "novedades notebooklm",
@@ -7121,9 +7121,9 @@
           {
             "query": "constructor de prompts",
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 9,
             "ctr": 0,
-            "position": 9.25
+            "position": 9.444444444444445
           },
           {
             "query": "creadores de prompts",
@@ -7138,13 +7138,6 @@
             "impressions": 1,
             "ctr": 0,
             "position": 16
-          },
-          {
-            "query": "decodificadas",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 63
           },
           {
             "query": "decodificados",
@@ -7412,17 +7405,17 @@
           "query": "lm studio",
           "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
           "clicks": 14,
-          "impressions": 3420,
-          "ctr": 0.004093567251461989,
-          "position": 7.201461988304094
+          "impressions": 3424,
+          "ctr": 0.0040887850467289715,
+          "position": 7.212908878504673
         },
         {
           "query": "decodifica",
           "page": "https://decodifica.net/",
           "clicks": 4,
-          "impressions": 382,
-          "ctr": 0.010471204188481676,
-          "position": 5.552356020942408
+          "impressions": 384,
+          "ctr": 0.010416666666666666,
+          "position": 5.544270833333333
         },
         {
           "query": "ia offline para pc",
@@ -7436,9 +7429,9 @@
           "query": "ollama",
           "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
           "clicks": 4,
-          "impressions": 495,
-          "ctr": 0.00808080808080808,
-          "position": 13.305050505050506
+          "impressions": 497,
+          "ctr": 0.008048289738430584,
+          "position": 13.503018108651911
         },
         {
           "query": "deepseek en español sin registro",
@@ -7449,12 +7442,20 @@
           "position": 9.344827586206897
         },
         {
+          "query": "muse",
+          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6666666666666666,
+          "position": 15.333333333333334
+        },
+        {
           "query": "arena ai es gratis",
           "page": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/",
           "clicks": 1,
-          "impressions": 345,
-          "ctr": 0.002898550724637681,
-          "position": 6.973913043478261
+          "impressions": 352,
+          "ctr": 0.002840909090909091,
+          "position": 7.017045454545454
         },
         {
           "query": "block muse on whatsapp",
@@ -7564,9 +7565,9 @@
           "query": "cómo desactivar muse",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 1,
-          "impressions": 35,
-          "ctr": 0.02857142857142857,
-          "position": 10.2
+          "impressions": 36,
+          "ctr": 0.027777777777777776,
+          "position": 10.444444444444445
         },
         {
           "query": "cómo eliminar el muñequito que aparece en whatsapp",
@@ -7588,9 +7589,9 @@
           "query": "decodifica",
           "page": "https://decodifica.net/quienes-somos/",
           "clicks": 1,
-          "impressions": 176,
-          "ctr": 0.005681818181818182,
-          "position": 7.636363636363637
+          "impressions": 174,
+          "ctr": 0.005747126436781609,
+          "position": 7.614942528735632
         },
         {
           "query": "desactiva muse",
@@ -7604,9 +7605,9 @@
           "query": "desactivar muse",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 1,
-          "impressions": 78,
-          "ctr": 0.01282051282051282,
-          "position": 11.102564102564102
+          "impressions": 81,
+          "ctr": 0.012345679012345678,
+          "position": 11.308641975308642
         },
         {
           "query": "desactivar muse meta",
@@ -7628,9 +7629,9 @@
           "query": "desconectar muse",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 1,
-          "impressions": 42,
-          "ctr": 0.023809523809523808,
-          "position": 9.928571428571429
+          "impressions": 43,
+          "ctr": 0.023255813953488372,
+          "position": 9.930232558139535
         },
         {
           "query": "dime como hacerlo",
@@ -7644,9 +7645,25 @@
           "query": "eliminar muse",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 1,
-          "impressions": 53,
-          "ctr": 0.018867924528301886,
-          "position": 9.452830188679245
+          "impressions": 56,
+          "ctr": 0.017857142857142856,
+          "position": 9.660714285714286
+        },
+        {
+          "query": "emprendedor imbatible en muse de whatsapp",
+          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 16
+        },
+        {
+          "query": "emprendedor imbatible muse whatsapp",
+          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+          "clicks": 1,
+          "impressions": 11,
+          "ctr": 0.09090909090909091,
+          "position": 23.545454545454547
         },
         {
           "query": "es gratis ?",
@@ -7676,9 +7693,9 @@
           "query": "ia para hacer presentaciones",
           "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
           "clicks": 1,
-          "impressions": 17,
-          "ctr": 0.058823529411764705,
-          "position": 44.11764705882353
+          "impressions": 19,
+          "ctr": 0.05263157894736842,
+          "position": 46.21052631578947
         },
         {
           "query": "kl tutors como quitarlo de mi whatsapp",
@@ -7743,14 +7760,6 @@
           "impressions": 3,
           "ctr": 0.3333333333333333,
           "position": 4.333333333333334
-        },
-        {
-          "query": "muse",
-          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
-          "clicks": 1,
-          "impressions": 1,
-          "ctr": 1,
-          "position": 18
         },
         {
           "query": "muse ai como quitar",
@@ -7844,9 +7853,9 @@
           "query": "precios muse",
           "page": "https://decodifica.net/blog/muse-meta-que-es/",
           "clicks": 1,
-          "impressions": 2,
-          "ctr": 0.5,
-          "position": 4
+          "impressions": 3,
+          "ctr": 0.3333333333333333,
+          "position": 3
         },
         {
           "query": "que es lm studio",
@@ -7876,9 +7885,9 @@
           "query": "quitar muse de whatsapp",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 1,
-          "impressions": 16,
-          "ctr": 0.0625,
-          "position": 9.5625
+          "impressions": 17,
+          "ctr": 0.058823529411764705,
+          "position": 10.117647058823529
         },
         {
           "query": "quitar muse y meta ai de whatsapp",
@@ -7927,6 +7936,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 42
+        },
+        {
+          "query": "+lm",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
         },
         {
           "query": ".claude/skills",
@@ -8537,6 +8554,14 @@
           "position": 10
         },
         {
+          "query": "can you remove muse from whatsapp",
+          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
           "query": "can you use claude skills for free",
           "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
           "clicks": 0,
@@ -8596,9 +8621,9 @@
           "query": "chat.deepseek.com español",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 8
+          "position": 5.5
         },
         {
           "query": "chatdeepseek.com",
@@ -8692,9 +8717,9 @@
           "query": "claude ai español gratis",
           "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 9,
           "ctr": 0,
-          "position": 28.6
+          "position": 30.444444444444443
         },
         {
           "query": "claude ai español gratis para que sirve",
@@ -8751,6 +8776,14 @@
           "impressions": 2,
           "ctr": 0,
           "position": 36
+        },
+        {
+          "query": "claude apps",
+          "page": "https://decodifica.net/blog/claude-instalar-artefacto-como-app/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 41
         },
         {
           "query": "claude box ai",
@@ -8847,6 +8880,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 58
+        },
+        {
+          "query": "claude design",
+          "page": "https://decodifica.net/blog/claude-design-que-es/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 50.5
         },
         {
           "query": "claude desin",
@@ -9025,6 +9066,14 @@
           "position": 90
         },
         {
+          "query": "claude free web",
+          "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 52
+        },
+        {
           "query": "claude gartis",
           "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
           "clicks": 0,
@@ -9036,9 +9085,9 @@
           "query": "claude gratis",
           "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
           "clicks": 0,
-          "impressions": 22,
+          "impressions": 24,
           "ctr": 0,
-          "position": 44.59090909090909
+          "position": 45.166666666666664
         },
         {
           "query": "claude gratis en español",
@@ -9447,6 +9496,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 11
+        },
+        {
+          "query": "cloude design",
+          "page": "https://decodifica.net/blog/claude-design-que-es/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 49
         },
         {
           "query": "cloude en español",
@@ -10097,6 +10154,22 @@
           "position": 11
         },
         {
+          "query": "como desactivar gemini",
+          "page": "https://decodifica.net/blog/quitar-gemini-movil/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 31
+        },
+        {
+          "query": "como desactivar gemini en samsung",
+          "page": "https://decodifica.net/blog/quitar-gemini-movil/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 27
+        },
+        {
           "query": "como desactivar ia",
           "page": "https://decodifica.net/blog/como-quitar-la-ia/",
           "clicks": 0,
@@ -10436,9 +10509,9 @@
           "query": "como desactivar muse de meta",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 28,
           "ctr": 0,
-          "position": 9.37037037037037
+          "position": 9.357142857142858
         },
         {
           "query": "como desactivar muse de whatsapp",
@@ -11023,6 +11096,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 11
+        },
+        {
+          "query": "como eliminar gemini de android",
+          "page": "https://decodifica.net/blog/quitar-gemini-movil/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 30
         },
         {
           "query": "como eliminar ia",
@@ -12436,9 +12517,9 @@
           "query": "como quitar muse de mi whatsapp",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 0,
-          "impressions": 186,
+          "impressions": 187,
           "ctr": 0,
-          "position": 10.53763440860215
+          "position": 10.540106951871659
         },
         {
           "query": "como quitar muse de mi whatsapp android",
@@ -12476,9 +12557,9 @@
           "query": "como quitar muse de whatsapp",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 11,
           "ctr": 0,
-          "position": 11.9
+          "position": 11.727272727272727
         },
         {
           "query": "como quitar muse de whatsapp iphone",
@@ -13332,9 +13413,9 @@
           "query": "constructor de prompts",
           "page": "https://decodifica.net/herramientas/generador-prompts/",
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 8,
           "ctr": 0,
-          "position": 8.666666666666668
+          "position": 8.375
         },
         {
           "query": "copilot vs gemini para empresas",
@@ -13500,9 +13581,9 @@
           "query": "crear diapositivas con ia",
           "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 5,
           "ctr": 0,
-          "position": 10
+          "position": 11
         },
         {
           "query": "crear excel con ia",
@@ -13532,9 +13613,9 @@
           "query": "crear prompt",
           "page": "https://decodifica.net/herramientas/generador-prompts/",
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 12,
           "ctr": 0,
-          "position": 16.18181818181818
+          "position": 19.583333333333332
         },
         {
           "query": "crear prompt para claude",
@@ -13572,9 +13653,9 @@
           "query": "crear un prompt",
           "page": "https://decodifica.net/herramientas/generador-prompts/",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 9.5
+          "position": 19.666666666666668
         },
         {
           "query": "crear una app con claude",
@@ -13673,6 +13754,14 @@
           "position": 1
         },
         {
+          "query": "cual?",
+          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
           "query": "cuanto cuesta",
           "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
           "clicks": 0,
@@ -13708,9 +13797,9 @@
           "query": "cuanto cuesta museo de meta",
           "page": "https://decodifica.net/blog/muse-meta-que-es/",
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 16,
           "ctr": 0,
-          "position": 7.8
+          "position": 7.9375
         },
         {
           "query": "cuanto cuesta n8n",
@@ -13871,6 +13960,14 @@
           "impressions": 1,
           "ctr": 0,
           "position": 2
+        },
+        {
+          "query": "cómo desactivar gemini",
+          "page": "https://decodifica.net/blog/quitar-gemini-movil/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 35.5
         },
         {
           "query": "cómo desactivar ia",
@@ -14873,6 +14970,14 @@
           "position": 14
         },
         {
+          "query": "cómo quitar muse en mi whatsapp",
+          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
           "query": "cómo quitar muse en whatsapp",
           "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
           "clicks": 0,
@@ -15116,9 +15221,9 @@
           "query": "decodifica",
           "page": "https://decodifica.net/sobre/",
           "clicks": 0,
-          "impressions": 278,
+          "impressions": 277,
           "ctr": 0,
-          "position": 8.33093525179856
+          "position": 8.328519855595669
         },
         {
           "query": "decodificamos",
@@ -15169,6 +15274,14 @@
           "position": 9.866666666666667
         },
         {
+          "query": "deep seek español",
+          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 30
+        },
+        {
           "query": "deepseek",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
@@ -15212,9 +15325,9 @@
           "query": "deepseek en español",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 11,
           "ctr": 0,
-          "position": 22
+          "position": 22.90909090909091
         },
         {
           "query": "deepseek en español gratis para pc",
@@ -15244,17 +15357,17 @@
           "query": "deepseek español",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 21,
           "ctr": 0,
-          "position": 24.35
+          "position": 23.61904761904762
         },
         {
           "query": "deepseek español gratis",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 5,
           "ctr": 0,
-          "position": 24
+          "position": 24.6
         },
         {
           "query": "deepseek español gratis sin registro",
@@ -15276,280 +15389,160 @@
           "query": "deepseek español sin registro",
           "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 5,
           "ctr": 0,
-          "position": 9.75
+          "position": 9.6
         },
         {
-          "query": "deepseek esta en español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
+          "query": "deepseek español sin registro",
+          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/#como-instalar-la-app-oficial-de-deepseek-sin-caer-en-copias",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 8
-        },
-        {
-          "query": "deepseek gratis",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 48
-        },
-        {
-          "query": "deepseek gratis en español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 28
-        },
-        {
-          "query": "deepseek gratis en español sin registro",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 13.5
-        },
-        {
-          "query": "deepseek gratis español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 24
-        },
-        {
-          "query": "deepseek in spanish",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 27.5
-        },
-        {
-          "query": "deepseek lm studio",
-          "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 1
-        },
-        {
-          "query": "deepseek sin registro en español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 16,
-          "ctr": 0,
-          "position": 9.75
-        },
-        {
-          "query": "deepseek web español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 12,
-          "ctr": 0,
-          "position": 9.166666666666666
-        },
-        {
-          "query": "deepseek,",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 10
-        },
-        {
-          "query": "deepseek.com",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 62
-        },
-        {
-          "query": "deepseek.com español",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 6,
-          "ctr": 0,
-          "position": 9.666666666666666
-        },
-        {
-          "query": "deepseekweb",
-          "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 7
-        },
-        {
-          "query": "delete muse from whatsapp",
-          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 9.5
-        },
-        {
-          "query": "dentro del whatsapp",
-          "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 1
-        },
-        {
-          "query": "desactivar a",
-          "page": "https://decodifica.net/blog/como-quitar-la-ia/",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 8.5
+          "position": 9
         }
       ],
       "pages": {
         "current": [
           {
             "page": "https://decodifica.net/blog/quitar-muse-whatsapp/",
-            "clicks": 98,
-            "impressions": 10912,
-            "ctr": 0.008980938416422288,
-            "position": 8.671279325513197
+            "clicks": 102,
+            "impressions": 10998,
+            "ctr": 0.009274413529732678,
+            "position": 8.690216402982362
           },
           {
             "page": "https://decodifica.net/blog/lm-studio-que-es-como-usar/",
-            "clicks": 46,
-            "impressions": 7536,
-            "ctr": 0.006104033970276009,
-            "position": 7.332802547770701
+            "clicks": 47,
+            "impressions": 7629,
+            "ctr": 0.006160702582251934,
+            "position": 7.289946257700878
           },
           {
             "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
             "clicks": 32,
-            "impressions": 3324,
-            "ctr": 0.009626955475330927,
-            "position": 11.085138387484958
+            "impressions": 3322,
+            "ctr": 0.00963275135460566,
+            "position": 11.09301625526791
           },
           {
             "page": "https://decodifica.net/blog/ia-local-sin-internet/",
             "clicks": 31,
-            "impressions": 2055,
-            "ctr": 0.01508515815085158,
-            "position": 9.170316301703163
+            "impressions": 2061,
+            "ctr": 0.015041242115477924,
+            "position": 9.170305676855895
           },
           {
             "page": "https://decodifica.net/blog/gemini-android-auto/",
             "clicks": 24,
-            "impressions": 1264,
-            "ctr": 0.0189873417721519,
-            "position": 6.3275316455696204
+            "impressions": 1270,
+            "ctr": 0.01889763779527559,
+            "position": 6.340157480314961
           },
           {
             "page": "https://decodifica.net/herramientas/generador-prompts/",
             "clicks": 13,
-            "impressions": 625,
-            "ctr": 0.0208,
-            "position": 18.36
+            "impressions": 633,
+            "ctr": 0.020537124802527645,
+            "position": 18.830963665086887
           },
           {
             "page": "https://decodifica.net/blog/prompts-para-claude/",
-            "clicks": 11,
-            "impressions": 1762,
-            "ctr": 0.006242905788876277,
-            "position": 7.85527809307605
+            "clicks": 12,
+            "impressions": 1772,
+            "ctr": 0.006772009029345372,
+            "position": 7.8876975169300225
           },
           {
             "page": "https://decodifica.net/",
             "clicks": 8,
-            "impressions": 621,
-            "ctr": 0.01288244766505636,
-            "position": 7.156199677938808
+            "impressions": 624,
+            "ctr": 0.01282051282051282,
+            "position": 7.139423076923077
           },
           {
             "page": "https://decodifica.net/blog/como-quitar-la-ia/",
             "clicks": 8,
-            "impressions": 3131,
-            "ctr": 0.0025550942190993293,
-            "position": 8.847971893963589
+            "impressions": 3135,
+            "ctr": 0.002551834130781499,
+            "position": 8.868899521531102
           },
           {
             "page": "https://decodifica.net/blog/n8n-que-es-gratis/",
             "clicks": 7,
-            "impressions": 1550,
-            "ctr": 0.004516129032258065,
-            "position": 15.86516129032258
+            "impressions": 1554,
+            "ctr": 0.0045045045045045045,
+            "position": 15.920849420849422
           },
           {
             "page": "https://decodifica.net/herramientas/ia-local-mi-ordenador/",
             "clicks": 7,
-            "impressions": 288,
-            "ctr": 0.024305555555555556,
-            "position": 8.76388888888889
+            "impressions": 294,
+            "ctr": 0.023809523809523808,
+            "position": 9.105442176870747
           },
           {
             "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
             "clicks": 6,
-            "impressions": 665,
-            "ctr": 0.009022556390977444,
-            "position": 9.613533834586466
+            "impressions": 675,
+            "ctr": 0.008888888888888889,
+            "position": 9.677037037037037
           },
           {
             "page": "https://decodifica.net/blog/ollama-que-es-como-usar/",
             "clicks": 6,
-            "impressions": 2028,
-            "ctr": 0.0029585798816568047,
-            "position": 11.154339250493097
+            "impressions": 2033,
+            "ctr": 0.002951303492375799,
+            "position": 11.22183964584358
           },
           {
             "page": "https://decodifica.net/herramientas/qwen-code/",
             "clicks": 5,
-            "impressions": 204,
-            "ctr": 0.024509803921568627,
-            "position": 6.509803921568627
+            "impressions": 209,
+            "ctr": 0.023923444976076555,
+            "position": 6.478468899521531
           },
           {
             "page": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
             "clicks": 4,
-            "impressions": 733,
-            "ctr": 0.005457025920873124,
-            "position": 8.190995907230558
+            "impressions": 734,
+            "ctr": 0.005449591280653951,
+            "position": 8.19482288828338
           },
           {
             "page": "https://decodifica.net/blog/claude-ia-que-es-gratis/",
             "clicks": 4,
-            "impressions": 970,
-            "ctr": 0.004123711340206186,
-            "position": 12.02061855670103
+            "impressions": 980,
+            "ctr": 0.004081632653061225,
+            "position": 12.239795918367347
           },
           {
             "page": "https://decodifica.net/blog/muse-meta-que-es/",
             "clicks": 4,
-            "impressions": 950,
-            "ctr": 0.004210526315789474,
-            "position": 8.46842105263158
+            "impressions": 965,
+            "ctr": 0.004145077720207254,
+            "position": 8.43419689119171
           },
           {
             "page": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/",
             "clicks": 3,
-            "impressions": 874,
-            "ctr": 0.003432494279176201,
-            "position": 6.494279176201373
+            "impressions": 882,
+            "ctr": 0.003401360544217687,
+            "position": 6.5147392290249435
           },
           {
             "page": "https://decodifica.net/blog/ia-mejora-excel/",
             "clicks": 3,
-            "impressions": 883,
-            "ctr": 0.0033975084937712344,
-            "position": 8.9841449603624
+            "impressions": 881,
+            "ctr": 0.00340522133938706,
+            "position": 8.993189557321227
           },
           {
             "page": "https://decodifica.net/blog/ia-organiza-pendientes/",
             "clicks": 3,
-            "impressions": 421,
-            "ctr": 0.007125890736342043,
-            "position": 9.054631828978623
+            "impressions": 422,
+            "ctr": 0.0071090047393364926,
+            "position": 9.063981042654028
           },
           {
             "page": "https://decodifica.net/lead-magnets/claude-skills-desde-cero.pdf",
@@ -15568,23 +15561,23 @@
           {
             "page": "https://decodifica.net/blog/alternativas-fable-5/",
             "clicks": 2,
-            "impressions": 103,
-            "ctr": 0.019417475728155338,
-            "position": 7.252427184466019
+            "impressions": 104,
+            "ctr": 0.019230769230769232,
+            "position": 7.1923076923076925
           },
           {
             "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
             "clicks": 2,
-            "impressions": 334,
-            "ctr": 0.005988023952095809,
-            "position": 17.2125748502994
+            "impressions": 350,
+            "ctr": 0.005714285714285714,
+            "position": 18.55142857142857
           },
           {
             "page": "https://decodifica.net/blog/ollama-o-lm-studio/",
             "clicks": 2,
-            "impressions": 191,
-            "ctr": 0.010471204188481676,
-            "position": 10.534031413612565
+            "impressions": 194,
+            "ctr": 0.010309278350515464,
+            "position": 10.469072164948454
           },
           {
             "page": "https://decodifica.net/blog/2026-07-16-prompts-secretos-web/",
@@ -15603,9 +15596,9 @@
           {
             "page": "https://decodifica.net/blog/alternativas-gratis-chatgpt-2026/",
             "clicks": 1,
-            "impressions": 134,
-            "ctr": 0.007462686567164179,
-            "position": 9.074626865671641
+            "impressions": 139,
+            "ctr": 0.007194244604316547,
+            "position": 9.086330935251798
           },
           {
             "page": "https://decodifica.net/blog/ia-resumir-reuniones-tareas-revisables/",
@@ -15631,16 +15624,16 @@
           {
             "page": "https://decodifica.net/herramientas/granola/",
             "clicks": 1,
-            "impressions": 36,
-            "ctr": 0.027777777777777776,
-            "position": 7.555555555555555
+            "impressions": 37,
+            "ctr": 0.02702702702702703,
+            "position": 7.378378378378378
           },
           {
             "page": "https://decodifica.net/herramientas/notebooklm-vs-perplexity/",
             "clicks": 1,
             "impressions": 94,
             "ctr": 0.010638297872340425,
-            "position": 5.659574468085107
+            "position": 5.670212765957447
           },
           {
             "page": "https://decodifica.net/herramientas/notebooklm/",
@@ -15652,9 +15645,9 @@
           {
             "page": "https://decodifica.net/quienes-somos/",
             "clicks": 1,
-            "impressions": 212,
-            "ctr": 0.0047169811320754715,
-            "position": 7.528301886792453
+            "impressions": 208,
+            "ctr": 0.004807692307692308,
+            "position": 7.524038461538462
           },
           {
             "page": "http://decodifica.net/",
@@ -15715,9 +15708,9 @@
           {
             "page": "https://decodifica.net/blog/chatgpt-work-archivos-a-entregables/",
             "clicks": 0,
-            "impressions": 46,
+            "impressions": 44,
             "ctr": 0,
-            "position": 6.804347826086956
+            "position": 6.840909090909091
           },
           {
             "page": "https://decodifica.net/blog/claude-cowork-que-es/",
@@ -15729,23 +15722,23 @@
           {
             "page": "https://decodifica.net/blog/claude-design-que-es/",
             "clicks": 0,
-            "impressions": 6,
+            "impressions": 9,
             "ctr": 0,
-            "position": 43.333333333333336
+            "position": 45.55555555555556
           },
           {
             "page": "https://decodifica.net/blog/claude-emails-sonar-humanos/",
             "clicks": 0,
-            "impressions": 181,
+            "impressions": 183,
             "ctr": 0,
-            "position": 7.397790055248619
+            "position": 7.524590163934426
           },
           {
             "page": "https://decodifica.net/blog/claude-instalar-artefacto-como-app/",
             "clicks": 0,
-            "impressions": 125,
+            "impressions": 127,
             "ctr": 0,
-            "position": 15.024
+            "position": 15.204724409448819
           },
           {
             "page": "https://decodifica.net/blog/claude-o-gemini/",
@@ -15806,23 +15799,23 @@
           {
             "page": "https://decodifica.net/blog/como-elegir-herramienta-ia/",
             "clicks": 0,
-            "impressions": 43,
+            "impressions": 44,
             "ctr": 0,
-            "position": 18.837209302325583
+            "position": 19.09090909090909
           },
           {
             "page": "https://decodifica.net/blog/crear-agente-voz-ia-sin-programar/",
             "clicks": 0,
-            "impressions": 4,
+            "impressions": 3,
             "ctr": 0,
-            "position": 8.75
+            "position": 8.333333333333332
           },
           {
             "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/#como-instalar-la-app-oficial-de-deepseek-sin-caer-en-copias",
             "clicks": 0,
-            "impressions": 2,
+            "impressions": 3,
             "ctr": 0,
-            "position": 9.5
+            "position": 9.333333333333334
           },
           {
             "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/#deepseek-web-app-y-modelo-actual",
@@ -15834,9 +15827,9 @@
           {
             "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/#se-puede-usar-deepseek-sin-registro",
             "clicks": 0,
-            "impressions": 1,
+            "impressions": 2,
             "ctr": 0,
-            "position": 8
+            "position": 8.5
           },
           {
             "page": "https://decodifica.net/blog/gemini-android-auto/#android-auto-no-es-lo-mismo-que-google-integrado",
@@ -15890,9 +15883,9 @@
           {
             "page": "https://decodifica.net/blog/ia-gratis-silicon-valley/",
             "clicks": 0,
-            "impressions": 9,
+            "impressions": 8,
             "ctr": 0,
-            "position": 8
+            "position": 7.625
           },
           {
             "page": "https://decodifica.net/blog/ia-local-sin-internet/#como-empezar-paso-a-paso",
@@ -16009,16 +16002,16 @@
           {
             "page": "https://decodifica.net/blog/odysseus-pewdiepie-ia-gratis/",
             "clicks": 0,
-            "impressions": 208,
+            "impressions": 223,
             "ctr": 0,
-            "position": 14.471153846153847
+            "position": 14.89237668161435
           },
           {
             "page": "https://decodifica.net/blog/ordenador-para-ia-local/",
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 30,
             "ctr": 0,
-            "position": 12.55
+            "position": 14.2
           },
           {
             "page": "https://decodifica.net/blog/prompts-chinos-abiertos/",
@@ -16030,30 +16023,30 @@
           {
             "page": "https://decodifica.net/blog/quitar-gemini-movil/",
             "clicks": 0,
-            "impressions": 158,
+            "impressions": 208,
             "ctr": 0,
-            "position": 8.841772151898734
+            "position": 9.538461538461538
           },
           {
             "page": "https://decodifica.net/blog/qwen-4-en-tu-ordenador/",
             "clicks": 0,
-            "impressions": 8,
+            "impressions": 10,
             "ctr": 0,
-            "position": 10.125
+            "position": 11.6
           },
           {
             "page": "https://decodifica.net/blog/qwen-code-agent-terminal/",
             "clicks": 0,
-            "impressions": 55,
+            "impressions": 57,
             "ctr": 0,
-            "position": 15
+            "position": 14.736842105263158
           },
           {
             "page": "https://decodifica.net/blog/tiktok-entrenar-ia-videos/",
             "clicks": 0,
-            "impressions": 148,
+            "impressions": 184,
             "ctr": 0,
-            "position": 6.506756756756757
+            "position": 6.5271739130434785
           },
           {
             "page": "https://decodifica.net/blog/transcribir-audio-sin-internet/",
@@ -16079,9 +16072,9 @@
           {
             "page": "https://decodifica.net/decodifica/",
             "clicks": 0,
-            "impressions": 30,
+            "impressions": 29,
             "ctr": 0,
-            "position": 6.833333333333333
+            "position": 6.793103448275862
           },
           {
             "page": "https://decodifica.net/empieza/",
@@ -16233,9 +16226,9 @@
           {
             "page": "https://decodifica.net/herramientas/gamma-vs-canva-ai/",
             "clicks": 0,
-            "impressions": 138,
+            "impressions": 140,
             "ctr": 0,
-            "position": 6.934782608695652
+            "position": 6.985714285714286
           },
           {
             "page": "https://decodifica.net/herramientas/gamma/",
@@ -16254,9 +16247,9 @@
           {
             "page": "https://decodifica.net/herramientas/glm/",
             "clicks": 0,
-            "impressions": 37,
+            "impressions": 36,
             "ctr": 0,
-            "position": 6.378378378378378
+            "position": 6.472222222222222
           },
           {
             "page": "https://decodifica.net/herramientas/hermes-agent/",
@@ -16275,9 +16268,9 @@
           {
             "page": "https://decodifica.net/herramientas/kimi/",
             "clicks": 0,
-            "impressions": 60,
+            "impressions": 62,
             "ctr": 0,
-            "position": 8.1
+            "position": 8.17741935483871
           },
           {
             "page": "https://decodifica.net/herramientas/manus/",
@@ -16408,9 +16401,9 @@
           {
             "page": "https://decodifica.net/recursos/",
             "clicks": 0,
-            "impressions": 18,
+            "impressions": 19,
             "ctr": 0,
-            "position": 6.944444444444445
+            "position": 6.842105263157895
           },
           {
             "page": "https://decodifica.net/recursos/mapa-herramientas-ia/",
@@ -16429,9 +16422,9 @@
           {
             "page": "https://decodifica.net/sobre/",
             "clicks": 0,
-            "impressions": 354,
+            "impressions": 353,
             "ctr": 0,
-            "position": 8.180790960451978
+            "position": 8.178470254957507
           },
           {
             "page": "https://decodifica.net/workflows/reunion-a-decisiones-y-tareas/",
@@ -16452,16 +16445,16 @@
           {
             "page": "https://decodifica.net/blog/claude-skills-1000-gratis/",
             "clicks": 4,
-            "impressions": 361,
-            "ctr": 0.0110803324099723,
-            "position": 8.072022160664819
+            "impressions": 368,
+            "ctr": 0.010869565217391304,
+            "position": 8.01086956521739
           },
           {
             "page": "https://decodifica.net/",
             "clicks": 2,
-            "impressions": 262,
-            "ctr": 0.007633587786259542,
-            "position": 8.064885496183205
+            "impressions": 259,
+            "ctr": 0.007722007722007722,
+            "position": 7.598455598455598
           },
           {
             "page": "https://decodifica.net/blog/ia-crea-presentaciones-completas/",
@@ -16508,9 +16501,9 @@
           {
             "page": "https://decodifica.net/herramientas/glm/",
             "clicks": 1,
-            "impressions": 13,
-            "ctr": 0.07692307692307693,
-            "position": 5.615384615384615
+            "impressions": 14,
+            "ctr": 0.07142857142857142,
+            "position": 5.428571428571429
           },
           {
             "page": "https://decodifica.net/aviso-legal/",
@@ -16592,16 +16585,16 @@
           {
             "page": "https://decodifica.net/blog/chatgpt-work-archivos-a-entregables/",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 56,
             "ctr": 0,
-            "position": 4.981481481481481
+            "position": 5.017857142857143
           },
           {
             "page": "https://decodifica.net/blog/crear-agente-voz-ia-sin-programar/",
             "clicks": 0,
-            "impressions": 28,
+            "impressions": 29,
             "ctr": 0,
-            "position": 6.571428571428571
+            "position": 6.689655172413793
           },
           {
             "page": "https://decodifica.net/blog/crear-app-web-ias-chinas-open-source/",
@@ -16613,9 +16606,9 @@
           {
             "page": "https://decodifica.net/blog/deepseek-app-oficial-espanol/",
             "clicks": 0,
-            "impressions": 71,
+            "impressions": 75,
             "ctr": 0,
-            "position": 10.154929577464788
+            "position": 10.04
           },
           {
             "page": "https://decodifica.net/blog/glm-52-kimi-coinbase/",
@@ -16634,23 +16627,23 @@
           {
             "page": "https://decodifica.net/blog/ia-gratis-silicon-valley/",
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 21,
             "ctr": 0,
-            "position": 5.6
+            "position": 5.857142857142857
           },
           {
             "page": "https://decodifica.net/blog/ia-mejora-excel/",
             "clicks": 0,
-            "impressions": 20,
+            "impressions": 22,
             "ctr": 0,
-            "position": 4.6
+            "position": 4.636363636363637
           },
           {
             "page": "https://decodifica.net/blog/ia-organiza-pendientes/",
             "clicks": 0,
-            "impressions": 95,
+            "impressions": 96,
             "ctr": 0,
-            "position": 6.71578947368421
+            "position": 6.71875
           },
           {
             "page": "https://decodifica.net/blog/notebooklm-guia-2026/",
@@ -16697,9 +16690,9 @@
           {
             "page": "https://decodifica.net/decodifica/",
             "clicks": 0,
-            "impressions": 3,
+            "impressions": 4,
             "ctr": 0,
-            "position": 3
+            "position": 4.25
           },
           {
             "page": "https://decodifica.net/empieza/",
@@ -16865,9 +16858,9 @@
           {
             "page": "https://decodifica.net/herramientas/gamma-vs-canva-ai/",
             "clicks": 0,
-            "impressions": 80,
+            "impressions": 81,
             "ctr": 0,
-            "position": 7.675
+            "position": 7.6419753086419755
           },
           {
             "page": "https://decodifica.net/herramientas/gamma/",
@@ -16886,9 +16879,9 @@
           {
             "page": "https://decodifica.net/herramientas/generador-prompts/",
             "clicks": 0,
-            "impressions": 54,
+            "impressions": 55,
             "ctr": 0,
-            "position": 5.425925925925926
+            "position": 5.527272727272727
           },
           {
             "page": "https://decodifica.net/herramientas/github-copilot/",
@@ -16921,9 +16914,9 @@
           {
             "page": "https://decodifica.net/herramientas/kimi/",
             "clicks": 0,
-            "impressions": 35,
+            "impressions": 37,
             "ctr": 0,
-            "position": 9.428571428571429
+            "position": 9.378378378378379
           },
           {
             "page": "https://decodifica.net/herramientas/manus/",
@@ -16949,9 +16942,9 @@
           {
             "page": "https://decodifica.net/herramientas/notebooklm-vs-perplexity/",
             "clicks": 0,
-            "impressions": 87,
+            "impressions": 88,
             "ctr": 0,
-            "position": 5.7701149425287355
+            "position": 5.75
           },
           {
             "page": "https://decodifica.net/herramientas/notebooklm/",
@@ -17033,9 +17026,9 @@
           {
             "page": "https://decodifica.net/herramientas/qwen-code/",
             "clicks": 0,
-            "impressions": 27,
+            "impressions": 28,
             "ctr": 0,
-            "position": 7.888888888888889
+            "position": 7.892857142857143
           },
           {
             "page": "https://decodifica.net/herramientas/reclaim/",
@@ -17082,9 +17075,9 @@
           {
             "page": "https://decodifica.net/quienes-somos/",
             "clicks": 0,
-            "impressions": 177,
+            "impressions": 181,
             "ctr": 0,
-            "position": 7.790960451977401
+            "position": 7.790055248618785
           },
           {
             "page": "https://decodifica.net/recursos/",
@@ -17110,9 +17103,9 @@
           {
             "page": "https://decodifica.net/sobre/",
             "clicks": 0,
-            "impressions": 110,
+            "impressions": 112,
             "ctr": 0,
-            "position": 7.963636363636364
+            "position": 7.973214285714286
           },
           {
             "page": "https://decodifica.net/workflows/investigar-con-fuentes/",
@@ -17147,68 +17140,68 @@
       "countries": [
         {
           "country": "esp",
-          "clicks": 160,
-          "impressions": 19014
+          "clicks": 164,
+          "impressions": 19257
         },
         {
           "country": "mex",
-          "clicks": 71,
-          "impressions": 7493
+          "clicks": 73,
+          "impressions": 7559
         },
         {
           "country": "cub",
           "clicks": 20,
-          "impressions": 441
+          "impressions": 443
         },
         {
           "country": "chl",
           "clicks": 12,
-          "impressions": 1999
+          "impressions": 2008
         },
         {
           "country": "arg",
           "clicks": 11,
-          "impressions": 2283
+          "impressions": 2299
         },
         {
           "country": "col",
           "clicks": 9,
-          "impressions": 2177
+          "impressions": 2185
         },
         {
           "country": "per",
           "clicks": 9,
-          "impressions": 2285
+          "impressions": 2300
         },
         {
           "country": "usa",
           "clicks": 9,
-          "impressions": 1285
+          "impressions": 1305
         },
         {
           "country": "ven",
           "clicks": 7,
-          "impressions": 1197
+          "impressions": 1207
         },
         {
           "country": "ecu",
           "clicks": 6,
-          "impressions": 1136
+          "impressions": 1142
         },
         {
           "country": "bol",
           "clicks": 5,
-          "impressions": 534
+          "impressions": 535
         },
         {
           "country": "dom",
           "clicks": 3,
-          "impressions": 585
+          "impressions": 586
         },
         {
           "country": "gtm",
           "clicks": 3,
-          "impressions": 352
+          "impressions": 353
         },
         {
           "country": "nld",
@@ -17223,17 +17216,17 @@
         {
           "country": "cri",
           "clicks": 2,
-          "impressions": 344
+          "impressions": 347
         },
         {
           "country": "fra",
           "clicks": 2,
-          "impressions": 94
+          "impressions": 96
         },
         {
           "country": "nic",
           "clicks": 2,
-          "impressions": 156
+          "impressions": 157
         },
         {
           "country": "bra",
@@ -17243,12 +17236,12 @@
         {
           "country": "gbr",
           "clicks": 1,
-          "impressions": 74
+          "impressions": 75
         },
         {
           "country": "hnd",
           "clicks": 1,
-          "impressions": 182
+          "impressions": 185
         },
         {
           "country": "nor",
@@ -17263,17 +17256,17 @@
         {
           "country": "pry",
           "clicks": 1,
-          "impressions": 285
+          "impressions": 284
         },
         {
           "country": "swe",
           "clicks": 1,
-          "impressions": 26
+          "impressions": 27
         },
         {
           "country": "ury",
           "clicks": 1,
-          "impressions": 386
+          "impressions": 388
         },
         {
           "country": "ago",
@@ -17413,7 +17406,7 @@
         {
           "country": "est",
           "clicks": 0,
-          "impressions": 1
+          "impressions": 3
         },
         {
           "country": "fin",
@@ -17448,7 +17441,7 @@
         {
           "country": "hrv",
           "clicks": 0,
-          "impressions": 8
+          "impressions": 7
         },
         {
           "country": "hun",
@@ -17463,7 +17456,7 @@
         {
           "country": "ind",
           "clicks": 0,
-          "impressions": 43
+          "impressions": 44
         },
         {
           "country": "irl",
@@ -17508,7 +17501,7 @@
         {
           "country": "kaz",
           "clicks": 0,
-          "impressions": 8
+          "impressions": 7
         },
         {
           "country": "ken",
@@ -17563,7 +17556,7 @@
         {
           "country": "mar",
           "clicks": 0,
-          "impressions": 26
+          "impressions": 27
         },
         {
           "country": "mda",
@@ -17581,11 +17574,6 @@
           "impressions": 1
         },
         {
-          "country": "mmr",
-          "clicks": 0,
-          "impressions": 1
-        },
-        {
           "country": "moz",
           "clicks": 0,
           "impressions": 1
@@ -17598,7 +17586,7 @@
         {
           "country": "mys",
           "clicks": 0,
-          "impressions": 14
+          "impressions": 13
         },
         {
           "country": "npl",
@@ -17623,7 +17611,7 @@
         {
           "country": "pan",
           "clicks": 0,
-          "impressions": 309
+          "impressions": 312
         },
         {
           "country": "phl",
@@ -17643,24 +17631,29 @@
         {
           "country": "pri",
           "clicks": 0,
-          "impressions": 91
+          "impressions": 92
+        },
+        {
+          "country": "pse",
+          "clicks": 0,
+          "impressions": 1
         }
       ],
       "devices": [
         {
           "device": "MOBILE",
-          "clicks": 179,
-          "impressions": 23053
+          "clicks": 184,
+          "impressions": 23294
         },
         {
           "device": "DESKTOP",
-          "clicks": 163,
-          "impressions": 21075
+          "clicks": 164,
+          "impressions": 21240
         },
         {
           "device": "TABLET",
           "clicks": 2,
-          "impressions": 407
+          "impressions": 420
         }
       ],
       "discover": {
@@ -17670,12 +17663,6 @@
         "pages": []
       },
       "daily": [
-        {
-          "date": "2026-09-26",
-          "clicks": 0,
-          "impressions": 32,
-          "position": 6.75
-        },
         {
           "date": "2026-09-27",
           "clicks": 0,
@@ -18209,6 +18196,12 @@
           "clicks": 3,
           "impressions": 551,
           "position": 11.029038112522686
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 6,
+          "impressions": 451,
+          "position": 13.099778270509978
         }
       ]
     }

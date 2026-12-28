@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "site": "sc-domain:decodifica.net",
   "sitemap": "https://decodifica.net/sitemap-0.xml",
   "sitemaps_en_search_console": [
     {
       "path": "https://decodifica.net/sitemap-index.xml",
-      "lastSubmitted": "2026-12-27T13:45:50.279Z",
-      "lastDownloaded": "2026-12-27T13:45:51.335Z",
+      "lastSubmitted": "2026-12-28T09:22:32.667Z",
+      "lastDownloaded": "2026-12-28T09:22:33.520Z",
       "isPending": false,
       "errors": "0",
       "warnings": "0",
@@ -104,7 +104,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-18T17:53:11Z",
+      "lastCrawlTime": "2026-12-28T01:41:49Z",
       "googleCanonical": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/",
       "userCanonical": "https://decodifica.net/blog/2026-07-26-arena-ai-modelos-gratis/"
     },
@@ -137,7 +137,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-17T03:56:41Z",
+      "lastCrawlTime": "2026-12-28T05:00:16Z",
       "googleCanonical": "https://decodifica.net/blog/alternativas-fable-5/",
       "userCanonical": "https://decodifica.net/blog/alternativas-fable-5/"
     },
@@ -170,7 +170,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-18T19:08:11Z",
+      "lastCrawlTime": "2026-12-28T00:26:49Z",
       "googleCanonical": "https://decodifica.net/blog/claude-code-sin-saber-programar/",
       "userCanonical": "https://decodifica.net/blog/claude-code-sin-saber-programar/"
     },
@@ -269,7 +269,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-23T00:24:20Z",
+      "lastCrawlTime": "2026-12-28T00:01:45Z",
       "googleCanonical": "https://decodifica.net/blog/como-quitar-la-ia/",
       "userCanonical": "https://decodifica.net/blog/como-quitar-la-ia/"
     },
@@ -324,7 +324,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-23T02:15:09Z",
+      "lastCrawlTime": "2026-12-27T20:53:25Z",
       "googleCanonical": "https://decodifica.net/blog/ia-local-sin-internet/",
       "userCanonical": "https://decodifica.net/blog/ia-local-sin-internet/"
     },
@@ -335,7 +335,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-12T08:31:13Z",
+      "lastCrawlTime": "2026-12-28T05:00:16Z",
       "googleCanonical": "https://decodifica.net/blog/ia-mejora-excel/",
       "userCanonical": "https://decodifica.net/blog/ia-mejora-excel/"
     },
@@ -533,7 +533,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-23T09:51:25Z",
+      "lastCrawlTime": "2026-12-28T01:04:19Z",
       "googleCanonical": "https://decodifica.net/contacto/",
       "userCanonical": "https://decodifica.net/contacto/"
     },
@@ -852,7 +852,7 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-12-12T13:13:18Z",
+      "lastCrawlTime": "2026-12-28T02:19:39Z",
       "googleCanonical": "https://decodifica.net/herramientas/preflight-datos/",
       "userCanonical": "https://decodifica.net/herramientas/preflight-datos/"
     },
