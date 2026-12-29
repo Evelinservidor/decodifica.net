@@ -42,7 +42,8 @@ export const relacionados: Record<string, readonly string[]> = {
 
   // Gemini en el coche, voz y otros chats
   'gemini-android-auto': ['2026-07-31-google-maps-gemini-paradas-ruta', 'quitar-gemini-movil', 'gpt-live-voz-chatgpt'],
-  '2026-07-31-google-maps-gemini-paradas-ruta': ['gemini-android-auto', 'gpt-live-voz-chatgpt', 'claude-o-gemini'],
+  'gemini-chatgpt-carplay': ['2026-07-31-google-maps-gemini-paradas-ruta', 'gpt-live-voz-chatgpt', 'claude-o-gemini'],
+  '2026-07-31-google-maps-gemini-paradas-ruta': ['gemini-android-auto', 'gemini-chatgpt-carplay', 'gpt-live-voz-chatgpt'],
   'gpt-live-voz-chatgpt': ['chatgpt-work-archivos-a-entregables', 'gemini-android-auto', 'transcribir-audio-sin-internet'],
   'chatgpt-work-archivos-a-entregables': ['ia-crea-presentaciones-completas', 'claude-cowork-que-es', 'gpt-live-voz-chatgpt'],
   '2026-07-26-arena-ai-modelos-gratis': ['claude-o-gemini', 'deepseek-app-oficial-espanol', 'como-elegir-herramienta-ia'],

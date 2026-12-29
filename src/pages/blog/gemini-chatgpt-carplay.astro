@@ -1,0 +1,212 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Articulo from '../../components/Articulo.astro';
+import FiguraArticulo from '../../components/FiguraArticulo.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import Caja from '../../components/Caja.astro';
+
+const title = "Gemini y ChatGPT en CarPlay: cómo usarlos en el coche";
+const description = "Cómo activar Gemini y ChatGPT en CarPlay, qué hace cada uno que no hace Siri, qué límites tienen gratis y en qué países está disponible.";
+const pubDate = "2026-12-29";
+const modifiedDate = "2026-12-29";
+const readingTime = "7 min";
+const tema = "chatbots";
+const tags = ["gemini carplay", "chatgpt carplay", "gemini en carplay", "chatgpt en carplay", "ia en carplay", "siri carplay"];
+const pillar = "apps-web";
+const pillarLabel = "Pilar 1: Apps web";
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage="/og/blog/gemini-chatgpt-carplay.jpg"
+  type="article"
+  pubDate={pubDate}
+  modifiedDate={modifiedDate}
+  section={pillarLabel}
+  keywords={tags}
+  citations={[
+    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
+    "https://help.openai.com/es-es/articles/20001153-using-chatgpt-in-carplay",
+    "https://help.openai.com/es-es/articles/20001274-chatgpt-voice",
+    "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+    "https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DiOS",
+    "https://support.google.com/gemini/answer/16275805?hl=es",
+    "https://support.google.com/gemini/answer/13594961?hl=es",
+    "https://support.google.com/gemini/answer/14579026?hl=es&co=GENIE.Platform%3DiOS",
+    "https://support.google.com/gemini/answer/16735982?hl=es",
+    "https://support.google.com/gemini/answer/17077455?hl=es",
+    "https://support.google.com/maps/answer/6041199?hl=es-419&co=GENIE.Platform%3DiOS",
+    "https://apps.apple.com/es/app/google-gemini/id6477489729",
+    "https://www.apple.com/mx/ios/feature-availability/",
+    "https://developer.apple.com/download/files/CarPlay-Developer-Guide.pdf",
+    "https://support.apple.com/es-es/108415",
+    "https://support.apple.com/es-es/guide/iphone/iphf33a514c9/ios",
+    "https://support.apple.com/es-es/guide/iphone/iph0aa8c80e6/ios",
+    "https://support.apple.com/es-es/guide/iphone/iph206c570e3/ios",
+    "https://support.apple.com/es-es/guide/iphone/iph5f6b2beb5/ios",
+    "https://support.apple.com/es-es/guide/iphone/ipha5936fe07/ios",
+    "https://support.apple.com/es-es/guide/iphone/iph0193a9d54/ios",
+    "https://www.apple.com/co/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/",
+    "https://support.apple.com/es-es/148218",
+    "https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/26/ios/26",
+    "https://support.apple.com/es-es/guide/iphone/iph3dd5f213/ios",
+    "https://support.microsoft.com/es-es/microsoft-365-copilot/voice-apple-carplay",
+    "https://support.claude.com/en/articles/11101966-using-voice-mode",
+    "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+    "https://www.infobae.com/tecno/2026/11/30/como-usar-gemini-en-carplay-para-hablar-con-la-ia-de-google-mientras-se-conduce/",
+    "https://www.applesfera.com/ios/chatgpt-gemini-claude-estaran-tambien-coche-carplay-yo-tengo-truco-para-no-necesitar-sus-apps",
+    "https://www.autofacil.es/gemini-en-carplay/",
+    "https://www.engadget.com/2292912/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay/",
+  ]}
+>
+  <Articulo slug="gemini-chatgpt-carplay">
+
+    <p><strong>En resumen:</strong> con un iPhone puedes hablar con Gemini y con ChatGPT desde la pantalla del coche, y ninguno pide un plan de pago. Apple admite estas apps desde iOS 26.4, y Gemini exige además haber usado Gemini Live en el móvil al menos una vez. Se abren tocando su icono y sirven para conversar: preguntar, repasar el día o ensayar una reunión. Para llamar, mandar un mensaje o poner la ruta, lo tuyo sigue siendo Siri.</p>
+
+    <p>Esta guía es para iPhone. Si tu móvil es Android, lo que necesitas es <a href="/blog/gemini-android-auto/">Gemini en Android Auto</a>, que funciona de otra manera. Los datos salen de las ayudas de Google, OpenAI y Apple, leídas el 29 de diciembre de 2026; cuando algo viene de un medio, lo decimos.</p>
+
+    <h2>Gemini, ChatGPT o Siri: a quién pedirle cada cosa</h2>
+    <div>
+      <table>
+        <thead>
+          <tr><th>En CarPlay</th><th>Gemini</th><th>ChatGPT</th><th>Siri</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cómo se abre</td><td>Tocando su icono</td><td>Tocando su icono; puede empezar ya escuchando</td><td>Con el botón de voz del volante o, en coches compatibles, con «Oye Siri»</td></tr>
+          <tr><td>Conversar y preguntar</td><td>Sí, con Gemini Live</td><td>Sí, con ChatGPT Voz</td><td>Preguntas y peticiones; la Siri nueva, también conversar</td></tr>
+          <tr><td>Seguir un chat del móvil</td><td>Sí, los recientes</td><td>Sí: recientes, fijados y proyectos</td><td>Sin confirmar; la Siri nueva guarda en el iPhone lo hablado en el coche</td></tr>
+          <tr><td>Correo y agenda</td><td>Google Calendar y, con cuenta personal, Gmail; tienes que conectarlos</td><td>No puede actuar en otras apps, como Mail</td><td>CarPlay enseña tu calendario; Siri usa apps como Recordatorios</td></tr>
+          <tr><td>Poner la ruta</td><td>Recomienda sitios; Google no dice que inicie la ruta</td><td>No: no ve mapas ni dónde estás</td><td>Sí</td></tr>
+          <tr><td>Llamar y mandar mensajes</td><td>Google no lo anuncia; en iPhone no envía SMS directamente</td><td>No</td><td>Sí</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Nuestra lectura: deja la ruta puesta antes de salir y usa Siri para el coche. Para conversar, abre Gemini si tu correo y tu agenda están en Google, y ChatGPT si ya tienes allí tus chats o proyectos. No hay una fuente oficial que diga cuál responde mejor.</p>
+    <p><strong>Mientras hablas con Gemini no ves el mapa.</strong> Su app ocupa toda la pantalla, según <a href="https://www.infobae.com/tecno/2026/11/30/como-usar-gemini-en-carplay-para-hablar-con-la-ia-de-google-mientras-se-conduce/" target="_blank" rel="noopener">Infobae</a>. Si necesitas ver por dónde ir, déjalo para otro momento.</p>
+    <p><strong>La Siri nueva</strong> (Siri AI) está en español, en versión beta, con iOS 27 y un iPhone compatible con Apple Intelligence. Apple no la ofrece en el iPhone en la Unión Europea, España incluida. Donde sí está, tiene su propia app en CarPlay y guarda las conversaciones del coche, según <a href="https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/" target="_blank" rel="noopener">9to5Mac</a>.</p>
+    <p><strong>ChatGPT no sabe por dónde vas.</strong> «Una gasolinera cerca» no le sirve: dile la ciudad o la carretera. En el móvil, su voz puede usar aplicaciones conectadas a tu cuenta; OpenAI no aclara si también en CarPlay.</p>
+
+    <FiguraArticulo src="/img/blog/gemini-chatgpt-carplay/gemini-pantalla-carplay.webp" alt="Gemini en la pantalla de un coche con CarPlay: la palabra «Listening» (escuchando) en el centro, los botones «End» y «Mute» arriba y los iconos de las apps a la izquierda" width={1200} height={662} caption="Así enseña Google la app en CarPlay: «End» termina la conversación y «Mute» te silencia. Imagen del blog de Google (captura del 29-12-2026)." />
+
+    <h2>Qué necesitas</h2>
+    <ul>
+      <li><strong>Un coche con CarPlay</strong> y un iPhone. Siri tiene que estar activada para usar CarPlay.</li>
+      <li><strong>iOS 26.4 o posterior.</strong> Lo pide OpenAI para ChatGPT, y es la versión en la que Apple abrió CarPlay a los asistentes de voz de otras empresas. Google no dice qué versión pide Gemini en el coche: cuenta con la misma. A iOS 26 llegan el iPhone 11 y posteriores, y el iPhone SE desde la 2.ª generación.</li>
+      <li><strong>Las apps al día:</strong> la última versión de Gemini o de ChatGPT.</li>
+      <li><strong>Conexión a internet</strong> en el móvil: las dos responden desde la nube.</li>
+    </ul>
+
+    <FiguraArticulo src="/img/blog/gemini-chatgpt-carplay/antes-de-arrancar.webp" alt="Esquema en cuatro pasos para preparar Gemini y ChatGPT en CarPlay: actualizar el iPhone y las apps, abrir la voz una vez en el móvil, colocar los iconos en Ajustes, General, CarPlay, y conectar el iPhone y tocar el icono" width={1200} height={786} caption="Los cuatro pasos, para hacerlos con el coche parado." />
+
+    <h2>Cómo activar Gemini en CarPlay</h2>
+    <ol>
+      <li>Actualiza la app Gemini en el iPhone.</li>
+      <li>Ábrela, toca <strong>Live</strong>, abajo, y habla un momento. Si te pide el micrófono, acéptalo. No te lo saltes: Google exige haber usado Live al menos una vez antes de abrirlo en el coche.</li>
+      <li>Conecta el iPhone al coche y toca el icono de Gemini en la pantalla.</li>
+      <li>Empieza una conversación nueva o sigue una reciente.</li>
+    </ol>
+    <p>Google propone pedirle qué tienes hoy en la agenda, que te resuma los correos sin leer o que haga de directivo escéptico mientras ensayas una presentación. Lo que habléis queda en el historial de la app, para leerlo al aparcar.</p>
+    <p><strong>El resumen diario no es para ti si vives fuera de Estados Unidos.</strong> Google lo enseña en el anuncio («daily brief»), pero su ayuda pide residir allí, tener 18 años y usarlo en inglés. Pregúntale directamente por tus citas o tus correos.</p>
+    <p><strong>Con Gmail, dos avisos.</strong> En Gemini Live no funciona con una cuenta de trabajo o de centro educativo. Y la ayuda en español todavía no lo nombra, aunque sí el anuncio y la ayuda en inglés: si no te lee el correo, puede ser que aún no te haya llegado.</p>
+
+    <h2>Cómo activar ChatGPT en CarPlay</h2>
+    <ol>
+      <li>Actualiza el iPhone y la app de ChatGPT.</li>
+      <li>Conecta el iPhone al coche y toca <strong>ChatGPT</strong> en la pantalla.</li>
+      <li>Toca <strong>Nuevo chat de voz</strong> y espera a que «Conectando» cambie a «Escuchando».</li>
+      <li>Habla. Para seguir algo empezado, elige un chat reciente o fijado, o entra en la pestaña <strong>Proyectos</strong>.</li>
+    </ol>
+    <p>Puedes ahorrarte un toque. Después de abrirlo una vez en CarPlay, ve en el iPhone a los ajustes de ChatGPT, entra en <strong>Voz</strong> y activa <strong>«Iniciar automáticamente en CarPlay»</strong>. Desde entonces se abre ya escuchando.</p>
+
+    <h2>¿Se pueden abrir sin tocar la pantalla?</h2>
+    <p>Ni Google ni OpenAI explican en estas páginas una frase para llamarlos en CarPlay: las dos hablan de tocar el icono. Según <a href="https://www.infobae.com/tecno/2026/11/30/como-usar-gemini-en-carplay-para-hablar-con-la-ia-de-google-mientras-se-conduce/" target="_blank" rel="noopener">Infobae</a>, Apple reserva a Siri lo de despertarse con la voz, pero puedes pedirle a Siri que abra Gemini. Para ChatGPT no hemos encontrado una fuente tan reciente; <a href="https://www.applesfera.com/ios/chatgpt-gemini-claude-estaran-tambien-coche-carplay-yo-tengo-truco-para-no-necesitar-sus-apps" target="_blank" rel="noopener">Applesfera</a> daba esa misma idea para todas en febrero de 2026, antes de que salieran: «Oye, Siri, abre…» y el nombre. Pruébalo con el coche parado.</p>
+    <p>Con un iPhone 15 Pro, un iPhone 16 o uno posterior hay otro camino: la extensión de ChatGPT que trae Siri con Apple Intelligence. Primero se configura en el iPhone; después dices «Oye Siri, pregunta a ChatGPT…». Apple no aclara en esa página si funciona en CarPlay; Applesfera, en febrero, decía que sí.</p>
+
+    <Caja tipo="ojo">
+      <p><strong>Lo que dice OpenAI sobre conducir:</strong> «Configura la app antes de conducir, recurre a las funciones manos libres y pensadas para usar la voz siempre que sea posible, y evita interactuar con el dispositivo mientras el vehículo esté en movimiento».</p>
+      <p><strong>Lo que dice Google</strong> en su ayuda de Gemini para Android Auto: puede presentar información incorrecta como si fuera real, «por lo que no se debe utilizar para obtener información crucial o relacionada con la seguridad mientras se conduce». Ese aviso es de Android Auto; nuestro consejo es seguirlo también en CarPlay.</p>
+    </Caja>
+
+    <h2>Qué límites tienen gratis y cuántos datos gastan</h2>
+    <ul>
+      <li><strong>ChatGPT:</strong> CarPlay entra en todos los planes. En el gratuito, la voz tiene «acceso limitado», sin cifra, y OpenAI avisa de que puede cambiar. El plan Go da 3 horas de voz por cada 24 horas.</li>
+      <li><strong>Gemini:</strong> Google lo ofrece a todos los que usan Gemini en iPhone. Sin plan de pago tienes los «límites estándar», que se renuevan cada 5 horas hasta llegar a un tope semanal. Tampoco dice cuántos minutos son.</li>
+      <li><strong>Datos móviles:</strong> ninguna de estas ayudas dice cuánto gasta una conversación. Para saberlo, mira en el iPhone Ajustes › Datos móviles › «Ver todo» antes y después de un trayecto: sale lo que ha usado cada app.</li>
+    </ul>
+
+    <h2>¿Funciona en España, México y el resto de Latinoamérica?</h2>
+    <p>Google y OpenAI dicen que sus apps para CarPlay son para todo el mundo. Pero antes tiene que estar CarPlay, y eso depende de Apple:</p>
+    <ul>
+      <li><strong>Están en la lista de Apple:</strong> España, México y Chile, además de Estados Unidos y Brasil.</li>
+      <li><strong>No aparecen:</strong> Argentina, Bolivia, Colombia, Cuba, Ecuador, Paraguay, Perú, Puerto Rico, República Dominicana, Uruguay, Venezuela ni los países de Centroamérica.</li>
+    </ul>
+    <p>Apple avisa de que CarPlay «no está disponible en todos los países o regiones», pero no explica qué pasa si lo conectas en uno que no sale. Si es tu caso, pregunta en el concesionario por tu modelo.</p>
+    <p>El español no es problema: la app Gemini para iPhone lo admite y, según <a href="https://www.autofacil.es/gemini-en-carplay/" target="_blank" rel="noopener">Autofácil</a>, está entre los idiomas de Gemini en CarPlay. En ChatGPT puedes fijarlo en Configuración › Voz › Idioma.</p>
+    <p><strong>Cuba y Venezuela:</strong> ninguno de los dos está en la lista de países de OpenAI, así que no cuentes con ChatGPT. La app Gemini deja fuera a Cuba.</p>
+
+    <h2>No me sale el icono: qué mirar</h2>
+    <ol>
+      <li><strong>Pasa de página.</strong> Con más de ocho apps, CarPlay reparte los iconos en varias páginas: desliza hacia la izquierda.</li>
+      <li><strong>Mira si está quitado.</strong> En el iPhone, Ajustes › General › CarPlay › tu coche › Personalizar. Si aparece en «Más apps», añádelo. Ahí también puedes subirlo a la primera página.</li>
+      <li><strong>Comprueba la versión de iOS</strong> y actualiza la app.</li>
+      <li><strong>En Gemini,</strong> abre Live en el móvil y revisa el permiso del micrófono. Google empezó a activarlo el 11 de noviembre de 2026, poco a poco.</li>
+    </ol>
+    <p>Si se abre pero no te entiende, puede ser el coche: OpenAI explica que la voz depende de los micrófonos, los altavoces y la cancelación de eco de cada modelo.</p>
+
+    <h2>Qué se guarda de lo que hablas</h2>
+    <ul>
+      <li><strong>ChatGPT</strong> guarda el audio 30 días junto a la transcripción. No lo usa para entrenar sus modelos si no lo compartes tú. La transcripción sí puede usarla si tienes activado «Mejorar el modelo para todos».</li>
+      <li><strong>Gemini</strong> guarda el audio y la transcripción de Live en tu historial, si lo tienes activado; por defecto, 18 meses. Con el historial apagado, unos dos meses. El audio no se usa para mejorar sus servicios salvo que lo permitas. Las transcripciones sí, y algunas conversaciones las leen personas: esas se conservan hasta tres años, aunque borres tu historial.</li>
+    </ul>
+    <p>Si llevas a alguien al lado, avísale: Google te pide que tengas su permiso antes de grabarlo o meterlo en una conversación con Live.</p>
+
+    <h2>Otras IA que funcionan en CarPlay</h2>
+    <p>El 18 de diciembre de 2026, <a href="https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/" target="_blank" rel="noopener">9to5Mac</a> contaba diez apps: además de Gemini y ChatGPT, están Claude, Claude Duet, Grok, Grok Bot, Meta AI, <a href="/blog/muse-meta-que-es/">Muse</a>, Perplexity y Microsoft Copilot. De dos hemos leído la ayuda oficial:</p>
+    <ul>
+      <li><strong>Copilot</strong> pide también iOS 26.4 o posterior, y su ayuda sí da una frase para empezar sin tocar nada: «Oye, Siri, pregúntale a Copilot». Necesitas tener acceso a la voz en Copilot.</li>
+      <li><strong>Claude</strong> tiene modo de voz en todos los planes. Encargarle tareas hablando, también desde CarPlay, es solo para Pro, Max, Ultra y Team.</li>
+    </ul>
+
+    <h2>Preguntas frecuentes</h2>
+    <FaqSection
+      items={[
+        {
+          q: "¿Gemini en CarPlay sustituye a Siri?",
+          a: "No. Gemini es una app más en la pantalla del coche. El botón de voz del volante y «Oye Siri» siguen abriendo a Siri, que es quien pone la ruta, llama y manda mensajes.",
+        },
+        {
+          q: "¿Puedo usar Gemini dentro de Google Maps en CarPlay?",
+          a: "Depende de si ya te ha llegado. Google empezó a activarlo el 21 de octubre de 2026 en Estados Unidos y el resto del mundo, poco a poco, según <a href=\"https://www.engadget.com/2292912/now-you-can-chat-with-gemini-while-using-google-maps-through-carplay/\" target=\"_blank\" rel=\"noopener\">Engadget</a>, y desde noviembre va llegando a más de 30 países europeos, según Infobae. Ninguno de los dos da la lista de países. La ayuda de Google Maps para iPhone todavía decía el 29 de diciembre que Gemini no está disponible para CarPlay. Es distinto de la app Gemini. Lo contamos en <a href=\"/blog/2026-07-31-google-maps-gemini-paradas-ruta/\">Gemini en Google Maps</a>.",
+        },
+        {
+          q: "¿Veo las respuestas escritas en la pantalla del coche?",
+          a: "No cuentes con ello. Apple pide a estas apps que funcionen con la voz y que no enseñen texto ni imágenes como respuesta. Al aparcar tienes la conversación en la app del iPhone.",
+        },
+        {
+          q: "¿Por qué se abre ChatGPT solo al subir al coche?",
+          a: "Porque CarPlay vuelve a abrir la última app que usaste cuando el iPhone se conecta, según la ayuda de OpenAI. Si no quieres que además empiece a escuchar, desactiva «Iniciar automáticamente en CarPlay» en los ajustes de voz de ChatGPT.",
+        },
+      ]}
+    />
+
+    <h2 id="fuentes">Fuentes</h2>
+    <p>Consultadas el 29 de diciembre de 2026.</p>
+    <ul>
+      <li>Google: <a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/" target="_blank" rel="noopener">Gemini, en Apple CarPlay</a> (en inglés, 11 de noviembre de 2026) · <a href="https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DiOS" target="_blank" rel="noopener">Gemini Live en iPhone</a> (en inglés: la versión en español aún no nombra Gmail) · <a href="https://support.google.com/gemini/answer/17077455?hl=es" target="_blank" rel="noopener">resumen diario</a> · <a href="https://support.google.com/gemini/answer/16275805?hl=es" target="_blank" rel="noopener">límites de uso</a> · <a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Centro de Privacidad de Gemini</a> · <a href="https://support.google.com/gemini/answer/14579026?hl=es&co=GENIE.Platform%3DiOS" target="_blank" rel="noopener">países e idiomas de la app</a> · <a href="https://support.google.com/gemini/answer/16735982?hl=es" target="_blank" rel="noopener">Gemini en el coche</a> (Android Auto) · <a href="https://support.google.com/maps/answer/6041199?hl=es-419&co=GENIE.Platform%3DiOS" target="_blank" rel="noopener">Gemini en Google Maps para iPhone</a> · <a href="https://apps.apple.com/es/app/google-gemini/id6477489729" target="_blank" rel="noopener">ficha de Gemini en la App Store</a> (SMS)</li>
+      <li>OpenAI: <a href="https://help.openai.com/es-es/articles/20001153-using-chatgpt-in-carplay" target="_blank" rel="noopener">usar ChatGPT en CarPlay</a> · <a href="https://help.openai.com/es-es/articles/20001274-chatgpt-voice" target="_blank" rel="noopener">ChatGPT Voz</a> (límites, idioma y audio) · <a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories" target="_blank" rel="noopener">países con ChatGPT</a> (en inglés)</li>
+      <li>Apple: <a href="https://www.apple.com/mx/ios/feature-availability/" target="_blank" rel="noopener">países con CarPlay</a> · <a href="https://support.apple.com/es-es/guide/iphone/iphf33a514c9/ios" target="_blank" rel="noopener">introducción a CarPlay</a> · <a href="https://support.apple.com/es-es/108415" target="_blank" rel="noopener">usar CarPlay con un iPhone</a> · <a href="https://support.apple.com/es-es/guide/iphone/iph0aa8c80e6/ios" target="_blank" rel="noopener">Siri en el coche</a> · <a href="https://support.apple.com/es-es/guide/iphone/iph206c570e3/ios" target="_blank" rel="noopener">otras apps con CarPlay</a> · <a href="https://support.apple.com/es-es/guide/iphone/iph5f6b2beb5/ios" target="_blank" rel="noopener">controles y páginas de iconos</a> · <a href="https://support.apple.com/es-es/guide/iphone/ipha5936fe07/ios" target="_blank" rel="noopener">reorganizar los iconos</a> · <a href="https://support.apple.com/es-es/guide/iphone/iph0193a9d54/ios" target="_blank" rel="noopener">ChatGPT con Siri</a> · <a href="https://www.apple.com/co/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/" target="_blank" rel="noopener">la Siri nueva, sin fecha en la UE</a> (8 de junio de 2026) · <a href="https://support.apple.com/es-es/148218" target="_blank" rel="noopener">qué necesita la Siri nueva</a> · <a href="https://support.apple.com/es-es/guide/iphone/iphe3fa5df43/26/ios/26" target="_blank" rel="noopener">iPhone compatibles con iOS 26</a> · <a href="https://support.apple.com/es-es/guide/iphone/iph3dd5f213/ios" target="_blank" rel="noopener">datos móviles por app</a> · <a href="https://developer.apple.com/download/files/CarPlay-Developer-Guide.pdf" target="_blank" rel="noopener">guía de CarPlay para desarrolladores</a> (PDF en inglés, octubre de 2026)</li>
+      <li>Otros asistentes: <a href="https://support.microsoft.com/es-es/microsoft-365-copilot/voice-apple-carplay" target="_blank" rel="noopener">Copilot en CarPlay</a> · <a href="https://support.claude.com/en/articles/11101966-using-voice-mode" target="_blank" rel="noopener">modo de voz de Claude</a> (en inglés)</li>
+      <li>Medios, enlazados arriba: 9to5Mac (18-12-2026), Infobae (30-11-2026), Autofácil (15-11-2026), Engadget (21-10-2026) y Applesfera (19-02-2026)</li>
+    </ul>
+
+    <h2>Sigue leyendo</h2>
+    <ul>
+      <li><a href="/blog/gemini-android-auto/">Gemini en Android Auto: cómo activarlo y si se puede quitar</a></li>
+      <li><a href="/blog/2026-07-31-google-maps-gemini-paradas-ruta/">Gemini en Google Maps: cómo usarlo en Android e iPhone</a></li>
+      <li><a href="/blog/gpt-live-voz-chatgpt/">GPT-Live: la voz de ChatGPT en español</a></li>
+      <li><a href="/herramientas/planes-gratis-ia/">Planes gratis de IA: qué te dan hoy</a></li>
+    </ul>
+
+  </Articulo>
+</BaseLayout>
