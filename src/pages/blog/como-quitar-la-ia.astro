@@ -11,7 +11,7 @@ import type { Donde, Veredicto } from '../../data/ia-en-aplicaciones';
 const title = "Cómo quitar la IA de WhatsApp, Google y Gmail";
 const description = "Busca tu aplicación y mira si su IA se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre España y Latinoamérica.";
 const pubDate = "2026-11-23";
-const modifiedDate = "2026-12-26";
+const modifiedDate = "2026-12-29";
 const readingTime = "16 min";
 const tema = "oficina";
 const tags = ["quitar la ia", "como quitar la ia de whatsapp", "desactivar meta ai whatsapp", "quitar muse de whatsapp", "desactivar ia de google", "quitar gemini de gmail", "quitar gemini de chrome", "quitar ia de las aplicaciones", "desactivar apple intelligence", "desactivar galaxy ai", "desactivar copilot"];
@@ -49,6 +49,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
     "https://faq.whatsapp.com/666767195111959/",
     "https://faq.whatsapp.com/757041863725594/",
     "https://faq.whatsapp.com/2089630958184255/",
+    "https://faq.whatsapp.com/715385484388016/",
     "https://faq.whatsapp.com/9004571389643912/",
     "https://faq.whatsapp.com/1218480120491079/",
     "https://faq.whatsapp.com/1516007700293140/",
@@ -133,7 +134,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
       <li><strong>No usarla.</strong> Meta solo puede leer los mensajes que mencionan a @Meta AI o que alguien elige compartir con ella; el resto de tus chats siguen cifrados de extremo a extremo.</li>
       <li><strong>Borrar sus chats.</strong> Mantén pulsado el chat con Meta AI › Eliminar chat. Para que Meta borre también su copia de lo que le enviaste, escribe <strong>/reset-ai</strong> en ese chat (o <strong>/reset-all-ais</strong> para todos tus chats con Meta AI, también los de grupos). No funciona en los chats de incógnito, que no se guardan.</li>
       <li><strong>Apagar los resúmenes y la ayuda para escribir:</strong> Ajustes › Chats › <strong>Tratamiento privado</strong>. Según la ayuda, viene <strong>desactivado</strong> de fábrica; si lo apagas, dejas de ver la opción de resumir los mensajes no leídos y la de pedir ayuda para escribir. Estas funciones solo admiten inglés, indonesio, portugués y español.</li>
-      <li><strong>Que nadie las use en tus chats:</strong> la opción <strong>Chat limitado</strong> impide que otros usen esas funciones en un chat; en un grupo la activa un administrador, y en un chat individual, cualquiera de los dos.</li>
+      <li><strong>Que nadie las use en tus chats:</strong> la opción <strong>Chat limitado</strong> impide que otros usen esas funciones en un chat; en un grupo la activa un administrador, y en un chat individual, cualquiera de los dos. Sustituye a la antigua <strong>Privacidad avanzada del chat</strong>, pero el cambio no es automático: si la tenías puesta, tienes que activar Chat limitado a mano, chat por chat. Ojo: mientras está activado, ese chat no se puede usar en los dispositivos vinculados, como WhatsApp Web.</li>
       <li><strong>Sacarla de un grupo:</strong> si alguien añadió a Meta AI como miembro de un grupo, puede leer los mensajes nuevos de ese grupo. Quien lo administra puede quitarla: abre el grupo, toca su nombre, baja hasta los miembros, toca Meta AI › Quitar del grupo › OK (en iPhone, Quitar del grupo › Quitar).</li>
     </ul>
     <h3>¿Y Muse?</h3>
@@ -276,6 +277,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 
     <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
     <ul class="cambios">
+      <li><strong>29-12-2026:</strong> en WhatsApp, la Privacidad avanzada del chat deja paso a Chat limitado: hay que activarlo a mano y ese chat deja de ir en WhatsApp Web.</li>
       <li><strong>26-12-2026:</strong> entra <a href="#acrobat">Adobe Acrobat</a>, el programa de los PDF, en el ordenador y en el móvil.</li>
       <li><strong>25-12-2026:</strong> entran <a href="#photoshop">Photoshop</a> y <a href="#lightroom">Lightroom</a>. Adobe estrenó el 16 de diciembre una casilla que apaga la IA generativa de estos programas.</li>
       <li><strong>22-12-2026:</strong> la guía pasa de 10 a 59 filas, todas comprobadas ese día. Muse en WhatsApp baja a «a medias», porque la ayuda no deja esconder su icono, y Gemini en Chrome también, porque lo que se quita es el botón. Instagram pasa a «no»: su ayuda no da ningún ajuste.</li>
@@ -313,6 +315,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
       <li><a href="https://faq.whatsapp.com/666767195111959/" target="_blank" rel="noopener">WhatsApp: Cómo chatear con Meta AI</a></li>
       <li><a href="https://faq.whatsapp.com/757041863725594/" target="_blank" rel="noopener">WhatsApp: Cómo activar o desactivar las funciones de tratamiento privado</a></li>
       <li><a href="https://faq.whatsapp.com/2089630958184255/" target="_blank" rel="noopener">WhatsApp: Información acerca del tratamiento privado (Chat limitado)</a></li>
+      <li><a href="https://faq.whatsapp.com/715385484388016/" target="_blank" rel="noopener">WhatsApp: Información sobre los chats limitados</a> (consultada el 29-12-2026)</li>
       <li><a href="https://faq.whatsapp.com/9004571389643912/" target="_blank" rel="noopener">WhatsApp: Cómo utilizar Meta AI para resumir mensajes</a></li>
       <li><a href="https://faq.whatsapp.com/688464770796037/" target="_blank" rel="noopener">WhatsApp: Cómo eliminar tus chats con Meta AI (comandos /reset-ai y /reset-all-ais)</a></li>
       <li><a href="https://faq.whatsapp.com/1218480120491079/" target="_blank" rel="noopener">WhatsApp: Cómo añadir o quitar Meta AI como miembro de un grupo</a></li>
