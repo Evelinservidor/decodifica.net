@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2026-12-29",
+    "titulo": "¿Quitaste Copilot y sigue en Word? Es que son dos",
+    "serie": "corto",
+    "numero_serie": 29,
+    "resumen": "¿Quitaste Copilot y sigue en Word? Es que son dos",
+    "fuentes": [],
+    "guia": "/blog/como-quitar-la-ia/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/1516109540476017",
+      "instagram": "https://www.instagram.com/reel/DhiEyR-JeQ8/",
+      "tiktok": null,
+      "bluesky": null
+    }
+  },
+  {
     "fecha": "2026-12-28",
     "titulo": "¿Gemini lee tu pantalla? A veces sí: se apaga con dos interruptores",
     "serie": "corto",
