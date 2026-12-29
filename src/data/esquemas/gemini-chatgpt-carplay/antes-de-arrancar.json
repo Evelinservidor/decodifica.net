@@ -1,0 +1,23 @@
+{
+  "tipo": "pasos",
+  "titulo": "Antes de arrancar: Gemini y ChatGPT en CarPlay",
+  "pasos": [
+    [
+      "Actualiza el iPhone y las apps",
+      "ChatGPT pide iOS 26.4 o posterior"
+    ],
+    [
+      "Abre la voz una vez en el móvil",
+      "En Gemini es obligatorio haber usado Live y permitir el micrófono"
+    ],
+    [
+      "Coloca los iconos en la primera página",
+      "Ajustes › General › CarPlay › tu coche › Personalizar"
+    ],
+    [
+      "Conecta el iPhone y toca el icono",
+      "En ChatGPT, después, «Nuevo chat de voz»"
+    ]
+  ],
+  "pie": "Según las ayudas de OpenAI y Apple y el blog de Google (consultadas el 29-12-2026)"
+}
