@@ -5,6 +5,7 @@
 //   - el primer párrafo que empieza por «En resumen:» → recuadro «Respuesta rápida»;
 //   - los <h2> reciben un id y forman el índice (solo si hay 5 o más);
 //   - en las guías de la lista de CompartirWhatsApp.astro, el botón tras la respuesta rápida y antes de «Fuentes».
+//   - hueco opcional slot="arriba": una respuesta corta entre la entradilla y la firma, para que se lea en la primera pantalla del móvil.
 // Al final: recursos para seguir, autor y «Sigue con esto», con tres guías elegidas a mano (src/data/relacionados.ts).
 import CompartirWhatsApp from './CompartirWhatsApp.astro';
 import ConversionBand from './ConversionBand.astro';
@@ -105,6 +106,7 @@ const relacionados = relacionadosDe(post);
         </p>
         <h1 class="articulo-titulo">{post.title}</h1>
         <p class="articulo-entradilla">{post.description}</p>
+        {Astro.slots.has('arriba') && <aside class="respuesta-arriba"><slot name="arriba" /></aside>}
         <div class="articulo-firma">
           <span class="inicial" aria-hidden="true">J</span>
           <div>

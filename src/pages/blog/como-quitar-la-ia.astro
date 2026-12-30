@@ -11,8 +11,8 @@ import type { Donde, Veredicto } from '../../data/ia-en-aplicaciones';
 const title = "Cómo quitar la IA de WhatsApp, Google y Gmail";
 const description = "Busca tu aplicación y mira si su IA se puede quitar, a medias o no, con los pasos de la ayuda oficial y lo que cambia entre España y Latinoamérica.";
 const pubDate = "2026-11-23";
-const modifiedDate = "2026-12-29";
-const readingTime = "16 min";
+const modifiedDate = "2026-12-30";
+const readingTime = "17 min";
 const tema = "oficina";
 const tags = ["quitar la ia", "como quitar la ia de whatsapp", "desactivar meta ai whatsapp", "quitar muse de whatsapp", "desactivar ia de google", "quitar gemini de gmail", "quitar gemini de chrome", "quitar ia de las aplicaciones", "desactivar apple intelligence", "desactivar galaxy ai", "desactivar copilot"];
 const pillar = "tips-productividad";
@@ -70,10 +70,19 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
     "https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results",
     "https://noai.duckduckgo.com/",
     "https://support.google.com/chrome/answer/16961953?hl=es",
+    "https://support.google.com/chrome/answer/16821166?hl=en",
+    "https://support.google.com/chrome/answer/17140089?hl=en&co=GENIE.Platform%3DAndroid",
+    "https://support.google.com/chrome/answer/16363185?hl=es",
+    "https://support.google.com/gemini/answer/13594961?hl=es",
+    "https://support.google.com/gemini/answer/13278892?hl=es",
     "https://help.pinterest.com/es/article/tune-your-home-feed",
   ])}
 >
   <Articulo slug="como-quitar-la-ia">
+    <Fragment slot="arriba">
+      <p><strong>¿Te salió Gemini en Chrome?</strong> Quitar el botón solo lo esconde: los permisos se apagan aparte. En el ordenador, escribe <code>chrome://settings/ai/gemini</code> en la barra de direcciones y apaga ubicación, micrófono, compartir la pestaña y navegar por ti.</p>
+      <p><a href="#chrome-quitar-el-boton-de-gemini-y-sus-permisos">Los pasos, qué hace cada permiso y qué hay en el móvil</a></p>
+    </Fragment>
 
     <p><strong>En resumen:</strong> depende de la aplicación. <strong>Se puede apagar</strong> Gemini en el móvil Android y en Gmail, Copilot en Windows, la IA de Firefox y Alexa+; <strong>solo una parte</strong> en el iPhone, en los Samsung, en Word y Excel o en Chrome; y <strong>no hay ajuste oficial</strong> para quitar Meta AI de WhatsApp o Instagram ni los resúmenes con IA de Google. <strong>Muse</strong>, si lo activaste, se desconecta de WhatsApp, pero su icono se queda. Busca la tuya en la tabla: cada fila dice qué tocar, qué cambia entre España y Latinoamérica, y enlaza su página oficial.</p>
 
@@ -179,15 +188,47 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
     <p>Lo que sí puedes es <strong>borrar su historial</strong>: abre el panel lateral izquierdo del Modo IA, elige la conversación y pulsa «Eliminar». También puedes ir al historial de los Servicios de Búsqueda en Mi Actividad, filtrar por «Modo IA» y borrar desde ahí. Según la ayuda, lo que borres del panel puede seguir en Mi Actividad hasta 24 horas.</p>
 
     <h2>Chrome: quitar el botón de Gemini y sus permisos</h2>
-    <p>Gemini en Chrome llega poco a poco y no en todos los países: en la lista de territorios de su ayuda están México, Argentina, Colombia, Chile, Perú y casi toda Latinoamérica, pero <strong>no España ni ningún país de la Unión Europea</strong> (22-12-2026). Existe en ordenador (Chromebook Plus, Mac o Windows) y en iPhone y iPad; en Android, no. Si te ha aparecido en el ordenador, la ayuda de Chrome explica dónde se controla:</p>
+    <p><strong>Son dos cosas distintas.</strong> El botón se esconde en un clic; lo que Gemini puede usar (tu ubicación, el micrófono, la página que tienes abierta) se apaga en otra lista, la de «Permisos». La ayuda de Google no da un interruptor único que lo apague todo. Y ver el botón no quiere decir que esté en marcha: la primera vez, Chrome te pide que lo habilites.</p>
+    <p>Está en ordenador (Chromebook Plus, Mac y Windows), en iPhone y iPad y, según la ayuda en inglés, también en Android. Llega poco a poco y por países. Para mayores de 18 años, la lista de Google incluye México, Argentina, Colombia, Chile, Perú y el resto de Latinoamérica de habla hispana, salvo Cuba. <strong>No están España ni los demás países de la Unión Europea</strong> (consultada el 30-12-2026).</p>
+
+    <h3>1. Quita el botón</h3>
+    <p>En el ordenador, haz clic derecho en la parte de arriba del navegador y elige <strong>Dejar de fijar Gemini</strong> («Desfijar Gemini» en la ayuda para España).</p>
+    <p>Al habilitarlo, Gemini se pone también en la barra de menú del Mac o en la bandeja del sistema de Windows, con un atajo de teclado. Eso se quita en los ajustes:</p>
     <ol>
-      <li>En Chrome, abre <strong>Más › Configuración</strong>.</li>
-      <li>Entra en <strong>Innovaciones de IA › Gemini en Chrome</strong> (también se llega escribiendo <code>chrome://settings/ai/gemini</code>).</li>
-      <li>En «Preferencias», apaga «Mostrar Gemini en la parte superior del navegador» y el atajo de la barra de menú (Mac) o de la bandeja del sistema (Windows).</li>
-      <li>En «Permisos», apaga lo que no quieras: ubicación precisa, micrófono, «Compartir la pestaña actual de forma predeterminada» y «Deja que Gemini navegue por ti».</li>
+      <li>Escribe <code>chrome://settings/ai/gemini</code> en la barra de direcciones. También se llega por <strong>Más › Configuración › Innovaciones en IA › Gemini en Chrome</strong> («Innovaciones de IA» en la ayuda para España).</li>
+      <li>En <strong>«Preferencias»</strong>, apaga «Mostrar Gemini en la parte superior del navegador» y la opción de la barra de menú (Mac) o de la bandeja del sistema (Windows).</li>
     </ol>
-    <p>Más rápido para el botón: clic derecho en la parte de arriba del navegador › <strong>Desfijar Gemini</strong>. En la misma página está «Comprensión de contenido multimedia», que viene activado y deja a Gemini responder sobre vídeos y audios que ya has reproducido. Los padres que supervisan la cuenta de un hijo con Family Link pueden quitarle el acceso a Gemini en Chrome.</p>
-    <p>Aparte está la <strong>«IA en el dispositivo»</strong>: modelos que Chrome se descarga en el ordenador para resumir páginas, ayudar a escribir o avisar de estafas. Se apaga en <strong>Más › Configuración › Innovaciones de IA › IA en el dispositivo</strong>. Al hacerlo, Chrome borra esos modelos (para bajarlos pide unos 20 GB libres), no los vuelve a descargar y las funciones que los usan dejan de funcionar. Las demás funciones de IA de Chrome pueden seguir.</p>
+
+    <h3 id="permisos-de-gemini-en-chrome">2. Apaga los permisos</h3>
+    <p>En esa misma página, busca <strong>«Permisos»</strong> y apaga lo que no quieras:</p>
+    <ul>
+      <li><strong>Compartir la pestaña actual de forma predeterminada:</strong> en cada conversación nueva, Gemini recibe el contenido y la dirección de la página que tienes delante. Si lo apagas, puedes seguir añadiendo pestañas a mano.</li>
+      <li><strong>Ubicación precisa:</strong> con el permiso apagado, Gemini solo calcula una zona aproximada por tu dirección IP.</li>
+      <li><strong>Micrófono:</strong> sirve para hablar con Gemini en voz alta (Live). Los menores de 18 años no pueden activarlo.</li>
+      <li><strong>Deja que Gemini navegue por ti:</strong> hace tareas en las webs en tu nombre, como llenar un carrito o reservar. Por ahora solo funciona en Estados Unidos y la India, en inglés y con un plan de pago. En la ayuda para Latinoamérica, este permiso sale en inglés: «Let Gemini browse for you».</li>
+    </ul>
+    <p>Aparte está <strong>«Comprensión de contenido multimedia»</strong>, que viene activado: deja a Gemini responder sobre los vídeos y audios que ya has reproducido. Se apaga en la misma dirección.</p>
+
+    <h3>3. Borra lo que ya le contaste</h3>
+    <p>Apagar los permisos no borra tus conversaciones. Si tienes activado el Historial de Gemini (viene así para los mayores de 18 años), ahí se guarda la información de las webs que visitas usando Gemini en Chrome, y también los audios y archivos que compartes. El contenido de las páginas no aparece ahí: Google dice que lo registra «temporalmente» en tu cuenta. El historial se borra en <a href="https://myactivity.google.com/product/gemini" target="_blank" rel="noopener">myactivity.google.com/product/gemini</a>; en <a href="/blog/quitar-gemini-movil/#que-guarda-google-y-como-borrarlo">qué guarda Google y cómo borrarlo</a> están los pasos y lo que no se borra.</p>
+
+    <h3>En el móvil</h3>
+    <p>La ayuda no explica cómo esconder Gemini en Chrome en el móvil. Lo que sí puedes tocar:</p>
+    <ul>
+      <li><strong>iPhone y iPad:</strong> en el cuadro de conversación, toca «Dejar de compartir la página». Para que no se comparta al empezar cada conversación, apaga «Compartir la pestaña actual de forma predeterminada» en la configuración de Chrome.</li>
+      <li><strong>Android:</strong> en el cuadro de texto, toca la opción de dejar de compartir («Stop sharing»). El permiso para navegar por ti está en Más › Configuración › Gemini en Chrome.</li>
+    </ul>
+    <Caja tipo="nota">Google se contradice con Android. Su ayuda en español aún dice que Gemini en Chrome no está en esos móviles. La versión en inglés dice que sí, para mayores de 18 años, con Android 12 o posterior y 4 GB de RAM, y su lista incluye los mismos países de Latinoamérica (30-12-2026). Hasta hoy, esta guía decía que no.</Caja>
+
+    <h3>Si no lo quieres de ninguna forma</h3>
+    <ul>
+      <li><strong>Usa Chrome sin iniciar sesión.</strong> Gemini en Chrome no está disponible en los perfiles sin sesión iniciada ni en el modo Incógnito.</li>
+      <li><strong>En la cuenta de un hijo:</strong> si la supervisas con Family Link, puedes quitarle el acceso.</li>
+      <li><strong>En una cuenta de trabajo o de estudios:</strong> solo funciona si el administrador lo habilita.</li>
+    </ul>
+
+    <h3>La otra IA de Chrome: los modelos que descarga</h3>
+    <p>Aparte está la <strong>«IA en el dispositivo»</strong>: modelos que Chrome se descarga en el ordenador para resumir páginas, ayudar a escribir o avisar de estafas. Se apaga en <strong>Más › Configuración › Innovaciones en IA › IA integrada en el dispositivo</strong> (en España, «Innovaciones de IA» e «IA en el dispositivo»). Al hacerlo, Chrome borra esos modelos (para bajarlos pide unos 20 GB libres), no los vuelve a descargar y las funciones que los usan dejan de funcionar. Las demás funciones de IA de Chrome pueden seguir. Si no ves el ajuste, puede que tu ordenador no lo admita: no está en todos.</p>
 
     <h2>Android: cambiar Gemini por otro asistente o por nada</h2>
     <p>En el móvil Android, Gemini puede ser el asistente que salta con «Hey Google» o con el botón de encendido. La ayuda de Gemini da dos salidas:</p>
@@ -265,6 +306,10 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
           a: "No se pueden desactivar: la ayuda de Google dice que las Vistas creadas con IA son una función fundamental de la Búsqueda. Después de cada búsqueda puedes elegir el filtro «Web», que muestra solo enlaces.",
         },
         {
+          q: "¿Quitar el botón de Gemini en Chrome lo apaga?",
+          a: "No del todo: esconde el botón, pero los permisos van aparte. En el ordenador, escribe chrome://settings/ai/gemini en la barra de direcciones y, en «Permisos», apaga la ubicación precisa, el micrófono, compartir la pestaña actual y que Gemini navegue por ti. Gemini en Chrome no está disponible en España ni en la Unión Europea (ayuda de Chrome, 30-12-2026).",
+        },
+        {
           q: "¿Apagar Gemini en Gmail quita otras funciones?",
           a: "Sí. El ajuste «Funciones inteligentes en Google Workspace» también controla cosas como que los vuelos de Gmail pasen solos a Calendar. En el Espacio Económico Europeo (España incluida), Suiza, Reino Unido y Japón viene apagado por defecto.",
         },
@@ -277,6 +322,7 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
 
     <h2 id="que-ha-cambiado">Qué ha cambiado</h2>
     <ul class="cambios">
+      <li><strong>30-12-2026:</strong> el apartado de <a href="#chrome-quitar-el-boton-de-gemini-y-sus-permisos">Gemini en Chrome</a> explica qué hace cada permiso y cómo borrar lo guardado, con los nombres de los ajustes en Latinoamérica. Corregido: según la ayuda en inglés, también está llegando a Android.</li>
       <li><strong>29-12-2026:</strong> en WhatsApp, la Privacidad avanzada del chat deja paso a Chat limitado: hay que activarlo a mano y ese chat deja de ir en WhatsApp Web.</li>
       <li><strong>26-12-2026:</strong> entra <a href="#acrobat">Adobe Acrobat</a>, el programa de los PDF, en el ordenador y en el móvil.</li>
       <li><strong>25-12-2026:</strong> entran <a href="#photoshop">Photoshop</a> y <a href="#lightroom">Lightroom</a>. Adobe estrenó el 16 de diciembre una casilla que apaga la IA generativa de estos programas.</li>
@@ -331,8 +377,13 @@ const citas = (propias: string[]) => [...new Set([...propias, ...citasTabla])];
       <li><a href="https://support.google.com/websearch/answer/16011537?hl=es" target="_blank" rel="noopener">Búsqueda de Google: el Modo IA</a></li>
       <li><a href="https://support.google.com/websearch/answer/17025248?hl=es" target="_blank" rel="noopener">Búsqueda de Google: el historial de los Servicios de Búsqueda</a> y <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">el anuncio del ajuste de entrenamiento (en inglés)</a>, consultados el 24 de diciembre de 2026</li>
       <li><a href="https://support.google.com/websearch/answer/16296315?hl=es" target="_blank" rel="noopener">Búsqueda de Google: «Modo IA» en Search Labs</a></li>
-      <li><a href="https://support.google.com/chrome/answer/16283624?hl=es" target="_blank" rel="noopener">Chrome: Usar Gemini en Chrome</a></li>
-      <li><a href="https://support.google.com/chrome/answer/16961953?hl=es" target="_blank" rel="noopener">Chrome: Gestionar modelos de IA generativa en el dispositivo</a></li>
+      <li><a href="https://support.google.com/chrome/answer/16283624?hl=es" target="_blank" rel="noopener">Chrome: Usar Gemini en Chrome</a> y <a href="https://support.google.com/chrome/answer/16283624?hl=es-419" target="_blank" rel="noopener">la versión para Latinoamérica</a> (consultadas el 30-12-2026)</li>
+      <li><a href="https://support.google.com/chrome/answer/17140089?hl=en&co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Chrome: países y requisitos de Gemini en Chrome en Android (en inglés)</a> (consultada el 30-12-2026)</li>
+      <li><a href="https://support.google.com/chrome/answer/16821166?hl=en" target="_blank" rel="noopener">Chrome: Navegación automática, qué hace falta para usarla (en inglés)</a> (consultada el 30-12-2026)</li>
+      <li><a href="https://support.google.com/chrome/answer/16363185?hl=es" target="_blank" rel="noopener">Chrome: Usar Live para hablar con Gemini en Chrome</a> (consultada el 30-12-2026)</li>
+      <li><a href="https://support.google.com/gemini/answer/13594961?hl=es" target="_blank" rel="noopener">Gemini: Centro de Privacidad, apartado «Gemini en Chrome»</a> (consultado el 30-12-2026)</li>
+      <li><a href="https://support.google.com/gemini/answer/13278892?hl=es" target="_blank" rel="noopener">Gemini: Gestionar y eliminar tu historial</a> (consultada el 30-12-2026)</li>
+      <li><a href="https://support.google.com/chrome/answer/16961953?hl=es" target="_blank" rel="noopener">Chrome: Gestionar modelos de IA generativa en el dispositivo</a> y <a href="https://support.google.com/chrome/answer/16961953?hl=es-419" target="_blank" rel="noopener">la versión para Latinoamérica</a> (consultadas el 30-12-2026)</li>
       <li><a href="https://support.google.com/gemini/answer/16938321?hl=es" target="_blank" rel="noopener">Gemini: Gestionar la aplicación Gemini en Android o eliminarla</a></li>
       <li><a href="https://help.pinterest.com/es/article/see-fewer-ai-pins" target="_blank" rel="noopener">Pinterest: Ver menos Pines de IA</a></li>
       <li><a href="https://help.pinterest.com/es/article/tune-your-home-feed" target="_blank" rel="noopener">Pinterest: Refinar tus recomendaciones</a></li>
