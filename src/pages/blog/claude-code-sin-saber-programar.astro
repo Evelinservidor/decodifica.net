@@ -8,10 +8,10 @@ import Caja from '../../components/Caja.astro';
 const title = "Claude Code para principiantes: cómo usarlo sin programar";
 const description = "Claude Code se usa sin terminal desde la app de Claude, pero no es gratis: pide Pro, desde 17 $ al mes. Tu primer proyecto paso a paso y cuándo te conviene Cowork.";
 const pubDate = "2026-11-16";
-const modifiedDate = "2026-12-22";
-const readingTime = "10 min";
+const modifiedDate = "2026-12-30";
+const readingTime = "12 min";
 const tema = "chatbots";
-const tags = ["claude code", "claude code sin saber programar", "claude code para principiantes", "claude cowork", "claude code es gratis", "anthropic"];
+const tags = ["claude code", "claude code sin saber programar", "claude code para principiantes", "claude cowork", "claude code es gratis", "claude code con ollama", "anthropic"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
 ---
@@ -46,15 +46,23 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://docs.ollama.com/integrations/claude-code",
     "https://docs.ollama.com/integrations/claude-desktop",
     "https://docs.ollama.com/context-length",
+    "https://docs.ollama.com/quickstart",
+    "https://docs.ollama.com/faq",
+    "https://ollama.com/pricing",
+    "https://ollama.com/blog/launch",
+    "https://ollama.com/library/gpt-oss",
+    "https://ollama.com/library/qwen3-coder",
+    "https://ollama.com/library/muse-glimmer-1.5",
+    "https://code.claude.com/docs/en/llm-gateway",
     "https://lmstudio.ai/docs/integrations/claude-code",
     "https://ollama.com/download",
   ]}
 >
   <Articulo slug="claude-code-sin-saber-programar">
 
-    <p><strong>En resumen:</strong> sí se puede usar Claude Code sin saber programar: la aplicación de escritorio de Claude (Mac, Windows y Linux en beta) lo trae en la pestaña <strong>Code</strong>, sin terminal y sin instalar nada más. Le pides en español lo que quieres, trabaja en una carpeta de tu ordenador y, en modo <strong>Manual</strong>, te enseña cada cambio antes de hacerlo. No está en el plan gratis: hace falta Pro (17 $ al mes con pago anual o 20 $ mes a mes) o superior. Si lo que quieres son documentos, hojas de cálculo o presentaciones, y no un programa, Anthropic tiene para eso <strong>Cowork</strong>.</p>
+    <p><strong>En resumen:</strong> sí se puede usar Claude Code sin saber programar: la aplicación de escritorio de Claude (Mac, Windows y Linux en beta) lo trae en la pestaña <strong>Code</strong>, sin terminal y sin instalar nada más (en Linux, solo la usas para instalarla). Le pides en español lo que quieres, trabaja en una carpeta de tu ordenador y, en modo <strong>Manual</strong>, te enseña cada cambio antes de hacerlo. No está en el plan gratis: hace falta Pro (17 dólares al mes con pago anual o 20 mes a mes) o superior. La vía sin cuota es <a href="#claude-code-gratis-con-ollama">conectarlo a un modelo abierto con Ollama</a>, que no es Claude y pide un ordenador potente. Si lo que quieres son documentos, hojas de cálculo o presentaciones, y no un programa, Anthropic tiene para eso <strong>Cowork</strong>.</p>
 
-    <p>Esta guía forma parte de <a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>, donde están los planes, los límites y los países donde se puede usar. Los datos salen de la documentación oficial de Claude Code, del centro de ayuda de Claude y de la página de precios, consultados el 22 de diciembre de 2026.</p>
+    <p>Esta guía forma parte de <a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>, donde están los planes, los límites y los países donde se puede usar. Los datos salen de la documentación oficial de Claude Code, del centro de ayuda de Claude y de la página de precios, consultados el 30 de diciembre de 2026.</p>
 
     <h2>Qué es Claude Code y en qué se diferencia del chat</h2>
     <p>Anthropic lo define como una herramienta de programación «agéntica»: <strong>lee los archivos de un proyecto, los edita, ejecuta órdenes</strong> y comprueba si lo que ha hecho funciona. En el chat de Claude tú copias y pegas; con Claude Code, Claude trabaja directamente en una carpeta de tu ordenador y crea o cambia los archivos él mismo.</p>
@@ -62,7 +70,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Lo que se le puede pedir, según la documentación: crear algo nuevo describiéndolo con palabras, arreglar un fallo pegando el mensaje de error o contando qué pasa, y preguntar cómo funciona un proyecto que ya existe. Para alguien que empieza, eso se traduce en cosas pequeñas: una página web de un solo archivo, una calculadora o un formulario que funcione en el navegador, o que te explique qué hace un programa que te han pasado.</p>
 
     <h2>¿Claude Code o Cowork?</h2>
-    <p>Antes de pagar nada, conviene saber que Anthropic tiene otra herramienta pensada justo para quien no programa. Según su centro de ayuda, <strong>Cowork lleva las capacidades de Claude Code «al trabajo más allá del código»</strong>, sin terminal: ordenar archivos, investigar y resumir, preparar informes, hojas de Excel con fórmulas que funcionan y presentaciones. Se pide desde el mismo sitio que el chat y, como sus sesiones corren en la nube, sigue trabajando aunque cierres el portátil; eso sí, si la tarea usa archivos de tu ordenador, la aplicación de escritorio tiene que estar abierta para que Claude llegue a ellos.</p>
+    <p>Antes de pagar nada, conviene saber que Anthropic tiene otra herramienta para el trabajo que no es programar. Según su centro de ayuda, <strong>Cowork lleva las capacidades de Claude Code «al trabajo más allá del código»</strong>, sin terminal: ordenar archivos, investigar y resumir, preparar informes, hojas de Excel con fórmulas que funcionan y presentaciones. Se pide desde el mismo sitio que el chat y, como sus sesiones corren en la nube, sigue trabajando aunque cierres el portátil; eso sí, si la tarea usa archivos de tu ordenador, la aplicación de escritorio tiene que estar abierta para que Claude llegue a ellos.</p>
     <ul>
       <li><strong>Elige Claude Code</strong> si el resultado que quieres es un programa: una web, un script, una pequeña aplicación, o arreglar o entender código que ya tienes.</li>
       <li><strong>Elige Cowork</strong> si el resultado es un documento, una hoja de cálculo, una presentación o una carpeta ordenada.</li>
@@ -73,12 +81,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
       src="/img/blog/claude-code-sin-saber-programar/claude-code-o-cowork.webp"
       alt="Comparativa entre Claude Code, para crear o cambiar programas desde la pestaña Code en una carpeta de tu ordenador, y Cowork, para documentos, Excel y presentaciones que sigue trabajando en la nube; ninguno está en el plan gratis y los dos empiezan en Pro"
       width={1200}
-      height={738}
+      height={849}
     />
 
     <h2>Qué necesitas antes de empezar</h2>
     <ul>
-      <li><strong>Un plan de pago.</strong> La guía oficial de la app pide Pro, Max, Ultra, Team o Enterprise; si abres la pestaña Code con una cuenta gratis, te pedirá cambiar de plan. Pro cuesta 17 $ al mes con pago anual (200 $ por adelantado) o 20 $ mes a mes; Max, 100 $, y Ultra, 200 $ al mes. Los precios de la web no incluyen impuestos.</li>
+      <li><strong>Un plan de pago.</strong> La guía oficial de la app pide Pro, Max, Ultra, Team o Enterprise; si abres la pestaña Code con una cuenta gratis, te pedirá cambiar de plan. Pro cuesta 17 $ al mes con pago anual (200 $ por adelantado) o 20 $ mes a mes; Max, 100 $, y Ultra, 200 $ al mes. Son dólares de Estados Unidos y sin impuestos. Si dudas, <a href="/herramientas/me-compensa-pagar/">¿Me compensa pagar por la IA?</a> te ayuda a decidirlo según tu uso.</li>
       <li><strong>Saber que el uso es compartido.</strong> Claude Code gasta del mismo límite que tus chats: si trabajas mucho con él, te quedará menos para el chat esa misma semana. Según la página de precios, Pro da más uso que el plan gratis, con límites que se renuevan cada cinco horas y cada semana.</li>
       <li><strong>Un ordenador compatible.</strong> La aplicación está para Mac (con chip Apple o Intel), Windows (x64 y ARM64) y, en beta, para Ubuntu 22.04 o posterior y Debian 12 o posterior. La versión de terminal pide al menos macOS 13, Windows 10 versión 1809, 4 GB de memoria y conexión a internet.</li>
       <li><strong>Estar en un país donde Claude funciona.</strong> La lista y los países de habla hispana que no están en ella, en <a href="/blog/claude-ia-que-es-gratis/#esta-disponible-en-mi-pais">la guía principal</a>.</li>
@@ -91,7 +99,62 @@ const pillarLabel = "Pilar 2: Tips productividad";
       caption="La guía oficial de la aplicación de escritorio (code.claude.com, consultada el 16 de noviembre de 2026)."
     />
 
-    <p>Hay otra vía, la de pagar por uso con una cuenta de la consola de Anthropic (créditos de la API), que la página de precios propone para sesiones de programación intensas. Para empezar es más sencillo el plan Pro: precio fijo y sin configurar nada.</p>
+    <p>Hay otra vía, la de pagar por uso con una cuenta de la consola de Anthropic (créditos de la API), que la página de precios propone para sesiones de programación intensas. Vale para la terminal; en la app necesita una configuración aparte. Para empezar es más sencillo el plan Pro: pagas una cuota y no configuras nada.</p>
+
+    <h2 id="claude-code-gratis-con-ollama">¿Claude Code gratis? Con Ollama, sí, pero sin Claude</h2>
+    <p>El programa Claude Code puede trabajar con otros modelos. <a href="/blog/ollama-que-es-como-usar/">Ollama</a>, que descarga modelos de IA abiertos y los usa en tu ordenador, lo abre con una orden. Así no pagas la cuota de Claude ni gastas sus límites, pero <strong>quien contesta no es Claude</strong>, sino el modelo abierto que elijas. Los tres caminos:</p>
+    <div>
+      <table>
+        <thead>
+          <tr>
+            <th>Cómo lo usas</th>
+            <th>Qué cuesta</th>
+            <th>Qué te pide</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Con tu plan de Claude</strong></td>
+            <td>Desde 17 US$ al mes con pago anual, o 20 US$ mes a mes</td>
+            <td>Un ordenador normal. Funciona en la app, sin terminal.</td>
+          </tr>
+          <tr>
+            <td><strong>Con Ollama, en tu ordenador</strong></td>
+            <td>Nada, y sin límite de uso</td>
+            <td>Mucha memoria y abrir la terminal.</td>
+          </tr>
+          <tr>
+            <td><strong>Con Ollama, en su nube</strong></td>
+            <td>Pago por uso con créditos. Su plan Pro, de 20 US$ al mes, incluye 60 US$ en créditos</td>
+            <td>Cuenta de Ollama y abrir la terminal. Vale un ordenador modesto.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Qué ordenador hace falta</h3>
+    <p>Aquí es donde se cae la idea en muchos portátiles. Para herramientas como Claude Code, Ollama pide un <strong>contexto</strong> (lo que el modelo puede tener presente a la vez) de <strong>64.000 tokens o más</strong>, y cuanto más contexto, más memoria. Tres modelos que Ollama ofrece para Claude Code:</p>
+    <ul>
+      <li><strong>gpt-oss:20b</strong>, de OpenAI: la descarga ocupa 14 GB.</li>
+      <li><strong>qwen3-coder:30b</strong>, de Alibaba: 19 GB.</li>
+      <li><strong>muse-glimmer-1.5</strong>, de Meta: 19 GB. Ollama dice que funciona en una tarjeta gráfica de 24 GB o en un Mac de 32 GB.</li>
+    </ul>
+    <p>A esa cifra hay que sumarle el contexto. Como referencia, al presentar esta función, en enero de 2026, Ollama calculaba unos 23 GB de memoria de gráfica para el modelo <code>glm-4.7-flash</code> con 64.000 tokens. Si al modelo no le basta la gráfica, Ollama puede usar la memoria del ordenador, pero avisa de que puede ir más lento.</p>
+    <p>Antes de descargar nada, mira qué modelos caben en el tuyo con <a href="/herramientas/ia-local-mi-ordenador/">la calculadora de IA local</a>. Y si estás pensando en comprar uno, lee <a href="/blog/ordenador-para-ia-local/">qué ordenador necesitas para usar IA local</a>.</p>
+
+    <h3>Cómo se pone en marcha</h3>
+    <ol>
+      <li><strong>Instala Ollama</strong> desde <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">su web</a>, para Mac, Windows o Linux.</li>
+      <li><strong>Sube el contexto.</strong> En los ajustes de la app de Ollama, mueve el control del contexto a 64.000 o más. No te lo saltes: Ollama viene puesto en unos 4.000 si tu gráfica tiene menos de 24 GB de memoria, y en 32.000 si tiene entre 24 y 48.</li>
+      <li><strong>Abre la terminal en la carpeta de tu proyecto</strong> y escribe <code>ollama launch claude</code>. Si no tienes Claude Code, te ofrece instalarlo.</li>
+      <li><strong>Elige el modelo</strong> cuando te lo pregunte. Si el nombre acaba en <code>cloud</code> (<code>gemma4:cloud</code>, <code>gpt-oss:20b-cloud</code>), es de la nube: se paga y tus textos salen de tu ordenador.</li>
+      <li><strong>Mira el modo antes de pedir nada.</strong> Abajo tiene que poner «manual mode on»; si no, pulsa Mayúsculas + Tab hasta que salga.</li>
+    </ol>
+    <p>Para saber con qué está conectado, escribe <code>/status</code> dentro de Claude Code. En un Mac, Ollama también puede conectar sus modelos a la app de Claude con <code>ollama launch claude-desktop</code>; para Windows dice que llegará pronto. La app se queda conectada a Ollama hasta que escribas la misma orden con <code>--restore</code> al final. ¿Prefieres LM Studio? <a href="/blog/lm-studio-que-es-como-usar/">También se conecta</a>, con algún paso más: los dos, comparados, en <a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio</a>.</p>
+
+    <Caja tipo="ojo"><strong>Anthropic no da soporte a esta vía:</strong> su documentación dice que no respalda conectar Claude Code a modelos que no sean de Claude a través de servicios intermedios. Si algo falla, la ayuda está en Ollama. Sobre la privacidad: con un modelo en tu ordenador, Ollama dice que no ve lo que escribes; con los de su nube, tus textos pasan por sus servidores, aunque asegura que no los guarda ni entrena con ellos.</Caja>
+
+    <p><strong>¿Cuál te conviene?</strong> Si es tu primera vez y no tienes un ordenador potente, el plan Pro es el camino corto: funciona sin terminal y con los modelos que Anthropic sí respalda. Ollama tiene sentido si ya tienes la memoria, no quieres pagar una cuota o no quieres que tus archivos salgan de casa.</p>
 
     <h2>Tus primeros pasos en la app, sin terminal</h2>
     <p>Son los pasos de la guía oficial «Get started with the desktop app», explicados para quien no ha programado nunca:</p>
@@ -108,7 +171,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       src="/img/blog/claude-code-sin-saber-programar/primer-proyecto-claude-code.webp"
       alt="Seis pasos para la primera sesión en la pestaña Code: instalar la app de Claude e iniciar sesión, abrir la pestaña Code, elegir Local y una carpeta nueva, poner el modo Manual o Plan, pedir el resultado en español y revisar los cambios"
       width={1200}
-      height={817}
+      height={960}
     />
 
     <p>La guía oficial también sugiere elegir el modelo en el selector que hay en esa misma fila, a la derecha. Si no sabes cuál, deja el que viene puesto: se puede cambiar en cualquier momento.</p>
@@ -118,7 +181,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <blockquote>
       <p>Quiero una página web sencilla para presentar mi taller de cerámica. Hazla en un solo archivo, index.html, en español: mi nombre arriba, tres huecos para fotos (de momento, recuadros grises con el texto «Foto»), el horario de martes a sábado de 10 a 14 y un enlace para escribirme por correo. Que se vea bien en el móvil. No instales nada. Antes de crear el archivo, explícame en pocas líneas qué vas a hacer.</p>
     </blockquote>
-    <p>Qué tiene este prompt: dice qué quieres y para qué, da los datos concretos, pone límites («un solo archivo», «no instales nada») y le pide que explique el plan antes de actuar. Si prefieres ver el plan antes de que edite, usa el modo <strong>Plan</strong>: Claude lee los archivos y propone cómo hacer la tarea. No es una garantía total: las órdenes que ejecuta para explorar sí pueden cambiar archivos. Cuando el plan te convenza, elige aprobar cada cambio a mano (<strong>Yes, manually approve edits</strong>).</p>
+    <p>Qué tiene este prompt: dice qué quieres y para qué, da los datos concretos, pone límites («un solo archivo», «no instales nada») y le pide que explique el plan antes de actuar. Si prefieres ver el plan antes de que edite, usa el modo <strong>Plan</strong>: Claude lee los archivos y propone cómo hacer la tarea. No es una garantía total: las órdenes que ejecuta para explorar sí pueden cambiar archivos. Cuando el plan te convenza, elige la opción de aprobar cada cambio a mano (en la terminal se llama <strong>Yes, manually approve edits</strong>).</p>
     <p>Cuando haya terminado, haz clic en la ruta del archivo <code>index.html</code> que aparece en el chat y la página se abrirá en el panel <strong>Browser</strong> de la propia app. A partir de ahí, pide cambios de uno en uno («pon los colores en tonos tierra», «el horario, en una tabla») y míralos antes de pedir el siguiente.</p>
     <Caja tipo="consejo">Pídele al principio: «Explícame cada cambio en una frase, sin jerga». Si quieres que lo recuerde cada vez que abras esa carpeta, pídele que lo guarde en un archivo <code>CLAUDE.md</code>: es el archivo de instrucciones que Claude Code lee al empezar cada sesión en ese proyecto (la guía oficial pone como ejemplo «Create a CLAUDE.md with instructions for this codebase»).</Caja>
 
@@ -168,12 +231,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <ul>
       <li><strong>Una carpeta de prueba o una copia.</strong> En modo Manual, Claude Code pregunta antes de leer o escribir fuera de la carpeta que abriste. Pero ojo: una orden que tú apruebes puede escribir en cualquier sitio al que tenga acceso tu usuario. Si no entiendes una orden, recházala y pregúntale qué hace.</li>
       <li><strong>Manual mientras aprendes</strong> y nunca «Bypass permissions».</li>
-      <li><strong>Deshacer.</strong> En la terminal, <code>/rewind</code> (o <code>/undo</code>) devuelve los archivos al punto que elijas. Tiene límites: no deshace lo que cambió una orden ejecutada en un archivo que Claude no había editado antes con sus propias herramientas, y Anthropic avisa de que no sustituye a un control de versiones como Git. Por eso la copia de seguridad sigue siendo lo más seguro.</li>
+      <li><strong>Deshacer.</strong> En la terminal, <code>/rewind</code> (o <code>/undo</code>) devuelve los archivos al punto que elijas; la documentación no dice si funciona igual en la app. Tiene límites: no deshace lo que cambió una orden ejecutada en un archivo que Claude no había editado antes con sus propias herramientas, y Anthropic avisa de que no sustituye a un control de versiones como Git. Por eso la copia de seguridad sigue siendo lo más seguro.</li>
       <li><strong>Cuidado con lo que lee de fuera.</strong> Un texto de una web o un archivo puede llevar instrucciones escondidas para engañar a la IA (lo que se llama <em>prompt injection</em>). Claude Code no aprueba solo las órdenes que descargan cosas de internet: en Manual, te pregunta.</li>
       <li><strong>Para algo serio, que lo revise alguien que sepa.</strong> Una web con pagos, datos de clientes o algo que vas a publicar para otras personas no es un proyecto para aprobar a ciegas.</li>
     </ul>
 
-    <Caja tipo="ojo">Privacidad: en los planes Free, Pro, Max y Ultra, Anthropic usa tus conversaciones para entrenar modelos solo si tienes activado ese ajuste, y eso incluye lo que haces con Claude Code. Con el ajuste activado, guarda los datos 5 años; sin él, 30 días. Se cambia en <strong>claude.ai/settings/data-privacy-controls</strong>. Además, Claude Code guarda en tu ordenador, sin cifrar, el texto de las sesiones (en la carpeta <code>~/.claude/projects/</code>) para poder retomarlas; las de la aplicación de escritorio no se borran solas a los 30 días, como las de la terminal.</Caja>
+    <Caja tipo="ojo">Privacidad: en los planes Free, Pro, Max y Ultra, Anthropic usa tus conversaciones para entrenar modelos solo si tienes activado ese ajuste, y eso incluye lo que haces con Claude Code. Compruébalo: la página de precios lo pone como algo que hay que desactivar («opt-out»). Con el ajuste activado, guarda los datos 5 años; sin él, 30 días. Se cambia en <strong>claude.ai/settings/data-privacy-controls</strong>. Además, Claude Code guarda en tu ordenador, sin cifrar, el texto de las sesiones (en la carpeta <code>~/.claude/projects/</code>) para poder retomarlas; las de la aplicación de escritorio no se borran solas a los 30 días, como las de la terminal.</Caja>
 
     <h2>Si te animas con la terminal</h2>
     <p>La app basta para empezar, pero Anthropic tiene una guía para quien no ha abierto nunca una terminal. En resumen:</p>
@@ -183,7 +246,6 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li>Después, escribe <code>claude</code> en la carpeta de tu proyecto e inicia sesión en la ventana del navegador que se abre. <code>Esc</code> interrumpe a Claude y <code>exit</code> cierra Claude Code.</li>
       <li><strong>Ojo con el modo:</strong> la terminal empieza en modo <strong>Auto</strong>, no en Manual. Pulsa Mayúsculas + Tab una vez y abajo pondrá «manual mode on».</li>
     </ul>
-    <p>Desde la terminal también puedes conectar Claude Code a modelos abiertos con <a href="/blog/ollama-que-es-como-usar/">Ollama</a> o <a href="/blog/lm-studio-que-es-como-usar/">LM Studio</a>, como explican las guías de los dos programas (la app usa por defecto los modelos de Anthropic; en Mac, Ollama puede conectarla a los suyos desde su apartado Apps, y en los demás casos hay que configurar un servidor intermedio). Ollama lo hace con una orden, <code>ollama launch claude</code>, y para herramientas de programación recomienda un contexto (la memoria de trabajo del modelo) de al menos 64.000 tokens; según su documentación, cuanto más contexto, más memoria de la tarjeta gráfica hace falta. Cuál de los dos elegir, en <a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio</a>.</p>
 
     <h2>Preguntas frecuentes</h2>
     <FaqSection
@@ -198,7 +260,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Claude Code es gratis?",
-          a: "No con el plan gratuito de Claude: según la página de precios (diciembre de 2026), Claude Code está en Pro, Max y Ultra y en los planes de empresa. Pro cuesta 17 $ al mes con pago anual o 20 $ mes a mes, sin impuestos. También se puede pagar por uso con una cuenta de la consola de Anthropic. Otra vía, desde la terminal, es conectarlo a un modelo abierto con Ollama o LM Studio: entonces no usas los modelos de Anthropic. Si el modelo funciona en tu ordenador, hace falta mucha memoria; los modelos en la nube de Ollama necesitan créditos o un plan de pago.",
+          a: "No con el plan gratuito de Claude: según la página de precios (diciembre de 2026), Claude Code está en Pro, Max y Ultra y en los planes de empresa. Pro cuesta 17 dólares al mes con pago anual o 20 mes a mes, sin impuestos. En la terminal también se puede pagar por uso con una cuenta de la consola de Anthropic. Sin cuota, solo conectándolo a un modelo abierto en tu ordenador, con <a href=\"#claude-code-gratis-con-ollama\">Ollama</a> o LM Studio: no contesta Claude y hace falta mucha memoria.",
         },
         {
           q: "¿Qué diferencia hay entre Claude Code y Cowork?",
@@ -206,7 +268,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
         },
         {
           q: "¿Funciona Claude Code en Windows?",
-          a: "Sí. La aplicación de escritorio de Claude, que trae Claude Code en la pestaña Code, tiene versión para Windows con procesador x64 y ARM64 (en Windows 10 con ARM64 hay un instalador aparte), además de Mac y, en beta, Linux. Claude Code pide al menos Windows 10 versión 1809, 4 GB de memoria y conexión a internet (documentación oficial, consultada el 22 de diciembre de 2026).",
+          a: "Sí. La aplicación de escritorio de Claude, que trae Claude Code en la pestaña Code, tiene versión para Windows con procesador x64 y ARM64 (en Windows 10 con ARM64 hay un instalador aparte), además de Mac y, en beta, Linux. La versión de terminal pide al menos Windows 10 versión 1809, 4 GB de memoria y conexión a internet (documentación oficial, consultada el 30 de diciembre de 2026).",
         },
         {
           q: "¿Claude Code entiende español?",
@@ -224,7 +286,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 22 de diciembre de 2026.</p>
+    <p>Consultadas el 30 de diciembre de 2026.</p>
     <ul>
       <li><a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener noreferrer">Claude Code overview</a>: qué es, dónde funciona (terminal, editores, escritorio y web), qué se le puede pedir y qué cuenta hace falta.</li>
       <li><a href="https://code.claude.com/docs/en/desktop-quickstart" target="_blank" rel="noopener noreferrer">Get started with the desktop app</a>: planes necesarios, descargas, pestaña Code, entorno Local, carpeta, modelo, modos de permiso y primeros pasos.</li>
@@ -241,7 +303,12 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener noreferrer">Get started with Claude Cowork</a> (centro de ayuda de Claude): qué es Cowork, en qué planes y qué puede hacer.</li>
       <li><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude: planes y precios</a>: qué planes incluyen Claude Code, precios y límites de uso compartidos.</li>
       <li><a href="https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language" target="_blank" rel="noopener noreferrer">How to use Claude in your preferred language</a> (centro de ayuda): Claude conversa en el idioma que usas.</li>
-      <li><a href="https://docs.ollama.com/integrations/claude-code" target="_blank" rel="noopener noreferrer">Ollama: Claude Code</a> y <a href="https://docs.ollama.com/context-length" target="_blank" rel="noopener noreferrer">Context length</a>: <code>ollama launch claude</code>, el contexto recomendado y la memoria que pide. <a href="https://docs.ollama.com/integrations/claude-desktop" target="_blank" rel="noopener noreferrer">Ollama: Claude Desktop</a>: los modelos de Ollama en la app de Claude, por ahora solo en Mac. <a href="https://lmstudio.ai/docs/integrations/claude-code" target="_blank" rel="noopener noreferrer">LM Studio: Claude Code</a>: cómo conectarlo con LM Studio. <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">Ollama: descarga</a>: los modelos en la nube necesitan créditos o un plan de pago.</li>
+      <li><a href="https://docs.ollama.com/integrations/claude-code" target="_blank" rel="noopener noreferrer">Ollama: Claude Code</a>, <a href="https://docs.ollama.com/quickstart" target="_blank" rel="noopener noreferrer">Quickstart</a> y <a href="https://docs.ollama.com/context-length" target="_blank" rel="noopener noreferrer">Context length</a>: <code>ollama launch claude</code>, la instalación de Claude Code, el contexto que viene puesto, el que recomienda y dónde se cambia.</li>
+      <li><a href="https://ollama.com/pricing" target="_blank" rel="noopener noreferrer">Ollama: precios</a> y <a href="https://ollama.com/download" target="_blank" rel="noopener noreferrer">descarga</a>: uso sin límite en tu ordenador, y créditos o plan de pago para su nube.</li>
+      <li>Fichas de <a href="https://ollama.com/library/gpt-oss" target="_blank" rel="noopener noreferrer">gpt-oss</a>, <a href="https://ollama.com/library/qwen3-coder" target="_blank" rel="noopener noreferrer">qwen3-coder</a> y <a href="https://ollama.com/library/muse-glimmer-1.5" target="_blank" rel="noopener noreferrer">muse-glimmer-1.5</a> en Ollama: lo que ocupan y la orden para abrirlos con Claude Code. <a href="https://ollama.com/blog/launch" target="_blank" rel="noopener noreferrer">Anuncio de ollama launch</a> (23 de enero de 2026): los 23 GB de <code>glm-4.7-flash</code>.</li>
+      <li><a href="https://docs.ollama.com/faq" target="_blank" rel="noopener noreferrer">Ollama: preguntas frecuentes</a>: qué ve de lo que escribes, en tu ordenador y en su nube. <a href="https://docs.ollama.com/integrations/claude-desktop" target="_blank" rel="noopener noreferrer">Ollama: Claude Desktop</a>: sus modelos en la app de Claude, por ahora solo en Mac.</li>
+      <li><a href="https://code.claude.com/docs/en/llm-gateway" target="_blank" rel="noopener noreferrer">Other LLM gateways</a> (documentación de Claude Code): Anthropic no da soporte a los modelos que no son de Claude, y los límites de tu plan no cuentan cuando usas otra credencial.</li>
+      <li><a href="https://lmstudio.ai/docs/integrations/claude-code" target="_blank" rel="noopener noreferrer">LM Studio: Claude Code</a>: cómo conectarlo con LM Studio.</li>
     </ul>
 
     <h2>Sigue leyendo</h2>
