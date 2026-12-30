@@ -221,6 +221,11 @@ button.bg-brand-500 {
 .articulo-miga a:hover, .articulo-firma a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .articulo-titulo { margin-top: 8px; font-size: clamp(34px, 5.2vw, 50px); }
 .articulo-entradilla { margin-top: 16px; font-size: clamp(19px, 2vw, 21px); line-height: 1.45; color: var(--tinta-3); }
+.respuesta-arriba { margin-top: 18px; padding: 16px 18px; border-radius: 20px; background: var(--marca-suave); font-size: 16px; line-height: 1.5; color: var(--tinta); }
+.respuesta-arriba p + p { margin-top: 6px; }
+.respuesta-arriba strong { font-weight: 600; }
+.respuesta-arriba code { overflow-wrap: anywhere; font-size: .92em; }
+.respuesta-arriba a { color: var(--marca); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .articulo-firma { display: flex; align-items: center; gap: 12px; margin: 22px 0 26px; font-size: 15px; line-height: 1.45; color: var(--tinta-3); }
 .articulo-firma .inicial, .autor-caja .inicial { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--marca-suave); color: var(--marca); font-size: 17px; font-weight: 600; }
 .articulo-firma b { display: block; font-weight: 600; color: var(--tinta); }

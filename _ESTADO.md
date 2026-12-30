@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 28 de diciembre de 2026.
+Última actualización: 30 de diciembre de 2026.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -585,3 +585,8 @@ Rama `agente/para-las-ia`. Reglas nuevas para los agentes en `docs/AGENTE-SEMANA
   - **Miércoles 30-12:** la pieza 7 del plan de ampliación (LM Studio) no se hace; en su lugar, la 10.
   - **Semana que viene (04-01):** solo el directorio «quitar la IA» en `/blog/como-quitar-la-ia/`, y quitar la caja de Navidad de la
     guía de Claude. Informe: `docs/informes/2026-12-28.md`.
+- **30-12-2026 (agente de los miércoles, 5.º turno, tarea B):** rama `agente-miercoles/2026-12-30`, pull request propio (espera a Jordi).
+  Corto «¿Te salió Gemini en Chrome?» (78.270 vistas): su guía, `/blog/como-quitar-la-ia/`, lo contesta ahora en la primera pantalla
+  (`slot="arriba"`, hueco opcional nuevo en `Articulo.astro`) y tiene el apartado de Chrome reescrito. Corregido: según la ayuda en inglés,
+  Gemini en Chrome también llega a Android; la española aún dice que no. Título, descripción y dirección, sin tocar.
+  Informe: `docs/informes/miercoles-2026-12-30.md`. **El miércoles 06-01 toca A (la calculadora).**
