@@ -139,7 +139,7 @@ export const planes: Plan[] = [
     empresa: 'Microsoft',
     web: 'https://www.microsoft.com/es-es/copilot/pricing/individuals',
     resumen:
-      'Chat con respuestas basadas en búsquedas en internet, crear imágenes, subir archivos y voz con la sesión iniciada, con límites. Desde la app nueva (18-08-2026) ya no tiene Deep Research. Puede mostrar anuncios si no pagas Microsoft 365. Ojo si usabas la versión anterior con tu cuenta personal: entra en la nueva antes del 31-12-2026, porque Microsoft avisa de que los chats que no se hayan pasado para entonces ya no se podrán pasar. Los chats de grupo no se pasan (consultado el 28-12-2026).',
+      'Chat con respuestas basadas en búsquedas en internet, crear imágenes, subir archivos y voz con la sesión iniciada, con límites. Desde la app nueva (18-08-2026) ya no tiene Deep Research. Puede mostrar anuncios si no pagas Microsoft 365.',
     limite: 'No publica cifras: «sujeta a la capacidad disponible y a ciertos límites». Al llegar al límite, toca pagar o volver más tarde.',
     cuenta:
       'Hace falta cuenta Microsoft según sus condiciones (desde el 18-08-2026), aunque una página de ayuda antigua aún dice que no. Desde 13 años, o más según el país.',
@@ -153,7 +153,6 @@ export const planes: Plan[] = [
     fuentes: [
       { nombre: 'Microsoft: precios de Copilot (España)', url: 'https://www.microsoft.com/es-es/copilot/pricing/individuals' },
       { nombre: 'Microsoft: cambios en la app de Copilot', url: 'https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app' },
-      { nombre: 'Microsoft: aviso del 31 de diciembre sobre los chats de Copilot (en español)', url: 'https://support.microsoft.com/es-es/microsoft-365-copilot/learning/changes-microsoft-copilot-app' },
       { nombre: 'Microsoft: Copilot gratis y Copilot en Microsoft 365', url: 'https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365' },
       { nombre: 'Microsoft: condiciones de Copilot', url: 'https://www.microsoft.com/en-us/copilot/termsofuse' },
       { nombre: 'Microsoft: historial de actividad de Copilot', url: 'https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history' },
@@ -236,7 +235,7 @@ export const planes: Plan[] = [
       { nombre: 'Ayuda de Gemini: centro de privacidad', url: 'https://support.google.com/gemini/answer/13594961?hl=es' },
       { nombre: 'Ayuda de Gemini: historial', url: 'https://support.google.com/gemini/answer/13278892?hl=es' },
       { nombre: 'Ayuda de Gemini: dónde se puede usar', url: 'https://support.google.com/gemini/answer/13575153?hl=es' },
-      { nombre: 'Gemini: novedades (oferta para estudiantes)', url: 'https://gemini.google/release-notes/?hl=es' },
+      { nombre: 'Gemini: novedades', url: 'https://gemini.google/release-notes/?hl=es' },
     ],
   },
   {
@@ -340,7 +339,7 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿Hay algún mes gratis de los planes de pago?',
-    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días en los países donde vende su suscripción (ninguno de Latinoamérica, según su lista). Las dos se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis.',
+    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días en los países donde vende su suscripción (ninguno de Latinoamérica, según su lista). Las dos se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis. Si estudias, das clase o eres cliente de ciertas operadoras o bancos, mira <a href="#ofertas">las ofertas que siguen abiertas en tu país</a>.',
   },
   {
     q: '¿Funcionan en Venezuela o Cuba?',

@@ -1,0 +1,142 @@
+---
+// «¿Qué IA de pago te sale gratis o más barata a ti?», apartado de /herramientas/planes-gratis-ia/. Datos: src/data/ofertas-ia.ts.
+// Todas las fichas van en el HTML (se leen sin JavaScript); el script filtra por situación y país, y quita las caducadas.
+import { ofertas, terminadas, grupos, paisesOferta, consultadoOfertas, sigueViva, type Cobro } from '~/data/ofertas-ia';
+
+const enLetra = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const fecha = enLetra(consultadoOfertas);
+const hoy = new Date().toISOString().slice(0, 10);
+const etiqueta: Record<Cobro, string> = { si: 'Se renueva cobrando', no: 'No pasa a cobro', pagas: 'Pagas tú, con descuento', 'no-consta': 'No dice si luego cobra' };
+const acabadas = [
+  ...terminadas.map((t) => ({ titulo: t.titulo, texto: t.texto, fin: t.fin, fuente: t.fuente })),
+  // Las vivas con fecha también están aquí, escondidas hasta que caduquen.
+  ...ofertas.filter((o) => o.hasta).map((o) => ({ titulo: o.titulo, texto: `Se pudo pedir hasta el ${enLetra(o.hasta!)}.`, fin: o.hasta, fuente: o.fuentes[0] })),
+];
+---
+
+<section id="ofertas" class="ofertas">
+  <h2>¿Qué IA de pago te sale gratis o más barata a ti?</h2>
+  <p class="ofertas-intro">Dinos tu caso y tu país. Solo salen ofertas leídas en la página oficial de quien las da el {fecha}.</p>
+
+  <form id="ofertas-form" class="ofertas-form" novalidate>
+    <fieldset>
+      <legend>1. ¿Cuál es tu caso?</legend>
+      <div class="ofertas-opciones">
+        {grupos.map((g, i) => <label><input type="radio" name="grupo" value={g.id} checked={i === 0} /> {g.nombre}</label>)}
+      </div>
+    </fieldset>
+    <label class="ofertas-pais">
+      <span>2. ¿En qué país?</span>
+      <select id="ofertas-pais">
+        {paisesOferta.map((p) => <option value={p.id}>{p.nombre}</option>)}
+      </select>
+    </label>
+  </form>
+
+  <p id="ofertas-resumen" class="ofertas-resumen" aria-live="polite"></p>
+
+  <div class="ofertas-lista">
+    {ofertas.map((o) => (
+      <article class="oferta" data-grupos={o.grupos.join(' ')} data-paises={o.paises.join(' ')} data-hasta={o.hasta} hidden={!sigueViva(o.hasta, hoy)}>
+        <h3>{o.titulo}</h3>
+        <p class={`oferta-cobro cobro-${o.cobro}`}><strong>{etiqueta[o.cobro]}.</strong> {o.cobroTexto}</p>
+        <dl>
+          <dt>Qué es</dt><dd>{o.que}</dd>
+          <dt>Quién puede</dt><dd>{o.quien}</dd>
+          <dt>Cuánto dura</dt><dd>{o.dura}</dd>
+          <dt>Hasta cuándo</dt><dd>{o.plazo}</dd>
+        </dl>
+        {o.nota && <p class="oferta-nota">{o.nota}</p>}
+        <p class="oferta-pie">
+          {o.fuentes.map((f) => <a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a>)}
+          <small>Comprobada el {fecha}</small>
+        </p>
+      </article>
+    ))}
+  </div>
+
+  <p class="ofertas-consejo">No abras una cuenta en un banco ni cambies de operadora solo por la IA: mira antes lo que pagas por el resto. Y si la oferta se renueva cobrando, apunta el día en tu calendario al activarla. Estos enlaces no son de referido: Decodifica no cobra nada si la pides.</p>
+  <p class="ofertas-consejo">Notion y Canva también tienen planes gratis para clase (<a href="https://www.notion.com/product/notion-for-education" target="_blank" rel="noopener noreferrer">Notion</a>, para la universidad; <a href="https://www.canva.com/education/eligibility-guidelines/" target="_blank" rel="noopener noreferrer">Canva</a>, para profesores de primaria y secundaria y sus alumnos), pero esas páginas no dicen que incluyan su IA de pago. Claude tiene un plan gratis para profesores, <a href="https://claude.com/solutions/teachers" target="_blank" rel="noopener noreferrer">solo en Estados Unidos</a>.</p>
+
+  <details class="ofertas-fin">
+    <summary>Ya no funcionan, aunque se sigan buscando</summary>
+    <ul>
+      {acabadas.map((t) => (
+        <li data-fin={t.fin} hidden={!!t.fin && sigueViva(t.fin, hoy)}>
+          <strong>{t.titulo}.</strong> <Fragment set:html={t.texto} /> Fuente: <a href={t.fuente.url} target="_blank" rel="noopener noreferrer">{t.fuente.nombre}</a>.
+        </li>
+      ))}
+    </ul>
+  </details>
+</section>
+
+<script>
+  const form = document.getElementById('ofertas-form') as HTMLFormElement | null;
+  const pais = document.getElementById('ofertas-pais') as HTMLSelectElement | null;
+  const resumen = document.getElementById('ofertas-resumen');
+  const fichas = Array.from(document.querySelectorAll<HTMLElement>('.oferta'));
+  // Fecha de quien lee, como AAAA-MM-DD.
+  const ahora = new Date();
+  const hoy = `${ahora.getFullYear()}-${String(ahora.getMonth() + 1).padStart(2, '0')}-${String(ahora.getDate()).padStart(2, '0')}`;
+  const viva = (n: HTMLElement) => !n.dataset.hasta || hoy <= n.dataset.hasta;
+  const ninguna: Record<string, string> = {
+    estudios: 'para estudiantes o profesores',
+    operadora: 'de operadoras de móvil o internet',
+    banco: 'de bancos o aplicaciones de pago',
+  };
+
+  document.querySelectorAll<HTMLElement>('.ofertas-fin li[data-fin]').forEach((li) => { li.hidden = hoy <= (li.dataset.fin || ''); });
+
+  function filtrar() {
+    if (!form || !pais || !resumen) return;
+    const grupo = form.querySelector<HTMLInputElement>('input[name="grupo"]:checked')?.value || 'estudios';
+    const nombre = pais.selectedOptions[0]?.textContent || '';
+    let n = 0;
+    for (const f of fichas) {
+      const sale = viva(f) && (f.dataset.grupos || '').split(' ').includes(grupo) && (f.dataset.paises || '').split(' ').includes(pais.value);
+      f.hidden = !sale;
+      if (sale) n += 1;
+    }
+    resumen.textContent = n
+      ? `En ${nombre}, ${n === 1 ? 'hay 1 oferta abierta' : `hay ${n} ofertas abiertas`}${grupo === 'estudios' ? '. Que valga en tu centro depende de la verificación de cada empresa' : ''}.`
+      : `En ${nombre} no hemos encontrado ninguna oferta abierta ${ninguna[grupo]}. Si ves una anunciada, busca su fecha de fin en las condiciones antes de contratar.`;
+  }
+
+  form?.addEventListener('change', filtrar);
+  filtrar();
+</script>
+
+<style>
+  .ofertas { margin-top: 28px; scroll-margin-top: 90px; background: var(--superficie); border-radius: 28px; padding: 24px; color: var(--tinta); }
+  .ofertas h2 { font-size: 26px; color: var(--tinta); }
+  .ofertas-intro { margin-top: 8px; font-size: 17px; color: var(--tinta-3); }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend, .ofertas-pais > span { display: block; font-weight: 600; margin-bottom: 8px; }
+  .ofertas-form { margin-top: 18px; }
+  .ofertas-opciones { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .ofertas-opciones label { display: flex; gap: 10px; align-items: center; border: 1px solid var(--linea); border-radius: 14px; padding: 10px 12px; cursor: pointer; background: var(--fondo); }
+  .ofertas-pais { display: block; margin-top: 18px; }
+  select { width: 100%; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+  .ofertas-resumen { margin-top: 18px; font-size: 17px; }
+  .ofertas-lista { display: grid; gap: 14px; margin-top: 14px; }
+  .oferta { border: 1px solid var(--linea); border-radius: 16px; padding: 14px 16px; background: var(--fondo); font-size: 15px; line-height: 1.55; }
+  .oferta[hidden], .ofertas-fin li[hidden] { display: none; }
+  .oferta h3 { font-weight: 600; font-size: 19px; color: var(--tinta); margin: 0; }
+  .oferta-cobro { margin-top: 10px; border-radius: 12px; padding: 8px 12px; background: var(--aviso-suave); }
+  .oferta-cobro strong { color: var(--aviso); }
+  .cobro-no { background: var(--ok-suave); }
+  .cobro-no strong { color: var(--ok); }
+  .oferta dl { margin-top: 10px; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+  .oferta dt { font-weight: 600; color: var(--tinta-2); }
+  .oferta dd { margin: 0; }
+  .oferta-nota { margin-top: 8px; font-size: 14px; color: var(--tinta-3); }
+  .oferta-pie { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
+  .oferta-pie a { font-weight: 600; color: var(--marca); }
+  .oferta-pie small { font-size: 13px; color: var(--tinta-3); }
+  .ofertas-consejo { margin-top: 16px; font-size: 15px; line-height: 1.55; }
+  .ofertas-consejo a, .ofertas-fin a { color: var(--marca); text-decoration: underline; }
+  .ofertas-fin { margin-top: 18px; border-top: 1px solid var(--linea); padding-top: 14px; }
+  .ofertas-fin summary { cursor: pointer; font-weight: 600; font-size: 18px; }
+  .ofertas-fin ul { margin-top: 10px; padding-left: 20px; list-style: disc; display: grid; gap: 8px; font-size: 15px; line-height: 1.55; }
+  @media (max-width: 520px) { .ofertas { padding: 20px 16px; } .oferta dl { grid-template-columns: 1fr; } .oferta dd { margin-bottom: 6px; } }
+</style>
