@@ -1,141 +1,147 @@
 ---
-import { enlace } from '~/lib/poda-seo';
+// ChatGPT vs Claude, por tareas (pieza 11 de docs/plan-ampliacion-2026-12.md; rehecha el 31-12-2026).
+// Las cuentas de «¿sale a cuenta pagar?» viven en /herramientas/me-compensa-pagar/: aquí solo se enlazan.
 import BaseLayout from '~/layouts/BaseLayout.astro';
-import { getToolBySlug } from '~/data/tools';
+import Caja from '~/components/Caja.astro';
+import FaqSection from '~/components/FaqSection.astro';
 import { siteConfig } from '~/lib/site-config';
 
-const chatgpt = getToolBySlug('chatgpt');
-const claude = getToolBySlug('claude');
-
 const pageUrl = `${siteConfig.url}/herramientas/chatgpt-vs-claude/`;
-const title = 'ChatGPT vs Claude: cuál elegir';
-const description = 'Comparativa práctica entre ChatGPT y Claude: escritura, documentos, código, privacidad, precio y qué usar según la tarea.';
+const title = 'ChatGPT vs Claude: cuál elegir según para qué';
+const description = 'ChatGPT vs Claude por tareas: correos, PDF, estudiar, Excel, imágenes y programar. Qué da gratis cada uno, precios en España y Latinoamérica y privacidad.';
+const consultado = '2026-12-31';
+const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 
-const rows = [
-  {
-    criterion: 'Uso general',
-    chatgpt: 'Mejor punto de entrada si quieres una herramienta para casi todo: escribir, resumir, razonar, programar y desbloquear tareas abiertas.',
-    claude: 'Muy fuerte, pero brilla más cuando la tarea está centrada en texto, documentos largos o instrucciones cuidadas.',
-    winner: 'ChatGPT',
-  },
-  {
-    criterion: 'Escritura larga',
-    chatgpt: 'Funciona bien para borradores, estructura y reescritura, especialmente si iteras varias veces.',
-    claude: 'Suele ser más cómodo para documentos largos, tono cuidado, emails y textos donde el matiz importa.',
-    winner: 'Claude',
-  },
-  {
-    criterion: 'Documentos y contexto',
-    chatgpt: 'Buen asistente para resumir y transformar documentos, con valor extra si ya usas su ecosistema.',
-    claude: 'Una opción especialmente fuerte cuando el trabajo gira alrededor de archivos, contexto extenso y revisión de texto.',
-    winner: 'Claude',
-  },
-  {
-    criterion: 'Código',
-    chatgpt: 'Buen copiloto general para explicar errores, crear scripts, revisar código y proponer soluciones.',
-    claude: 'Muy competitivo para explicar, refactorizar y razonar sobre código, sobre todo cuando hay contexto largo.',
-    winner: 'Empate según flujo',
-  },
-  {
-    criterion: 'Privacidad de empresa',
-    chatgpt: 'OpenAI declara que no entrena por defecto con datos de ChatGPT Business, Enterprise, Edu, Healthcare, Teachers ni API.',
-    claude: 'Anthropic separa productos de consumo y comerciales; sus políticas de retención dependen del producto y acuerdo.',
-    winner: 'Revisar plan',
-  },
-  {
-    criterion: 'Precio',
-    chatgpt: 'Tiene plan gratuito y planes de pago para usuarios, equipos y empresa. Los límites y funciones cambian por plan.',
-    claude: 'Tiene Free, Pro, Max y planes de trabajo/equipo. Pro se sitúa en el rango de pago individual habitual.',
-    winner: 'Depende del uso',
-  },
+// «Empieza por» es lectura nuestra de lo que entra en cada plan gratis, no una nota de calidad.
+const tareas = [
+  ['Preguntar y escribir a diario', 'ChatGPT', 'Mensajes de texto sin tope, salvo abuso', 'Tope cada cinco horas y otro semanal; no publica cuántos mensajes son'],
+  ['Contestar correos de Gmail', 'Claude', 'Redacta el texto y lo pegas tú; enviarlo desde el chat pide Plus o más', 'Se conecta a Gmail, deja borradores y envía si se lo apruebas'],
+  ['Resumir un PDF largo', 'Claude', '3 archivos al día; unas 12 páginas a la vez con el modelo rápido', '20 archivos por chat; PDF de hasta 1.000 páginas'],
+  ['Estudiar', 'ChatGPT', 'Modo estudio, que te guía con preguntas, y tarjetas de repaso', '5 proyectos para juntar apuntes; solo mayores de 18 años'],
+  ['Investigar un tema a fondo', 'ChatGPT', 'Informes con fuentes, con límite', 'Busca en internet; los informes largos son de pago'],
+  ['Que te haga un Excel o un Word', 'Claude', 'Hace hojas desde su extensión de Excel; en el chat, no lo hemos podido confirmar', 'Los crea y los descargas, con fórmulas en Excel'],
+  ['Ayuda dentro de Excel o Word', 'ChatGPT', 'Extensión incluida, con uso limitado', 'Solo en los planes de pago'],
+  ['Crear imágenes', 'ChatGPT', 'Sí, con límite', 'Diagramas y gráficos, no fotos ni ilustraciones'],
+  ['Programar', 'ChatGPT, para probar sin pagar', 'Codex en el ordenador, con límite', 'Páginas y apps pequeñas en el chat; Claude Code es de pago'],
 ];
 
-const decisions = [
-  {
-    title: 'Elige ChatGPT si...',
-    items: [
-      'Quieres una herramienta principal para tareas variadas.',
-      'Necesitas mezclar escritura, código, análisis, imágenes o trabajo general.',
-      'No tienes claro todavía qué herramienta especializada necesitas.',
-      'Trabajas con equipos que ya usan el ecosistema de OpenAI.',
-    ],
-  },
-  {
-    title: 'Elige Claude si...',
-    items: [
-      'Tu trabajo principal son documentos largos, emails o escritura cuidada.',
-      'Necesitas transformar mucho texto sin perder tono ni estructura.',
-      'Quieres crear instrucciones reutilizables para procesos repetidos.',
-      'Te importa especialmente el contexto largo y la revisión de material textual.',
-    ],
-  },
-];
-
-const useCases = [
-  {
-    task: 'Escribir un email importante',
-    choice: 'Claude',
-    reason: 'Suele ser mejor cuando quieres sonar humano, ajustar tono y pulir el texto sin que parezca una plantilla.',
-  },
-  {
-    task: 'Empezar una idea desde cero',
-    choice: 'ChatGPT',
-    reason: 'Es más versátil para explorar opciones, generar esquemas y convertir una idea vaga en una primera acción.',
-  },
-  {
-    task: 'Revisar un documento largo',
-    choice: 'Claude',
-    reason: 'Tiene mucho sentido cuando el centro de la tarea es leer, reorganizar y mejorar texto con contexto.',
-  },
-  {
-    task: 'Resolver una duda de código',
-    choice: 'Empate',
-    reason: 'Prueba ambos con el mismo error: muchas veces gana el que mejor entienda tu contexto y restricciones.',
-  },
-  {
-    task: 'Trabajar con datos sensibles',
-    choice: 'Ninguno sin revisar plan',
-    reason: 'Antes de subir datos privados, comprueba cuenta, plan, retención, permisos y política aplicable.',
-  },
-];
-
-const sources = [
-  { label: 'Planes oficiales de ChatGPT', href: 'https://chatgpt.com/pricing/' },
-  { label: 'Precios de ChatGPT Business', href: 'https://openai.com/business/pricing/' },
-  { label: 'Privacidad empresarial de OpenAI', href: 'https://openai.com/enterprise-privacy/' },
-  { label: 'Planes oficiales de Claude', href: 'https://claude.com/pricing' },
-  { label: 'Precios de Claude API', href: 'https://platform.claude.com/docs/en/about-claude/pricing' },
-  { label: 'Retención de datos de Claude', href: 'https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data' },
+// App Store de cada país, apartado «Compras dentro de la app».
+const precios = [
+  ['España', '7,99 €', '22,99 €', '22 €'],
+  ['México', '129 MXN', '399 MXN', '399 MXN'],
+  ['Argentina', '5,99 USD', '19,99 USD', '20 USD'],
+  ['Colombia', '24.900 COP', '99.900 COP', '99.900 COP'],
+  ['Chile', '7.990 CLP', '19.990 CLP', '22.990 CLP'],
+  ['Perú', '19,90 PEN', '79,90 PEN', '89,90 PEN'],
 ];
 
 const faq = [
   {
-    question: '¿Es mejor ChatGPT o Claude?',
-    answer: 'Para uso general, ChatGPT suele ser mejor punto de partida. Para escritura larga, documentos y tono cuidado, Claude suele ser una apuesta más natural. La decisión buena depende de la tarea, no del nombre del modelo.',
+    q: '¿Es mejor ChatGPT o Claude?',
+    a: 'Depende de la tarea. Sin pagar, ChatGPT da más para escribir a diario, estudiar y crear imágenes; Claude, para documentos largos, contestar correos de Gmail y crear archivos de Excel o Word. Sobre cuál responde mejor no hay una fuente oficial neutral: cada empresa publica las pruebas de sus propios modelos.',
   },
   {
-    question: '¿Cuál es mejor para escribir?',
-    answer: 'Claude suele destacar en textos largos, emails y documentos donde el tono importa. ChatGPT también escribe bien, pero su ventaja está en ser más versátil para tareas mezcladas.',
+    q: '¿Cuál es mejor para programar?',
+    a: 'Si no quieres pagar, empieza por ChatGPT: su herramienta para programar, Codex, entra en todos los planes, también en el gratis, con límites. La de Claude, Claude Code, pide el plan Pro o uno superior. Para una página o una app pequeña, Claude también la crea gratis en el chat. Si vas a pagar, mira <a href="/blog/claude-code-sin-saber-programar/">Claude Code sin saber programar</a>.',
   },
   {
-    question: '¿Cuál conviene para datos sensibles?',
-    answer: 'No subas datos sensibles a ningún chat sin revisar el plan, la configuración y la política de datos. En empresas, mira específicamente las condiciones de Business, Enterprise, Team o API.',
+    q: '¿Se pueden usar sin cuenta?',
+    a: 'ChatGPT sí, en los países admitidos: una conversación a la vez y sin guardarla, aunque a veces pide iniciar sesión. En Claude sí hace falta: el plan gratis se abre en claude.ai con un correo.',
+  },
+  {
+    q: '¿Tienen anuncios?',
+    a: 'ChatGPT puede mostrarlos en los planes Gratis y Go en algunos países; Plus y Pro no los llevan. En sus notas nombra Estados Unidos, Reino Unido, Canadá, Australia y Nueva Zelanda; no hemos encontrado que confirme España ni Latinoamérica. Donde los hay, ofrece una opción gratis sin anuncios, con menos uso. OpenAI dice que no cambian las respuestas y que no enseña tus chats a los anunciantes. Anthropic anunció en febrero de 2026 que Claude seguirá sin anuncios.',
+  },
+  {
+    q: '¿Sirve de algo pagar los dos?',
+    a: 'Para la mayoría, no. Puedes usar los dos planes gratis a la vez y pagar solo el que se te quede corto. Si dudas, <a href="/herramientas/me-compensa-pagar/">esta herramienta</a> te lo dice según lo que haces con la IA.',
   },
 ];
 
-
-const faqLd = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faq.map((item) => ({
-    '@type': 'Question',
-    name: item.question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: item.answer,
-    },
-  })),
-};
+const ayudaGpt = 'https://help.openai.com/en/articles/';
+const ayudaClaude = 'https://support.claude.com/en/articles/';
+const privacidadClaude = 'https://privacy.claude.com/en/articles/';
+const tiendas = [['España', 'es'], ['México', 'mx'], ['Argentina', 'ar'], ['Colombia', 'co'], ['Chile', 'cl'], ['Perú', 'pe']];
+const fuentes = [
+  {
+    grupo: 'ChatGPT, planes y límites',
+    enlaces: [
+      ['precios (en español)', 'https://chatgpt.com/es-ES/pricing/'],
+      ['plan gratis', `${ayudaGpt}9275245-chatgpt-free-tier-faq`],
+      ['plan Go', `${ayudaGpt}11989085-what-is-chatgpt-go`],
+      ['plan Plus', `${ayudaGpt}6950777-what-is-chatgpt-plus`],
+      ['subir archivos', `${ayudaGpt}8555545-uploading-files-audio-and-videos-to-chatgpt`],
+      ['anuncios', `${ayudaGpt}20001047-ads-and-privacy-controls-in-chatgpt`],
+    ],
+  },
+  {
+    grupo: 'ChatGPT, por tareas',
+    enlaces: [
+      ['modo estudio', `${ayudaGpt}11780217-using-study-mode-in-chatgpt`],
+      ['tarjetas', `${ayudaGpt}20001533-flashcards-in-chatgpt`],
+      ['investigación avanzada', `${ayudaGpt}10500283-deep-research-in-chatgpt`],
+      ['análisis de datos', `${ayudaGpt}8437071-data-analysis-with-chatgpt`],
+      ['Excel y Hojas de cálculo de Google', `${ayudaGpt}20001063-chatgpt-for-excel-and-google-sheets`],
+      ['Word', `${ayudaGpt}20001526-chatgpt-for-word`],
+      ['imágenes', `${ayudaGpt}11084440-images-in-chatgpt`],
+      ['Codex', `${ayudaGpt}11369540-using-codex-with-your-chatgpt-plan`],
+      ['voz', `${ayudaGpt}20001274-chatgpt-voice`],
+      ['WhatsApp', `${ayudaGpt}10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone`],
+      ['proyectos', `${ayudaGpt}10169521-projects-in-chatgpt`],
+      ['aplicaciones conectadas', `${ayudaGpt}11487775-connected-apps-in-chatgpt`],
+      ['notas de versión', `${ayudaGpt}6825453-chatgpt-release-notes`],
+    ],
+  },
+  {
+    grupo: 'ChatGPT, privacidad, cuenta y países',
+    enlaces: [
+      ['controles de datos', `${ayudaGpt}7730893-data-controls-in-chatgpt`],
+      ['cómo usa tus datos', `${ayudaGpt}5722486-how-your-data-is-used-to-improve-model-performance`],
+      ['cuánto los guarda', `${ayudaGpt}8983778-chat-and-file-retention-in-chatgpt`],
+      ['usarlo sin cuenta', `${ayudaGpt}9125172-the-chatgpt-home-page`],
+      ['edad mínima (en español)', 'https://openai.com/es-ES/policies/terms-of-use/'],
+      ['países', `${ayudaGpt}7947663-chatgpt-and-openai-api-supported-countries-and-territories`],
+    ],
+  },
+  {
+    grupo: 'Claude, planes y límites',
+    enlaces: [
+      ['precios (en español)', 'https://claude.com/es/pricing'],
+      ['Opus 5.6 y Sonnet 5.6', 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'],
+      ['plan Pro y alta en el gratis', `${ayudaClaude}8325606-what-is-the-pro-plan`],
+      ['límites de uso', `${ayudaClaude}11647753-how-do-usage-and-length-limits-work`],
+      ['subir archivos', `${ayudaClaude}8241126-upload-files-to-claude`],
+      ['sin anuncios', 'https://www.anthropic.com/news/claude-is-a-space-to-think'],
+    ],
+  },
+  {
+    grupo: 'Claude, por tareas',
+    enlaces: [
+      ['conectar Gmail, Calendar y Drive', `${ayudaClaude}10166901-use-google-workspace-connectors`],
+      ['conectores personalizados', `${ayudaClaude}11175166-get-started-with-custom-connectors-using-remote-mcp`],
+      ['crear archivos', `${ayudaClaude}12111783-create-and-edit-files-with-claude`],
+      ['proyectos', `${ayudaClaude}9517075-what-are-projects`],
+      ['Investigación', `${ayudaClaude}11088861-use-research-on-claude`],
+      ['imágenes', `${ayudaClaude}9002504-can-claude-produce-images`],
+      ['modo de voz y herramientas conectadas', `${ayudaClaude}11101966-use-voice-mode`],
+      ['Claude Code', `${ayudaClaude}11145838-use-claude-code-with-your-pro-max-or-ultra-plan`],
+      ['importar la memoria', `${ayudaClaude}12123587-import-and-export-your-memory-from-claude`],
+    ],
+  },
+  {
+    grupo: 'Claude, privacidad, cuenta y países',
+    enlaces: [
+      ['apagar el entrenamiento', `${privacidadClaude}12109829-how-do-i-change-my-model-improvement-privacy-settings`],
+      ['cuánto guarda tus datos', `${privacidadClaude}10023548-how-long-do-you-store-my-data`],
+      ['chats de incógnito', `${ayudaClaude}12260368-use-incognito-chats`],
+      ['edad mínima e historial', `${ayudaClaude}8114491-get-started-with-claude`],
+      ['lista legal de países', 'https://www.anthropic.com/legal/supported-regions'],
+      ['lista del centro de ayuda', `${ayudaClaude}8461763-where-can-i-access-claude`],
+    ],
+  },
+  { grupo: 'App Store, ChatGPT', enlaces: tiendas.map(([pais, c]) => [pais, `https://apps.apple.com/${c}/app/chatgpt/id6448311069`]) },
+  { grupo: 'App Store, Claude', enlaces: tiendas.map(([pais, c]) => [pais, `https://apps.apple.com/${c}/app/claude-by-anthropic/id6473753684`]) },
+];
 ---
 
 <BaseLayout
@@ -143,203 +149,168 @@ const faqLd = {
   description={description}
   type="article"
   pubDate="2026-07-07"
-  modifiedDate="2026-07-07"
-  keywords={['ChatGPT vs Claude', 'ChatGPT', 'Claude', 'herramientas IA', 'comparativa IA']}
+  modifiedDate={consultado}
+  keywords={['chatgpt vs claude', 'claude o chatgpt', 'chatgpt o claude gratis', 'chatgpt o claude para estudiar', 'claude o chatgpt para programar', 'comparativa ia']}
   section="Herramientas IA"
+  citations={fuentes.flatMap((f) => f.enlaces.map(([, url]) => url))}
 >
-  <article class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8">
-    <nav class="mb-8 text-sm text-dark-300" aria-label="Migas de pan">
-      <a href="/herramientas/" class="text-brand-300 hover:text-brand-200">Herramientas IA</a>
-      <span class="mx-2">/</span>
-      <span>ChatGPT vs Claude</span>
+  <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <nav class="migas" aria-label="Migas de pan">
+      <a href="/herramientas/">Herramientas IA</a> <span aria-hidden="true">/</span> <span>ChatGPT vs Claude</span>
     </nav>
-
-    <header class="grid gap-8 lg:grid-cols-[1fr_360px] lg:items-start">
-      <div>
-        <p class="mb-4 inline-flex rounded-lg border border-brand-500/30 bg-brand-500/10 px-3 py-1 text-xs font-semibold text-brand-300">
-          Comparativa práctica
-        </p>
-        <h1 class="font-display text-4xl font-bold leading-tight sm:text-5xl">
-          ChatGPT vs Claude: cuál elegir según la tarea
-        </h1>
-        <p class="mt-5 max-w-3xl text-lg leading-8 text-dark-200">
-          Si solo quieres una herramienta para casi todo, empieza por ChatGPT. Si tu trabajo gira alrededor de documentos, escritura larga y tono cuidado, Claude merece estar muy arriba. La clave no es elegir un ganador universal: es saber cuál abrir primero.
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="/herramientas/chatgpt/" class="inline-flex rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">Ver ficha ChatGPT</a>
-          <a href="/blog/claude-ia-que-es-gratis/" class="inline-flex rounded-lg border border-brand-700 px-4 py-2.5 text-sm font-semibold text-brand-300 transition hover:bg-dark-800">Ver guía de Claude</a>
-        </div>
-      </div>
-
-      <aside class="rounded-lg border border-dark-600 bg-dark-800 p-5">
-        <h2 class="font-display text-xl font-bold text-white">Decisión rápida</h2>
-        <dl class="mt-4 grid gap-4 text-sm leading-6">
-          <div>
-            <dt class="font-semibold text-brand-300">Uso general</dt>
-            <dd class="mt-1 text-dark-200">ChatGPT</dd>
-          </div>
-          <div>
-            <dt class="font-semibold text-brand-300">Escritura y documentos</dt>
-            <dd class="mt-1 text-dark-200">Claude</dd>
-          </div>
-          <div>
-            <dt class="font-semibold text-brand-300">Datos sensibles</dt>
-            <dd class="mt-1 text-dark-200">Revisa plan y privacidad antes de subir nada.</dd>
-          </div>
-        </dl>
-      </aside>
+    <header>
+      <h1>{title}</h1>
+      <p class="resumen-rapido"><strong>En resumen:</strong> con el plan gratis, empieza por ChatGPT si quieres escribir a diario sin contar mensajes, estudiar o crear imágenes. Empieza por Claude si trabajas con documentos largos, quieres que conteste tus correos de Gmail o necesitas un Excel o un Word hecho para descargar. Si vas a pagar, ChatGPT Plus y Claude Pro cuestan parecido: 22,99 € y 22 € al mes en la App Store de España. ChatGPT tiene un plan más barato, Go, por 7,99 €. En la web o en Android el precio puede ser otro.</p>
+      <p class="entradilla">Los datos salen de las páginas oficiales de OpenAI y de Anthropic, y los precios por país, de la App Store de Apple. Todo consultado el {fecha}.</p>
     </header>
 
-    <section class="prose prose-invert mt-12 max-w-none text-dark-200">
-      <h2>Veredicto Decodifica</h2>
-      <p>
-        ChatGPT gana como herramienta principal para uso amplio. Claude gana cuando el resultado depende de leer, reescribir y cuidar textos largos. Si trabajas con contenido, documentos o emails, prueba Claude. Si quieres una navaja suiza para empezar cualquier tarea, ChatGPT es más directo.
-      </p>
-    </section>
+    <article class="prosa guia">
+      <h2 id="tareas">ChatGPT o Claude, tarea por tarea</h2>
+      <p>La columna «Empieza por» es nuestra lectura de lo que da gratis cada uno, no una nota de calidad.</p>
+      <div class="tabla"><table>
+        <thead><tr><th scope="col">Tarea</th><th scope="col">Empieza por</th><th scope="col">ChatGPT gratis</th><th scope="col">Claude gratis</th></tr></thead>
+        <tbody>
+          {tareas.map(([tarea, ...celdas]) => <tr><th scope="row">{tarea}</th>{celdas.map((c) => <td>{c}</td>)}</tr>)}
+        </tbody>
+      </table></div>
 
-    <section class="mt-10 grid gap-5 lg:grid-cols-2">
-      {decisions.map((block) => (
-        <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
-          <h2 class="font-display text-2xl font-bold text-white">{block.title}</h2>
-          <ul class="mt-4 space-y-3 text-sm leading-6 text-dark-200">
-            {block.items.map((item) => <li>{item}</li>)}
-          </ul>
-        </div>
-      ))}
-    </section>
+      <h2 id="escribir">Para escribir y contestar correos</h2>
+      <p>Para textos sueltos, la ventaja de ChatGPT es que no hay que ir contando: OpenAI da mensajes de texto «ilimitados» en el plan gratis, con medidas contra el abuso. En Claude el uso se corta cada cinco horas y cada semana, y un chat largo lo gasta antes.</p>
+            <p>Para contestar correos de Gmail, en cambio, Claude lo pone más fácil:</p>
+      <ul>
+        <li><strong>Claude</strong> se conecta a Gmail en todos sus planes. Busca correos, deja borradores, responde y envía sin salir del chat. Antes de enviar te pide permiso, salvo que actives el modo automático. Gmail, el calendario y Drive de Google están disponibles para todos los usuarios. El plan gratis solo limita a uno los conectores personalizados, los que añades tú a mano con la dirección de su servidor.</li>
+        <li><strong>ChatGPT</strong> también se conecta a Gmail, pero cuando OpenAI añadió el envío desde el chat, en junio de 2026, lo puso solo en la web y desde el plan Plus: Go no aparece. No hemos encontrado una página suya que diga con claridad qué puedes hacer con Gmail en el plan gratis. Redactar el correo y copiarlo tú sí es gratis.</li>
+      </ul>
+      <p>Para que el texto suene a ti, mira <a href="/blog/claude-emails-sonar-humanos/">cómo pedir correos que no suenen a robot</a>. Los consejos valen para los dos.</p>
 
-    <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6">
-      <h2 class="font-display text-2xl font-bold text-white">Comparativa por criterio</h2>
-      <div class="mt-5 overflow-x-auto">
-        <table class="min-w-full border-separate border-spacing-0 text-left text-sm">
-          <thead>
-            <tr class="text-xs uppercase text-dark-300">
-              <th class="border-b border-dark-600 px-3 py-3">Criterio</th>
-              <th class="border-b border-dark-600 px-3 py-3">ChatGPT</th>
-              <th class="border-b border-dark-600 px-3 py-3">Claude</th>
-              <th class="border-b border-dark-600 px-3 py-3">Mejor opción</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row) => (
-              <tr class="align-top text-dark-200">
-                <th class="border-b border-dark-700 px-3 py-4 font-semibold text-white">{row.criterion}</th>
-                <td class="border-b border-dark-700 px-3 py-4 leading-6">{row.chatgpt}</td>
-                <td class="border-b border-dark-700 px-3 py-4 leading-6">{row.claude}</td>
-                <td class="border-b border-dark-700 px-3 py-4 font-semibold text-brand-300">{row.winner}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
+      <h2 id="pdf">Para resumir PDF y documentos largos</h2>
+      <p>Aquí el plan gratis de ChatGPT se queda corto por dos sitios. Solo deja subir <strong>3 archivos al día</strong> y, con el modelo rápido, puede tener delante unas <strong>12 páginas</strong> de texto a la vez; en Go y Plus son unas 40. Con los modelos que razonan sube a unas 320 páginas en Go y Plus; en el gratis, OpenAI solo pone «variable».</p>
+      <p>Claude admite 20 archivos por chat y PDF de hasta 1.000 páginas. Hasta las 100 lee también las imágenes y los gráficos; de 101 a 1.000, solo el texto. Su tabla de precios pone el mismo tope de lectura en todos los planes, «hasta 1M» de tokens según el modelo (un token es un trozo de palabra). Un documento grande gasta antes tu límite de uso.</p>
+      <Caja tipo="consejo">Con cualquiera de los dos, pide «dime en qué página está cada dato» y comprueba dos o tres en el original antes de fiarte del resumen.</Caja>
 
-    <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6">
-      <h2 class="font-display text-2xl font-bold text-white">Qué abrir primero según la tarea</h2>
-      <div class="mt-5 grid gap-4 md:grid-cols-2">
-        {useCases.map((item) => (
-          <div class="rounded-lg border border-dark-600 bg-dark-900 p-4">
-            <div class="flex flex-wrap items-center gap-2">
-              <h3 class="font-display text-lg font-bold text-white">{item.task}</h3>
-              <span class="rounded-lg bg-brand-500/10 px-2.5 py-1 text-xs font-semibold text-brand-300">{item.choice}</span>
-            </div>
-            <p class="mt-2 text-sm leading-6 text-dark-200">{item.reason}</p>
-          </div>
-        ))}
-      </div>
-    </section>
+      <h2 id="estudiar">Para estudiar e investigar</h2>
+      <p>ChatGPT tiene un modo estudio en todos los planes: en vez de darte la respuesta, te lleva por pasos con preguntas y pistas. También hace tarjetas de repaso con tus apuntes, sin pagar. Y el plan gratis incluye algunos informes de investigación avanzada, que buscan en muchas páginas y citan las fuentes; OpenAI no dice cuántos y avisa de que depende del país.</p>
+      <p>En Claude gratis puedes crear hasta cinco proyectos, por ejemplo uno por asignatura, con tus apuntes dentro. Busca en internet, pero su función Investigación, la de los informes largos, es de pago.</p>
+      <p>La edad también decide: ChatGPT se puede usar desde los 13 años o la edad mínima de tu país, con permiso de tus padres si eres menor de 18. <strong>Claude es solo para mayores de 18.</strong></p>
 
-    <section class="mt-10 grid gap-5 lg:grid-cols-2">
-      <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
-        <h2 class="font-display text-2xl font-bold text-white">Precio y límites</h2>
-        <p class="mt-4 text-sm leading-6 text-dark-200">
-          Los dos tienen plan gratuito y planes de pago. ChatGPT organiza su oferta en planes personales, Business y Enterprise. Claude tiene Free, Pro, Max y planes para trabajo/equipo. En ambos casos, no decidas solo por el precio mensual: mira límites, funciones incluidas y el tipo de datos que vas a subir.
-        </p>
-      </div>
-      <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
-        <h2 class="font-display text-2xl font-bold text-white">Privacidad</h2>
-        <p class="mt-4 text-sm leading-6 text-dark-200">
-          La comparativa cambia mucho si hablamos de cuenta personal, plan de empresa o API. OpenAI declara que no entrena por defecto con datos de sus ofertas empresariales y API. Anthropic diferencia productos de consumo y comerciales, con políticas de retención que dependen del caso. Si hay datos sensibles, revisa el plan antes de probar.
-        </p>
-      </div>
-    </section>
+      <h2 id="excel">Para Excel, Word y presentaciones</h2>
+      <p>Son dos cosas distintas:</p>
+      <ul>
+        <li><strong>Que te dé el archivo hecho en el chat: empieza por Claude.</strong> En todos los planes crea Excel con fórmulas, Word, PowerPoint y PDF, y los descargas. Si no te lo ofrece, activa la creación de archivos en Configuración › Capabilities.</li>
+        <li><strong>Que te ayude dentro del programa: empieza por ChatGPT.</strong> Tiene extensiones para Excel, Word, PowerPoint y Hojas de cálculo de Google también en el plan gratis, con uso limitado. La de Excel puede montar una hoja desde cero. En Claude, la ayuda dentro de esos programas empieza en el plan Pro.</li>
+      </ul>
+      <p>ChatGPT gratis también analiza una hoja que subas y te hace tablas y gráficos (los interactivos piden Plus). Lo que no hemos podido confirmar en su ayuda es si, sin pagar, te da en el chat un Excel o un Word nuevo para descargar. Más opciones en <a href="/blog/ia-mejora-excel/">usar IA con Excel</a>.</p>
 
-    <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6">
-      <h2 class="font-display text-2xl font-bold text-white">Flujo recomendado para decidir</h2>
-      <ol class="mt-5 grid gap-4 md:grid-cols-4">
-        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><span class="text-xs font-semibold text-brand-300">Paso 1</span><p class="mt-1">Elige una tarea real: email, documento, código o análisis.</p></li>
-        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><span class="text-xs font-semibold text-brand-300">Paso 2</span><p class="mt-1">Usa el mismo prompt en ChatGPT y Claude.</p></li>
-        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><span class="text-xs font-semibold text-brand-300">Paso 3</span><p class="mt-1">Compara salida, tiempo de edición y errores.</p></li>
-        <li class="rounded-lg border border-dark-600 bg-dark-900 p-4 text-sm leading-6 text-dark-200"><span class="text-xs font-semibold text-brand-300">Paso 4</span><p class="mt-1">Paga solo si esa tarea se repite cada semana.</p></li>
+      <h2 id="imagenes">Para crear imágenes</h2>
+      <p>ChatGPT, sin duda: crea y retoca imágenes en todos los planes, con un límite que no publica. Claude no hace fotos ni ilustraciones. Sí hace diagramas, gráficos y esquemas interactivos, en beta y solo en la web y en la app de ordenador.</p>
+
+      <h2 id="movil">Para el móvil y para hablar</h2>
+      <p>Los dos tienen app para Android y iPhone y se puede hablar con ellos en español sin pagar. En Claude, la voz en español está en beta y gasta del mismo límite que los mensajes. En ChatGPT gratis es limitada; Go da tres horas cada 24, y enseñarle lo que ves con la cámara es de Plus y Pro. Lo contamos en <a href="/blog/gpt-live-voz-chatgpt/">la voz de ChatGPT</a>.</p>
+      <p>ChatGPT está además en WhatsApp, sin cuenta y con límites, en el número +1 800 242 8478. Funciona según el prefijo de tu teléfono: el Espacio Económico Europeo, con España dentro, y Turquía. Aun así, OpenAI avisa de que puede tardar en activarse. <strong>Latinoamérica no aparece en la lista.</strong></p>
+
+      <h2 id="gratis">Qué da gratis cada uno y dónde está el límite</h2>
+      <ul>
+        <li><strong>ChatGPT Gratis.</strong> Texto sin tope, salvo abuso. Archivos, imágenes, voz e investigación tienen cada uno su límite; el único con cifra es el de archivos. Los proyectos admiten 5 archivos cada uno. Puede llevar anuncios, según el país. Los GPT personalizados ya no cuentan: OpenAI los retiró en general el 11 de diciembre de 2026 y las cuentas personales no pueden crear otros.</li>
+        <li><strong>Claude Free.</strong> Todo sale de la misma bolsa, que se renueva cada cinco horas y tiene además un tope semanal. Usa por defecto Sonnet 5.6; los modelos superiores, como Opus, son de pago. Puedes ver lo gastado en Configuración › Uso.</li>
+      </ul>
+      <p>En dos datos, las páginas de OpenAI no coinciden entre sí. La de precios pone GPT-6 en el plan gratis y las preguntas sobre ese plan, GPT-5.6 Luna. Y la ayuda dice que el gratis puede tener tres tareas programadas, mientras que la tabla de precios pone que ninguna. En Claude, las tareas programadas son de pago.</p>
+      <p>¿Quieres ver también Gemini, Copilot y los demás? Están en <a href="/herramientas/planes-gratis-ia/">planes gratis de IA por país</a>.</p>
+
+      <h2 id="precios">Cuánto cuestan en España y Latinoamérica</h2>
+      <div class="tabla"><table>
+        <thead><tr><th scope="col">País (al mes)</th><th scope="col">ChatGPT Go</th><th scope="col">ChatGPT Plus</th><th scope="col">Claude Pro</th></tr></thead>
+        <tbody>
+          {precios.map(([pais, ...celdas]) => <tr><th scope="row">{pais}</th>{celdas.map((c) => <td>{c}</td>)}</tr>)}
+        </tbody>
+      </table></div>
+      <p class="pequeno">Precios de la App Store de cada país el {fecha}. En ChatGPT aparece otro «Plus» más caro que Apple no explica y que no hemos puesto. En la web o en Android pueden ser otros.</p>
+      <p>Entre Plus y Claude Pro apenas hay diferencia en España, México, Argentina y Colombia. En Chile y Perú, Claude sale más caro.</p>
+      <p>En sus webs, Go cuesta 8 dólares al mes; Plus y Claude Pro, 20. Claude Pro baja a 17 al mes si pagas el año entero (200 dólares, sin impuestos); ChatGPT no ofrece pago anual en Go ni en Plus.</p>
+      <ul>
+        <li><strong>ChatGPT Go:</strong> más archivos, imágenes y voz que el gratis. Puede llevar anuncios.</li>
+        <li><strong>ChatGPT Plus:</strong> los modelos de razonamiento avanzado, más investigación, voz con vídeo y sin anuncios.</li>
+        <li><strong>Claude Pro:</strong> al menos cinco veces el uso gratis en cada tramo de cinco horas, el modelo Opus, Investigación, Claude Code y Claude dentro de Microsoft 365 y de los documentos de Google.</li>
+      </ul>
+      <p>¿Te sale a cuenta? Depende de lo que hagas: márcalo en <a href="/herramientas/me-compensa-pagar/">nuestra calculadora de si compensa pagar por la IA</a>.</p>
+
+      <h2 id="paises">En qué países funcionan</h2>
+      <p>Los dos están en España y en casi toda Latinoamérica. <strong>Venezuela y Cuba no están en la lista de ninguno.</strong> En Nicaragua, ChatGPT sí figura; Claude está en la lista legal de Anthropic, pero falta en la de su centro de ayuda.</p>
+
+      <h2 id="privacidad">Privacidad: qué hacen con lo que escribes</h2>
+      <p>Los dos pueden usar tus chats para entrenar sus modelos, también si pagas un plan personal. En los dos se apaga, y conviene hacerlo antes de subir nada:</p>
+      <ol>
+        <li><strong>En ChatGPT:</strong> Configuración › Controles de datos, y apaga «Mejorar el modelo para todos». Viene encendido.</li>
+        <li><strong>En Claude:</strong> Configuración › Privacidad, y apaga «Help improve our AI models» (ayudar a mejorar los modelos).</li>
       </ol>
-    </section>
+      <div class="tabla"><table>
+        <thead><tr><td></td><th scope="col">ChatGPT</th><th scope="col">Claude</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Si borras un chat</th><td>Se elimina en 30 días, salvo lo que ya se haya separado de tu cuenta. Los archivos de la Biblioteca pueden quedarse: bórralos aparte</td><td>Se elimina en 30 días</td></tr>
+          <tr><th scope="row">Lo que usa para entrenar</th><td>No hemos encontrado que publique un plazo</td><td>Puede guardarlo hasta 5 años, separado de tu identidad</td></tr>
+          <tr><th scope="row">Chat que no se usa para entrenar</th><td>Chat temporal; puede guardarse hasta 30 días</td><td>Chat de incógnito; se guarda 30 días</td></tr>
+          <tr><th scope="row">Pulgar arriba o abajo</th><td>Pueden usar esa conversación aunque lo tengas apagado</td><td>Guardan 5 años lo que envías</td></tr>
+        </tbody>
+      </table></div>
+      <p>Los dos pueden guardar más tiempo lo que afecte a la seguridad o lo que exija la ley. Con datos de clientes, de salud o de otras personas, lo prudente es <a href="/blog/2026-07-25-ia-local-oculta-datos/">quitar antes los datos personales</a>.</p>
 
-    <section class="mt-10 grid gap-5 lg:grid-cols-2">
-      <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
-        <h2 class="font-display text-2xl font-bold text-white">Fichas relacionadas</h2>
-        <ul class="mt-4 space-y-3 text-sm leading-6">
-          {chatgpt && <li><a href={enlace(`/herramientas/${chatgpt.slug}/`)} class="text-brand-300 hover:text-brand-200">{chatgpt.name}: cuándo usarlo</a></li>}
-          <li><a href="/herramientas/notebooklm-vs-perplexity/" class="text-brand-300 hover:text-brand-200">NotebookLM vs Perplexity, si lo que necesitas es investigar con fuentes</a></li>
-          <li><a href="/blog/2026-07-26-arena-ai-modelos-gratis/" class="text-brand-300 hover:text-brand-200">Arena AI: comparar ChatGPT, Claude y otros modelos a ciegas, gratis</a></li>
-          <li><a href="/blog/claude-ia-que-es-gratis/" class="text-brand-300 hover:text-brand-200">Guía de Claude en español: qué es, si es gratis y cuánto cuesta</a></li>
-          <li><a href="/blog/claude-skills-1000-gratis/" class="text-brand-300 hover:text-brand-200">Guía de Claude Skills</a></li>
-        </ul>
-      </div>
-      <div class="rounded-lg border border-dark-600 bg-dark-800 p-6">
-        <h2 class="font-display text-2xl font-bold text-white">Fuentes</h2>
-        <ul class="mt-4 space-y-3 text-sm leading-6">
-          {sources.map((source) => (
-            <li><a href={source.href} target="_blank" rel="noopener" class="text-brand-300 hover:text-brand-200">{source.label}</a></li>
-          ))}
-        </ul>
-      </div>
-    </section>
+      <h2 id="cambiar">Cómo pasar de ChatGPT a Claude sin empezar de cero</h2>
+      <p>Claude puede importar lo que ChatGPT recuerda de ti: cómo te gusta que responda, en qué trabajas, tus proyectos. Se puede en todos los planes, desde la web o la app de ordenador:</p>
+      <ol>
+        <li>En Claude, abre Configuración › Your Claude (o Memory) y pulsa «Import». Te enseña un texto para copiar.</li>
+        <li>Pega ese texto en ChatGPT. Te devolverá una lista con lo que sabe de ti.</li>
+        <li>Léela y borra lo que no quieras llevarte.</li>
+        <li>Pega el resto en Claude y pulsa «Add to memory».</li>
+      </ol>
+      <p>Anthropic avisa de que es experimental y de que Claude se queda sobre todo con temas de trabajo. <strong>Las conversaciones antiguas no se pueden pasar.</strong></p>
 
-    <section class="mt-10 rounded-lg border border-dark-600 bg-dark-800 p-6">
-      <h2 class="font-display text-2xl font-bold text-white">Preguntas frecuentes</h2>
-      <div class="mt-5 grid gap-4">
-        {faq.map((item) => (
-          <details class="rounded-lg border border-dark-600 bg-dark-900 p-4">
-            <summary class="cursor-pointer font-semibold text-white">{item.question}</summary>
-            <p class="mt-3 text-sm leading-6 text-dark-200">{item.answer}</p>
-          </details>
+      <h2 id="decidir">Cómo decidir con una tarea tuya</h2>
+      <ol>
+        <li>Elige una tarea que hagas cada semana: un correo difícil, un resumen, una tabla de gastos.</li>
+        <li>Pega el mismo encargo en chatgpt.com y en claude.ai, con el plan gratis. Cambia los nombres reales por otros inventados.</li>
+        <li>Busca datos inventados, cosas que falten y un tono que no sea el tuyo.</li>
+        <li>Quédate con el que te haga corregir menos. Paga solo si el límite te corta a menudo.</li>
+      </ol>
+      <p>Si prefieres comparar respuestas sin saber de qué IA es cada una, puedes hacerlo gratis en <a href="/blog/2026-07-26-arena-ai-modelos-gratis/">Arena</a>.</p>
+
+      <h2 id="preguntas">Preguntas frecuentes</h2>
+      <FaqSection questionClass="pregunta" items={faq} />
+
+      <h2 id="fuentes">Fuentes</h2>
+      <p>Todas consultadas el {fecha}. Las ayudas de OpenAI y de Anthropic están en inglés. Los planes cambian a menudo: si algo no coincide con lo que ves, manda la web oficial.</p>
+      <ul>
+        {fuentes.map((f) => (
+          <li>{f.grupo}: {f.enlaces.map(([nombre, url], i) => <>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener">{nombre}</a></>)}</li>
         ))}
-      </div>
-    </section>
+      </ul>
 
-    <section class="mt-10 rounded-lg border border-brand-500/30 bg-dark-800 p-6">
-      <p class="text-sm font-semibold text-brand-300">Recurso Decodifica</p>
-      <h2 class="mt-2 font-display text-2xl font-bold text-white">Si aún no sabes por dónde empezar</h2>
-      <p class="mt-3 text-sm leading-6 text-dark-200">
-        Abre el mapa de herramientas IA y elige la primera herramienta por tarea, riesgo y tipo de resultado.
-      </p>
-      <a href="/recursos/mapa-herramientas-ia/" class="mt-5 inline-flex rounded-lg bg-brand-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600">
-        Abrir el mapa
-      </a>
-      <p class="mt-4 text-sm leading-6 text-dark-200">
-        ¿Dudas con el de Google? Mira <a href="/blog/claude-o-gemini/" class="text-brand-300 underline">Claude o Gemini: cuál elegir según para qué</a>.
-      </p>
-    </section>
+      <h2 id="mas">Sigue leyendo</h2>
+      <ul>
+        <li><a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa, gratis y planes</a></li>
+        <li><a href="/blog/claude-o-gemini/">Claude o Gemini: cuál elegir según para qué</a></li>
+        <li><a href="/blog/prompts-para-claude/">Prompts para Claude: ejemplos y cómo darle instrucciones</a></li>
+        <li><a href="/herramientas/notebooklm-vs-perplexity/">NotebookLM vs Perplexity, si lo que necesitas es investigar con fuentes</a></li>
+      </ul>
+    </article>
+  </div>
 
-  </article>
-
-  <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: 'Herramientas IA',
-        item: `${siteConfig.url}/herramientas/`,
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: 'ChatGPT vs Claude',
-        item: pageUrl,
-      },
+      { '@type': 'ListItem', position: 1, name: 'Herramientas IA', item: `${siteConfig.url}/herramientas/` },
+      { '@type': 'ListItem', position: 2, name: 'ChatGPT vs Claude', item: pageUrl },
     ],
   })} />
 </BaseLayout>
+
+<style>
+  .migas { font-size: 15px; color: var(--tinta-3); }
+  .migas a { color: var(--marca); }
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 16px; }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 17px; line-height: 1.5; color: var(--tinta-3); }
+  .guia { margin-top: 36px; }
+  .guia tbody th { font-weight: 600; color: var(--tinta); min-width: 120px; }
+  .guia .pequeno { font-size: 14px; line-height: 1.5; color: var(--tinta-3); }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+</style>
