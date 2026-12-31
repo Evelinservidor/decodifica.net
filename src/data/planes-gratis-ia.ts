@@ -340,7 +340,7 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: '¿Hay algún mes gratis de los planes de pago?',
-    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días en los países donde vende su suscripción (ninguno de Latinoamérica, según su lista). Google da un año de AI Plus a universitarios que cumplan los requisitos en más de 140 países (AI Pro en Estados Unidos); esa oferta se puede pedir hasta el 31 de diciembre de 2026. Las tres se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis.',
+    a: 'Microsoft ofrece en España un mes de prueba de Microsoft 365 Personal, Familia y Premium, que incluyen Copilot, y DuckDuckGo, 7 días en los países donde vende su suscripción (ninguno de Latinoamérica, según su lista). Las dos se renuevan solas al precio normal si no las cancelas. En las páginas de precios de ChatGPT, Claude, Grok y Mistral no hemos visto hoy ninguna prueba gratis.',
   },
   {
     q: '¿Funcionan en Venezuela o Cuba?',
