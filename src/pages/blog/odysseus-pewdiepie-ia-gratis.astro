@@ -5,8 +5,8 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 import FaqSection from '../../components/FaqSection.astro';
 import Caja from '../../components/Caja.astro';
 
-const title = "Odysseus de PewDiePie: qué es y cómo se instala hoy";
-const description = "Odysseus, el espacio de trabajo de IA autoalojado que presentó PewDiePie: qué hace, si es gratis, cómo instalarlo con Docker o en Windows y qué revisar antes.";
+const title = "Odysseus AI de PewDiePie: qué es y cómo instalarlo gratis";
+const description = "Odysseus es gratis y de código abierto, pero necesita un modelo de IA al que conectarse. De dónde se descarga y cómo instalarlo con Docker, en Windows o en Mac.";
 const pubDate = "2026-06-15";
 const modifiedDate = "2026-12-22";
 const tags = ["Odysseus", "Odysseus PewDiePie", "IA autoalojada", "modelos locales", "agentes de IA"];
@@ -112,7 +112,7 @@ powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
       src="/img/blog/odysseus-pewdiepie-ia-gratis/privacidad-seguridad-odysseus.webp"
       alt="Cuadro resumen de privacidad y seguridad en Odysseus: las API externas procesan fuera del equipo, autenticación activada, Docker en 127.0.0.1, socket de Docker solo si hace falta, secretos fuera del repositorio y rama main más curada"
       width={1200}
-      height={679}
+      height={952}
     />
 
     <Caja tipo="consejo">Para una primera prueba, usa datos que no te importe enseñar, una sola tarea (por ejemplo, comparar dos modelos con Compare) y un modelo pequeño. Si te convence, conecta después el correo o tus documentos.</Caja>
@@ -122,6 +122,14 @@ powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
 
     <FaqSection
       items={[
+        {
+          q: "¿De dónde se descarga Odysseus?",
+          a: "De su repositorio oficial en GitHub, <a href=\"https://github.com/odysseus-dev/odysseus\" target=\"_blank\" rel=\"noopener\">odysseus-dev/odysseus</a>. Se descarga con Git, indicando la rama main: <code>git clone --branch main https://github.com/odysseus-dev/odysseus.git</code>. Después se instala con Docker o, en Windows y Mac, con el script que viene dentro; los pasos están más arriba.",
+        },
+        {
+          q: "¿Odysseus es una IA como ChatGPT?",
+          a: "No. Odysseus no trae una IA propia: es el programa desde el que usas la que tú le conectes. Puede ser una local, por ejemplo con <a href=\"/blog/ollama-que-es-como-usar/\">Ollama</a>, o una de pago por API. Si solo quieres chatear sin instalar nada, mira los <a href=\"/herramientas/planes-gratis-ia/\">planes gratis de IA</a>.",
+        },
         {
           q: "¿Odysseus es gratis?",
           a: "Sí, el programa se publica con licencia GNU AGPL v3. Pueden costar dinero los modelos que le conectes por API, y un modelo local gasta memoria, disco y electricidad de tu ordenador.",
@@ -155,7 +163,8 @@ powershell -ExecutionPolicy Bypass -File .\launch-windows.ps1</code></pre>
     <ul>
       <li><a href="/blog/ia-local-sin-internet/">IA local en español: cómo usar IA en tu PC sin internet</a>, la guía principal de este tema.</li>
       <li><a href="/blog/ollama-o-lm-studio/">Ollama o LM Studio: cuál es mejor según tu ordenador</a></li>
-      <li><a href="/blog/ollama-que-es-como-usar/">Ollama: qué es y cómo usar modelos de IA en local</a></li>
+      <li><a href="/blog/ollama-que-es-como-usar/">Ollama: qué es, para qué sirve y cómo usarlo en tu PC</a></li>
+      <li><a href="/blog/2026-07-17-hermes-agent-chino/">Hermes Agent</a>: otro agente de código abierto que usa el modelo que tú elijas.</li>
     </ul>
 
   </Articulo>
