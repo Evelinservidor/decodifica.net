@@ -15,7 +15,7 @@ const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { 
 // «Empieza por» es lectura nuestra de lo que entra en cada plan gratis, no una nota de calidad.
 const tareas = [
   ['Preguntar y escribir a diario', 'ChatGPT', 'Mensajes de texto sin tope, salvo abuso', 'Tope cada cinco horas y otro semanal; no publica cuántos mensajes son'],
-  ['Contestar correos de Gmail', 'Claude', 'Redacta el texto y lo pegas tú; enviarlo desde el chat pide Plus o más', 'Se conecta a Gmail, deja borradores y envía si se lo apruebas; solo una herramienta conectada'],
+  ['Contestar correos de Gmail', 'Claude', 'Redacta el texto y lo pegas tú; enviarlo desde el chat pide Plus o más', 'Se conecta a Gmail, deja borradores y envía si se lo apruebas'],
   ['Resumir un PDF largo', 'Claude', '3 archivos al día; unas 12 páginas a la vez con el modelo rápido', '20 archivos por chat; PDF de hasta 1.000 páginas'],
   ['Estudiar', 'ChatGPT', 'Modo estudio, que te guía con preguntas, y tarjetas de repaso', '5 proyectos para juntar apuntes; solo mayores de 18 años'],
   ['Investigar un tema a fondo', 'ChatGPT', 'Informes con fuentes, con límite', 'Busca en internet; los informes largos son de pago'],
@@ -118,6 +118,7 @@ const fuentes = [
     grupo: 'Claude, por tareas',
     enlaces: [
       ['conectar Gmail, Calendar y Drive', `${ayudaClaude}10166901-use-google-workspace-connectors`],
+      ['conectores personalizados', `${ayudaClaude}11175166-get-started-with-custom-connectors-using-remote-mcp`],
       ['crear archivos', `${ayudaClaude}12111783-create-and-edit-files-with-claude`],
       ['proyectos', `${ayudaClaude}9517075-what-are-projects`],
       ['Investigación', `${ayudaClaude}11088861-use-research-on-claude`],
@@ -159,7 +160,7 @@ const fuentes = [
     </nav>
     <header>
       <h1>{title}</h1>
-      <p class="resumen-rapido"><strong>En resumen:</strong> con el plan gratis, empieza por ChatGPT si quieres escribir a diario sin contar mensajes, estudiar o crear imágenes. Empieza por Claude si trabajas con documentos largos, quieres que conteste tus correos de Gmail o necesitas un Excel o un Word hecho para descargar. Si vas a pagar, ChatGPT Plus y Claude Pro cuestan parecido (22,99 € y 22 € al mes en España) y ChatGPT tiene un plan más barato, Go, por 7,99 €.</p>
+      <p class="resumen-rapido"><strong>En resumen:</strong> con el plan gratis, empieza por ChatGPT si quieres escribir a diario sin contar mensajes, estudiar o crear imágenes. Empieza por Claude si trabajas con documentos largos, quieres que conteste tus correos de Gmail o necesitas un Excel o un Word hecho para descargar. Si vas a pagar, ChatGPT Plus y Claude Pro cuestan parecido: 22,99 € y 22 € al mes en la App Store de España. ChatGPT tiene un plan más barato, Go, por 7,99 €. En la web o en Android el precio puede ser otro.</p>
       <p class="entradilla">Los datos salen de las páginas oficiales de OpenAI y de Anthropic, y los precios por país, de la App Store de Apple. Todo consultado el {fecha}.</p>
     </header>
 
@@ -177,7 +178,7 @@ const fuentes = [
       <p>Para textos sueltos, la ventaja de ChatGPT es que no hay que ir contando: OpenAI da mensajes de texto «ilimitados» en el plan gratis, con medidas contra el abuso. En Claude el uso se corta cada cinco horas y cada semana, y un chat largo lo gasta antes.</p>
             <p>Para contestar correos de Gmail, en cambio, Claude lo pone más fácil:</p>
       <ul>
-        <li><strong>Claude</strong> se conecta a Gmail en todos sus planes. Busca correos, deja borradores, responde y envía sin salir del chat. Antes de enviar te pide permiso, salvo que actives el modo automático. En el plan gratis solo puedes conectar una herramienta, así que quizá tengas que elegir entre Gmail y el calendario.</li>
+        <li><strong>Claude</strong> se conecta a Gmail en todos sus planes. Busca correos, deja borradores, responde y envía sin salir del chat. Antes de enviar te pide permiso, salvo que actives el modo automático. Gmail, el calendario y Drive de Google están disponibles para todos los usuarios. El plan gratis solo limita a uno los conectores personalizados, los que añades tú a mano con la dirección de su servidor.</li>
         <li><strong>ChatGPT</strong> también se conecta a Gmail, pero cuando OpenAI añadió el envío desde el chat, en junio de 2026, lo puso solo en la web y desde el plan Plus: Go no aparece. No hemos encontrado una página suya que diga con claridad qué puedes hacer con Gmail en el plan gratis. Redactar el correo y copiarlo tú sí es gratis.</li>
       </ul>
       <p>Para que el texto suene a ti, mira <a href="/blog/claude-emails-sonar-humanos/">cómo pedir correos que no suenen a robot</a>. Los consejos valen para los dos.</p>
