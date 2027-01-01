@@ -95,4 +95,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/gsc_weekly/
           git diff --cached --quiet || git commit -m "data: weekly GSC report $(date -u +%Y-%m-%d)" || true
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          # Si alguien publica mientras se hace el informe (tarda unos 10 min), ponerse al día y repetir.
+          # Sin esto, el informe entero se perdía (01-01-2027).
+          for intento in 1 2 3; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git fetch --depth=50 origin "${GITHUB_REF_NAME}"
+            git rebase FETCH_HEAD || { git rebase --abort; exit 1; }
+          done
+          exit 1
