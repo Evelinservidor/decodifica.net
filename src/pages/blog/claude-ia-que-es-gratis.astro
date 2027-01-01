@@ -14,6 +14,9 @@ const tema = "chatbots";
 const tags = ["claude en español", "claude gratis", "claude ia", "claude precios", "claude duet", "claude finanzas personales", "claude fable 5.2", "claude opus 5.6", "claude sonnet 5.6", "claude sheets", "claude whiteboards", "claude apple watch", "claude design", "anthropic"];
 const pillar = "tips-productividad";
 const pillarLabel = "Pilar 2: Tips productividad";
+// La promoción de Navidad de Claude acaba el 3-1-2027 a las 16:00 de California: desde entonces, su aviso y su fuente no salen.
+// Después del 4-1-2027 se puede borrar todo lo que lleve «dobleDeUso».
+const dobleDeUso = new Date() < new Date("2027-01-04T00:00:00Z");
 ---
 
 <BaseLayout
@@ -29,7 +32,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://claude.com/pricing",
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
-    "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+    ...(dobleDeUso ? ["https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"] : []),
     "https://support.claude.com/es/articles/8664678-cambiar-la-configuracion-del-modelo-esfuerzo-y-pensamiento",
     "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
     "https://claude.com/changelog/design-3d-parts-in-claude",
@@ -210,9 +213,8 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Qué puede molestar:</strong> los dos traen filtros de seguridad en temas como biología, ciberseguridad o criptografía. Anthropic reconoce que de momento son estrictos y pueden saltar de más; en la mayoría de los casos, la pregunta pasa a un modelo anterior.</li>
     </ul>
     <p><strong>Cómo ver o cambiar el modelo:</strong> pulsa el nombre del modelo, junto al botón de enviar (en el móvil, en el cuadro de mensaje). Ahí mismo está <strong>Esfuerzo</strong>: la ayuda recomienda «Bajo» y «Medio» para tareas rutinarias, porque estiran tu límite; los niveles más altos lo gastan antes.</p>
-    <Caja tipo="nota"><strong>Hasta el 3 de enero de 2027, el doble de uso en los planes de pago.</strong> En Pro, Max, Ultra, Team y Enterprise por puestos, lo que gastes cuenta la mitad para tus límites, sin activar nada. <strong>El plan gratis no entra</strong>, y tampoco lo que se paga con créditos de uso (Fable en Pro, por ejemplo). Tu cuenta de Claude (en Team y Enterprise, la de la organización) tiene que ser anterior a las 10:00 de California del 21 de diciembre: las 19:00 en la España peninsular. Vale aunque te suscribas ahora, pero Anthropic puede cerrar antes la oferta a nuevos suscriptores. Termina a la 1:00 del 4 de enero en la España peninsular (las 18:00 del día 3 en Ciudad de México).</Caja>
-    <p>Si tu plan de pago empezó antes de esa misma hora del 21 de diciembre, mira en <strong>Settings &gt; Usage</strong> si tienes un reinicio de límites para gastar: caduca a las 8:59 del 25 de diciembre en la España peninsular (la 1:59 en Ciudad de México).</p>
-    <p>El mismo día salió en beta <strong>Claude 3D Builds</strong>, que diseña objetos en 3D a partir de una descripción y los exporta para imprimirlos. Solo está en Pro, Max y Ultra.</p>
+    {dobleDeUso && <Caja tipo="nota"><strong>Hasta el 3 de enero de 2027, el doble de uso en los planes de pago.</strong> En Pro, Max, Ultra, Team y Enterprise por puestos, lo que gastes cuenta la mitad para tus límites, sin activar nada. <strong>El plan gratis no entra</strong>, y tampoco lo que se paga con créditos de uso (Fable en Pro, por ejemplo). Tu cuenta de Claude (en Team y Enterprise, la de la organización) tiene que ser anterior a las 10:00 de California del 21 de diciembre: las 19:00 en la España peninsular. Vale aunque te suscribas ahora, pero Anthropic puede cerrar antes la oferta a nuevos suscriptores. Termina a la 1:00 del 4 de enero en la España peninsular (las 18:00 del día 3 en Ciudad de México).</Caja>}
+    <p>El 21 de diciembre de 2026 salió también, en beta, <strong>Claude 3D Builds</strong>, que diseña objetos en 3D a partir de una descripción y los exporta para imprimirlos. Solo está en Pro, Max y Ultra.</p>
 
     <h2>Claude Fable 5.2: qué es y quién puede usarlo</h2>
     <p><strong>Respuesta corta:</strong> Claude Fable 5.2, presentado el 9 de noviembre de 2026, es el modelo más potente de Anthropic para trabajo técnico difícil (programación, análisis de datos, ciencia). <strong>No está en el plan gratis.</strong> En Pro se paga aparte con <strong>créditos de uso</strong>; en Max, en Ultra y en los puestos Premium de Team va incluido hasta la mitad del límite semanal (centro de ayuda y página de precios, consultados el 30 de noviembre de 2026).</p>
@@ -501,7 +503,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <ul>
       <li><a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude: Pricing</a>: planes, precios, modelos y funciones de cada uno.</li>
       <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Claude Opus 5.6 y Sonnet 5.6 (anuncio de Anthropic, 21-12-2026)</a> y <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">su nota de versión</a>: qué mejora, planes, filtros y límites; consultados el 22 de diciembre de 2026.</li>
-      <li><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">Holiday 2026 usage promotion (centro de ayuda)</a>: quién tiene el doble de uso, fechas y reinicio; consultada el 22 de diciembre de 2026.</li>
+      {dobleDeUso && <li><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">Holiday 2026 usage promotion (centro de ayuda)</a>: quién tiene el doble de uso y hasta cuándo; consultada el 1 de enero de 2027.</li>}
       <li><a href="https://support.claude.com/es/articles/8664678-cambiar-la-configuracion-del-modelo-esfuerzo-y-pensamiento" target="_blank" rel="noopener noreferrer">Cambiar la configuración del modelo, esfuerzo y pensamiento (centro de ayuda, en español)</a>: consultada el 22 de diciembre de 2026.</li>
       <li><a href="https://platform.claude.com/docs/en/about-claude/models/choosing-a-model" target="_blank" rel="noopener noreferrer">Choosing a model (documentación para programadores)</a>: por qué modelo empezar; consultada el 22 de diciembre de 2026.</li>
       <li><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans" target="_blank" rel="noopener noreferrer">Elegir modelo y esfuerzo en Claude Duet</a> y <a href="https://claude.com/changelog/design-3d-parts-in-claude" target="_blank" rel="noopener noreferrer">Claude 3D Builds, en beta</a> (notas de versión, 21-12-2026): consultadas el 22 de diciembre de 2026.</li>
