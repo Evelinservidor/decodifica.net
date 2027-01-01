@@ -1,11 +1,11 @@
-# GSC Summary (7 days) — 2026-12-28
+# GSC Summary (7 days) — 2027-01-01
 
-_Current: 2026-12-19 → 2026-12-25  |  Previous: 2026-12-12 → 2026-12-18_
+_Current: 2026-12-23 → 2026-12-29  |  Previous: 2026-12-16 → 2026-12-22_
 Sites: 5 requested, 2 fetched OK
 
 | Site | Clicks | Clicks Δ | Impressions | Impr Δ | CTR | Avg Pos |
 |---|---|---|---|---|---|---|
-| sc-domain:decodifica.net | 61 | -56 | 6052 | -8474 | 1.0% | 10.5 |
+| sc-domain:decodifica.net | 37 | -73 | 3602 | -8437 | 1.0% | 11.9 |
 | https://drulenterror.blogspot.com/ | ERROR | — | — | — | — | — |
 | https://calm-mind-meditation-souns.blogspot.com/ | ERROR | — | — | — | — | — |
 | https://pergaminosprohibidos.blogspot.com/ | ERROR | — | — | — | — | — |
