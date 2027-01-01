@@ -149,9 +149,12 @@ export const ofertas: Oferta[] = [
     dura: 'De 6 a 12 meses, según el servicio.',
     plazo: 'Hasta el 31 de diciembre de 2027.',
     hasta: '2027-12-31',
-    cobro: 'no-consta',
-    cobroTexto: 'La página no lo dice. En otras ofertas de Revolut, ChatGPT Go sí pasa a cobrarse: míralo al activarla y apunta la fecha.',
-    fuentes: [{ nombre: 'Revolut España: ventajas para estudiantes', url: 'https://www.revolut.com/es-ES/studentbenefits' }],
+    cobro: 'si',
+    cobroTexto: 'Tras los 6 meses, ChatGPT Go se renueva cada mes a su tarifa normal. Para evitarlo, cancélalo en ChatGPT al menos 24 horas antes del primer cobro (condiciones leídas el 1 de enero de 2027). Superhuman Go y Canva Pro tienen las suyas: míralas antes de activarlos.',
+    fuentes: [
+      { nombre: 'Revolut España: ventajas para estudiantes', url: 'https://www.revolut.com/es-ES/studentbenefits' },
+      { nombre: 'Revolut España: condiciones de ChatGPT Go para estudiantes', url: 'https://www.revolut.com/es-ES/legal/RevolutChatGPTOfferT%26Cs/' },
+    ],
   },
   {
     id: 'orange-es',
