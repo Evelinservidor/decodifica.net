@@ -1,5 +1,20 @@
 [
   {
+    "fecha": "2027-01-01",
+    "titulo": "¿Acrobat te quiere resumir tus PDF? Así se apaga su IA",
+    "serie": "corto",
+    "numero_serie": 32,
+    "resumen": "¿Acrobat te quiere resumir tus PDF? Así se apaga su IA",
+    "fuentes": [],
+    "guia": "/blog/como-quitar-la-ia/",
+    "enlaces": {
+      "facebook": "https://www.facebook.com/reel/1186562314100372",
+      "instagram": "https://www.instagram.com/reel/DhpzW1-Sz17/",
+      "tiktok": null,
+      "bluesky": null
+    }
+  },
+  {
     "fecha": "2026-12-31",
     "titulo": "¿TikTok podrá entrenar su IA con tus videos? Qué puedes hacer, según tu país",
     "serie": "corto",
