@@ -8,7 +8,7 @@ import Caja from '../../components/Caja.astro';
 const title = "Muse de Meta: qué es, cuánto cuesta y cómo usarlo";
 const description = "Muse, el agente de IA de Meta, llegó a España y la UE el 7-12-2026 y a México en noviembre: qué hace, en qué se diferencia de Meta AI, precio y privacidad.";
 const pubDate = "2026-12-10";
-const modifiedDate = "2026-12-23";
+const modifiedDate = "2027-01-01";
 const readingTime = "11 min";
 const tema = "automatizar";
 const tags = ["muse", "muse meta", "muse ia", "agente de ia", "meta ai", "muse españa", "muse méxico", "muse spark"];
@@ -38,6 +38,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://www.meta.com/es-es/help/superintelligence/1687253048996149/",
     "https://www.meta.com/es-es/help/superintelligence/1385290430137537/",
     "https://www.meta.com/es-es/help/superintelligence/947796291517569/",
+    "https://www.meta.com/es-es/help/superintelligence/1657127015639799/",
     "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/",
     "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
     "https://about.fb.com/ltam/news/2026/09/presentamos-muse-el-primer-agente-de-ia-personal-del-mundo-creado-para-todos/",
@@ -55,11 +56,16 @@ const pillarLabel = "Pilar 2: Tips productividad";
     "https://muse.ai/terms-eu-uk",
     "https://muse.ai/terms",
     "https://www.threads.com/@zuck/post/DdCYWl7GktV/",
-    "https://digg.com/ai/h6k62nf1",
+    "https://digg.com/ai/9a9q5u0m",
     "https://techcrunch.com/?p=3161372",
     "https://techcrunch.com/?p=3172182",
     "https://www.malwarebytes.com/es/blog/news/2026/09/metas-muse-sent-a-facebook-marketplace-buyer-to-a-sellers-home",
     "https://www.malwarebytes.com/es/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
+    "https://www.malwarebytes.com/es/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say",
+    "https://www.redeszone.net/noticias/seguridad/meta-muse-demanda-signal-android/",
+    "https://www.elsiglodedurango.com.mx/noticia/2026/muse-de-meta-los-tres-ajustes-que-conviene-revisar-para-proteger-tus-mensajes-y-datos.html",
+    "https://source.android.com/docs/automotive/hmi/notifications/notification-access?hl=es-419",
+    "https://support.signal.org/hc/es/articles/360043273491",
     "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
     "https://chatgpt.com/es-ES/pricing/",
   ]}
@@ -129,7 +135,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>No hay un sí o un no: <strong>depende de lo que le conectes y de los permisos que le des</strong>. Meta explica muchas protecciones y en la misma ayuda avisa de que «ningún sistema automatizado es perfecto» y de que Muse «puede cometer errores o realizar acciones inesperadas». Esto es lo que dice que ve:</p>
     <ul>
       <li><strong>Tu chat con él en WhatsApp: sí</strong>, con las fotos, los archivos y los mensajes que le reenvíes.</li>
-      <li><strong>Tus otros chats y contactos de WhatsApp: no</strong>, salvo que des pasos aparte para compartirlos.</li>
+      <li><strong>Tus otros chats y contactos de WhatsApp: no</strong>, salvo que des pasos aparte para compartirlos. En un móvil Android, mira también <a href="#muse-lee-notificaciones">el permiso de las notificaciones</a>.</li>
       <li><strong>Facebook, Instagram y Threads: sí, sin que hagas nada</strong>, si están en el mismo Centro de cuentas que Muse (Meta lo está cambiando de nombre a «cuenta de Meta»). Se conectan solos.</li>
       <li><strong>Tus mensajes privados: no, a menos que le des acceso.</strong> En septiembre, <a href="https://techcrunch.com/?p=3172182" target="_blank" rel="noopener">un periodista contó que Muse había leído los suyos sin permiso</a> en un Mac; Meta lo niega y dice que hay que activarlo a mano.</li>
       <li><strong>Tu correo y tu calendario: solo si los conectas.</strong> Muchos servicios se pueden dejar en solo lectura.</li>
@@ -142,12 +148,25 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Empieza por tareas de poco riesgo.</strong> Lo recomienda la propia ayuda: un correo enviado no se puede deshacer.</li>
     </ul>
 
+    <h3 id="muse-lee-notificaciones">¿Muse puede leer mensajes de otras aplicaciones?</h3>
+    <p><strong>En Android sí, si tiene permiso para leer las notificaciones del móvil. Se le puede quitar.</strong> No entra en la otra aplicación ni rompe su cifrado: lee el texto que sale en el aviso. Comprobado en las fuentes el 1 de enero de 2027, no en un móvil.</p>
+    <p><strong>De dónde sale.</strong> El 18 de noviembre de 2026, Reuters publicó unas pruebas en las que Muse, cuando se lo pedían, leía mensajes de Signal en un Android a través de las notificaciones. Una empleada de Meta contó además que Muse le recordó, sin pedírselo, que contestara a su hermana en Signal. Meta habla de «incidentes aislados» y dice que Muse solo accede a lo que le has permitido (<a href="https://www.malwarebytes.com/es/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say" target="_blank" rel="noopener">resumen de Malwarebytes</a>). El 18 de diciembre, un usuario <a href="https://www.redeszone.net/noticias/seguridad/meta-muse-demanda-signal-android/" target="_blank" rel="noopener">demandó a Meta en California</a> por esto. Aún no hay sentencia.</p>
+    <p><strong>¿Y los de WhatsApp?</strong> Las pruebas fueron con Signal y no hemos encontrado ninguna con WhatsApp. Pero ese permiso de Android abre las notificaciones entrantes en general, no las de una sola aplicación.</p>
+    <p><strong>En Android:</strong></p>
+    <ol>
+      <li>Abre los Ajustes del móvil y busca <strong>«Acceso a notificaciones»</strong>. Según la marca, está dentro de Aplicaciones › Acceso especial o se llama «Lectura, respuesta y control de notificaciones».</li>
+      <li>Si Muse está activado en esa lista, desactívalo. No es el permiso para que Muse te mande avisos a ti: ese es otro.</li>
+      <li>Si conectaste los SMS, su acceso también se quita en los ajustes del móvil, según la ayuda de Meta.</li>
+    </ol>
+    <p><strong>En iPhone:</strong> no hay que quitar nada por esto. En las pruebas de Reuters, las mismas peticiones fallaron.</p>
+    <p>Quitar el permiso no borra lo que Muse ya haya leído: pídele que lo olvide o mira <a href="/blog/quitar-muse-whatsapp/">cómo borrar sus datos</a>. Y en Signal puedes dejar los avisos sin texto: en Android, tu perfil › Notificaciones › Mostrar › «Ni nombre ni mensaje».</p>
+
     <h2>Qué datos pide y cómo proteger tu privacidad</h2>
     <ul>
       <li><strong>Edad:</strong> mayores de 18 años (o más, si la ley de tu país lo exige), según las condiciones de Muse. Meta puede estimar la edad y, si hace falta, pedir una tarjeta para comprobarla.</li>
-      <li><strong>Entrenamiento de la IA:</strong> el ajuste que permite usar tus conversaciones para entrenar la IA de Meta <strong>viene activado</strong> la primera vez. Se apaga en Configuración › Controles de datos, y el cambio vale también para lo que ya le habías dicho. <strong>En España y el resto de la Unión Europea</strong>, Meta dice que no entrena con las conversaciones que llevan mensajes privados, como correos o mensajes directos de Instagram. <strong>En México, Brasil y Estados Unidos</strong>, la política de Muse no promete eso: si vas a conectarle el correo, apaga antes el ajuste.</li>
+      <li><strong>Entrenamiento de la IA:</strong> el ajuste que permite usar tus conversaciones para entrenar la IA de Meta <strong>viene activado</strong> la primera vez. Se apaga en Configuración › Controles de datos, y el cambio vale también para lo que ya le habías dicho. Si ya te habías opuesto a que Meta use tus datos para su IA, se apaga solo, según una parte de la ayuda que no se ve en todos los países. <strong>En España y el resto de la Unión Europea</strong>, Meta dice que no entrena con las conversaciones que llevan mensajes privados, como correos o mensajes directos de Instagram. <strong>En México, Brasil y Estados Unidos</strong>, la política de Muse no promete eso: si vas a conectarle el correo, apaga antes el ajuste.</li>
       <li><strong>Publicidad:</strong> Meta dice que tus conversaciones con Muse no se comparten con sus sistemas de anuncios. <strong>La excepción es el conector Intereses</strong> (<em>Interests</em>): hace un resumen de tus gustos y de lo que quieres comprar y lo comparte con tus cuentas de Instagram y Facebook. Solo el resumen, no la conversación. Meta no lo usará para personalizar anuncios hasta el 31 de marzo de 2027.</li>
-      <li><strong>¿Tienes Intereses puesto?</strong> Según la ayuda, si te registraste <strong>antes del 22 de diciembre de 2026</strong> no lo tienes, salvo que lo actives; <strong>desde ese día se conecta solo</strong> si tienes otros perfiles, como Instagram o Facebook, en la misma cuenta de Meta. Meta dice que estará «en la mayoría de las regiones», sin nombrar países, y la política de Muse para la Unión Europea no lo menciona, así que no podemos confirmar que ya esté en España. Míralo en Configuración › Conectores: si sale Intereses, ahí se desconecta.</li>
+      <li><strong>¿Tienes Intereses puesto?</strong> Según la ayuda, si te registraste <strong>antes del 22 de diciembre de 2026</strong> no lo tienes, salvo que lo actives; <strong>desde ese día se conecta solo</strong>. El blog de Muse precisa que es si tienes otros perfiles, como Instagram o Facebook, en la misma cuenta de Meta. Meta dice que estará «en la mayoría de las regiones», sin nombrar países, y la política de Muse para la Unión Europea no lo menciona, así que no podemos confirmar que ya esté en España. Míralo en Configuración › Conectores: si sale Intereses, ahí se desconecta.</li>
       <li><strong>Las tiendas que visita por ti:</strong> la política para fuera de la Unión Europea avisa de que lo que Muse hace en internet cuenta como actividad tuya. Si le pides que compre una camisa en una web, esa tienda puede enseñarte después un anuncio en Instagram.</li>
       <li><strong>Lo que ves en Instagram y Facebook:</strong> aunque Intereses esté apagado, si Muse está en el mismo Centro de cuentas, Meta usa información de Muse para recomendarte contenido en esas apps. La ayuda dice que, para evitarlo, puedes mover tu cuenta de Muse a otro Centro de cuentas.</li>
       <li><strong>Que ni Meta lo vea:</strong> existe una «máquina virtual confidencial» en la que, según la ayuda, Meta no puede ver tus conversaciones. Las políticas de privacidad de Muse hablan de ella como algo futuro, y la ayuda da a entender que va con una suscripción de pago, sin decirlo claro. Mira si te sale en la app.</li>
@@ -159,7 +178,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <p>Con Muse Network, tu Muse se pone de acuerdo con el de otra persona y te ahorra los mensajes de ida y vuelta. Meta lo presentó el 21 de diciembre de 2026 para la pareja, la familia, los amigos y los compañeros de trabajo. Sus ejemplos: <strong>organizar las recogidas del colegio</strong>, <strong>una cena de cumpleaños</strong> o un calendario de contenidos en el trabajo.</p>
     <p>Cada persona usa su propio Muse. Para conectarlos:</p>
     <ol>
-      <li><strong>Abre el menú lateral de la app de Muse</strong> y entra en «Muse Network». Es el nombre que se ve en las pantallas en inglés que enseña Meta; en español puede cambiar.</li>
+      <li><strong>Abre el menú lateral de la app de Muse</strong> y entra en <strong>«Red de Muse»</strong>. Así la llama la ayuda de Meta en español de España; el anuncio para Latinoamérica la llama «Red».</li>
       <li><strong>Invita a la otra persona.</strong> Elígela en la lista o mándale un enlace; también puedes pedirle a Muse que te ayude. Según Meta, hay que ser amigos en Facebook o seguirse mutuamente en Instagram. Si nadie usa el enlace, caduca a los siete días. Sirve una sola vez: no lo publiques.</li>
       <li><strong>Las dos personas tienen que aceptar.</strong> La otra acepta la invitación; tú compruebas quién es y lo apruebas. Hasta entonces no hay conexión.</li>
       <li><strong>Elige qué puede contarle tu Muse.</strong> La primera vez te ayuda a decidirlo.</li>
@@ -169,10 +188,11 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><strong>Qué comparte con cada persona.</strong> El ejemplo de Meta: tu pareja ve tu calendario completo y tus compañeros, solo si estás libre. Lo puedes cambiar cuando quieras.</li>
       <li><strong>Te pregunta antes de contar más.</strong> Si no cambias nada, tu Muse puede cuadrar planes, pero te pide permiso antes de compartir otra información privada. Lo que ya le hayas encargado cuenta como permiso.</li>
       <li><strong>Puedes leer la conversación</strong> entre los dos Muse cuando quieras, en la página de esa conexión.</li>
+      <li><strong>Ojo con el entrenamiento de la IA.</strong> Aunque lo tengas apagado en tu Muse, lo que compartas con el de otra persona se usará para entrenar si ella lo tiene activado. Lo dice la ayuda de Meta.</li>
       <li><strong>Cualquiera de los dos puede cortar la conexión</strong> cuando quiera. Meta no explica en qué botón.</li>
     </ul>
     <Caja tipo="consejo"><strong>Conéctalo solo con gente de confianza.</strong> Meta cuenta con que la otra parte podría intentar engañar a tu Muse y conseguirlo alguna vez. Por eso, dice, otro sistema revisa cada mensaje antes de que salga.</Caja>
-    <p><strong>¿Está ya en tu país?</strong> Meta dice que estará en todos los sitios donde está Muse, sin dar una lista: <a href="#esta-en-espana-en-mexico-y-en-latinoamerica">aquí tienes los países de Muse</a>. En las pantallas que enseña lleva la etiqueta «Early access» (acceso anticipado), así que puede que aún no te salga. En España ya nos ha salido en la app el 23 de diciembre de 2026. También llegará a WhatsApp, sin fecha. La ayuda de Muse todavía no lo explica.</p>
+    <p><strong>¿Está ya en tu país?</strong> Meta dice que estará en todos los sitios donde está Muse, sin dar una lista: <a href="#esta-en-espana-en-mexico-y-en-latinoamerica">aquí tienes los países de Muse</a>. En las pantallas que enseña lleva la etiqueta «Early access» (acceso anticipado), así que puede que aún no te salga. En España ya nos ha salido en la app el 23 de diciembre de 2026. También llegará a WhatsApp, sin fecha. Meta lo explica en <a href="https://www.meta.com/es-es/help/superintelligence/1657127015639799/" target="_blank" rel="noopener">su ayuda en español</a>.</p>
 
     <h2>¿Muse es lo mismo que Meta AI? ¿Y que ChatGPT?</h2>
     <p><strong>Meta AI</strong> es el asistente que ya aparece dentro de WhatsApp, donde la ayuda oficial lo llama «un servicio opcional»: le preguntas y te responde. <strong>Muse</strong> es otra cosa: un agente con app propia, que también se usa desde WhatsApp y que ejecuta tareas en webs y apps en tu nombre. Ninguno de los anuncios de Meta dice que Muse sustituya a Meta AI: de momento conviven. Qué se puede hacer con Meta AI lo contamos en <a href="/blog/como-quitar-la-ia/">cómo quitar la IA de WhatsApp, Google y Gmail</a>.</p>
@@ -231,7 +251,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     />
 
     <h2 id="fuentes">Fuentes</h2>
-    <p>Consultadas el 23 de diciembre de 2026.</p>
+    <p>Consultadas el 23 de diciembre de 2026; las de las notificaciones, Muse Network, el entrenamiento y los códigos de invitación, el 1 de enero de 2027.</p>
     <ul>
       <li><a href="https://faq.whatsapp.com/1135041965850388/?cms_platform=android&amp;locale=es_ES" target="_blank" rel="noopener">WhatsApp: Cómo crear y administrar tu agente de Muse a través de WhatsApp</a></li>
       <li><a href="https://faq.whatsapp.com/1131618509041969/" target="_blank" rel="noopener">WhatsApp: Información sobre cómo chatear con tu agente de Muse</a></li>
@@ -245,6 +265,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://www.meta.com/es-es/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">Meta: Cómo funciona Muse con los conectores</a></li>
       <li><a href="https://www.meta.com/es-es/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">Meta: Cómo funciona Muse con tu asesoramiento y aprobación (permisos)</a></li>
       <li><a href="https://www.meta.com/es-es/help/superintelligence/947796291517569/" target="_blank" rel="noopener">Meta: Máquina virtual confidencial para Muse</a></li>
+      <li><a href="https://www.meta.com/es-es/help/superintelligence/1657127015639799/" target="_blank" rel="noopener">Meta: Cómo usar la red de Muse (Muse Network)</a></li>
       <li><a href="https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/" target="_blank" rel="noopener">Meta: Llega a España Muse (7-12-2026)</a></li>
       <li><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener">Meta: Muse en la Unión Europea (7-12-2026, en inglés)</a></li>
       <li><a href="https://about.fb.com/ltam/news/2026/09/presentamos-muse-el-primer-agente-de-ia-personal-del-mundo-creado-para-todos/" target="_blank" rel="noopener">Meta Latinoamérica: Presentamos Muse (con la actualización de México del 5-11-2026)</a></li>
@@ -262,11 +283,16 @@ const pillarLabel = "Pilar 2: Tips productividad";
       <li><a href="https://muse.ai/terms-eu-uk" target="_blank" rel="noopener">Muse: condiciones para la UE y el Reino Unido</a></li>
       <li><a href="https://muse.ai/terms" target="_blank" rel="noopener">Muse: condiciones para el resto de países</a></li>
       <li><a href="https://www.threads.com/@zuck/post/DdCYWl7GktV/" target="_blank" rel="noopener">Mark Zuckerberg en Threads: el límite de la versión gratis (8-9-2026, en inglés)</a></li>
-      <li><a href="https://digg.com/ai/h6k62nf1" target="_blank" rel="noopener">Digg: los códigos de invitación de Muse, con el mensaje de Alexandr Wang (septiembre de 2026, en inglés)</a></li>
+      <li><a href="https://digg.com/ai/9a9q5u0m" target="_blank" rel="noopener">Digg: los códigos de invitación de Muse, con el mensaje de Alexandr Wang (septiembre de 2026, en inglés)</a></li>
       <li><a href="https://techcrunch.com/?p=3161372" target="_blank" rel="noopener">TechCrunch: lanzamiento de Muse en EE. UU. (8-9-2026, en inglés)</a></li>
       <li><a href="https://techcrunch.com/?p=3172182" target="_blank" rel="noopener">TechCrunch: Meta responde sobre los permisos de Muse (30-9-2026, en inglés)</a></li>
       <li><a href="https://www.malwarebytes.com/es/blog/news/2026/09/metas-muse-sent-a-facebook-marketplace-buyer-to-a-sellers-home" target="_blank" rel="noopener">Malwarebytes: el caso del anuncio en Facebook Marketplace (septiembre de 2026)</a></li>
       <li><a href="https://www.malwarebytes.com/es/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on" target="_blank" rel="noopener">Malwarebytes: apps falsas de Muse en la App Store (21-12-2026)</a></li>
+      <li><a href="https://www.malwarebytes.com/es/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say" target="_blank" rel="noopener">Malwarebytes: Muse, los mensajes de Signal y qué permisos revisar (23-11-2026)</a></li>
+      <li><a href="https://www.redeszone.net/noticias/seguridad/meta-muse-demanda-signal-android/" target="_blank" rel="noopener">RedesZone: la demanda contra Meta por Muse y Signal</a></li>
+      <li><a href="https://www.elsiglodedurango.com.mx/noticia/2026/muse-de-meta-los-tres-ajustes-que-conviene-revisar-para-proteger-tus-mensajes-y-datos.html" target="_blank" rel="noopener">El Siglo de Durango: dónde está el permiso de las notificaciones en Android (15-12-2026)</a></li>
+      <li><a href="https://source.android.com/docs/automotive/hmi/notifications/notification-access?hl=es-419" target="_blank" rel="noopener">Android: qué permite el acceso a las notificaciones (documentación técnica, de la versión para coches)</a></li>
+      <li><a href="https://support.signal.org/hc/es/articles/360043273491" target="_blank" rel="noopener">Signal: opciones de notificación en la app</a></li>
       <li><a href="https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt" target="_blank" rel="noopener">OpenAI: herramientas de Work en ChatGPT (en inglés)</a></li>
       <li><a href="https://chatgpt.com/es-ES/pricing/" target="_blank" rel="noopener">OpenAI: precios de ChatGPT</a></li>
     </ul>

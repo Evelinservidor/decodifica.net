@@ -1,6 +1,6 @@
 # Estado del relanzamiento de Decodifica
 
-Última actualización: 31 de diciembre de 2026.
+Última actualización: 1 de enero de 2027.
 Este archivo sirve para que cualquier sesión siguiente sepa qué está hecho, qué falta y qué ha decidido Jordi. Actualízalo al terminar cada bloque de trabajo.
 
 Repositorios:
@@ -9,6 +9,11 @@ Repositorios:
 
 Reglas de la casa: nada de relleno hecho con IA, toda afirmación con fuente original comprobada, nunca decir que se ha probado algo sin haberlo probado, nada de titulares sensacionalistas ni falsas prisas. El antiguo canal de YouTube de Decodifica ya no existe: no se enlaza ni se menciona.
 
+
+## 01-01-2027: novedades
+
+- Sin página nueva. Apartado nuevo en `/blog/muse-meta-que-es/` sobre Muse y las notificaciones de Android. Nota: `docs/novedades/2027-01-01.md`.
+- Pendiente para el jueves 14-01: el mismo matiz en la pregunta frecuente de `/blog/quitar-muse-whatsapp/`.
 
 ## 31-12-2026: repaso del jueves
 
