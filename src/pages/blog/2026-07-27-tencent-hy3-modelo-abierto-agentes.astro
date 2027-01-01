@@ -5,7 +5,7 @@ import FiguraArticulo from '../../components/FiguraArticulo.astro';
 
 const title = "Tencent Hy3: cómo probar este modelo abierto por API";
 const description = "Tencent Hy3 tiene 295.000 millones de parámetros, 256K de contexto y licencia Apache 2.0. Qué requiere desplegarlo y cómo evaluarlo por API antes de invertir.";
-const modifiedDate = "2026-12-31";
+const modifiedDate = "2027-01-01";
 const pubDate = "2026-07-27";
 const readingTime = "5 min";
 const tema = "chatbots";
@@ -111,7 +111,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
       width={1200}
       height={659}
     />
-    <p><strong>Dónde está por API:</strong> en <a href="https://www.tencentcloud.com/document/product/1300/78934" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">TokenHub</a>, de Tencent Cloud, con el nombre <code>hy3</code>. Cuesta 0,132 $ por millón de tokens de entrada y 0,528 $ de salida, y admite hasta 192.000 tokens de entrada por petición. La <a href="https://www.tencentcloud.com/document/product/1300/80423" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">prueba gratis</a> de un millón de tokens por cuenta y modelo se podía pedir hasta el 31 de diciembre de 2026: antes de contar con ella, mira en esa página si la han prorrogado. Bloqueaba 30 $ de tu saldo mientras estaba activa. Los precios de Hy3 salen para Singapur y Cantón (Guangzhou), así que cuenta con que tus datos se procesen en Asia. No hemos podido confirmar desde qué países se puede abrir cuenta.</p>
+    <p><strong>Dónde está por API:</strong> en <a href="https://www.tencentcloud.com/document/product/1300/78934" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">TokenHub</a>, de Tencent Cloud, con el nombre <code>hy3</code>. Cuesta 0,132 $ por millón de tokens de entrada y 0,528 $ de salida, y admite hasta 192.000 tokens de entrada por petición. La <a href="https://www.tencentcloud.com/document/product/1300/80423" class="text-brand-400 hover:text-brand-300" target="_blank" rel="noopener noreferrer">prueba gratis</a> de un millón de tokens por cuenta y modelo se podía pedir hasta el 31 de diciembre de 2026 y, a 1 de enero de 2027, Tencent no anuncia prórroga. Si la pediste antes, dura un año desde ese momento y bloquea 30 $ de tu saldo mientras está activa. Los precios de Hy3 salen para Singapur y Cantón (Guangzhou), así que cuenta con que tus datos se procesen en Asia. No hemos podido confirmar desde qué países se puede abrir cuenta.</p>
     <p>La variante gratuita de Hy3 que había en OpenRouter ya no existe, y en Hugging Face ningún proveedor lo tiene desplegado (consultado el 22 de diciembre de 2026). El enlace de OpenRouter lleva ahora a <strong>Hy4</strong>, que salió allí el 4 de noviembre de 2026: tiene 770.000 millones de parámetros, es de pago y ya no usa la licencia Apache 2.0, sino una propia de Tencent. Es un buen ejemplo de por qué una opción gratuita sirve para evaluar, pero no debería convertirse en una dependencia de producción.</p>
     <h2 class="font-display text-3xl font-bold mt-12 mb-6">Tres pruebas que sí dicen algo</h2>
     <p>Para código, pide localizar una causa en varios archivos y proponer un parche pequeño citando cada ruta afectada. Para documentos largos, introduce una contradicción conocida y exige una tabla con afirmación, fuente y discrepancia. Para un agente, define una secuencia con una herramienta simulada y comprueba si respeta cuándo usarla y cuándo detenerse.</p>

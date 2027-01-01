@@ -583,15 +583,16 @@ export const grupos: GrupoIA[] = [
         ia: 'Leo',
         veredicto: 'si',
         como: 'En sus ajustes puedes <strong>desactivar Leo</strong>: desaparece de la barra lateral y de las sugerencias.',
-        queda: 'No funciona hasta que lo aceptas la primera vez. Para retirar ese permiso y borrar sus chats del aparato: «Clear Leo data». En Android puedes quitar sus sugerencias, pero la opción Leo sigue en el menú principal.',
+        queda: 'No funciona hasta que lo aceptas la primera vez. Para retirar ese permiso y borrar sus chats del aparato: «Clear Leo data». En Android puedes quitar sus sugerencias y, desde la versión 1.84, también ocultarlo del menú principal: ⋮ › «Personalizar menú». Una página de su ayuda aún dice que no se puede.',
         donde: ['ordenador'],
         espana: 'no-consta',
         latam: 'no-consta',
         fuentes: [
           { nombre: 'Ayuda de Brave (en inglés)', url: 'https://support.brave.app/hc/en-us/articles/27331617852045' },
           { nombre: 'Ocultar funciones (en inglés)', url: 'https://support.brave.app/hc/en-us/articles/38305898674957' },
+          { nombre: 'Personalizar el menú en Android (en inglés)', url: 'https://brave.com/whats-new/customize-android-settings-menu/' },
         ],
-        comprobado: '2026-12-31',
+        comprobado: '2027-01-01',
         alias: 'navegador',
       },
       {
