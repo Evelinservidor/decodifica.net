@@ -347,13 +347,13 @@
     "alt": "Logos de WhatsApp y Gemini: guía de qué IA se puede quitar en WhatsApp, Gmail, Google y Chrome"
   },
   "claude-instalar-artefacto-como-app": {
-    "plantilla": "novedad",
+    "plantilla": "herramienta",
     "logos": [
       "claude"
     ],
     "gancho": "Tu app, *pidiéndola en el chat*",
     "etiqueta": "Beta gratis",
-    "alt": "Logo de Claude con la etiqueta «Nuevo»: guía para instalar como app de Mac o Windows lo que Claude crea en el chat"
+    "alt": "Logo de Claude: guía para instalar como app de Mac o Windows lo que Claude crea en el chat"
   },
   "gemini-android-auto": {
     "plantilla": "herramienta",
@@ -375,13 +375,13 @@
     "alt": "Logo de Claude: guía de Claude Cowork, qué es, cuánto cuesta y cómo programar tareas que siguen en la nube"
   },
   "qwen-4-en-tu-ordenador": {
-    "plantilla": "novedad",
+    "plantilla": "herramienta",
     "logos": [
       "qwen"
     ],
     "gancho": "¿Qwen 4 cabe *en tu PC*?",
     "etiqueta": "Gratis y abierto",
-    "alt": "Logo de Qwen con la etiqueta «Nuevo»: guía de Qwen 4, el modelo abierto de Alibaba para usar en tu ordenador"
+    "alt": "Logo de Qwen: guía de Qwen 4, el modelo abierto de Alibaba para usar en tu ordenador"
   },
   "anythingllm-chatear-con-pdf": {
     "plantilla": "herramienta",
