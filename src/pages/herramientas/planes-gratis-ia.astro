@@ -6,24 +6,27 @@
 // Perplexity. Título y descripción, sin tocar desde el 07-12 (regla de las 3 semanas).
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import FaqSection from '~/components/FaqSection.astro';
+import OfertasIA from '~/components/OfertasIA.astro';
 import { planes, paises, funciones, fuentes, consultado, faq, type Funcion } from '~/data/planes-gratis-ia';
+import { consultadoOfertas, fuentesOfertas } from '~/data/ofertas-ia';
 
 const title = 'Planes gratis de IA: qué te dan ChatGPT, Gemini y Claude';
 const description = 'Elige tu país y lo que necesitas y mira qué da hoy el plan gratis de ChatGPT, Claude, Gemini, Copilot, DeepSeek y Mistral, con sus límites y fuentes.';
-const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const enLetra = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const fecha = enLetra(consultado);
 const icono = { si: 'Sí', no: 'No', 'no-consta': 'No consta' } as const;
 const juntar = (n: string[]) => n.join(', ').replace(/, ([^,]*)$/, ' y $1');
 /** Los que dan una función gratis, según los datos. */
 const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si').map((p) => p.nombre));
 ---
 
-<BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
+<BaseLayout title={title} description={description} citations={[...fuentes, ...fuentesOfertas].map((f) => f.url)}>
   <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
     <header>
       <p class="etiqueta">Herramienta gratis · sin registro · no sale nada de tu navegador</p>
       <h1>Planes gratis de IA: qué te dan hoy</h1>
       <p class="resumen-rapido"><strong>En resumen (a {fecha}):</strong> estos {planes.length} asistentes tienen plan gratis. ChatGPT da mensajes de texto «ilimitados», pero solo 3 archivos al día. Claude y Gemini renuevan su límite cada 5 horas, con otro semanal, y no dicen cuántos mensajes son. Perplexity da búsquedas básicas «prácticamente ilimitadas» y 3 búsquedas Pro al día. Crean imágenes gratis {con('imagenes')}. Sin cuenta puedes usar {con('sinCuenta')}, algunos no con todo. Y solo {con('noEntrena')} dicen que no entrenan con tus chats.</p>
-      <p class="entradilla">Elige tu país y lo que necesitas, y te decimos qué da gratis cada asistente: {juntar(planes.map((p) => p.nombre))}. Cada dato sale de su web oficial (precios, ayuda, privacidad y lista de países), consultada el {fecha}.</p>
+      <p class="entradilla">Elige tu país y lo que necesitas, y te decimos qué da gratis cada asistente: {juntar(planes.map((p) => p.nombre))}. Cada dato sale de su web oficial (precios, ayuda, privacidad y lista de países), consultada el {fecha}. ¿Estudias, das clase o eres cliente de una operadora o un banco? Mira también <a href="#ofertas">qué IA de pago te sale gratis o más barata</a>.</p>
     </header>
 
     <form id="planes" class="tarjeta" novalidate>
@@ -49,6 +52,8 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
     </section>
 
     <script type="application/json" id="datos-planes" set:html={JSON.stringify({ planes, funciones, paises })}></script>
+
+    <OfertasIA />
 
     <article class="prosa guia">
       <h2>Cómo leer el resultado</h2>
@@ -107,6 +112,10 @@ const con = (f: Funcion) => juntar(planes.filter((p) => p.funciones[f] === 'si')
       <p>Consultadas el {fecha}. El repaso mensual de Decodifica las vuelve a comprobar; si algo no te cuadra, manda la web oficial.</p>
       <ul>
         {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
+      </ul>
+      <p>De las ofertas para estudiantes, operadoras y bancos, consultadas el {enLetra(consultadoOfertas)}:</p>
+      <ul>
+        {fuentesOfertas.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
       </ul>
 
       <h2>Sigue leyendo</h2>
