@@ -1,0 +1,48 @@
+---
+// Prompt listo para copiar dentro de un artículo: el texto va escrito en la página (se lee sin JavaScript)
+// y debajo lleva un botón que lo copia entero. Si el navegador no deja copiar, selecciona el texto.
+// <PromptCopiable nombre="adaptar tu CV" texto={`Línea 1\nLínea 2`} />
+export interface Props {
+  /** Para qué es, en minúsculas: se lee tras «Copiar el prompt para …» con lector de pantalla. */
+  nombre: string;
+  texto: string;
+}
+
+const { nombre, texto } = Astro.props;
+---
+
+<div class="prompt-copiable" data-prompt-copiable>
+  <pre class="whitespace-pre-wrap">{texto.trim()}</pre>
+  <p class="prompt-copiable-pie">
+    <button type="button" class="boton-suave">Copiar prompt<span class="sr-only"> para {nombre}</span></button>
+    <span role="status"></span>
+  </p>
+</div>
+
+<style>
+  .prompt-copiable { margin: 0 0 1.15em; }
+  .prompt-copiable pre { margin: 0; }
+  .prompt-copiable-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 12px 0 0; font-size: 16px; }
+  /* Sin JavaScript el botón no haría nada: no se enseña. */
+  @media (scripting: none) { .prompt-copiable-pie { display: none; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-prompt-copiable]').forEach((caja) => {
+    const pre = caja.querySelector('pre');
+    const boton = caja.querySelector('button');
+    const aviso = caja.querySelector('[role="status"]');
+    if (!pre || !boton || !aviso) return;
+    boton.addEventListener('click', async () => {
+      let mensaje = 'Copiado. Cambia lo que va entre corchetes.';
+      try {
+        await navigator.clipboard.writeText(pre.textContent ?? '');
+      } catch {
+        getSelection()?.selectAllChildren(pre);
+        mensaje = 'Texto seleccionado: cópialo desde el menú o con Ctrl+C.';
+      }
+      aviso.textContent = mensaje;
+      setTimeout(() => { aviso.textContent = ''; }, 6000);
+    });
+  });
+</script>

@@ -23,13 +23,13 @@
     },
     {
       "nombre": "Skill",
-      "precio": "Personalizar › Habilidades",
+      "precio": "Complementos › Tus complementos",
       "puntos": [
         "✓ Se activa solo cuando la tarea la pide",
         "✓ Para un procedimiento que repites",
-        "✓ Plan gratis: sí (con ejecución de código)"
+        "✓ Plan gratis: sí (con «Crear y editar archivos»)"
       ]
     }
   ],
-  "pie": "Según el centro de ayuda de Claude y su página de precios (consultados el 2 de noviembre de 2026)"
+  "pie": "Según el centro de ayuda de Claude y su página de precios (consultados el 2 de enero de 2027)"
 }
