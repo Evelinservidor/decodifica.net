@@ -29,6 +29,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
   citations={[
     "https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/claude-prompting-best-practices",
     "https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "https://support.claude.com/es/articles/10185728-usa-las-funciones-de-personalizacion-de-claude",
     "https://support.claude.com/es/articles/9519177-como-puedo-crear-y-gestionar-proyectos",
     "https://support.claude.com/es/articles/9517075-que-son-los-proyectos",
@@ -50,7 +51,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
 >
   <Articulo slug="prompts-para-claude">
 
-    <p><strong>En resumen:</strong> aquí tienes diez prompts para Claude en español, listos para copiar: cambias lo que va entre corchetes y los pegas en un chat, también con el plan gratis. Todos siguen la guía oficial de Anthropic: primero el texto que le pasas, después qué quieres y para qué, y al final el formato. Lo que repites cada día no hace falta escribirlo siempre: se guarda en las «Instrucciones» de tu cuenta, en un Proyecto (el plan gratis permite 5) o en una Skill.</p>
+    <p><strong>En resumen:</strong> aquí tienes diez prompts para Claude en español, listos para copiar: cambias lo que va entre corchetes y los pegas en un chat, también con el plan gratis. Están escritos con los consejos de la guía oficial de Anthropic: si hay un texto que pegar, va arriba; debajo, qué quieres y con qué límites. Lo que repites cada día no hace falta escribirlo siempre: se guarda en las «Instrucciones» de tu cuenta, en un Proyecto (el plan gratis permite 5) o en una Skill.</p>
 
     <p>Esta guía forma parte de <a href="/blog/claude-ia-que-es-gratis/">Claude en español: guía completa</a>, donde está lo básico (planes, límites y cómo ponerlo en español). Si prefieres montar un prompt para cualquier IA rellenando un formulario, usa el <a href="/herramientas/generador-prompts/">generador de prompts gratis</a>. Los prompts los hemos escrito nosotros con los consejos de la guía de Anthropic; los datos salen de esa guía, de su centro de ayuda y de su página de precios, consultados el 2 de enero de 2027.</p>
 
@@ -66,7 +67,7 @@ const pillarLabel = "Pilar 2: Tips productividad";
     <h2 id="seis-prompts-para-claude-listos-para-copiar">Diez prompts para Claude, listos para copiar</h2>
     <p>Cambia los corchetes y borra lo que no te sirva. Lo que va entre <code>&lt; &gt;</code> son etiquetas: le marcan a Claude dónde empieza y dónde acaba el texto que le pegas. Si tienes el documento en un archivo, adjúntalo y quita esa parte.</p>
 
-    <Caja tipo="ojo" titulo="Antes de pegar un CV, un contrato o datos de clientes">Borra lo que Claude no necesita: documento de identidad, dirección, cuentas y nombres de otras personas. Y mira si tienes activado <strong>Configuración › Privacidad › «Ayudar a mejorar nuestros modelos de IA»</strong>: con ese ajuste, Anthropic puede usar tus chats para entrenar. Los chats de incógnito (el icono del fantasma, arriba a la derecha en un chat nuevo) no se usan para eso aunque lo tengas activado.</Caja>
+    <Caja tipo="ojo" titulo="Antes de pegar un CV, un contrato o datos de clientes">Borra lo que Claude no necesita: documento de identidad, dirección, cuentas y nombres de otras personas. Y mira si tienes activado <strong>Configuración › Privacidad › «Ayudar a mejorar nuestros modelos de IA»</strong>: con ese ajuste, Anthropic puede usar tus chats para entrenar sus modelos. Aunque lo apagues, puede usar los que valores con el pulgar arriba o abajo y los que se marquen para una revisión de seguridad. Los chats de incógnito (el icono del fantasma, arriba a la derecha en un chat nuevo) no se usan para mejorar Claude aunque tengas el ajuste activado.</Caja>
 
     <h3 id="cv">1. Adaptar tu CV a una oferta</h3>
     <PromptCopiable nombre="adaptar tu CV a una oferta" texto={`<cv>
@@ -87,7 +88,7 @@ Formato: el apartado reescrito y, debajo, una lista de lo que has cambiado y por
 </oferta>
 Hazme una entrevista para este puesto, de pregunta en pregunta: haz una, espera mi respuesta y dime qué mejorarías antes de pasar a la siguiente.
 Ocho preguntas en total: experiencia, situaciones difíciles y por qué quiero el puesto.`} />
-    <p><strong>Cuándo usarlo:</strong> unos días antes de la entrevista. También puedes contestar hablando, con el modo de voz que explicamos en <a href="#ingles">el prompt de inglés</a>. <strong>Qué revisar:</strong> que las respuestas que te proponga sean verdad. En la entrevista real te pedirán detalles.</p>
+    <p><strong>Cuándo usarlo:</strong> unos días antes de la entrevista. También puedes contestar hablando, con el modo de voz (en español está en beta), que explicamos en <a href="#ingles">el prompt de inglés</a>. <strong>Qué revisar:</strong> que las respuestas que te proponga sean verdad. En la entrevista real te pedirán detalles.</p>
 
     <h3 id="estudiar">3. Estudiar un tema con tus apuntes</h3>
     <PromptCopiable nombre="estudiar con tus apuntes" texto={`<apuntes>
@@ -103,8 +104,8 @@ Si te pregunto algo que no está en los apuntes, dímelo en vez de completarlo.`
 Haz de [camarero, entrevistador, compañero de trabajo] y mantén conmigo una conversación en inglés, con frases de mi nivel y una sola pregunta cada vez.
 Si cometo un error, sigue la conversación y, al final de tu mensaje, corrígelo en español en una línea: qué he dicho, cómo se dice y por qué.
 Cuando escriba «fin», dame una lista con los errores que he repetido y diez palabras nuevas de esta conversación, cada una con una frase de ejemplo.`} />
-    <p><strong>Cuándo usarlo:</strong> para soltarte en una situación concreta. <strong>Qué revisar:</strong> que corrija errores de verdad y no cambie frases que ya eran correctas; si dudas, pídele la regla.</p>
-    <p><strong>Para practicar hablando,</strong> pega el prompt y después toca el símbolo de onda de sonido del cuadro donde escribes. El modo de voz está en todos los planes, también en el gratis, y gasta de tu límite de uso. Si no te entiende en inglés, cambia el idioma de voz: en el móvil, en Configuración › Voz y dictado; en el ordenador, en Configuración › Capacidades › Voz. No lo uses para medir tu pronunciación: la ayuda explica que lo que dices se convierte en texto y no menciona que la corrija.</p>
+    <p><strong>Cuándo usarlo:</strong> antes de un viaje, una entrevista o una reunión en inglés, para practicar justo esa conversación. <strong>Qué revisar:</strong> que corrija errores de verdad y no cambie frases que ya eran correctas; si dudas, pídele la regla.</p>
+    <p><strong>Para practicar hablando,</strong> pega el prompt y después toca el símbolo de onda de sonido del cuadro donde escribes. El modo de voz está en todos los planes, también en el gratis, y gasta de tu límite de uso. Si no te entiende en inglés, cambia el idioma de voz: en el móvil, en Configuración › Voz y dictado; en el ordenador, en Configuración › Capacidades › Voz o, si no sale ahí, en Configuración › General. No lo uses para medir tu pronunciación: la ayuda explica que lo que dices se convierte en texto y no menciona que la corrija.</p>
 
     <h3 id="resumir">5. Resumir un documento largo sin perder lo importante</h3>
     <PromptCopiable nombre="resumir un documento largo" texto={`<documento>
@@ -162,7 +163,7 @@ Estilo: [dos colores y cómo quieres que se vea; por ejemplo, verde y crema, sen
 Usa solo los datos de arriba. Donde falte algo, escribe [FALTA] en vez de inventarlo, y no pongas opiniones de clientes.
 Antes de terminar, comprueba que se lee bien en un móvil y que el botón lleva a [teléfono o enlace].`} />
     <p><strong>Cuándo usarlo:</strong> para tener una primera versión que enseñar y corregir. Di siempre colores y estilo: la guía de Anthropic avisa de que, sin indicaciones, la IA tiende a diseños genéricos. <strong>Qué revisar:</strong> teléfono, horario, precios y que el botón funcione desde tu móvil.</p>
-    <p><strong>Crearla no es publicarla.</strong> Con el plan gratis, Claude solo deja compartir con un enlace documentos, presentaciones y hojas de cálculo. Si la pides con Claude Design (<strong>Output › Design</strong>, en el cuadro donde escribes), puedes exportarla en HTML y subirla al alojamiento web que uses. Para hacerla por partes y repasarla antes de publicar, sigue <a href="/blog/2026-07-16-prompts-secretos-web/">5 prompts para crear tu web con IA</a>.</p>
+    <p><strong>Crearla no es publicarla.</strong> Con el plan gratis, una página nueva no se puede compartir con un enlace: solo documentos, presentaciones y hojas de cálculo. Si la pides con Claude Design (<strong>Output › Design</strong>, en el cuadro donde escribes), puedes exportarla en HTML y subirla al alojamiento web que uses. Otra forma, que explica Claude Academy, es conectar Claude con Netlify, un servicio de alojamiento, y pedirle que la publique. Para hacerla por partes y repasarla antes de publicar, sigue <a href="/blog/2026-07-16-prompts-secretos-web/">5 prompts para crear tu web con IA</a>.</p>
 
     <h3 id="claude-design">10. Un cartel o una carta con Claude Design</h3>
     <PromptCopiable nombre="diseñar un cartel o una carta con Claude Design" texto={`Diseña [un cartel, la carta de un restaurante, un folleto de una página] para [qué].
@@ -179,13 +180,13 @@ No añadas datos que no te haya dado. Enséñame tres versiones distintas.`} />
     <h2>Cómo escribir un prompt para Claude</h2>
     <p>La guía oficial («Prompting best practices») parte de una idea: Claude es como una persona brillante pero recién llegada, que no conoce tus costumbres. Si un compañero sin contexto se perdería con tu petición, Claude también. A partir de ahí, estas son las recomendaciones que sirven para el chat de cada día:</p>
     <ol>
-      <li><strong>El documento, arriba; la pregunta, al final.</strong> Con textos largos, la guía pide poner primero el documento y después las instrucciones y la pregunta. En las pruebas de Anthropic, dejar la pregunta al final mejoró la calidad de las respuestas hasta un 30 %, sobre todo con varios documentos a la vez.</li>
+      <li><strong>El documento, arriba; la pregunta, al final.</strong> Con textos largos, la guía pide poner primero el documento y después las instrucciones y la pregunta. En las pruebas de Anthropic, dejar la pregunta al final puede mejorar la respuesta hasta un 30 %, sobre todo con varios documentos a la vez. Habla de entradas muy largas, de más de 20.000 tokens (los trozos en que la IA divide el texto); para un texto corto, como un CV, no da cifra.</li>
       <li><strong>Separa las partes con etiquetas.</strong> Anthropic recomienda envolver cada tipo de contenido en etiquetas como <code>&lt;instrucciones&gt;</code>, <code>&lt;contexto&gt;</code> o <code>&lt;documento&gt;</code>, con nombres descriptivos y siempre los mismos. Así Claude no confunde el texto que le pasas con lo que le pides.</li>
       <li><strong>Explica para qué es.</strong> El motivo le ayuda a acertar en casos que no has previsto. El ejemplo de la guía: en vez de «nunca uses puntos suspensivos», di que el texto lo leerá un programa de voz que no sabe pronunciarlos.</li>
-      <li><strong>Di qué hacer, no qué evitar.</strong> «Escribe en párrafos» funciona mejor que «no uses viñetas». Además, el estilo de tu prompt puede contagiarse: según la guía, si quitas viñetas y negritas de tu petición, la respuesta también lleva menos.</li>
+      <li><strong>Di qué hacer, no qué evitar.</strong> «Escribe en párrafos» funciona mejor que «no uses viñetas». Además, el estilo de tu prompt puede contagiarse: según la guía, si quitas viñetas y negritas de tu petición, la respuesta puede llevar menos.</li>
       <li><strong>Pide la acción, no la sugerencia.</strong> La guía avisa de que con «¿puedes sugerir cambios?» Claude a veces solo sugiere. Si quieres el texto corregido, dilo así: «Corrige este texto».</li>
       <li><strong>Pega ejemplos y pídele que se revise.</strong> Los ejemplos son, según Anthropic, una de las formas más fiables de fijar el tono y el formato: recomienda de 3 a 5, cada uno entre etiquetas <code>&lt;ejemplo&gt;</code>. Y al final puedes añadir «Antes de terminar, comprueba que cumple…» con tu criterio. La guía pone una excepción, el modelo Claude Opus 5: ya se revisa solo, y pedírselo le hace dar más vueltas.</li>
-      <li><strong>Al corregir, di hasta dónde puede tocar.</strong> Anthropic dice que Sonnet 5.6, el modelo que trae por defecto el plan gratis, a veces hace cambios que no le has pedido. Una frase adaptada de la que propone para evitarlo: «Haz el cambio más pequeño que cumpla lo que te pido. Si crees que conviene tocar algo más, dímelo sin hacerlo».</li>
+      <li><strong>Al corregir, di hasta dónde puede tocar.</strong> Anthropic dice que Sonnet 5.6, el modelo <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">que trae por defecto el plan gratis</a>, a veces hace cambios que no le has pedido. Una frase adaptada de la que propone para evitarlo: «Haz el cambio más pequeño que cumpla lo que te pido. Si crees que conviene tocar algo más, dímelo sin hacerlo».</li>
     </ol>
 
     <FiguraArticulo
@@ -193,7 +194,7 @@ No añadas datos que no te haya dado. Enséñame tres versiones distintas.`} />
       alt="Esquema de las cinco partes de un prompt para Claude: el documento arriba entre etiquetas, la tarea y para qué es, un ejemplo entre etiquetas, el formato de la respuesta y pedirle que lo compruebe"
       width={1200}
       height={882}
-      caption="Las partes de un prompt según la guía oficial de Anthropic. No todas hacen falta siempre: una pregunta corta no necesita etiquetas."
+      caption="No todas las partes hacen falta siempre: una pregunta corta no necesita etiquetas."
     />
 
     <h2>Dónde guardar tus instrucciones: cuenta, Proyecto o Skill</h2>
@@ -266,7 +267,7 @@ En los documentos del proyecto tienes mi CV actual.
 Cuando te pase una oferta, compárala con mi CV: qué pide que ya tengo, qué me falta y cómo contarlo sin inventar experiencia.
 Escribe en un tono profesional y cercano.
 No añadas títulos, empresas, cifras ni fechas que no estén en mi CV.`} />
-    <p>Dos detalles de la ayuda que conviene saber. El contexto de un chat no pasa a los demás chats del Proyecto, salvo que esté en sus documentos: si algo importa, súbelo ahí. Aparte, cada Proyecto tiene su propia memoria, que viene activada. Y los documentos de un Proyecto se guardan en caché, así que volver a usarlos <strong>gasta menos de tu límite</strong> que subirlos en cada chat (la caché caduca si pasas un tiempo sin usar el Proyecto).</p>
+    <p>Dos detalles de la ayuda que conviene saber. El contexto de un chat no pasa a los demás chats del Proyecto, salvo que esté en sus documentos: si algo importa, súbelo ahí. Aparte, cada Proyecto tiene su propia memoria, que viene activada. Claude puede usarla también en chats de fuera del Proyecto; para evitarlo, desactiva «Usar memoria de cuenta» en la página del Proyecto, en Memoria. Y los documentos de un Proyecto se guardan en caché, así que volver a usarlos <strong>gasta menos de tu límite</strong> que subirlos en cada chat (la caché caduca si pasas un tiempo sin usar el Proyecto).</p>
 
     <h2>Cómo gastar menos uso con tus prompts</h2>
     <p>El plan gratis tiene un límite que se renueva cada cinco horas y otro semanal (página de precios). Según la ayuda de Anthropic, gastan más los mensajes largos, los archivos grandes, las conversaciones largas, las búsquedas en la web, el modelo y el nivel de esfuerzo que elijas, los artifacts y las tareas de varios pasos. Lo que recomienda para que te cunda:</p>
@@ -300,15 +301,15 @@ No añadas títulos, empresas, cifras ni fechas que no estén en mi CV.`} />
         },
         {
           q: "¿Cómo consigo que Claude escriba más natural, sin sonar a máquina?",
-          a: "Dale ejemplos de cómo escribes tú: según la guía de Anthropic, los ejemplos son una de las formas más fiables de fijar el tono y el formato, y recomienda de 3 a 5. Y dile qué hacer en lugar de qué evitar: «escribe en párrafos cortos y de tú» funciona mejor que «no suenes formal». Para correos, el método completo está en <a href=\"/blog/claude-emails-sonar-humanos/\">Claude para emails</a>.",
+          a: "Dale ejemplos de cómo escribes tú: según la guía de Anthropic, los ejemplos son una de las formas más fiables de fijar el tono y el formato, y recomienda de 3 a 5. Y dile qué hacer en lugar de qué evitar; por ejemplo, «escribe en párrafos cortos y de tú» en vez de «no suenes formal». Para correos, el método completo está en <a href=\"/blog/claude-emails-sonar-humanos/\">Claude para emails</a>.",
         },
         {
           q: "¿Hay una biblioteca oficial de prompts de Claude?",
-          a: "La que tenía Anthropic para uso general ya no está: su dirección lleva hoy a la guía de prompts. Hay una <a href=\"https://code.claude.com/docs/es/prompt-library\" target=\"_blank\" rel=\"noopener noreferrer\">biblioteca en español para Claude Code</a>, pensada para programar, y <a href=\"https://academy.claude.com/use-cases\" target=\"_blank\" rel=\"noopener noreferrer\">casos prácticos en Claude Academy</a>, en inglés, cada uno con su prompt.",
+          a: "La que tenía Anthropic para uso general ya no está: <a href=\"https://docs.anthropic.com/en/prompt-library\" target=\"_blank\" rel=\"noopener noreferrer\">su dirección</a> lleva hoy a la guía de prompts. Hay una <a href=\"https://code.claude.com/docs/es/prompt-library\" target=\"_blank\" rel=\"noopener noreferrer\">biblioteca en español para Claude Code</a>, pensada para programar, y <a href=\"https://academy.claude.com/use-cases\" target=\"_blank\" rel=\"noopener noreferrer\">casos prácticos en Claude Academy</a>, en inglés, cada uno con su prompt.",
         },
         {
           q: "¿Sirven estos prompts para Claude Code?",
-          a: "Las reglas son las mismas: di qué quieres, para qué y con qué límites («un solo archivo», «no instales nada»). Lo que cambia es dónde guardas las instrucciones fijas: en Claude Code van en un archivo CLAUDE.md dentro de la carpeta del proyecto, que según su documentación Claude lee al empezar cada sesión. Un primer prompt de ejemplo, en <a href=\"/blog/claude-code-sin-saber-programar/\">Claude Code para principiantes</a>.",
+          a: "Claude Code no está en el plan gratis: hace falta uno de pago (página de precios). Las reglas son las mismas: di qué quieres, para qué y con qué límites («un solo archivo», «no instales nada»). Lo que cambia es dónde guardas las instrucciones fijas: en Claude Code van en un archivo CLAUDE.md dentro de la carpeta del proyecto, que según su documentación Claude lee al empezar cada sesión. Un primer prompt de ejemplo, en <a href=\"/blog/claude-code-sin-saber-programar/\">Claude Code para principiantes</a>.",
         },
         {
           q: "¿Hace falta usar etiquetas en todos los prompts?",
@@ -322,14 +323,15 @@ No añadas títulos, empresas, cifras ni fechas que no estén en mi CV.`} />
     <ul>
       <li><a href="https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener noreferrer">Mejores prácticas de prompting (documentación de Anthropic, en español)</a>: claridad, contexto, ejemplos, etiquetas, documentos largos, citas, formato, revisión y diseño de páginas web.</li>
       <li><a href="https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6" target="_blank" rel="noopener noreferrer">Cómo escribir prompts para Claude Sonnet 5.6</a>: los cambios no pedidos y la frase para evitarlos. Está escrita para quien programa con Claude; aquí se adapta al chat.</li>
+      <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Anuncio de Claude Opus 5.6 y Sonnet 5.6 (en inglés)</a>: qué modelo trae por defecto el plan gratis.</li>
       <li><a href="https://support.claude.com/es/articles/10185728-usa-las-funciones-de-personalizacion-de-claude" target="_blank" rel="noopener noreferrer">Usa las funciones de personalización de Claude</a>: instrucciones de la cuenta, del Proyecto y Skills.</li>
       <li><a href="https://support.claude.com/es/articles/9519177-como-puedo-crear-y-gestionar-proyectos" target="_blank" rel="noopener noreferrer">¿Cómo puedo crear y gestionar proyectos?</a>: pasos, documentos, instrucciones y memoria de cada Proyecto.</li>
-      <li><a href="https://support.claude.com/es/articles/9517075-que-son-los-proyectos" target="_blank" rel="noopener noreferrer">¿Qué son los proyectos?</a>: cuántos hay en el plan gratis y quién tiene la versión nueva.</li>
+      <li><a href="https://support.claude.com/es/articles/9517075-que-son-los-proyectos" target="_blank" rel="noopener noreferrer">¿Qué son los proyectos?</a>: cuántos permite el plan gratis y quién tiene la versión nueva.</li>
       <li><a href="https://support.claude.com/es/articles/12512176-que-son-las-skills" target="_blank" rel="noopener noreferrer">¿Qué son las Skills?</a> y <a href="https://support.claude.com/es/articles/12512180-usar-habilidades-en-claude" target="_blank" rel="noopener noreferrer">Usar habilidades en Claude</a>: en qué planes están, cómo se activan y en qué se diferencian de los Proyectos y las instrucciones.</li>
       <li><a href="https://support.claude.com/es/articles/11101966-usar-modo-de-voz" target="_blank" rel="noopener noreferrer">Usar modo de voz</a>: planes, idiomas, cómo se cambia el idioma y qué pasa con la grabación.</li>
       <li><a href="https://support.claude.com/es/articles/14604416-comienza-con-claude-design" target="_blank" rel="noopener noreferrer">Comienza con Claude Design</a>: qué debe llevar el prompt, dónde se abre y en qué formatos se exporta.</li>
       <li><a href="https://support.claude.com/es/articles/9547008-compartir-artefactos" target="_blank" rel="noopener noreferrer">Compartir artefactos</a>: qué se puede compartir con un enlace en el plan gratis.</li>
-      <li><a href="https://academy.claude.com/use-cases/create-a-custom-webpage" target="_blank" rel="noopener noreferrer">Create a custom webpage (Claude Academy, en inglés)</a>: ejemplo oficial de página web con Claude.</li>
+      <li><a href="https://academy.claude.com/use-cases/create-a-custom-webpage" target="_blank" rel="noopener noreferrer">Create a custom webpage (Claude Academy, en inglés)</a>: cómo pedir una página web y cómo publicarla con Netlify.</li>
       <li><a href="https://support.claude.com/es/articles/9797557-mejores-practicas-de-limites-de-uso" target="_blank" rel="noopener noreferrer">Mejores prácticas de límites de uso</a>: qué gasta más uso y la caché de los Proyectos.</li>
       <li><a href="https://support.claude.com/es/articles/10769299-como-usar-claude-en-tu-idioma-preferido" target="_blank" rel="noopener noreferrer">Cómo usar Claude en tu idioma preferido</a>: idiomas de los menús y de la conversación.</li>
       <li><a href="https://support.claude.com/es/articles/11817273-usa-la-busqueda-de-chat-y-la-memoria-de-claude-para-construir-sobre-el-contexto-anterior" target="_blank" rel="noopener noreferrer">Usa la búsqueda de chat y la memoria de Claude</a>: qué recuerda, en qué planes y los chats de incógnito.</li>
