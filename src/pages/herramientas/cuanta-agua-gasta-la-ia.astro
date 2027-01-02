@@ -1,0 +1,341 @@
+---
+// Prototipo del 22-12-2026 (docs/plan-enero-marzo-2027.md): Jordi decide si se publica. Datos, fuentes y cuentas en
+// src/data/agua-luz-ia.ts. Todo se calcula en el navegador: no se envía nada. Sin JavaScript se ve el resultado de
+// partida (10 preguntas al día a ChatGPT durante un año) y todas las tablas.
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import FaqSection from '~/components/FaqSection.astro';
+import {
+  ias, periodos, porDefecto, maximo, sinCifra, fuentes, faq, consultado, urls,
+  calcular, textoLuz, textoAgua, textoAguas, siFueraLaMedia, comoCargas, comoDuchas, preguntasPorDucha,
+} from '~/data/agua-luz-ia';
+
+const title = 'Cuánta agua y luz gasta la IA: calculadora con fuentes';
+const description = 'Pon cuántas preguntas haces a ChatGPT, Gemini u otra IA y mira cuánta agua y electricidad gastan, con las cifras que publica cada empresa y su fuente.';
+const fecha = new Date(`${consultado}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const dias = periodos.find((p) => p.id === porDefecto.periodo)!.dias;
+const chatgpt = ias.find((i) => i.id === 'chatgpt')!;
+const gemini = ias.find((i) => i.id === 'gemini')!;
+const copilot = ias.find((i) => i.id === 'copilot')!;
+const mistral = ias.find((i) => i.id === 'mistral')!;
+const inicial = calcular(chatgpt, porDefecto.normales, porDefecto.largas, dias);
+const otras = sinCifra.join(', ').replace(/, ([^,]*)$/, ' o $1');
+const rango = (r?: readonly [number, number]) => {
+  if (!r) return 'No la da';
+  const n = (x: number) => x.toLocaleString('es-ES', { maximumFractionDigits: 3 });
+  return r[0] === r[1] ? n(r[1]) : `${n(r[0])} a ${n(r[1])}`;
+};
+const duchas = [
+  { que: 'OpenAI, pregunta normal: agua de las centrales eléctricas (EE. UU.)', n: preguntasPorDucha(chatgpt.normal.centrales!) },
+  { que: 'OpenAI, media de todas las consultas: agua de las centrales eléctricas (EE. UU.)', n: preguntasPorDucha(chatgpt.media!.centrales!) },
+  { que: 'OpenAI, media de todas las consultas: agua del centro de datos', n: preguntasPorDucha(chatgpt.media!.centro!) },
+  { que: 'Google, pregunta normal: agua del centro de datos', n: preguntasPorDucha(gemini.normal.centro!) },
+  { que: 'Microsoft, pregunta normal: agua del centro de datos', n: preguntasPorDucha(copilot.normal.centro!) },
+  { que: 'Mistral: agua de todo el ciclo, con parte de la fabricación', n: preguntasPorDucha(mistral.normal.ciclo!) },
+  { que: 'El estudio de la botella (GPT-3, EE. UU.): las dos aguas sumadas, como las da el estudio', n: preguntasPorDucha([16.9, 16.9]) },
+];
+---
+
+<BaseLayout title={title} description={description} citations={fuentes.map((f) => f.url)}>
+  <div class="herramienta mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <header>
+      <p class="etiqueta">Herramienta gratis · sin registro · lo que pones no sale de tu navegador</p>
+      <h1>Cuánta agua y luz gasta la IA</h1>
+      <p class="resumen-rapido">Una pregunta normal a ChatGPT o a Codex, su IA para programar, gasta 0,33 vatios hora (Wh) de electricidad: como una tele media de Estados Unidos encendida 15 segundos. En agua, gasta 0,002 mililitros en el centro de datos y, con datos de Estados Unidos, entre 0,55 y 0,91 en las centrales que producen esa electricidad. Las tareas largas gastan mucho más. Lo calcula la propia OpenAI.</p>
+      <p class="entradilla">Aquí puedes hacer tu cuenta y ver qué dicen las demás empresas.</p>
+    </header>
+
+    <form id="cuenta" class="tarjeta" novalidate>
+      <label class="campo">
+        <span>1. ¿Qué IA usas?</span>
+        <select id="ia">
+          {ias.map((i) => <option value={i.id} selected={i.id === porDefecto.ia}>{i.opcion}</option>)}
+          <option value="otra">Otra ({otras}…)</option>
+        </select>
+      </label>
+      <div class="dos">
+        <label class="campo">
+          <span>2. Preguntas normales al día</span>
+          <input id="normales" type="number" inputmode="numeric" min="0" max={maximo} step="1" value={porDefecto.normales} />
+          <small>Una duda, un correo, una traducción.</small>
+        </label>
+        <label class="campo">
+          <span>3. Tareas largas al día</span>
+          <input id="largas" type="number" inputmode="numeric" min="0" max={maximo} step="1" value={porDefecto.largas} />
+          <small id="nota-largas">Informes, código o documentos enteros.</small>
+        </label>
+      </div>
+      <label class="campo">
+        <span>4. ¿Durante cuánto tiempo?</span>
+        <select id="periodo">
+          {periodos.map((p) => <option value={p.id} selected={p.id === porDefecto.periodo}>{p.nombre}</option>)}
+        </select>
+      </label>
+      <noscript><p class="pequeno">Tu navegador no tiene JavaScript, así que el formulario no cambia el resultado. Abajo tienes la cuenta de {porDefecto.normales} preguntas al día durante un año y, en las tablas, lo que gasta cada pregunta.</p></noscript>
+    </form>
+
+    <section id="resultado" class="tarjeta" aria-live="polite">
+      <h2>Tu cuenta</h2>
+      <p id="res-frase">Con {porDefecto.normales} preguntas normales al día a ChatGPT, en un año:</p>
+      <div id="res-cajas" class="cajas">
+        <div data-caja="luz"><h3>Electricidad</h3><p class="valor">{textoLuz(inicial.luz!)}</p><p class="pie">{comoCargas(inicial.luz!)}</p></div>
+        <div data-caja="centro"><h3>Agua en el centro de datos</h3><p class="valor">{textoAgua(inicial.centro!)}</p><p class="pie">{comoDuchas(inicial.centro!)}</p></div>
+        <div data-caja="centrales"><h3>Agua en las centrales eléctricas <small>(datos de EE. UU.)</small></h3><p class="valor">{textoAgua(inicial.centrales!)}</p><p class="pie">{comoDuchas(inicial.centrales!)}</p></div>
+        <div data-caja="ciclo" hidden><h3>Agua de todo el ciclo</h3><p class="valor"></p><p class="pie"></p></div>
+      </div>
+      <p id="res-media" class="media">{siFueraLaMedia(chatgpt, porDefecto.normales, dias)}</p>
+      <p id="res-aviso" class="pequeno">{chatgpt.aviso}</p>
+      <p class="acciones"><button id="copiar" type="button" class="boton-suave" hidden>Copiar el resultado con su fuente</button> <span id="copiado" role="status"></span></p>
+    </section>
+
+    <section class="tarjeta">
+      <h2 id="tabla-titulo">La misma cuenta con las cifras de cada empresa</h2>
+      <p id="tabla-frase">Con {porDefecto.normales} preguntas normales al día, en un año:</p>
+      {/* En el móvil cada fila se ve como un bloque; los «role» mantienen la tabla para los lectores de pantalla. */}
+      <table class="empresas" role="table" aria-labelledby="tabla-titulo">
+        <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Cifras de</th><th role="columnheader" scope="col">Electricidad</th><th role="columnheader" scope="col">Agua</th></tr></thead>
+        <tbody role="rowgroup">
+          {ias.map((i) => {
+            const t = calcular(i, porDefecto.normales, 0, dias);
+            return <tr role="row" data-fila={i.id}><th role="rowheader" scope="row">{i.origen}</th><td role="cell"><span class="movil" aria-hidden="true">Electricidad</span><span data-luz>{t.luz ? textoLuz(t.luz) : 'No la da'}</span></td><td role="cell"><span class="movil" aria-hidden="true">Agua</span><span data-agua>{textoAguas(t)}</span></td></tr>;
+          })}
+        </tbody>
+      </table>
+      <p class="pequeno">No es una clasificación: cada empresa cuenta cosas distintas, con datos de fechas distintas. Una cifra más alta puede querer decir solo que cuenta más cosas. Todos los resultados van redondeados a dos cifras.</p>
+    </section>
+
+    <article class="prosa guia">
+      <h2>Cómo leer el resultado</h2>
+      <ul>
+        <li><strong>Las dos aguas no se suman.</strong> Una es la que se evapora al enfriar los servidores. La otra es la que gastan las centrales que producen la electricidad, y puede salir de otro río u otro acuífero. OpenAI pide no mezclarlas, y aquí van separadas.</li>
+        <li><strong>Por qué hay dos números en las centrales.</strong> El bajo no cuenta el agua que se evapora en los embalses de las hidroeléctricas y el alto la cuenta entera. OpenAI cree que el valor real está en medio.</li>
+        <li><strong>Pregunta normal.</strong> En OpenAI, Google y Microsoft es la mediana: la mitad de las consultas gasta menos y la otra mitad, más. En Mistral es una respuesta de 400 tokens, unas 300 palabras según nuestra cuenta.</li>
+        <li><strong>Normal o media.</strong> La cuenta supone que todas tus preguntas son normales, porque OpenAI cree que eso representa mejor a la mayoría. Pero la media de todas sus consultas es unas nueve veces más alta en electricidad (2,9 Wh), por quienes la usan para tareas muy largas. Por eso te damos también ese resultado.</li>
+        <li><strong>Tarea larga.</strong> Usamos el punto a partir del cual está el 10 % de consultas de OpenAI que más gastan: 2,7 Wh, unas ocho veces la normal. Una tarea muy larga puede gastar bastante más. Qué es normal y qué es largo lo hemos repartido nosotros: OpenAI solo habla de tareas «más largas y difíciles». Con las demás empresas no se calcula: el <a href={urls.microsoftEstudio} target="_blank" rel="noopener noreferrer">estudio de Microsoft</a> da 3,91 Wh para una consulta larga, pero no hemos encontrado su dato de agua, y en Google y Mistral no hemos encontrado ninguno.</li>
+        <li><strong>Las equivalencias son nuestras.</strong> Una ducha de cinco minutos son unos 50 litros, según el <a href={urls.miteco} target="_blank" rel="noopener noreferrer">ministerio español</a> (el <a href={urls.eras} target="_blank" rel="noopener noreferrer">regulador argentino</a> dice de 50 a 100), y cargar un móvil del todo, 19 Wh, según la <a href={urls.epa} target="_blank" rel="noopener noreferrer">EPA de Estados Unidos</a>. Si hay dos números, la equivalencia usa el alto.</li>
+      </ul>
+
+      <h2>Qué publica cada empresa por pregunta</h2>
+      <div class="tabla ancha" tabindex="0" role="region" aria-label="Tabla: qué publica cada empresa por pregunta"><table>
+        <thead><tr><th>Empresa</th><th>Electricidad (Wh)</th><th>Agua del centro de datos (mL)</th><th>Agua de las centrales, en EE. UU. (mL)</th><th>CO₂ equivalente</th><th>Datos de</th></tr></thead>
+        <tbody>
+          {ias.map((i) => (
+            <tr>
+              <td><a href={i.url} target="_blank" rel="noopener noreferrer"><strong>{i.origen}</strong></a></td>
+              <td>{rango(i.normal.luz)}</td>
+              <td>{i.normal.ciclo ? `${rango(i.normal.ciclo)} de todo el ciclo` : rango(i.normal.centro)}</td>
+              <td>{i.normal.ciclo ? 'No la separa' : rango(i.normal.centrales)}</td>
+              <td>{i.co2}</td>
+              <td>{i.datosDe}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table></div>
+      <p>Los dos números de CO₂ más bajos no se pueden comparar: Google descuenta la energía renovable que compra y OpenAI no.</p>
+      <p>Lo que cuenta cada una:</p>
+      <ul>
+        {ias.map((i) => <li><strong>{i.origen}.</strong> {i.mide} {i.noMide}</li>)}
+      </ul>
+      <p>De {sinCifra.join(', ').replace(/, ([^,]*)$/, ' y $1')} no hemos encontrado ninguna cifra oficial por pregunta. Tampoco la encuentra <a href={urls.waterlens} target="_blank" rel="noopener noreferrer">WaterLens</a>, un proyecto que repasa lo que publica cada empresa. Por eso, si eliges una de ellas, la calculadora no da un número.</p>
+
+      <h2>¿Una botella de agua por pregunta? De dónde sale</h2>
+      <p>De un <a href={urls.botella} target="_blank" rel="noopener noreferrer">estudio de la Universidad de California en Riverside</a> sobre GPT-3, un modelo de 2020. Pero no dice una botella por pregunta: dice medio litro por cada 10 a 50 respuestas de longitud media, según dónde y cuándo se hagan. Con la media de Estados Unidos sale a 16,9 mL por respuesta: 2,2 en el centro de datos y 14,7 en las centrales eléctricas.</p>
+      <p>Era un cálculo hecho desde fuera, con medias públicas del sector. OpenAI y Google parten de datos reales de los centros que usan y, para una pregunta normal, les sale bastante menos. La media de OpenAI, en cambio, no queda tan lejos: 0,97 mL en el centro de datos y entre 5,7 y 11 en las centrales.</p>
+      <p>Tampoco son cifras perfectas. Las de OpenAI cubren algo más de la cuarta parte de su capacidad y buena parte de su dato de agua sale de medias por región. En Google, el agua y el CO₂ se calculan con sus medias de 2024. Nadie independiente ha comprobado los números de ninguna de las dos.</p>
+
+      <h2>Cuántas preguntas gastan lo mismo que una ducha</h2>
+      <p>Hemos dividido los 50 litros de una ducha de cinco minutos entre el agua de una pregunta, según cada fuente:</p>
+      <div class="tabla corta"><table>
+        <thead><tr><th>Con las cifras de…</th><th>Preguntas</th></tr></thead>
+        <tbody>{duchas.map((d) => <tr><td>{d.que}</td><td>{d.n}</td></tr>)}</tbody>
+      </table></div>
+      <p>Con 10 preguntas normales al día a ChatGPT tardarías entre 15 y 25 años en gastar en las centrales el agua de una ducha. Si fueran como la media, entre uno y dos años y medio.</p>
+      <p>Falta a propósito una fila: los 0,002 mL de una pregunta normal en el centro de datos de OpenAI. La propia empresa sospecha que es agua de los baños y las cocinas de un centro que no enfría con agua.</p>
+
+      <h2>¿Y crear una imagen o un vídeo?</h2>
+      <p>No hemos encontrado ninguna empresa que publique cuánto gasta una imagen o un vídeo. OpenAI cuenta las imágenes junto con el texto, sin separarlas. Hay estudios con modelos abiertos, que cualquiera puede medir:</p>
+      <ul>
+        <li><strong>Imágenes:</strong> 2,9 Wh de media cada una, unas 60 veces más que un texto, y 11,5 Wh con el modelo que más gastaba, según un <a href={urls.imagenes} target="_blank" rel="noopener noreferrer">estudio de 2023</a>.</li>
+        <li><strong>Vídeos cortos:</strong> desde 0,14 Wh hasta más de 415, según el modelo, en un <a href={urls.videos} target="_blank" rel="noopener noreferrer">estudio de septiembre de 2025</a>.</li>
+      </ul>
+      <p>Sirven para hacerse una idea, no para calcular lo que gasta hoy ChatGPT o Gemini.</p>
+
+      <h2>Lo que estas cifras no dicen</h2>
+      <ul>
+        <li><strong>El efecto donde está el centro de datos.</strong> Que tu parte sea pequeña no quiere decir que el centro gaste poca agua en su zona. OpenAI avisa de que su informe no mide el impacto de un centro concreto.</li>
+        <li><strong>El total.</strong> Todos los centros de datos de Estados Unidos, no solo los de IA, gastaron en 2023 unos 66.000 millones de litros de agua en sus instalaciones y casi 800.000 millones más en las centrales eléctricas. Es la estimación del Laboratorio Lawrence Berkeley que cita OpenAI.</li>
+        <li><strong>El entrenamiento.</strong> OpenAI calculó la fase principal del entrenamiento de un modelo reciente: repartida entre todas sus consultas, 2,43 Wh por cada una a 7 de octubre de 2026, casi tanto como la consulta media. Recomienda no sumarla, porque baja a medida que el modelo se usa.</li>
+        <li><strong>La fabricación.</strong> OpenAI no cuenta fabricar los servidores ni construir los edificios. Google suma la fabricación de los chips, pero solo en el CO₂, según su <a href={urls.googleEstudio} target="_blank" rel="noopener noreferrer">estudio completo</a>. Mistral incluye una parte en todas sus cifras.</li>
+      </ul>
+
+      <h2>Cómo gastar menos</h2>
+      <p>Según <a href={urls.microsoft} target="_blank" rel="noopener noreferrer">Microsoft</a>, el gasto depende de cuánto texto lee y escribe la IA, de lo grande que es el modelo y de los equipos y cómo se gestionan. Lo primero está en tu mano:</p>
+      <ul>
+        <li>Pide respuestas cortas cuando te baste con eso.</li>
+        <li>Pega el trozo que necesitas, no el documento entero.</li>
+        <li>Deja el modo de razonar o de investigar a fondo para lo que de verdad lo pida.</li>
+        <li>Explica bien lo que quieres a la primera: cada repetición es otra consulta.</li>
+      </ul>
+
+      <h2>Preguntas frecuentes</h2>
+      <FaqSection questionClass="pregunta" items={faq} />
+
+      <h2 id="fuentes">Fuentes</h2>
+      <p>Consultadas el {fecha}. Si usas estos datos en clase o en un artículo, cita también la fuente original de cada cifra.</p>
+      <ul>
+        {fuentes.map((f) => <li><a href={f.url} target="_blank" rel="noopener noreferrer">{f.nombre}</a></li>)}
+      </ul>
+
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/herramientas/generador-prompts/">Generador de prompts gratis y sin registro</a>: para pedirlo bien a la primera.</li>
+        <li><a href="/herramientas/planes-gratis-ia/">Planes gratis de IA</a>: qué da gratis cada asistente en tu país.</li>
+        <li><a href="/blog/ia-local-sin-internet/">IA local y offline</a>: cómo usar una IA en tu propio ordenador. Ahí la electricidad la pones tú.</li>
+      </ul>
+    </article>
+  </div>
+  <script>
+    import {
+      ias, periodos, maximo, calcular, textoLuz, textoAgua, textoAguas, siFueraLaMedia, comoCargas, comoDuchas,
+      type PorPregunta,
+    } from '~/data/agua-luz-ia';
+
+    const id = <T extends HTMLElement>(x: string) => document.getElementById(x) as T | null;
+    const form = id<HTMLFormElement>('cuenta');
+    const ia = id<HTMLSelectElement>('ia');
+    const normales = id<HTMLInputElement>('normales');
+    const largas = id<HTMLInputElement>('largas');
+    const periodo = id<HTMLSelectElement>('periodo');
+    const boton = id<HTMLButtonElement>('copiar');
+    const copiado = id('copiado');
+    let paraCopiar = '';
+
+    const entero = (campo: HTMLInputElement) => Math.min(maximo, Math.max(0, Math.round(Number(campo.value) || 0)));
+    const cuantas = (n: number, una: string, varias: string) => `${n === 1000 ? '1.000' : n} ${n === 1 ? una : varias}`;
+    const poner = (x: string, t: string) => { const n = id(x); if (n) n.textContent = t; };
+
+    function pintar() {
+      if (!ia || !normales || !largas || !periodo) return;
+      const elegida = ias.find((i) => i.id === ia.value);
+      const cuando = periodos.find((p) => p.id === periodo.value) || periodos[3];
+      const n = entero(normales);
+      const conLargas = Boolean(elegida?.larga);
+      largas.disabled = !conLargas;
+      const l = conLargas ? entero(largas) : 0;
+      poner('nota-largas', conLargas ? 'Informes, código o documentos enteros.' : 'Solo se calculan con ChatGPT: de las demás no hemos encontrado cifras de luz y de agua para tareas largas.');
+
+      const total: PorPregunta = elegida ? calcular(elegida, n, l, cuando.dias) : {};
+      for (const clave of ['luz', 'centro', 'centrales', 'ciclo'] as const) {
+        const caja = document.querySelector<HTMLElement>(`[data-caja="${clave}"]`);
+        if (!caja) continue;
+        const valor = total[clave];
+        caja.hidden = !valor;
+        if (!valor) continue;
+        caja.querySelector('.valor')!.textContent = clave === 'luz' ? textoLuz(valor) : textoAgua(valor);
+        caja.querySelector('.pie')!.textContent = clave === 'luz' ? comoCargas(valor) : comoDuchas(valor);
+      }
+
+      const preguntas = cuantas(n, 'pregunta normal', 'preguntas normales');
+      const tareas = l ? ` y ${cuantas(l, 'tarea larga', 'tareas largas')}` : '';
+      if (elegida) {
+        const frase = `Con ${preguntas}${tareas} al día a ${elegida.nombre}, ${cuando.frase}:`;
+        poner('res-frase', frase);
+        const falta = elegida.normal.centrales || elegida.normal.ciclo ? '' : ` Esta cifra no incluye el agua de las centrales eléctricas, que en las cuentas de OpenAI es la mayor parte.`;
+        poner('res-aviso', elegida.aviso + falta);
+        poner('res-media', l ? 'Las tareas largas van contadas con el valor a partir del cual está el 10 % que más gasta. Las muy largas pueden gastar bastante más.' : siFueraLaMedia(elegida, n, cuando.dias));
+        const luz = total.luz ? `electricidad, ${textoLuz(total.luz)}; ` : '';
+        paraCopiar = `${frase} ${luz}agua, ${textoAguas(total)}. Cifras de ${elegida.origen} (${elegida.datosDe}): ${elegida.url}. Cuenta hecha en ${location.origin}${location.pathname}`;
+      } else {
+        poner('res-frase', 'No hemos encontrado ninguna cifra oficial por pregunta de esa IA, y no vamos a inventarla. Abajo tienes lo que saldría con las cifras de las empresas que sí las publican.');
+        poner('res-aviso', '');
+        poner('res-media', '');
+        paraCopiar = '';
+      }
+      if (boton) boton.hidden = !paraCopiar || !navigator.clipboard;
+      if (copiado) copiado.textContent = '';
+
+      poner('tabla-frase', `Con ${preguntas} al día${l ? ', sin contar las tareas largas' : ''}, ${cuando.frase}:`);
+      for (const i of ias) {
+        const fila = document.querySelector(`[data-fila="${i.id}"]`);
+        const t = calcular(i, n, 0, cuando.dias);
+        if (!fila) continue;
+        fila.querySelector('[data-luz]')!.textContent = t.luz ? textoLuz(t.luz) : 'No la da';
+        fila.querySelector('[data-agua]')!.textContent = textoAguas(t);
+      }
+    }
+
+    boton?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(paraCopiar);
+        if (copiado) copiado.textContent = 'Copiado.';
+      } catch {
+        if (copiado) copiado.textContent = 'Tu navegador no deja copiar.';
+      }
+    });
+    form?.addEventListener('submit', (e) => e.preventDefault());
+    form?.addEventListener('input', pintar);
+    // Al salir de la casilla se escribe el número que se ha usado (de 0 a 1.000, sin decimales).
+    for (const campo of [normales, largas]) campo?.addEventListener('change', () => { campo.value = String(entero(campo)); });
+    pintar();
+  </script>
+</BaseLayout>
+
+<style>
+  .herramienta h1 { font-weight: 600; font-size: clamp(34px, 5.2vw, 50px); color: var(--tinta); margin-top: 12px; }
+  .etiqueta { font-size: 16px; font-weight: 500; color: var(--marca); }
+  .resumen-rapido { margin-top: 20px; padding: 20px 22px; border-radius: 20px; background: var(--marca-suave); color: var(--tinta); font-size: 17px; line-height: 1.55; }
+  .entradilla { margin-top: 14px; font-size: 19px; line-height: 1.5; color: var(--tinta-3); }
+  .tarjeta { margin-top: 28px; background: var(--superficie); border-radius: 28px; padding: 24px; color: var(--tinta); }
+  .tarjeta h2 { font-size: 26px; line-height: 1.2; color: var(--tinta); }
+  .campo { display: block; margin-top: 20px; }
+  .tarjeta > .campo:first-child { margin-top: 0; }
+  .campo > span { display: block; font-weight: 600; color: var(--tinta); margin-bottom: 8px; }
+  .campo small { display: block; margin-top: 6px; color: var(--tinta-3); font-size: 14px; line-height: 1.45; }
+  .dos { display: grid; gap: 0 18px; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+  select, input { width: 100%; min-height: 48px; border: 1px solid var(--campo); border-radius: 14px; padding: 10px 12px; background: var(--fondo); color: var(--tinta); font-size: 16px; }
+
+  #res-frase, #tabla-frase { margin-top: 8px; font-size: 17px; line-height: 1.5; color: var(--tinta-2); }
+  .cajas { display: grid; gap: 12px; margin-top: 18px; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); }
+  .cajas > div { display: flex; flex-direction: column; border-radius: 20px; padding: 18px 20px; background: var(--fondo); }
+  .cajas > div[hidden] { display: none; }
+  .cajas h3 { font-weight: 500; font-size: 15px; line-height: 1.35; letter-spacing: 0; color: var(--tinta-2); }
+  .cajas h3 small { display: block; font-size: 14px; color: var(--tinta-3); }
+  .valor { margin-top: 8px; font-weight: 600; font-size: 30px; line-height: 1.12; letter-spacing: -0.026em; color: var(--marca); }
+  .pie { margin-top: 8px; font-size: 14px; line-height: 1.45; color: var(--tinta-3); }
+  .media { margin-top: 18px; font-size: 16px; line-height: 1.55; color: var(--tinta-2); }
+  .media:empty { display: none; }
+  .pequeno { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--tinta-3); }
+  .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; }
+  #copiado { font-weight: 600; color: var(--ok); }
+
+  .acciones button { padding-inline: 18px; font-size: 16px; }
+  /* En pantallas anchas, las cifras quedan a la misma altura aunque un rótulo ocupe más líneas. */
+  @media (min-width: 640px) { .cajas > div { padding-inline: 16px; } .valor { font-size: 26px; } .cajas > div:not([hidden]) { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; } .cajas > div > * { margin-top: 0; } }
+
+  .empresas { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 16px; line-height: 1.45; }
+  .empresas :is(th, td) { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; color: var(--tinta-2); }
+  .empresas thead th { font-size: 14px; font-weight: 600; color: var(--tinta-3); }
+  .empresas tbody th { font-weight: 600; color: var(--tinta); }
+  .empresas tbody tr:last-child > * { border-bottom: 0; }
+  .empresas .movil { display: none; }
+  @media (min-width: 600px) { .empresas td:nth-child(2) { white-space: nowrap; } }
+  @media (max-width: 599px) {
+    .empresas, .empresas tbody { display: block; }
+    .empresas thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .empresas tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--linea); }
+    .empresas tbody tr:last-child { border-bottom: 0; }
+    .empresas tbody :is(th, td) { display: grid; grid-template-columns: 104px 1fr; gap: 10px; padding: 0; border: 0; }
+    .empresas tbody th { display: block; font-size: 17px; }
+    .empresas td { margin-top: 6px; }
+    .empresas .movil { display: block; color: var(--tinta-3); }
+  }
+
+  .guia { margin-top: 36px; }
+  .guia .ancha :is(th, td) { overflow-wrap: normal; }
+  @media (max-width: 767px) { .guia .ancha table { min-width: 780px; } .guia .ancha :is(th, td) { min-width: 104px; } }
+  @media (min-width: 768px) { .guia .ancha :is(th, td) { padding: 14px 10px !important; } .guia .ancha :is(th, td):first-child { padding-left: 18px !important; } }
+  .guia .ancha:focus-visible { outline: 2px solid var(--marca); outline-offset: 3px; }
+  .guia .corta table { min-width: 0; } /* dos columnas: caben en el móvil sin deslizar */
+  .prosa.guia .corta:has(> table)::before { content: none; }
+  .guia :global(.pregunta) { font-weight: 600; font-size: 19px; margin: 1.2em 0 .3em; color: var(--tinta); }
+</style>
